@@ -642,21 +642,6 @@
     renderQuestion(question, lesson, "recovery", sourceModule);
   }
 
-  function shuffledOptions(question) {
-    const options = [...(question.options || [])];
-    let seed = 2166136261;
-    for (const ch of String(question.id || "")) {
-      seed ^= ch.charCodeAt(0);
-      seed = Math.imul(seed, 16777619) >>> 0;
-    }
-    for (let i = options.length - 1; i > 0; i -= 1) {
-      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
-      const j = seed % (i + 1);
-      [options[i], options[j]] = [options[j], options[i]];
-    }
-    return options;
-  }
-
   function renderQuestion(question, lesson, mode, sourceModule) {
     updateModulePosition();
     const kicker = mode === "recovery" ? t("recoveryQuestion") : t("learningQuestion");
