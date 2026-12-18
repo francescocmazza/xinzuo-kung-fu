@@ -861,8 +861,8 @@
       .replaceAll("'", "&#039;");
   }
 
-  function shuffledOptions(options) {
-    const out = [...(options || [])];
+  function shuffledOptions(question) {
+    const out = [...(question?.options || [])];
     if (out.length < 2) return out;
     const random = new Uint32Array(out.length);
     crypto.getRandomValues(random);
