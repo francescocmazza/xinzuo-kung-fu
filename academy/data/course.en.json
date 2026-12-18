@@ -2610,7 +2610,7 @@
               "content": {
                 "lead": "Every cut ends with contact between the edge and the cutting surface.",
                 "points": [
-                  "Suitable wood, purpose-made plastic and resilient synthetics can be appropriate cutting surfaces.",
+                  "For home cooks who want to protect the edge, Xinzuo’s first choice is a board made of suitable wood. Purpose-made plastic and resilient synthetics can also work well.",
                   "Glass, ceramic, stone and metal are too hard for routine contact with fine edges.",
                   "Stability, hygiene and maintenance matter alongside edge friendliness."
                 ],
@@ -2667,7 +2667,7 @@
                 },
                 {
                   "id": "b-care-01-r2",
-                  "prompt": "Application check — Choose an edge-friendly cutting surface: which answer is correct?",
+                  "prompt": "A home cook wants to protect the knife’s edge. Which cutting board material does Xinzuo recommend first?",
                   "options": [
                     {
                       "id": "a",
@@ -2686,8 +2686,8 @@
                       "text": "Suitable wood"
                     }
                   ],
-                  "correct": "c",
-                  "explanation": "Judge a board by what it does to the edge and the work environment."
+                  "correct": "d",
+                  "explanation": "Suitable wood gives slightly when the blade meets the board, helping protect the edge. Purpose-made plastic and resilient synthetics are valid alternatives. Glass is too hard."
                 }
               ]
             },
@@ -2879,7 +2879,7 @@
             "questions": [
               {
                 "id": "b-care-mini-1",
-                "prompt": "Module check — Choose an edge-friendly cutting surface: which answer is correct?",
+                "prompt": "Which cutting board material is Xinzuo’s first choice for protecting the edge in everyday home use?",
                 "options": [
                   {
                     "id": "a",
@@ -2898,8 +2898,8 @@
                     "text": "Resilient synthetic"
                   }
                 ],
-                "correct": "b",
-                "explanation": "Judge a board by what it does to the edge and the work environment.",
+                "correct": "c",
+                "explanation": "Suitable wood gives slightly when the blade meets the board, helping protect the edge. Purpose-made plastic and resilient synthetics are valid alternatives. Glass is too hard.",
                 "concept_id": "care.boards.base",
                 "critical": true
               },

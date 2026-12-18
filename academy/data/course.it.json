@@ -2610,7 +2610,7 @@
               "content": {
                 "lead": "Ogni taglio termina con il contatto tra filo e superficie di taglio.",
                 "points": [
-                  "Legno adatto, plastica specifica e sintetici resilienti possono essere superfici di taglio appropriate.",
+                  "Per preservare il filo in cucina, Xinzuo consiglia come prima scelta un tagliere in legno adatto. Anche la plastica specifica e i materiali sintetici resilienti possono andare bene.",
                   "Vetro, ceramica, pietra e metallo sono troppo duri per il contatto abituale con fili fini.",
                   "Stabilità, igiene e manutenzione contano insieme al rispetto del filo."
                 ],
@@ -2667,7 +2667,7 @@
                 },
                 {
                   "id": "b-care-01-r2",
-                  "prompt": "Controllo applicativo — Scegli una superficie rispettosa del filo: quale risposta è corretta?",
+                  "prompt": "Un cliente vuole preservare il filo del suo coltello a casa. Quale materiale consiglia Xinzuo come prima scelta per il tagliere?",
                   "options": [
                     {
                       "id": "a",
@@ -2686,8 +2686,8 @@
                       "text": "Legno adatto"
                     }
                   ],
-                  "correct": "c",
-                  "explanation": "Valuta il tagliere per ciò che fa al filo e all'ambiente di lavoro."
+                  "correct": "d",
+                  "explanation": "Un legno adatto cede leggermente al contatto con la lama e aiuta a preservare il filo. Plastica specifica e sintetici resilienti sono alternative valide. Il vetro è troppo duro."
                 }
               ]
             },
@@ -2879,7 +2879,7 @@
             "questions": [
               {
                 "id": "b-care-mini-1",
-                "prompt": "Verifica modulo — Scegli una superficie rispettosa del filo: quale risposta è corretta?",
+                "prompt": "Per proteggere il filo nell’uso quotidiano a casa, qual è la prima scelta di Xinzuo per il tagliere?",
                 "options": [
                   {
                     "id": "a",
@@ -2898,8 +2898,8 @@
                     "text": "Sintetico resiliente"
                   }
                 ],
-                "correct": "b",
-                "explanation": "Valuta il tagliere per ciò che fa al filo e all'ambiente di lavoro.",
+                "correct": "c",
+                "explanation": "Un legno adatto cede leggermente al contatto con la lama e aiuta a preservare il filo. Plastica specifica e sintetici resilienti sono alternative valide. Il vetro è troppo duro.",
                 "concept_id": "care.boards.base",
                 "critical": true
               },
@@ -10171,8 +10171,8 @@
     "source_locale": "en",
     "engine": "chatgpt-differential-v1",
     "prompt_revision": "2026-10-02-academy-full-depth-v4",
-    "source_blob_sha": "6c8118928764b16b439cb8421afd7b456b8b8217",
-    "reviewed_at": "2026-10-29",
+    "source_blob_sha": "72165d0b679be7685826f6380f66b526eaa5ae99",
+    "reviewed_at": "2026-12-18",
     "guidance": "localization/locales.yml#it",
     "note": "Italian Academy v0.3 reviewed with the current ChatGPT translation workflow; Base, Intermediate and Advanced each contain 27 aligned lessons with reviewed assessment wording.",
     "reviewed_translatable_strings": 2519
