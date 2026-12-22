@@ -1,10 +1,11 @@
-name: Publish Academy on academy.xinzuo.it
+name: Check Academy build for academy.xinzuo.it
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "academy/**"
+      - "scripts/build_academy_domain.py"
       - "scripts/validate_academy.py"
       - ".github/workflows/academy-domain.yml"
 permissions:
@@ -13,7 +14,7 @@ concurrency:
   group: academy-xinzuo-it
   cancel-in-progress: false
 jobs:
-  publish:
+  validate:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -23,76 +24,8 @@ jobs:
         with:
           ref: main
 
-      - name: Set up Python
-        uses: actions/setup-python@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-
-      - name: Install documentation dependencies
-        run: pip install -r requirements-docs.txt
-
-      - name: Validate Xinzuo Academy
-        run: python scripts/validate_academy.py
-
-      - name: Add Xinzuo Academy
-        shell: bash
-        env:
-          ACADEMY_API_BASE: ${{ vars.ACADEMY_API_BASE }}
-          ACADEMY_PRIVACY_CONTROLLER_NAME: ${{ vars.ACADEMY_PRIVACY_CONTROLLER_NAME }}
-          ACADEMY_PRIVACY_CONTROLLER_ADDRESS: ${{ vars.ACADEMY_PRIVACY_CONTROLLER_ADDRESS }}
-          ACADEMY_PRIVACY_CONTROLLER_VAT: ${{ vars.ACADEMY_PRIVACY_CONTROLLER_VAT }}
-          ACADEMY_PRIVACY_CONTACT_NAME: ${{ vars.ACADEMY_PRIVACY_CONTACT_NAME }}
-          ACADEMY_PRIVACY_CONTACT_EMAIL: ${{ vars.ACADEMY_PRIVACY_CONTACT_EMAIL }}
-          ACADEMY_PUBLIC_URL: ${{ vars.ACADEMY_PUBLIC_URL }}
-        run: |
-          set -euo pipefail
-          mkdir -p site/academy
-          cp academy/index.html academy/styles.css academy/app.js academy/account.js academy/config.js academy/privacy.html academy/terms.html academy/legal.js academy/certificate.html academy/certificate.js academy/catalogue.js site/academy/
-          cp -R academy/data site/academy/data
-          python - <<'PY'
-          import json, os
-          path = "site/academy/config.js"
-          cfg = {
-              "apiBase": os.environ.get("ACADEMY_API_BASE", "").rstrip("/") or "https://xinzuo-academy-api.mazza-apps.workers.dev",
-              "requireAuth": True,
-              "companyName": "Xinzuo Europe",
-              "privacyControllerName": os.environ.get("ACADEMY_PRIVACY_CONTROLLER_NAME") or "FCM SRLS",
-              "privacyControllerAddress": os.environ.get("ACADEMY_PRIVACY_CONTROLLER_ADDRESS") or "Via Benvenuto Cellini 15G, 04100 Latina (LT), Italia",
-              "privacyControllerVat": os.environ.get("ACADEMY_PRIVACY_CONTROLLER_VAT") or "03086390592",
-              "privacyContactName": os.environ.get("ACADEMY_PRIVACY_CONTACT_NAME") or "Dott. Francesco Claudio Mazza",
-              "privacyContactEmail": os.environ.get("ACADEMY_PRIVACY_CONTACT_EMAIL") or "f.mazza@xinzuo-europe.com",
-              "academyPublicUrl": "https://academy.xinzuo.it/",
-          }
-          with open(path, "w", encoding="utf-8") as fh:
-              fh.write("window.XINZUO_ACADEMY_CONFIG = Object.freeze(")
-              fh.write(json.dumps(cfg, ensure_ascii=False))
-              fh.write(");\n")
-          PY
-
-
-          printf '/it/* https://francescocmazza.github.io/xinzuo-kung-fu/it/:splat 302\n/en/* https://francescocmazza.github.io/xinzuo-kung-fu/en/:splat 302\n' > site/academy/_redirects
-          printf '/*\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Content-Type-Options: nosniff\n  Cache-Control: no-cache\n' > site/academy/_headers
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-      - name: Install Pages CLI
-        run: npm install --prefix "$RUNNER_TEMP/xa" --ignore-scripts --no-audit --no-fund wrangler@4
-      - name: Publish only Academy files and register the custom host
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          set -euo pipefail
-          project=xinzuo-it-academy
-          endpoint="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
-          api() { curl --fail --silent --show-error -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" "$@"; }
-          projects=$(api "$endpoint?per_page=100")
-          if ! jq -e --arg name "$project" '.result[] | select(.name==$name)' <<<"$projects" >/dev/null; then
-            api "$endpoint" -d '{"name":"xinzuo-it-academy","production_branch":"main"}' | jq -e .success
-          fi
-          "$RUNNER_TEMP/xa/node_modules/.bin/wrangler" pages deploy site/academy --project-name="$project" --branch=main
-          domains=$(api "$endpoint/$project/domains")
-          if ! jq -e '.result[] | select(.name=="academy.xinzuo.it")' <<<"$domains" >/dev/null; then
-            api "$endpoint/$project/domains" -d '{"name":"academy.xinzuo.it"}' | jq -e .success
-          fi
-          api "$endpoint/$project" | jq -r '.result.subdomain'
+      - name: Validate standalone Cloudflare Pages build
+        run: python scripts/build_academy_domain.py
