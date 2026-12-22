@@ -351,7 +351,18 @@
     const practice = practiceId && course.levels[0].modules.find(
       m => m.status === "active" && m.mini_test?.id === practiceId && m.mini_test.informational
     );
+    document.getElementById("practiceDestination")?.remove();
     if (practice) {
+      const gate = document.getElementById("authGate");
+      if (gate) {
+        const hint = document.createElement("p");
+        hint.id = "practiceDestination";
+        hint.className = "lead";
+        hint.textContent = practice.mini_test.title + (locale === "it"
+          ? " — Accedi o registrati gratuitamente per aprire il mini-test."
+          : " — Sign in or register for free to open the quiz.");
+        gate.prepend(hint);
+      }
       currentModule = practice;
       el.homeView.hidden = true;
       el.learningView.hidden = false;
@@ -931,6 +942,7 @@
 
   el.backHome.addEventListener("click", () => {
     const url = new URL(window.location.href);
+    document.getElementById("practiceDestination")?.remove();
     url.searchParams.delete("practice");
     window.history.replaceState({}, "", url);
     renderHome();
@@ -945,6 +957,7 @@
 
   window.addEventListener("academy-auth-state", event => {
     if (event.detail?.user && course) {
+      if (currentModule && document.getElementById("practiceDestination")) el.learningView.scrollIntoView({block:"start"});
       window.AcademyAccount?.fetchProgress?.()
         .then(result => {
           if (result?.progress) mergeRemoteProgress(result.progress);
