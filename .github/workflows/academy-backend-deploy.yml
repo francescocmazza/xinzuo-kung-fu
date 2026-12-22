@@ -80,7 +80,7 @@ jobs:
               "vars": {
                   "ACTIVE_LESSON_TOTAL": "81",
                   "ALLOWED_ORIGINS": allowed,
-                  "RESET_PAGE_URL": os.environ.get("RESET_PAGE_URL") or "https://francescocmazza.github.io/xinzuo-kung-fu/academy/",
+                  "RESET_PAGE_URL": os.environ.get("RESET_PAGE_URL") or "https://academy.xinzuo.it/",
                   "VERIFICATION_EMAIL_FROM": os.environ.get("VERIFICATION_EMAIL_FROM") or "",
                   "PUBLIC_REGISTRATION_ENABLED": os.environ.get("PUBLIC_REGISTRATION_ENABLED") or "false",
               },
