@@ -347,6 +347,17 @@
     }
     applyStaticCopy();
     renderHome();
+    const practiceId = url.searchParams.get("practice");
+    const practice = practiceId && course.levels[0].modules.find(
+      m => m.status === "active" && m.mini_test?.id === practiceId && m.mini_test.informational
+    );
+    if (practice) {
+      currentModule = practice;
+      el.homeView.hidden = true;
+      el.learningView.hidden = false;
+      renderMiniTest(practice.mini_test, true);
+      el.learningView.scrollIntoView({block: "start"});
+    }
     window.dispatchEvent(new CustomEvent("academy-locale-changed", { detail: { locale } }));
     window.AcademyAccount?.trackEvent?.("course_opened", { metadata: { locale, courseVersion: course.course_version } });
   }
@@ -726,7 +737,7 @@
     `;
   }
 
-  function renderMiniTest(test) {
+  function renderMiniTest(test, practice = false) {
     updateModulePosition();
     const form = document.createElement("form");
     form.className = "question-form";
@@ -753,6 +764,11 @@
       </div>
     `;
 
+    if (practice) {
+      form.querySelector(".lead").textContent = locale === "it"
+        ? "Esercitazione libera. Il risultato non modifica i progressi del corso."
+        : "Practice only. Your course progress will not change.";
+    }
     el.learningSurface.replaceChildren(form);
 
     form.addEventListener("submit", event => {
@@ -769,6 +785,28 @@
 
       let correct = 0;
       let criticalErrors = 0;
+      if (practice) {
+        const results = document.createElement("section");
+        const heading = document.createElement("h2");
+        results.append(heading);
+        for (const q of test.questions) {
+          const ok = answers[q.id] === q.correct;
+          if (ok) correct++;
+          const line = document.createElement("p");
+          const right = q.options.find(o => o.id === q.correct);
+          line.textContent = (ok ? "✓ " : "✗ ") + q.prompt + " — " + right.text + (q.explanation ? " · " + q.explanation : "");
+          results.append(line);
+        }
+        heading.textContent = t("score") + ": " + correct + "/" + test.questions.length;
+        const retry = document.createElement("button");
+        retry.className = "button";
+        retry.textContent = locale === "it" ? "Riprova" : "Try again";
+        retry.onclick = () => renderMiniTest(test, true);
+        results.append(retry);
+        el.learningSurface.replaceChildren(results);
+        results.scrollIntoView({block: "start"});
+        return;
+      }
       progress.interactions += test.questions.length;
 
       test.questions.forEach(question => {
@@ -891,7 +929,12 @@
     renderHome();
   });
 
-  el.backHome.addEventListener("click", renderHome);
+  el.backHome.addEventListener("click", () => {
+    const url = new URL(window.location.href);
+    url.searchParams.delete("practice");
+    window.history.replaceState({}, "", url);
+    renderHome();
+  });
 
   window.XinzuoAcademy = Object.freeze({
     getProgress: () => JSON.parse(JSON.stringify(progress)),
