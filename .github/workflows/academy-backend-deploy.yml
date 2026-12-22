@@ -62,7 +62,10 @@ jobs:
           set -euo pipefail
           python - <<'PY'
           import json, os
-          allowed = os.environ.get("ALLOWED_ORIGINS") or "https://francescocmazza.github.io"
+          origins = (os.environ.get("ALLOWED_ORIGINS") or "").split(",")
+          allowed = ",".join(dict.fromkeys([o.strip() for o in origins if o.strip()] + [
+              "https://francescocmazza.github.io", "https://academy.xinzuo.it"
+          ]))
           cfg = {
               "$schema": "node_modules/wrangler/config-schema.json",
               "name": "xinzuo-academy-api",
