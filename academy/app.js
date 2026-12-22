@@ -330,6 +330,164 @@
     locale = SUPPORTED.includes(nextLocale) ? nextLocale : "en";
     localStorage.setItem(LOCALE_KEY, locale);
     document.documentElement.lang = locale;
+    const accountLabels = [
+  [
+    "Impara. Verifica. Certifica.",
+    "Learn. Test yourself. Get certified."
+  ],
+  [
+    "La registrazione è aperta a tutti. Inserisci email e cellulare; verifichiamo l'account esclusivamente tramite email e poi salviamo progressi, risultati e certificati.",
+    "Registration is open to everyone. Enter your email and mobile number. We verify your account by email only and save your progress, results and certificates."
+  ],
+  [
+    "Login",
+    "Login"
+  ],
+  [
+    "Registrazione",
+    "Register"
+  ],
+  [
+    "Password",
+    "Password"
+  ],
+  [
+    "Email",
+    "Email"
+  ],
+  [
+    "Mantieni l'accesso su questo dispositivo",
+    "Keep me signed in on this device"
+  ],
+  [
+    "Accedi",
+    "Sign in"
+  ],
+  [
+    "Nome",
+    "First name"
+  ],
+  [
+    "Cognome",
+    "Last name"
+  ],
+  [
+    "Cellulare",
+    "Mobile number"
+  ],
+  [
+    "Il codice di verifica e tutti gli accessi di sicurezza vengono inviati esclusivamente via email. Il cellulare non viene usato per OTP.",
+    "We send verification and security codes by email only. We do not send codes to your phone."
+  ],
+  [
+    "Minimo 12 caratteri. Sono ammesse passphrase lunghe.",
+    "Use at least 12 characters. Long passphrases are welcome."
+  ],
+  [
+    "Privacy e trattamento dei dati",
+    "Privacy and data processing"
+  ],
+  [
+    "Academy usa i dati per account, sicurezza, formazione, progressi, certificazione, registro dei certificati e gestione del servizio. Il marketing è separato e facoltativo.",
+    "The Academy uses your data to manage your account, security, training, progress, certification, the certificate register and the service. Marketing is separate and optional."
+  ],
+  [
+    "Dichiaro di avere almeno 18 anni.",
+    "I am at least 18 years old."
+  ],
+  [
+    "Accetto i",
+    "I accept the"
+  ],
+  [
+    "Termini Academy e le regole di certificazione",
+    "Academy Terms and certification rules"
+  ],
+  [
+    "Ho letto l'",
+    "I have read the "
+  ],
+  [
+    "Informativa Privacy",
+    "Privacy Notice"
+  ],
+  [
+    "Consensi facoltativi marketing e fidelizzazione",
+    "Optional marketing and loyalty preferences"
+  ],
+  [
+    "Email promozionali, novità, fidelizzazione e formazione aggiuntiva.",
+    "Promotional emails, news, loyalty offers and additional training."
+  ],
+  [
+    "Contatti telefonici promozionali e di fidelizzazione.",
+    "Promotional and loyalty phone calls."
+  ],
+  [
+    "Puoi rifiutare o revocare questi consensi senza perdere accesso ad Academy o ai certificati.",
+    "You can decline or withdraw these permissions without losing access to the Academy or your certificates."
+  ],
+  [
+    "Crea account e invia codice",
+    "Create account and send code"
+  ],
+  [
+    "Verifica il tuo account",
+    "Verify your account"
+  ],
+  [
+    "Codice a 6 cifre",
+    "6-digit code"
+  ],
+  [
+    "Verifica e accedi",
+    "Verify and sign in"
+  ],
+  [
+    "Invia un nuovo codice",
+    "Send a new code"
+  ],
+  [
+    "Email verificata",
+    "Verified email"
+  ],
+  [
+    "Se l'account esiste, riceverai un codice di reset sul recapito indicato.",
+    "If your account exists, we’ll send a reset code to that address."
+  ],
+  [
+    "Richiedi reset password",
+    "Request password reset"
+  ],
+  [
+    "Codice di reset",
+    "Reset code"
+  ],
+  [
+    "Nuova password",
+    "New password"
+  ],
+  [
+    "Imposta nuova password",
+    "Set new password"
+  ],
+  [
+    "Termini & certificazione",
+    "Terms & certification"
+  ],
+  [
+    "Verifica certificato",
+    "Verify certificate"
+  ]
+];
+    for (const root of document.querySelectorAll("#authGate, footer")) {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const node = walker.currentNode;
+        const label = accountLabels.find(pair => pair.some(value => value.trim() === node.data.trim()));
+        if (label) node.data = node.data.replace(node.data.trim(), label[locale === "en" ? 1 : 0].trim() + (label[0] === "Ho letto l'" && locale === "en" ? " " : ""));
+      }
+    }
     el.languageSelect.value = locale;
     const url = new URL(window.location.href);
     url.searchParams.set("lang", locale);
