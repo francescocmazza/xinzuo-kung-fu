@@ -77,7 +77,7 @@ The correct austenitizing temperature and time therefore depend on the steel and
 
 At austenitizing temperatures, exposed steel can react strongly with air. It can oxidize and can lose carbon at the surface, a process called **decarburization**.
 
-A **vacuum furnace** or another controlled protective atmosphere greatly reduces these reactions. For knife manufacturing, this helps preserve the intended surface chemistry, limits oxidation and scale, keeps the blade cleaner and gives the heat treater a more controlled and repeatable environment during the high-temperature stages. These advantages are especially valuable for high-alloy stainless and tool steels that require demanding hardening temperatures.
+A **vacuum furnace** or a controlled protective atmosphere limits oxidation and carbon loss during heating. This helps the maker preserve the intended surface chemistry, reduce scale and repeat the same process under controlled conditions. It is particularly useful for highly alloyed steels that need high hardening temperatures. The protection applies inside the furnace. The finished blade can still rust if left wet in the kitchen.
 
 Vacuum heat treatment is therefore an additional process-control step used to obtain as much useful performance as possible from the chosen steel. It does not replace the hardening recipe or create quality by itself; it allows that recipe to be carried out under cleaner and more tightly controlled conditions.
 
@@ -89,7 +89,7 @@ When the cooling is fast enough, much of the austenite transforms into **martens
 
 That distortion is a major reason fresh martensite is so hard. It strongly resists permanent deformation, which is useful at a cutting edge.
 
-The required cooling rate depends on the alloy. Some simple carbon steels need very fast cooling. Highly alloyed stainless and tool steels can harden with slower cooling because their alloying elements make the austenite more resistant to other transformations. This ability is called **hardenability**.
+The required cooling rate depends on the alloy. Some simple carbon steels need very fast cooling. Some highly alloyed steels can harden with slower cooling because their alloying elements make the austenite more resistant to other transformations. This ability is called **hardenability**.
 
 Fresh martensite is very hard but also highly stressed and relatively brittle. It is not normally the final condition wanted in a kitchen knife.
 
@@ -167,7 +167,7 @@ Metallurgical names such as **M7C3**, **M23C6**, **M6C** and **MC** are formulas
 | Carbide family | Typical forming elements in knife steels | Practical importance |
 |---|---|---|
 | **Cementite, Fe3C** | Iron + carbon | Common in carbon and low-alloy steels; adds wear resistance but is much softer than vanadium or niobium carbides |
-| **Chromium-rich M7C3 / M23C6** | Mainly chromium + carbon, often with other metals mixed in | Add wear resistance; chromium locked in these carbides is not available for stainless passivation |
+| **Chromium-rich M7C3 / M23C6** | Mainly chromium + carbon, often with other metals mixed in | Help resist wear. Chromium bound in carbides is unavailable to form the protective surface film |
 | **Vanadium-rich MC** | Vanadium + carbon | Extremely hard; strongly increases abrasive wear resistance and can make ordinary abrasives work slowly |
 | **Niobium-rich MC** | Niobium + carbon | Extremely hard; supports wear resistance and can help keep carbide structures fine in suitable alloys |
 | **M6C and related Mo/W carbides** | Molybdenum and/or tungsten with carbon and other metals | Important in many high-alloy tool-steel systems; contribute to wear resistance and secondary hardening |

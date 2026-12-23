@@ -1,5 +1,5 @@
 ---
-source_hash: 5bc54bcc5c0ffa639612b45fb1cf178c3a1dc443fea87d54a9faf149904f37dc
+source_hash: d11629a85e930df588dccec01d20e141a97efe870050c2dae9742bac11fcf821
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -23,24 +23,24 @@ De hardheden hieronder zijn gepubliceerde bereiken voor de betrokken productseri
 <!-- tx-unit:2bd2824272766c0b7c3c9d52a1f7389330ec074d8499c84069ac0ebb661f6a7d -->
 ## Vergelijkingstabel van de lemmetstaalsoorten van Xinzuo
 <!-- /tx-unit -->
-<!-- tx-unit:1a937e849a694a023f1a66afbfafaa11c505519d10f51250f1cbf58ae088111a -->
-| Staal | Familie en gebruikelijke constructie | Gepubliceerde hardheid | Belangrijkste kwaliteit | Belangrijkste compromis |
-|---|---|---|---|---|
-| **ZDP-189** | Koolstofrijk roestvast poederstaal, vaak als kern van een gelaagd lemmet | **66–68 HRC** | Uitzonderlijke hardheid en standtijd | Vereist zorgvuldig gebruik en geschikte slijpmiddelen |
-| **SRS13** | Poederstaal, vaak als kern van een gelaagd lemmet | **62–64 HRC** | Goede combinatie van hardheid, slijtvastheid en verfijning | Minder vergevingsgezind bij verkeerde belasting dan zachter staal |
-| **M390** | Böhler-poederstaal, vaak als kern van een gelaagd lemmet | **60–62 HRC** | Uitstekende slijtvastheid en corrosiebestendigheid | Zeer harde carbiden en lastiger slijpen |
-| **14Cr14MoVNb** | Door Xinzuo met metallurgiepartners ontwikkeld poederstaal | **62–64 HRC** | Hoge hardheid en standtijd door een eigen samenstelling | Vraagt geschikte warmtebehandeling en slijpmiddelen |
-| **Blue Steel No. 2 (Aogami #2)** | Reactief koolstofstaal, vaak met beschermende buitenlagen | **62–64 HRC** | Hoge hardheid en uitstekende reactie op waterstenen | Beperkte corrosiebestendigheid; meteen droogmaken |
-| **10Cr15CoMoV** | Koolstofrijk martensitisch roestvast staal, als kern of in composietlemmeten | **60–62 HRC** | Veelzijdige balans met sterke corrosiestabiliteit | Minder extreme slijtvastheid dan de meest resistente poederstaalsoorten |
-| **12Cr18MoV** | Voor Xinzuo ontwikkeld conventioneel martensitisch roestvast staal | **59–61 HRC** | Goede combinatie van eenvoudig onderhoud, robuustheid en corrosiebestendigheid | Kortere standtijd dan de hardste staalsoorten |
-| **AUS-10** | Koolstofrijk Japans Aichi-roestvast staal, vaak san-mai | **59–61 HRC** | Goede balans tussen hardheid, corrosiebestendigheid en onderhoud | Niet ontworpen voor maximale slijtvastheid |
-| **VG10** | Japans Takefu-roestvast staal, externe referentie en niet als origineel materiaal in China beschikbaar voor Xinzuo | **Afhankelijk van producent** | Referentie voor hoogwaardig veelzijdig roestvast staal | Controleer echtheid en herkomst |
-| **Sandvik 14C28N** | Stikstofhoudend martensitisch roestvast staal | **58–60 HRC** | Fijne structuur, snedestabiliteit en corrosiebestendigheid | Minder hoge slijtvastheid dan sterk carbidehoudend poederstaal |
-| **440C** | Klassiek koolstofrijk martensitisch roestvast staal | **56–58 HRC** | Betrouwbaar werkstaal, praktisch onderhoud en bereikbare prijs | Minder verfijnd en minder extreme standtijd dan modern poederstaal |
-| **DIN 1.4116** | Klassiek martensitisch roestvast staal | **56–58 HRC** | Vergevingsgezind gebruik, corrosiebestendigheid en stevigheid | Vraagt vaker onderhoud en kan hardnekkige bramen vormen |
+<!-- tx-unit:7fb95b77cfd550b58f2fb185373bebcc35ade3e19527011c1aad31e43879d579 -->
+| Staal | Herkomst / leverancier | Gepubliceerde hardheid | Kenmerkende eigenschappen in de praktijk | Belangrijkste beperking |
+|---|---|---:|---|---|
+| **ZDP-189** | Japan | 65-67 HRC | De zeer hoge hardheid en slijtvastheid houden de snede bij het snijden van plakken uitzonderlijk lang scherp | Veeleisend bij het slijpen. Vermijd verdraaiing en stoten bij dunne sneden |
+| **SRS13-poederstaal** | Japan | 62-64 HRC | Fijne snede, goede corrosiebestendigheid en lange standtijd bij een lagere hardheid dan ZDP-189 | De grotere slijtvastheid kan het slijpen lastiger maken dan bij eenvoudiger staalsoorten |
+| **Böhler M390** | Oostenrijk, Böhler | 60-62 HRC | Poederstaal met een zeer hoge slijtvastheid en sterke corrosiebestendigheid | Sommige andere staalsoorten zijn beter bestand tegen stoten. Geschikte slijpmiddelen helpen bij het slijpen |
+| **Blue Steel No. 2** | Japan | 62-64 HRC | Reactief koolstofrijk staal met wolfraam. Ondersteunt een fijne snede en reageert ondanks de hoge hardheid goed op waterstenen | Kan snel roesten. Meteen wassen en drogen. Bij gebruik kan een grijze patina ontstaan |
+| **14Cr14MoVNb-poederstaal** | Eigen ontwikkeling van Xinzuo / China | 60-64 HRC | Niobiumhoudend poederstaal dat voor Xinzuo is ontwikkeld om hoge hardheid en lange standtijd te combineren met een fijne, gecontroleerde carbidestructuur | Door de hoge slijtvastheid is het lastiger te slijpen dan minder slijtvaste staalsoorten |
+| **12Cr18MoV** | Xinzuo | 59-61 HRC | Veelzijdig conventioneel geproduceerd kernstaal dat corrosiebestendigheid, hardheid, taaiheid en eenvoudig onderhoud combineert | Bewust minder slijtvast dan de hardste poederstaalsoorten |
+| **AUS-10** | Japan, Aichi-familie | 58-62 HRC | Japans koolstofrijk staal met een balans tussen hardheid, corrosiebestendigheid en slijpbaarheid die op die van VG10 lijkt | Gematigde slijtvastheid vergeleken met hoogwaardige poederstaalsoorten. Chemisch anders dan VG10 |
+| **10Cr15CoMoV** | China / specificatie van Xinzuo | 58-62 HRC | Koolstofrijk kernstaal dat Xinzuo gebruikt vanwege de balans tussen standtijd, taaiheid, corrosiebestendigheid en slijpgedrag | Minder slijtvast en een kortere standtijd dan hoogwaardige poederstaalsoorten |
+| **VG10** | Japan, Takefu Special Steel | 60 HRC of hoger volgens Takefu | Gevestigd Japans referentiepunt voor koolstofrijk messenstaal. Combineert goede corrosiebestendigheid, standtijd en praktische slijpbaarheid | Minder slijtvast en een kortere standtijd dan hoogwaardige poederstaalsoorten |
+| **Sandvik 14C28N** | Zweden | 57-59 HRC | Stikstofhoudend staal met een fijne structuur, goede corrosiebestendigheid en een stabiele snede. Geschikt voor wie zelf slijpt | Gematigde slijtvastheid en standtijd vergeleken met carbiderijk poederstaal |
+| **440C** | Internationale standaardkwaliteit, voor Xinzuo uit China | 56-58 HRC | Beproefd koolstofrijk martensitisch staal met praktische slijtvastheid, sterkte en corrosiebestendigheid tegen een toegankelijke prijs | Bij de door Xinzuo gepubliceerde hardheid een grovere carbidestructuur en kortere standtijd dan nieuwere hoogwaardige staalsoorten |
+| **DIN 1.4116** | Duitsland | 56-58 HRC | Taai, corrosiebestendig en vergevingsgezind in het dagelijks gebruik. Minder gevoelig voor afbrokkelen dan zeer harde, dunne sneden | Vaker onderhoud nodig. Een hardnekkige braam kan het slijpen ondanks de gematigde hardheid bemoeilijken |
 <!-- /tx-unit -->
-<!-- tx-unit:263933a405260ffadc2ac90867be7624d27bbbc111ddcb181dca1a891c18ca1b -->
-Deze cijfers helpen de families te plaatsen, maar kunnen de echte warmtebehandeling, lemmetgeometrie of snijtesten niet vervangen.
+<!-- tx-unit:984f1c4da032fbc0aec9802e23fde91e0ef342a11e4bc381ac7a5766bff6c23e -->
+Maak bij het vergelijken van deze staalsoorten onderscheid tussen twee eigenschappen. **Slijtvastheid** beïnvloedt hoe snel de snede tijdens het snijden slijt. **Corrosiebestendigheid** beïnvloedt hoe gemakkelijk het staal reageert op vocht, zout en voedingszuren. Een mes dat lang scherp blijft, kan toch roesten. Was ook messen van roestvast staal zoals Duits DIN 1.4116 en Sandvik 14C28N met de hand en droog ze meteen af. Twee messen met een vergelijkbare hardheid kunnen bovendien heel anders aanvoelen op een slijpsteen.
 <!-- /tx-unit -->
 <!-- tx-unit:b22eb75eee26d7ba0f804152a17cc79adca2e18e8cb35b6f4ca159218408e2dd -->
 ## Hoogwaardige staalsoorten met lange standtijd
@@ -49,8 +49,7 @@ Deze cijfers helpen de families te plaatsen, maar kunnen de echte warmtebehandel
 ### ZDP-189: wanneer hardheid en slijtvastheid vooropstaan
 <!-- /tx-unit -->
 <!-- tx-unit:d98a0734d7dd61bb2b51dc56f03931cbb6a1e34f199daaaeb1955b11d851c635 -->
-ZDP-189 is een Japans roestvast poederstaal dat bijzonder rijk is aan koolstof en chroom. Dankzij de samenstelling en productiemethode zijn lemmeten van **66–68 HRC** mogelijk, harder dan de meeste gewone keukenmessen.
-De hoge hardheid helpt om vervorming van de snede tegen te gaan, terwijl de carbiden slijtvastheid toevoegen. ZDP-189 kan daarom bij passende snijtaken lang een efficiënte snijgeometrie behouden.
+ZDP-189 is een van de hardste staalsoorten in het assortiment. Bij 65-67 HRC is de snede sterk bestand tegen vervorming en kan ze zeer lang scherp blijven. Dat komt door de combinatie van hardheid en slijtvastheid. Het HRC-getal vertelt maar een deel van het verhaal.
 <!-- /tx-unit -->
 <!-- tx-unit:f3d198522ee077816cff452faa2c09d7f8bf6febb23951b5767650b1500f4cd6 -->
 Die prestaties vragen wel compromissen. Een zeer harde, fijne snede is niet bedoeld voor verdraaien, zijdelingse slagen of contact met botten en harde oppervlakken. Het hoge carbidegehalte kan het slijpen vertragen; krachtige slijpmiddelen zijn daarom nuttig. Wie ZDP-189 kiest, moet ook bereid zijn een precisiesnede zorgvuldig te gebruiken.
@@ -62,15 +61,14 @@ Een hoog chroomgehalte betekent niet dat het staal volledig immuun is voor corro
 <!-- tx-unit:bbf9eab8bed4ff75c9fc8f7a20c71b8c2df498924571a545e2b606f14f18b3d1 -->
 SRS13 is een hoogwaardig poederstaal dat Xinzuo gebruikt rond **62–64 HRC**. Het is bedoeld om sterke hardheid, lange standtijd en een fijne interne structuur te combineren met praktische bruikbaarheid in de keuken.
 <!-- /tx-unit -->
-<!-- tx-unit:71e890e41103c1a97b39e760a6205f9a5a151480e6e716f124215f01e0488c7f -->
-Poedermetallurgie helpt carbiden gelijkmatiger te verdelen en grote segregaties te beperken, waardoor hoge prestaties in een homogener materiaal kunnen worden nagestreefd. Het proces garandeert niet vanzelf meer taaiheid in iedere situatie; de legering, warmtebehandeling en geometrie blijven bepalend.
-SRS13 past bij koks die een nauwkeurige, duurzame snede willen en een minder extreem compromis zoeken dan ZDP-189.
+<!-- tx-unit:aa526cabdce83cf0331fbc78b223c7ac1903c6673227f596d2d03a83926c4a62 -->
+SRS13 past bij koks die een fijne snede willen die lang scherp blijft bij een lagere hardheid dan ZDP-189. Slijpen kost nog altijd meer tijd dan bij eenvoudiger staalsoorten. Gebruik daarom geschikte slijpmiddelen en een beheerste techniek.
 <!-- /tx-unit -->
 <!-- tx-unit:ad7f19dd7aea47a6a2c3492554bc1eb24ce1b6e339eb764cced3f9ef5cb3a835 -->
 ### Böhler M390: sterke slijtvastheid en corrosiebestendigheid
 <!-- /tx-unit -->
-<!-- tx-unit:7439f1194a82242a9f39b4082e08a620691983ffcadde629a222e983c120ca0c -->
-**M390 MICROCLEAN** van Böhler is roestvast poederstaal dat is ontwikkeld om hoge slijtvastheid te combineren met sterke corrosiebestendigheid. Xinzuo gebruikt het in bepaalde hoogwaardige series rond **60–62 HRC**.
+<!-- tx-unit:fd4a07606cca22d7dd019c7a247a2e51406750ea0b8f0e663799bfe1a3f94863 -->
+Böhler produceert M390 in Oostenrijk met behulp van poedermetallurgie. Dit staal combineert **een zeer hoge slijtvastheid met een sterke corrosiebestendigheid**. Wie lang achter elkaar plakken snijdt, merkt hoe langzaam de snede slijt. Was en droog het mes na gebruik meteen. Ook staal dat goed bestand is tegen corrosie kan roesten als er zout en vocht op het oppervlak achterblijven.
 <!-- /tx-unit -->
 <!-- tx-unit:b8a70c07e77eff0fa70a5573b1623b8ab8cdee860f1ed8cc91deee9f841f6fe9 -->
 Het chroomgehalte en de legeringscarbiden geven onder normale omstandigheden een zeer stabiel werkende snede. Die harde carbiden maken het slijpen ook moeilijker. Een diamantsteen of slijpmiddel dat geschikt is voor zeer slijtvast staal kan efficiënter zijn dan een gewone steen.
@@ -94,66 +92,65 @@ Niobium als ingrediënt garandeert geen specifieke prestaties zonder de uiteinde
 <!-- tx-unit:7939c151f6f8b52573cb55d4765c5fd6694ce93d89979f371c7f3dd18b7b3326 -->
 Voor Xinzuo illustreert 14Cr14MoVNb vooral een bijzondere mogelijkheid: bijdragen aan het ontwerp van het staal zelf in plaats van zich te beperken tot bestaande commerciële legeringen.
 <!-- /tx-unit -->
-<!-- tx-unit:a2843adb1325a63b13f57992ea7116f1b7bcb1c1e12fa46cbe8d8fe524933637 -->
-## Reactief koolstofstaal: een andere route naar hoge hardheid
+<!-- tx-unit:f5c129df36a32f470f85cba607c04b2b9d986d778ba18e1ad4ee1fc7f7eb66ad -->
+## Reactief koolstofstaal en veelzijdige staalsoorten voor keukenmessen
 <!-- /tx-unit -->
 <!-- tx-unit:208a0681070be918d7251fd4b41c61fbe1745dda77cbdfb4edc1013f2aa8ccee -->
 ### Blue Steel No. 2: hardheid met een uitstekende slijprespons
 <!-- /tx-unit -->
-<!-- tx-unit:be84aefd5dcfe5668a5b9857a5bb71a48361837ced00a63efba78d21a48ea47e -->
-**Blue Steel No. 2**, ook **Aogami #2** genoemd, is Japans koolstofstaal met onder meer wolfraam en een kleine hoeveelheid chroom. Het gedraagt zich niet als roestvast staal: het kan een patina vormen en roesten wanneer vocht op het lemmet blijft.
+<!-- tx-unit:3635bdaab0f68e093482fc61c5644dbbcb72ce1aaa8b1f96acf50c7a0100e05e -->
+Blue Steel No. 2, ook Aogami #2 genoemd, is koolstofrijk staal met toegevoegd wolfraam. Xinzuo vermeldt een hardheid van 62-64 HRC. Het staal kan een zeer fijne snede vormen en het wolfraam draagt bij aan de slijtvastheid. Omdat het weinig chroom bevat, kan de blootliggende snede snel roesten, zelfs als de zijkanten van het lemmet bekleed zijn.
 <!-- /tx-unit -->
-<!-- tx-unit:acb117c616b2938bee48ca575872e8d8ee5a517e772390fbed836e88658cfe61 -->
-Goed warmtebehandeld bereikt het hoge hardheden, rond **62–64 HRC** bij de betrokken Xinzuo-series, terwijl het toch uitzonderlijk prettig op waterstenen kan reageren. Dit is een belangrijk tegenvoorbeeld voor de vuistregel dat harder staal noodzakelijkerwijs lastiger te slijpen zou zijn.
+<!-- tx-unit:6f39dc715e601f9b4060f494b7f553205f7dfbd9b36ec292372f1bc5cc33ad9e -->
+Ondanks de hardheid reageert Blue #2 snel op geschikte waterstenen. Veel ervaren slijpers vinden het gemakkelijker de snede van Blue #2 te herstellen en te ontbramen dan die van staalsoorten met een lagere HRC-waarde maar een hogere weerstand tegen schurende slijtage.
 <!-- /tx-unit -->
-<!-- tx-unit:41a029032721217e434eba15be3c800b70687b6cf72537aaa6c58a7d8c8464bf -->
-De carbidestructuur en matrix maken het mogelijk staal met duidelijk contactgevoel weg te slijpen en een zeer fijne snede te vormen. Daar staat tegenover dat het mes meteen moet worden afgedroogd en zorgvuldig onderhouden. Blue Steel No. 2 past bij koks die het gemak van roestvast staal willen inruilen voor die slijp- en snijervaring.
+<!-- tx-unit:a9fa7e9c41ec640c9dbe09567c631b3cea1cdf946505aceac2f0a7d84b5426f1 -->
+Was na het snijden van een citroen meteen het hele lemmet met de hand en droog ook de snede af. Citroensap op het staal kan al vlekken veroorzaken voordat je klaar bent met koken. Bij gebruik kan een gelijkmatige grijze, blauwe of donkere **patina** ontstaan. Oranje vlekjes kunnen op actieve roest wijzen en verdienen aandacht.
 <!-- /tx-unit -->
 <!-- tx-unit:051f023d857a2965a850c31bf1af1a3ea5c258b30419c61ea77854aaa46e4464 -->
 ### 10Cr15CoMoV: een gevestigde keuze in het Xinzuo-assortiment
 <!-- /tx-unit -->
-<!-- tx-unit:5641417a1f2893b68ce08f8cb975c4747d86ab7abaaa506a709dd11b1cb523eb -->
-**10Cr15CoMoV** is koolstofrijk roestvast staal met onder meer chroom, kobalt, molybdeen en vanadium. Xinzuo gebruikt het in veel constructies met kernen en bekleding, meestal rond **60–62 HRC**.
+<!-- tx-unit:3fe80790083000da9dc53289c1223383a48f61f3cb7926a0615ed085ffe21e28 -->
+Jarenlang was 10Cr15CoMoV het koolstofrijke staal dat Xinzuo het vaakst in de kern van een lemmet gebruikte. Xinzuo koos het om de balans tussen standtijd, taaiheid, corrosiebestendigheid en slijpbaarheid.
 <!-- /tx-unit -->
-<!-- tx-unit:86894470dfba89b5c39b5bf6c8cd9a65689a96ad8fd3edba6361ec1fd7b0620a -->
-De kracht is de balans. Het staal kan zeer goede corrosiebestendigheid combineren met bruikbare hardheid, lange standtijd bij dagelijks snijden en eenvoudiger onderhoud dan de meest extreme slijtvaste poederstaalsoorten.
+<!-- tx-unit:234b221a15d7a297cbf06f12176202e73b03ddfc4be91f3a9e894df1a302159b -->
+Xinzuo gebruikt conventioneel geproduceerd 10Cr15CoMoV voor dunne sneden, ook in professionele keukenmessen. Het staal is doorgaans goedkoper en gemakkelijker te slijpen dan de meest slijtvaste poederstaalsoorten in het assortiment.
 <!-- /tx-unit -->
-<!-- tx-unit:660dc0d53479d4ebfdbbee07d77610e08880d3a6c69b29e83725e7683d2761e7 -->
-Xinzuo heeft ook eigen corrosietesten op dit materiaal uitgevoerd en positioneert het als bijzonder stabiel in zijn segment. Zie dit als gegevens en positionering van de fabrikant, niet als garantie dat het onder alle omstandigheden niet kan corroderen.
+<!-- tx-unit:8b7a183f5a899576594c44d816ad8606366dc32099d52cc56f2d32049ccd52f4 -->
+Bij interne vergelijkende proeven van Xinzuo vertoonde 10Cr15CoMoV een goede corrosiebestendigheid. Dat geeft de kok enige speelruimte tijdens het bereiden van voedsel. Zout, vocht en zure resten kunnen de blootliggende snede toch aantasten. Was het lemmet na gebruik met de hand en droog het af.
 <!-- /tx-unit -->
 <!-- tx-unit:2b562f6b839240caa06f532768444ac433e521706f9b8d2c00184a2ebaf54e30 -->
 Dit staal past bij een kok die een nauwkeurig, dagelijks bruikbaar mes zoekt zonder de eisen van een extreem specialistisch materiaal.
 <!-- /tx-unit -->
 <!-- tx-unit:584ba08dcb7310c94a3838525ce4583a7cb5cf1646c29af53a03289a1b1e81fb -->
-### 12Cr18MoV: een andere balans in roestvast staal
+### 12Cr18MoV: de nieuwere legering voor dagelijks gebruik
 <!-- /tx-unit -->
-<!-- tx-unit:88268d939fae6ffda6fbd17feea41d200451aa71e67b443c90878492a29bf3e5 -->
-**12Cr18MoV** is een voor Xinzuo ontwikkelde samenstelling die volgens interne productinformatie rond **2024** is geïntroduceerd. Ze mikt op een praktische combinatie van corrosiebestendigheid, taaiheid en onderhoudsgemak, met een gepubliceerde hardheid van ongeveer **59–61 HRC**.
+<!-- tx-unit:570c3d0f72a97a74199fa463bf070495e6e49dc5857bc15e9e03335e9d9efcfd -->
+Volgens de interne gegevens over productontwikkeling introduceerde Xinzuo 12Cr18MoV rond **2024**. Het is de nieuwste conventioneel geproduceerde staalsoort voor lemmetkernen die hier aan bod komt. Xinzuo gebruikt het bij conventionele constructies en koperdamast om corrosiebestendigheid, snedestabiliteit, taaiheid en onderhoudsgemak te combineren.
 <!-- /tx-unit -->
-<!-- tx-unit:9cf3b50c539a3bfdecd6116b4adc383c7a85dc42327faebccf95f10644bbedb8 -->
-Het gaat er niet om 12Cr18MoV automatisch boven 10Cr15CoMoV of VG10 te plaatsen omdat de naam een hoger getal bevat. Een legering vertegenwoordigt een compromis. Voor een kok kan vergevingsgezind, corrosiebestendig staal nuttiger zijn dan een kleine extra standtijd.
-Het vertegenwoordigt dus een eigen ontwerpstrategie voor messen die dagelijks worden gebruikt.
+<!-- tx-unit:168aed57689a547e7203e0eb02086ea8cbd395967d7752e9717805629ad2c98c -->
+Na het snijden van een citroen is een snede van 12Cr18MoV doorgaans beter bestand tegen corrosie dan een snede van Blue #2. Beide kunnen roesten. Was het mes in beide gevallen met de hand en droog het meteen af. Slijpen kost bij 12Cr18MoV doorgaans minder moeite dan bij zeer slijtvaste poederstaalsoorten zoals M390 en ZDP-189.
 <!-- /tx-unit -->
 <!-- tx-unit:901829e3aa20f76156d4145dba7903bd92f5e04602294ff3b690588d26e821b8 -->
-### AUS-10: de veelzijdigheid van Japans roestvast staal
+### AUS-10: veelzijdig Japans staal met eigenschappen in de buurt van VG10
 <!-- /tx-unit -->
-<!-- tx-unit:45f6560b4d42a42e50a45bdb730821b642fd82913c302bb410d480013215bcb7 -->
-**AUS-10** is Japans, koolstofrijk roestvast messenstaal van **Aichi Steel**, ontwikkeld voor een balans van goede scherpte, bruikbare hardheid, corrosiebestendigheid en beheersbaar onderhoud. Xinzuo gebruikt het onder meer voor san-mai-constructies en productieprojecten.
+<!-- tx-unit:a95dff1bfd96d518e271882cbbdba7c1c752acfa0956a3014af5394f5e2c138a -->
+AUS-10 is Japans messenstaal uit de Aichi-familie. Aichi rekent het tot de koolstofrijkere staalsoorten voor messen. Molybdeen en vanadium zijn toegevoegd om de hardheid, slijtvastheid en weerstand tegen ontlaten te verhogen. Xinzuo vermeldt doorgaans 58-62 HRC.
 <!-- /tx-unit -->
-<!-- tx-unit:14f01d029418d57795a4a365bcfab2cb196e16b8a1d737114ff6e80a131b7c4d -->
-Het behoort tot de hoogwaardige koolstofrijke martensitische roestvaste staalfamilie, die goede scherpte, hardheid en corrosiebestendigheid combineert.
+<!-- tx-unit:c414e6f7a39722f8d7db4b94aae80d0241993be0e56229fa3d407a84e4601c83 -->
+AUS-10 en **VG10** zijn Japanse koolstofrijke martensitische staalsoorten met verschillende samenstellingen. Beide kunnen hardheid en corrosiebestendigheid combineren met een goede standtijd en praktische slijpbaarheid.
 <!-- /tx-unit -->
-<!-- tx-unit:8ade9f2128c3e347045dc4637f7fef3cd4271c4bb649d86eb54e48226797dd20 -->
-AUS-10 biedt meer mogelijkheden dan veel eenvoudige instapstaalsoorten, terwijl het meestal gemakkelijker te onderhouden is dan extreem slijtvaste poederstaalsoorten. De belangrijkste kwaliteit is balans, niet het maximaliseren van één eigenschap.
+<!-- tx-unit:e15e2e71969fe062eb6cb51106328f1ea8115ecd9a2a4d88fbeb4e7b44729efa -->
+Voor wie thuis slijpt, heeft AUS-10 een praktisch voordeel. De snede herstellen kost doorgaans minder moeite dan bij poederstaalsoorten met een zeer hoge slijtvastheid.
 <!-- /tx-unit -->
 <!-- tx-unit:438741458422f40df7cde8bdbd178b66ae21b9f0e546933ef3b273f12977bab0 -->
 ### VG10: een referentie die de ontwikkeling van alternatieven stimuleerde
 <!-- /tx-unit -->
-<!-- tx-unit:59beffbdd2317fce95738990b7281dd99cefa8b0dfcb1df0a86a18f5e7124b58 -->
-VG10 is Japans roestvast messenstaal van **Takefu Special Steel**. Met ongeveer 1 procent koolstof, 15 procent chroom, molybdeen, vanadium en kobalt werd het een van de bekendste staalsoorten in de moderne Japanse keukenmessenwereld.
+<!-- tx-unit:4d5ed2f80c2fb45c9dede776f108eff70b66729d2b02a14c3ca9c9dbbffddd94 -->
+VG10 is koolstofrijk Japans messenstaal met een eigen samenstelling van **Takefu Special Steel**. Met ongeveer 1% koolstof, 15% chroom, molybdeen, vanadium en kobalt groeide het uit tot een van de bekendste staalsoorten voor moderne Japanse keukenmessen.
 <!-- /tx-unit -->
-<!-- tx-unit:96d570099420adf5b82c6917cda02d1e280876bf8b4afd31ca06cf16e6fae4fe -->
-Het succes komt voort uit een goede combinatie van eigenschappen, niet één extreme waarde. VG10 combineert vrij hoge hardheid, corrosiebestendigheid, standtijd en beheersbare slijpbaarheid. Jarenlang was het daardoor een referentiepunt voor hoogwaardige roestvaste keukenmessen.
+<!-- tx-unit:90c211726c80fb33f0cea1bb314ad2375d830c40da891333bdaa2c19028963fc -->
+VG10 werd populair door de combinatie van een relatief hoge hardheid, goede corrosiebestendigheid, een bruikbare standtijd en praktische slijpbaarheid. Daardoor was het jarenlang een belangrijk referentiepunt voor hoogwaardige keukenmessen.
 <!-- /tx-unit -->
 <!-- tx-unit:8d344a4bb3c906b22e99fd90bd1d3c03e2639c60767aa1a5e0f9782d15a65012 -->
 Het blijft een nuttige vergelijking met andere veelzijdige staalsoorten.
@@ -191,8 +188,8 @@ In plaats van VG10 precies na te maken, konden nieuwe staalsoorten streven naar 
 <!-- tx-unit:27f7aa7085d8ef1b61e0fb20dfa17e18787e712548e90a468b1723aa82db212b -->
 In die context moeten **10Cr15CoMoV** en nieuwere samenstellingen zoals **12Cr18MoV** worden begrepen.
 <!-- /tx-unit -->
-<!-- tx-unit:2301e10eaf0708bc263b3d8ad0dfd0ac983d1b6161f4d5cd289de8ae878cb00d -->
-Het zijn niet noodzakelijk kopieën van VG10. Ze bieden zelfstandige oplossingen voor dezelfde technische uitdaging: een hoogwaardig roestvast keukenmessenstaal maken met een sterke algemene balans.
+<!-- tx-unit:4314db493857adbb665e814dd034429195ba1c5ab882c4e6cb9b374af233f2f9 -->
+De ontwikkelaars van deze staalsoorten stelden zich dezelfde praktische vraag als de ontwerpers van VG10. Hoe combineer je een lange standtijd en goede corrosiebestendigheid met een snede die de gebruiker zelf kan slijpen?
 <!-- /tx-unit -->
 <!-- tx-unit:d4d06ccac6b230811ae1c4a9bc599ed1e783a049e61c7f61f7b0c0f496de9aa7 -->
 #### Gelijkwaardig betekent niet identiek
@@ -206,8 +203,8 @@ Een alternatief voor VG10 kan met een andere legeringsstrategie globaal vergelij
 <!-- tx-unit:f39420d0f27dfa1bee3bc685595bd22203e6b9be580db5a8a3c4de9e172265dd -->
 De ene formule kan bijvoorbeeld meer nadruk leggen op corrosiebestendigheid, een andere op taaiheid, weer een andere op snedestabiliteit of eenvoudig onderhoud. Die verschillen komen uit het legeringsontwerp en bepalen hoe elke staalsoort zich binnen dezelfde prestatiefamilie onderscheidt.
 <!-- /tx-unit -->
-<!-- tx-unit:9d7300be531b1773196ad8f2dcf906df3ad4fe8be98958c3dbae5eb1c86d4b73 -->
-VG10 moet daarom **een referentie blijven en geen recept dat elk hoogwaardig roestvast mes exact moet volgen**.
+<!-- tx-unit:243c062f8091fd5bef5473076c372ea5b6b786718d6991b3e665bdc1fe77a781 -->
+VG10 is een nuttig **referentiepunt** om deze keuzes te vergelijken.
 <!-- /tx-unit -->
 <!-- tx-unit:3d3e5f691be064e1fc6ece3b938b21869dc432edf5f05781dd83b5d342cd7876 -->
 Het belang reikt verder dan de messen die van VG10 worden gemaakt. Doordat het een geslaagd referentiepunt neerzette en tegelijk niet beschikbaar bleef voor Chinese productie, hielp het het ontwerp van alternatieve legeringen te stimuleren die vergelijkbare prestaties kunnen leveren, of op specifieke punten beter kunnen zijn.
@@ -221,23 +218,23 @@ Voor Xinzuo is dus steeds de nuttige vraag welke legeringsbalans past bij het be
 <!-- tx-unit:bd5f532c7b2f30364bc5534f9b9a6c3b3c3f32de9f048320c2db8ca83d87844a -->
 Sandvik ontwikkelde **14C28N** specifiek met messengebruik in gedachten. Stikstof helpt de corrosiebestendigheid en maakt tegelijk een fijne structuur en goede stabiliteit van de snede mogelijk.
 <!-- /tx-unit -->
-<!-- tx-unit:111a921fdcde06f3a2e2620e7f3e5c69a500dd6b3c3950ab54f6665c43e995db -->
-14C28N legt de nadruk op een zuivere, stabiele snijkant, sterke roestbestendigheid en direct onderhoud in plaats van de extreme carbideslijtvastheid van M390. Het past goed bij mensen die hun messen zelf slijpen en voorspelbare slijpbaarheid belangrijker vinden dan een maximaal interval tussen slijpbeurten.
+<!-- tx-unit:6218e5734ac3c99ac9a28c13890ddba7ebfc42d8f5e264866aa19131b603ee60 -->
+Sandvik 14C28N is roestvast staal dat goed past bij koks die hun messen zelf slijpen. Het ondersteunt een fijne, stabiele snede en vergt in het algemeen minder slijpwerk dan M390. Het is goed bestand tegen corrosie, maar kan nog steeds roesten. Was het lemmet met de hand en droog het meteen af, vooral na contact met zout of zuur voedsel.
 <!-- /tx-unit -->
 <!-- tx-unit:09d24f5864a030a1d7b5b0c1d25ffa3079a68146912e81e2cd261aecdfb10864 -->
 Een gematigde gepubliceerde hardheid verhindert geen uitzonderlijke scherpte. Geometrie en slijpen maken het mes scherp; het staal bepaalt hoe de snede die scherpte behoudt, verliest en terugkrijgt.
 <!-- /tx-unit -->
-<!-- tx-unit:2b039e7fcaac5a2fa8e0ccd11a2d5d70d2fdc3606e6ae147654eb2f127657dc8 -->
-## Meer vergevingsgezinde roestvaste staalsoorten
+<!-- tx-unit:b020ef614afa9bed2e2326e1ded9a2c04cafb45c8ebc192ba411bfd16e64008d -->
+## Staalsoorten voor dagelijks gebruik
 <!-- /tx-unit -->
-<!-- tx-unit:5c6453ad232853eaef7e0b8746b6073a1be4aa1dc370681c0c82d3be996649af -->
-### 440C: klassiek koolstofrijk roestvast staal
+<!-- tx-unit:4749f3b5b6acd96c366aa674ebdd8fa162129ad85a44e24d2e5deff2774c99ae -->
+### 440C en het hoge koolstofgehalte
 <!-- /tx-unit -->
-<!-- tx-unit:2fa61b575357eac161618a06c1638b73f1a56663657284597b12d56fedc680a1 -->
-440C is koolstofrijk martensitisch roestvast staal met een lange geschiedenis in messen, lagers en andere slijtvaste onderdelen. Het bevat meer koolstof en is slijtvaster dan veel eenvoudiger roestvast staal, terwijl de corrosiebestendigheid goed blijft.
+<!-- tx-unit:b06ca3219c0e385d64940a4858f92dbc5f9bd5b8da9e9c836b32b164366dfd89 -->
+440C is een koolstofrijke martensitische staalsoort die al lang wordt gebruikt in messen, lagers en andere slijtvaste onderdelen. Vergeleken met veel eenvoudiger staalsoorten met weinig koolstof biedt het een hogere slijtvastheid en blijft het goed bestand tegen corrosie.
 <!-- /tx-unit -->
-<!-- tx-unit:f60611c535de8b4190f9993dfb39bb6b81c878dfce4ccdc8d7418c8de17c25d5 -->
-De carbidestructuur is meestal grover en de maximale prestaties liggen lager dan bij moderne poederstaalsoorten, maar het blijft nuttig werkmateriaal. Bij **56–58 HRC** volgens Xinzuo-specificaties biedt het stevigheid, een betrouwbare snede, praktisch onderhoud en een toegankelijke prijs.
+<!-- tx-unit:b92ebb59b9ef9f20ff6b861d0fb0c84c58ae4af89f33f1facba565ce8df8024b -->
+De carbiden zijn doorgaans grover dan die van nieuwere poederstaalsoorten. Bij de door Xinzuo vermelde hardheid van 56-58 HRC biedt 440C een goede sterkte en standtijd tegen een toegankelijke prijs.
 <!-- /tx-unit -->
 <!-- tx-unit:13e21c2a2978a0338ec441992a909eff2e2c405131f76a5920286dbe9fbcd720 -->
 Zie het als een bewezen functionele keuze, niet als een materiaal dat maximale waarden nastreeft. Het geeft een deel van de uiterste standtijd van een fijne snede op in ruil voor bereikbaar gebruik en betaalbaarheid.
@@ -245,8 +242,8 @@ Zie het als een bewezen functionele keuze, niet als een materiaal dat maximale w
 <!-- tx-unit:e8f0a807f8995bb6df8f88633c06ae9c26e8a5ccf711b4b6fbf730b3b196da56 -->
 ### DIN 1.4116: waarom het vergevingsgezind is
 <!-- /tx-unit -->
-<!-- tx-unit:7004154f6ff7db32dfe1321c750df6aba8577aa802994ac4739e769841f9d144 -->
-Xinzuo specificeert **DIN 1.4116 bij 56–58 HRC** in series zoals B13S en B35. De belangrijkste eigenschappen zijn **corrosiebestendigheid, taaiheid en vergevingsgezind dagelijks gebruik**. Het past bij keukens waar technieken minder consequent zijn, veel wordt afgewassen of de gebruiker stevigheid belangrijker vindt dan extreme standtijd.
+<!-- tx-unit:dca7e8af504c633076f17db9ac77946c2f297f4b0c57cef254132895a7055755 -->
+Xinzuo vermeldt voor Duits DIN 1.4116 roestvast staal een hardheid van 56-58 HRC in series zoals B13S en B35. Het combineert **corrosiebestendigheid en taaiheid**. Het past bij wie vaak kookt en een robuuste snede belangrijker vindt dan een zo lang mogelijke tijd tussen slijpbeurten. Zelfs dit staal kan roesten als het nat blijft, vooral in contact met zout. Was het lemmet bijvoorbeeld na het fileren van een vis met de hand en droog het meteen af.
 <!-- /tx-unit -->
 <!-- tx-unit:0bf1a3a91e5ae3cce2577a64bc9e31c1a2fdf3e89d7dc90433b626739752f13a -->
 Door de gematigde hardheid kan materiaal gemakkelijker worden verwijderd dan uit extreem slijtvast poederstaal, maar dat garandeert geen gemakkelijk slijpen. Ook carbidestructuur en braamgedrag zijn belangrijk. DIN 1.4116 kan hardnekkige bramen vormen en op een watersteen minder direct aanvoelen dan het hardere Blue Steel No. 2 met relatief fijne structuur.
@@ -263,8 +260,8 @@ Hardheid alleen is dus geen betrouwbare voorspeller van slijpbaarheid.
 <!-- tx-unit:f97011dcc2cc69c07b859bc53f4efa8aee02e515534395e755abdbceb7c6831b -->
 Xinzuo gebruikt ook gelaagde lemmetconstructies: conventionele damastbekleding, damast met koperen accenten en volledig damast met 110 lagen.
 <!-- /tx-unit -->
-<!-- tx-unit:c4132997ddbb330ac90d92b165d18c8865bc9f5a02f903819555b8ed0017e4af -->
-Het aantal lagen meet niet direct de scherpte. Bij een lemmet met kern en bekleding bepalen de eigenschappen van het kernstaal de metallurgie van de snede. Constructie en snedegeometrie bepalen vervolgens hoe dat staal werkt. Decoratieve lagen koper of messing kunnen er spectaculair uitzien, maar maken de uiterste snijkant niet vanzelf scherper.
+<!-- tx-unit:622910f28b48ec9d6aa19e3579293f09bd43dd3f9ec146357c84da192fb35500 -->
+Bij een bekleed lemmet loopt het kernstaal door tot aan de snede. Het aantal lagen op zich zegt weinig over scherpte of corrosiebestendigheid. Zelfs als de buitenlagen van roestvast staal zijn, laten ze de snede onbedekt en kunnen ze zelf ook roesten. Was en droog het hele lemmet. Decoratieve koper- of messinglagen zorgen voor contrast, terwijl het kernmateriaal en de snedegeometrie bepalen hoe het mes snijdt.
 <!-- /tx-unit -->
 <!-- tx-unit:f5a7bea42c5535545a815a80ef4a711707e2552e80d320dbdca65802424ac158 -->
 Volledig damast is anders omdat de afwisselende materialen doorlopen tot in de snede en de slijtage daar kunnen beïnvloeden. [Verschillende slijtage in volledig damaststalen lemmeten](../03-blade-construction/self-sharpening-full-damascus.md) legt uit onder welke omstandigheden dat gebeurt en waarom het op de afgewerkte gelaagde constructie moet worden gecontroleerd. Het maakt normaal slijpen niet overbodig.
@@ -272,8 +269,8 @@ Volledig damast is anders omdat de afwisselende materialen doorlopen tot in de s
 <!-- tx-unit:32fe76106d78f5b45b3889559d9430d3d3ebd8c1d67bad275d22d179762db1dd -->
 ## Het Xinzuo-staalassortiment begrijpen
 <!-- /tx-unit -->
-<!-- tx-unit:ba6e55eb49b21a7d4fe5c71fa58d91b8c4f1dc1745d1f7f558fac12525fe632f -->
-Het assortiment gebruikt verschillende metallurgische strategieën. ZDP-189, SRS13, M390 en 14Cr14MoVNb streven met hoge hardheid, poedermetallurgie of slijtvaste carbiden naar hoogwaardige standtijd, ieder met eigen compromissen. Blue Steel No. 2 bereikt hoge hardheid via de eenvoudiger route van reactief koolstofstaal, terwijl het bijzonder prettig reageert op waterstenen. VG10 blijft een nuttige externe referentie voor hoogwaardige, veelzijdige koolstofrijke roestvaste staalsoorten. Xinzuo's 10Cr15CoMoV is een gevestigde interne balans met bijzonder sterke corrosiebestendigheid, terwijl 12Cr18MoV de ontwikkeling van de klassieke dagelijkse balans voortzet. AUS-10 behoort tot dezelfde brede veelzijdige familie. 14C28N, 440C en DIN 1.4116 benadrukken onderhoudsgemak, vergevingsgezindheid en toegankelijkheid.
+<!-- tx-unit:eeb5d13fe309e71548689b7819c8a1d86d8ee808138cade02e394e6097934791 -->
+Xinzuo gebruikt ZDP-189, SRS13, M390 en 14Cr14MoVNb voor een lange standtijd, met verschillende combinaties van hardheid, carbidegehalte en taaiheid. Blue Steel No. 2 krijgt een fijne snede, reageert goed op waterstenen en vraagt extra onderhoud om roest te voorkomen. VG10 is een nuttig extern referentiepunt bij het vergelijken van de dagelijkse prestaties van 10Cr15CoMoV, 12Cr18MoV en AUS-10. Sandvik 14C28N, 440C en DIN 1.4116 bieden andere mogelijkheden voor wie eenvoudig onderhoud belangrijk vindt.
 <!-- /tx-unit -->
 <!-- tx-unit:557ad6fe734f5e85570e318b56e2e8ba54853f631eb715689bc135bc5b67f05d -->
 Kies een staalsoort niet alleen omdat zij bovenaan een tabel staat. Kies het Xinzuo-staal waarvan standtijd, taaiheid, corrosiebestendigheid, onderhoudsbehoefte en slijpbaarheid het beste aansluiten op de taak en de gebruiker.

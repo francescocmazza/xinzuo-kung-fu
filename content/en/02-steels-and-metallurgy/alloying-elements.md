@@ -17,7 +17,7 @@ Two knives made from the same nominal steel can therefore behave very differentl
 
 Keep three principles in mind: no alloying element works alone; more is not automatically better; and composition creates possibilities that heat treatment and blade geometry must turn into useful performance.
 
-Xinzuo's range makes these interactions concrete. It includes chromium-rich stainless steels, cobalt-bearing 10Cr15CoMoV, niobium-bearing 14Cr14MoVNb, nitrogen-alloyed 14C28N, tungsten-bearing Blue Steel No. 2 and powder-metallurgy steels such as SRS13, M390 and ZDP-189. Each is a different metallurgical composition designed for a different balance of properties.
+Xinzuo's range makes these interactions concrete. It includes chromium-rich steels, cobalt-bearing 10Cr15CoMoV, niobium-bearing 14Cr14MoVNb, nitrogen-alloyed 14C28N, tungsten-bearing Blue Steel No. 2 and powder-metallurgy steels such as SRS13, M390 and ZDP-189. Each is a different metallurgical composition designed for a different balance of properties.
 
 ## How each element affects the steel
 
@@ -58,17 +58,17 @@ The amount of carbon that can remain in these spaces changes with temperature an
 
 Carbon therefore has two very different roles in steel. It can remain dissolved in the iron matrix, as in austenite or martensite, or become part of a separate carbide crystal. Heat treatment helps determine how carbon is distributed between these states. The next chapters explain these transformations in detail.
 
-More carbon can support greater hardness and wear resistance, but only within the balance of the full alloy and heat treatment. Too much carbide volume or an unfavourable matrix can reduce toughness, slow sharpening and, in stainless steels, consume chromium in chromium-rich carbides.
+More carbon can help a blade reach a higher hardness and resist wear. The result depends on the other elements in the steel and on heat treatment. A large volume of carbides can reduce toughness and make sharpening slower.
 
-The carbon-chromium interaction is especially important. Carbon supports hardness; chromium supports corrosion resistance. More carbon can bind more chromium in carbides, leaving less available for passivation. A high-carbon stainless knife steel therefore needs enough chromium and a suitable heat treatment to preserve strong corrosion resistance.
+To understand why two blades may wear or rust at different rates, consider how carbon and chromium interact. Hard chromium carbides help the edge resist abrasion. The chromium in those carbides is no longer available to help protect the surrounding steel from corrosion.
 
-## Chromium: the basis of stainless behaviour
+## How chromium helps a blade resist corrosion
 
-Chromium makes stainless steel possible. The widely used compositional threshold is **at least 10.5% chromium by mass**. This classifies the steel; it does not mean every steel above the threshold resists corrosion equally well.
+A common compositional definition of stainless steel specifies **at least 10.5% chromium and no more than 1.2% carbon by mass**. These limits describe composition. They cannot tell you how much chromium is available to protect the blade or how long it can be left wet.
 
 Chromium works through **passivation**, the formation of a very thin protective chromium-rich oxide film at the surface. This film helps separate the iron below from the environment. If scratched, it normally forms again when enough chromium and oxygen are available.
 
-This explains both the value and the limit of the word *stainless*. The passive film can make a blade tolerate ordinary kitchen moisture very well, but salt, prolonged wetness, acids and contamination can still damage it.
+What does *stainless* mean when you buy a knife? A blade made of German DIN 1.4116 or Sandvik 14C28N resists corrosion well, but **even stainless steel can rust**. Salt, acidic food residues and prolonged exposure to moisture can damage the protective film. After cutting a lemon or filleting a fish, wash the knife by hand and dry it straight away.
 
 Nominal chromium content also does not show how much chromium remains available for passivation. Chromium tied up in carbides cannot contribute fully to the protective film. As carbon rises, more chromium may be consumed in carbides. Two steels with the same nominal chromium can therefore corrode differently.
 
@@ -76,7 +76,7 @@ Heat treatment changes the balance again. During **austenitizing**, the high-tem
 
 Corrosion resistance comes from the whole system: chromium, carbon, chromium in solution, carbides, molybdenum, nitrogen, heat treatment, surface finish and environment.
 
-The history of stainless cutlery illustrates the chemistry. In 1913 Harry Brearley produced a Sheffield chromium steel containing about 12.8% chromium and 0.24% carbon that became closely associated with the practical birth of stainless cutlery. Other researchers had already studied corrosion-resistant iron-chromium alloys, but Brearley's work helped turn the principle into an everyday advantage. The alloy was not immune to corrosion; it was easier to maintain because its surface could form a stable passive film.
+In Sheffield in 1913, Harry Brearley produced a steel containing about 12.8% chromium and 0.24% carbon. Other researchers had studied corrosion-resistant iron–chromium alloys, but Brearley helped turn this knowledge into a practical advantage for cutlery. A stable passive film made knives easier to care for, though they could still rust.
 
 Chromium can also form hard carbides that add wear resistance. But a chromium atom tied up in a carbide cannot simultaneously remain available in the matrix for passivation. This competition is a clear example of alloy design as a balance.
 
@@ -84,7 +84,7 @@ Chromium can also form hard carbides that add wear resistance. But a chromium at
 
 Molybdenum performs several useful supporting roles. It improves **hardenability**, which means the steel can form the intended hard structure more reliably during cooling after the high-temperature hardening stage. It also supports strength and stability at elevated temperatures.
 
-In stainless steels, molybdenum improves resistance to localized corrosion such as **pitting**, where corrosion attacks small points and creates tiny pits in the surface. It reinforces chromium's protection rather than replacing it.
+Molybdenum can improve resistance to localized corrosion in chromium-bearing steels. One example is **pitting**, where corrosion creates small cavities in the surface. Molybdenum helps reinforce the protection provided by chromium.
 
 This helps explain why steels with similar chromium content can behave differently around salt and moisture. Molybdenum can also affect the range of suitable heat-treatment conditions and, in some alloys, wear behaviour. The trade-offs are higher material cost and alloy complexity.
 
@@ -126,7 +126,7 @@ In many Damascus-clad knives, the patterned layers sit outside a separate core s
 
 Nitrogen can perform some roles associated with carbon while leaving more chromium available for corrosion resistance. In suitable steels it contributes to hardness and can form **nitrides**, hard compounds created when nitrogen bonds with certain metals. Nitrides are conceptually similar to carbides, but they contain nitrogen instead of carbon.
 
-This can combine fine edge behaviour with strong rust resistance. Sandvik 14C28N, used by Xinzuo, is an accessible example of a knife steel designed around a controlled carbon-nitrogen balance rather than simply maximizing carbon.
+Xinzuo uses Sandvik 14C28N as an example of this balance. Controlling the amounts of carbon and nitrogen helps the steel support a fine, stable edge while also resisting corrosion.
 
 Nitrogen-alloyed steels require controlled industrial steelmaking, and their final performance still depends on heat treatment and geometry.
 

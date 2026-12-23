@@ -138,7 +138,7 @@ It still requires natural-wood care: avoid soaking and condition it when needed.
 
 Ebony comes from several *Diospyros* species, mainly from tropical Africa and Asia. It is known for very dark colour, fine grain and high density.
 
-These properties allow smooth, precise surfaces and suit clean geometric forms, including octagonal Asian handles. Xinzuo uses ebony with both Damascus and conventional stainless blades.
+These properties allow smooth, precise surfaces and suit clean geometric forms, including octagonal Asian handles. Xinzuo pairs ebony handles with both Damascus blades and blades of conventional construction.
 
 Its density gives good wear resistance and stability but also adds weight. Ebony still needs protection from soaking, repeated wet-dry cycles and excessive drying, and it is generally more expensive than common handle woods.
 

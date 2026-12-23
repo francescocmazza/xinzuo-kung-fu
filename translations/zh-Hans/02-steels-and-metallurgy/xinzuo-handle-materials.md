@@ -1,5 +1,5 @@
 ---
-source_hash: 01856eb5fe80568b148509e65a8fa5628a992317704af60d37e5b15164d8e36c
+source_hash: 07350cf25e25e01c9a479a35a17c820873711fe9492e784e504e9b468f2d370f
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -197,8 +197,8 @@ Xinzuo 在多个系列中使用玫瑰木。它容易获得平滑精细的表面�
 <!-- tx-unit:2a3b938eb35c353f987b80562afc7c02f0f6cbeaeb2664caf08cfb21640d769b -->
 乌木来自多个 *Diospyros* 属树种，主要分布于热带非洲和亚洲，以非常深的颜色、细密纹理和高密度著称。
 <!-- /tx-unit -->
-<!-- tx-unit:2a2192bf0ac63e1af4389945493f013b7cbd14aaf6314be8f48d9892d34c42f7 -->
-这些特性有利于形成平滑、精确的表面，也适合八角亚洲式刀柄等清晰几何造型。Xinzuo 会把乌木用于大马士革刀身和传统不锈刀身。
+<!-- tx-unit:54193df8e28f31961fa1c26271f92ffa18547ef063ecf43fe4758f309e9ba465 -->
+这些特性有利于加工出平滑、精确的表面，也适合轮廓分明的几何造型，例如亚洲式八角刀柄。Xinzuo 既为大马士革刀身搭配乌木刀柄，也将乌木刀柄用于常规结构的刀身。
 <!-- /tx-unit -->
 <!-- tx-unit:79b95272e1c3e02edf991e0459efd8926aa576c1eadbeca48fed504181c8ceb1 -->
 高密度带来良好耐磨性和稳定性，也增加重量。乌木仍需避免浸泡、反复湿干循环和过度干燥，而且通常比常见刀柄木材更昂贵。

@@ -1,5 +1,5 @@
 ---
-source_hash: 2a65e4d9ea88a85c7070c7d2877c887e665840ea016c1aa9a0a3ccb29893129f
+source_hash: 5885b778dcd6b76fc2555794052983bd557331be3580c75520cb39202a3f07ff
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -11,8 +11,8 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- tx-unit:c2c7b0ecd7e9a8675f276a075f6b03aa9c05eba348900d27161201b5e006776f -->
 Partons du travail que le fil doit accomplir. Une longue séance de tranchage, le contact répété avec des aliments acides et des découpes occasionnelles près des articulations imposent des exigences différentes à l’acier. La dureté HRC, la tenue du fil et le prix de l’alliage ne décrivent que des aspects du problème.
 <!-- /tx-unit -->
-<!-- tx-unit:15eddc2cad88248b9e50afdb2e20301340b4cd5f005bf6c6a0c178df4c20713a -->
-Un acier peut conserver longtemps son tranchant, mais exiger des abrasifs performants. Un autre s’affûte facilement, mais demande un entretien plus fréquent. Un acier très résistant à la corrosion peut convenir à une cuisine active, tandis qu’un acier au carbone réactif peut séduire quelqu’un qui apprécie sa réponse à l’affûtage et accepte d’essuyer et sécher immédiatement la lame.
+<!-- tx-unit:a4f04e7991e2dbb64c9e09b8ad96e6eb10e94648268d7b40c47a8eabe8c09c7d -->
+Un acier peut garder longtemps son tranchant mais exiger un abrasif plus efficace. Un autre s’affûte facilement mais demande un entretien plus fréquent. Si vous coupez souvent des agrumes, vous préférerez peut-être un acier qui résiste bien à la corrosion. Si vous aimez affûter vos couteaux sur une pierre à eau, vous apprécierez peut-être les sensations que procure un acier au carbone réactif. Dans les deux cas, lavez et séchez votre couteau sans attendre.
 <!-- /tx-unit -->
 <!-- tx-unit:7c36b4fe5784fe4dd866d451a17b954b4b0e91cb2b4d1d21b6b5aa284420d18b -->
 La question utile est :
@@ -56,8 +56,8 @@ La réponse à l’affûtage décrit la facilité et la régularité avec lesque
 <!-- tx-unit:fd399990ba23ed546f17b46c2d419e5f4b1a9c5bd06de68eb64c04bdd622ce7f -->
 Une matrice plus dure résiste davantage à l’abrasion, mais les carbures peuvent jouer un rôle encore plus important. Une forte proportion de carbures très durs ralentit l’enlèvement de matière et peut nécessiter des abrasifs céramiques ou diamantés efficaces. Le comportement de la bavure compte aussi. Un acier peut former une petite bavure nette qui se détache facilement ; un autre peut produire un fil métallique persistant et difficile à éliminer.
 <!-- /tx-unit -->
-<!-- tx-unit:51cfea8247fdada3dbe4047365b8db3371d0d0b2c5985fa63ebdf956f70700b6 -->
-Le raccourci **« un acier plus tendre est plus facile à affûter » n’est pas fiable**. Un inox moyennement tendre peut pardonner les erreurs d’utilisation sans donner de retour clair sur une pierre à eau. Un acier à haute teneur en carbone bien traité thermiquement peut afficher un HRC nettement supérieur tout en s’abrasant vite, en donnant des sensations nettes et en perdant facilement sa bavure.
+<!-- tx-unit:7facf0dde5bb11f111f0dac9d648dae9a741c53ea1ec1fd2259ce6ab27812d35 -->
+Le raccourci **« un acier plus tendre est plus facile à affûter » n’est pas fiable**. Un acier relativement tendre peut tolérer les erreurs à l’usage mais donner peu de retour sur une pierre à eau. Un acier riche en carbone ayant reçu un traitement thermique adapté peut afficher une dureté en HRC bien plus élevée tout en s’abrasant rapidement. On sent alors nettement le travail de la pierre et le morfil se retire facilement.
 <!-- /tx-unit -->
 <!-- tx-unit:b21e097b07be3a61c41cc7ddba60df2d5a42a7289da9d0c8c4358e7cb786ccaa -->
 Le DIN 1.4116 illustre cette différence. On l’utilise souvent dans des couteaux de cuisine à dureté modérée, ce qui les rend tolérants au quotidien. Cela ne rend pas cet acier intrinsèquement facile à affûter. Selon le traitement thermique, la géométrie et l’abrasif, il peut produire une bavure tenace et donner sur la pierre des sensations moins franches qu’un acier au carbone fin et simple. **Le Blue Steel No. 2 (Aogami #2), malgré sa dureté généralement beaucoup plus élevée, peut très bien répondre à des pierres à eau adaptées.**
@@ -75,11 +75,11 @@ Ces propriétés interagissent, sans être identiques.
 <!-- tx-unit:7572e22fa331b1f25f0d4953484101c87490ea735dd0d5b50c2329e44e2f6b20 -->
 ## 3. Résistance à la corrosion : le sens d’« inoxydable »
 <!-- /tx-unit -->
-<!-- tx-unit:019e1aeb4ad94f073dd6c7e69ab71bd2d28f491bee844b0dad6dd133cb094fe3 -->
-La résistance à la corrosion désigne l’aptitude d’une lame à supporter l’humidité, l’oxygène, le sel, les acides et les autres substances rencontrées dans la cuisine.
+<!-- tx-unit:4d4419dda69f1534fb13847f3713e12266787b84c6fd5ed4c5a1bfa5c661b234 -->
+**Même l’acier inoxydable peut rouiller.** La résistance à la corrosion indique dans quelle mesure l’acier supporte l’humidité, le sel ou les résidus d’aliments acides. Comparez deux couteaux après avoir coupé un citron. Des traces peuvent apparaître plus vite sur une lame que sur l’autre, même si les deux coupaient aussi bien.
 <!-- /tx-unit -->
-<!-- tx-unit:bd6d5dd5b8d4df6a4f3e35576f65954e39b18714623ba32d001b61570b192715 -->
-Le seuil de composition couramment retenu pour un acier inoxydable est **au moins 10,5 % de chrome en masse**. Cela permet de classer l’acier ; cela ne signifie pas que tous les aciers dépassant ce seuil résistent aussi bien à la corrosion.
+<!-- tx-unit:f04302ba8ca25784a5332658302dad3be810846f0f440d3dce94ab7efcfbc246 -->
+Selon une définition technique courante, un acier inoxydable contient **au moins 10,5 % de chrome et au plus 1,2 % de carbone en masse**. La teneur en chrome ne suffit pas à prévoir le comportement du fil en cuisine.
 <!-- /tx-unit -->
 <!-- tx-unit:1bfa47cf2cc35a4929f0c38f6e528cc3de75d6053aff089ebca45fed51f2d1d5 -->
 Le chrome agit surtout par **passivation**. Une quantité suffisante de chrome disponible en surface forme une couche d’oxyde protectrice extrêmement fine, qui ralentit la poursuite de la corrosion. Si elle est rayée, cette couche peut se reformer lorsque les conditions le permettent.
@@ -87,8 +87,8 @@ Le chrome agit surtout par **passivation**. Une quantité suffisante de chrome d
 <!-- tx-unit:288180e96aebe7ec66a657e97bfea47adce88bdba43cf136a27d47c6b84215b8 -->
 Le mot important est *disponible*. Le chrome dissous dans la matrice peut contribuer à la passivation ; celui immobilisé dans des carbures y contribue moins. La teneur en carbone, le traitement thermique, le molybdène, l’azote, la finition de surface et l’environnement d’utilisation influencent tous le résultat.
 <!-- /tx-unit -->
-<!-- tx-unit:542a0c7ae056bf34c3cae93adfe655d1c241b6eddd93d13f737f48a2ae63d76b -->
-Un acier inoxydable résiste à la corrosion : il n’est pas insensible aux taches. Le sel, les chlorures, les résidus acides et le stockage humide prolongé peuvent encore provoquer des taches ou des piqûres. Les aciers au carbone réactifs nécessitent des soins plus rapides et peuvent former une patine sombre, distincte de la rouille orangée active.
+<!-- tx-unit:8fe62e7eba302436a6745018bc6f2525898c7d280ef40cf4c4f98a8a3557f9fc -->
+L’acier allemand 1.4116 et le Sandvik 14C28N sont deux exemples d’aciers inoxydables utilisés en coutellerie de cuisine. Le sel et les résidus acides peuvent tout de même provoquer de la rouille ou creuser de minuscules cavités en surface. Lavez la lame à la main et séchez-la sans attendre. Le Blue Steel No. 2 peut réagir beaucoup plus vite. Une patine grise uniforme peut se former à l’usage sur cet acier. Des taches orangées ou rougeâtres méritent un examen plus attentif.
 <!-- /tx-unit -->
 <!-- tx-unit:b48be294c3a8665291ee943bfe865ccad1cc33e5972ca9e35b0e4cdb23aa6ba5 -->
 ## 4. Ténacité : résistance à la rupture
@@ -142,8 +142,8 @@ Ces compromis expliquent l’existence de différents aciers et traitements ther
 <!-- tx-unit:b00e1d6f8d6f04b091a267d2b9fb3360b2410bb6627b7b748dfe3a131397dcee -->
 Xinzuo utilise les cinq dimensions comme autant de directions de conception, plutôt que de chercher à imposer un seul acier à tous les couteaux. La largeur de la gamme est volontaire : **des aciers différents sont sélectionnés ou développés parce que les utilisateurs et les tâches réclament des équilibres différents**.
 <!-- /tx-unit -->
-<!-- tx-unit:1848a78b27e951e16353b1878ac71a2bc488661ab032031a941efb3deca0e57d -->
-Le chapitre [Les aciers des lames Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) illustre cette stratégie. Le ZDP-189 privilégie une dureté et une résistance à l’usure très élevées ; le SRS13 et le M390 proposent différents équilibres haut de gamme issus de la métallurgie des poudres ; le 14Cr14MoVNb exclusif associe forte dureté et tenue du fil à l’implication directe de Xinzuo dans le développement de l’alliage ; le 10Cr15CoMoV occupe une position polyvalente avec une très bonne stabilité face à la corrosion ; le Blue Steel No. 2 troque la facilité d’entretien de l’inox contre la réactivité à l’affûtage d’un acier au carbone ; et le DIN 1.4116 représente la partie plus tolérante et modérément dure de la gamme.
+<!-- tx-unit:c8e573a8765a08750bc4373c497c30f2b2c5df6fb4d742d0c76e33ea1e597c40 -->
+Le chapitre [Les aciers de lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) illustre ces choix. Le ZDP-189 offre une dureté et une résistance à l’usure élevées. Le SRS13, le M390 et le 14Cr14MoVNb exclusif de Xinzuo illustrent différents équilibres possibles parmi les aciers issus de la métallurgie des poudres. Le 10Cr15CoMoV allie tenue du fil et bonne résistance à la corrosion. Le Blue Steel No. 2 réagit bien à l’affûtage mais peut rouiller rapidement. L’acier allemand 1.4116 est relativement facile à affûter à dureté modérée.
 <!-- /tx-unit -->
 <!-- tx-unit:6410f7ac6b27b4743faa75767850e970d10b4ff0abec72dce46dead33d2bc164 -->
 Cette stratégie de matériaux s’accompagne d’un contrôle des procédés. Certaines gammes utilisent **le traitement thermique sous vide et le traitement cryogénique profond** afin d’exploiter davantage les propriétés des aciers exigeants, tandis que l’émouture et l’affûtage maîtrisés préservent le résultat jusqu’à la fabrication finale. Xinzuo agit donc sur les deux aspects : choisir ou développer l’alliage, puis contrôler sa transformation en un fil fini.

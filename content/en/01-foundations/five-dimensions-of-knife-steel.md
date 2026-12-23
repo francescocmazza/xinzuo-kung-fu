@@ -11,7 +11,7 @@ translation_priority: high
 
 Begin with the work the edge must perform. A long slicing session, repeated contact with acidic food and occasional work near joints place different demands on steel. HRC, edge retention and alloy price describe only parts of that problem.
 
-One steel may hold an edge for a long time but require demanding abrasives. Another may sharpen easily but need more frequent maintenance. A highly corrosion-resistant steel may suit a busy kitchen, while a reactive carbon steel may suit someone who values sharpening response and is willing to clean and dry the blade immediately.
+One steel may hold an edge for a long time yet require a more effective abrasive. Another may sharpen easily but need more frequent attention. A cook who often slices citrus may prefer a steel that resists corrosion well. Someone who enjoys sharpening on water stones may prefer the feel of a reactive carbon steel. Both knives need prompt washing and drying.
 
 The useful question is:
 
@@ -41,7 +41,7 @@ Sharpening response describes how readily and predictably an abrasive can restor
 
 A harder matrix resists abrasion more strongly, but carbides can matter even more. Large volumes of very hard carbides slow material removal and may need efficient ceramic or diamond abrasives. Burr behaviour matters too. One steel may form a small, crisp burr that releases cleanly; another may form a persistent wire edge that takes more work to remove.
 
-The shortcut **“softer steel is easier to sharpen” is unreliable**. A moderately soft stainless steel may be forgiving in use without giving clear feedback on a water stone. A well heat-treated high-carbon steel can have much higher HRC yet abrade quickly, give clear feedback and deburr cleanly.
+The shortcut **“softer steel is easier to sharpen” is unreliable**. A moderately soft steel may be forgiving in use yet give little feedback on a water stone. A well heat-treated high-carbon steel can have a much higher HRC rating and still abrade quickly, give clear feedback and deburr cleanly.
 
 DIN 1.4116 shows the difference well. Kitchen knives often use it at moderate hardness, which can make them forgiving in everyday use. That does not make the steel inherently easy to sharpen. Depending on heat treatment, geometry and abrasive, it can develop a tenacious burr and feel less clean on the stone than a fine, simple carbon steel. **Blue Steel No. 2 (Aogami #2) can respond very readily to suitable water stones even though it is commonly used at much higher hardness.**
 
@@ -54,15 +54,15 @@ They affect each other, but they are not the same property.
 
 ## 3. Corrosion resistance: what “stainless” means
 
-Corrosion resistance is a blade's ability to resist moisture, oxygen, salt, acids and other substances encountered in use.
+**Even stainless steel can rust.** Corrosion resistance tells you how well the steel withstands conditions such as moisture, salt and acidic food residues. Compare two knives after slicing a lemon. One may show marks sooner, even if both blades were equally sharp.
 
-The widely used compositional threshold for stainless steel is **at least 10.5% chromium by mass**. This classifies the steel; it does not mean every steel above the threshold resists corrosion equally well.
+A common technical definition of stainless steel specifies **at least 10.5% chromium and at most 1.2% carbon by mass**. The chromium percentage alone cannot tell you how an edge will behave in the kitchen.
 
 Chromium works mainly through **passivation**. This means that enough chromium at the surface forms an extremely thin protective oxide layer that slows further corrosion. If scratched, the film can form again when suitable conditions return.
 
 The key word is *available*. Chromium dissolved in the matrix can support passivation; chromium tied up in carbides is less available for that job. Carbon content, heat treatment, molybdenum, nitrogen, surface finish and the working environment all affect the result.
 
-Stainless steel is corrosion-resistant, not stain-proof. Salt, chlorides, acidic residue and prolonged wet storage can still stain or pit a stainless blade. Reactive carbon steels need faster care and may develop a dark patina, which is different from active orange rust.
+German 1.4116 and Sandvik 14C28N are examples of stainless steels used for kitchen knives. Salt and acidic residues can still cause rust or leave tiny pits in the surface. Hand wash the blade and dry it straight away. Blue Steel No. 2 can react much faster. An even grey patina may develop on this steel with use. Orange or reddish spots call for a closer look.
 
 ## 4. Toughness: resistance to fracture
 
@@ -100,7 +100,7 @@ These trade-offs are why different steels and heat treatments exist.
 
 Xinzuo uses the five dimensions as different design directions rather than trying to make one steel serve every knife. The breadth of the range is deliberate: **different steels are selected or developed because different users and cutting tasks need different balances**.
 
-The [Xinzuo Blade Steels](../02-steels-and-metallurgy/xinzuo-blade-steels.md) chapter shows this strategy in practice. ZDP-189 emphasizes very high hardness and wear resistance; SRS13 and M390 pursue different premium powder-steel balances; proprietary 14Cr14MoVNb combines high hardness and retention with Xinzuo's direct involvement in alloy development; 10Cr15CoMoV occupies a broad all-round position with particularly strong corrosion stability; Blue Steel No. 2 exchanges stainless convenience for responsive carbon-steel behaviour; and DIN 1.4116 serves the more forgiving, moderate-hardness end of the range.
+The chapter on [Xinzuo Blade Steels](../02-steels-and-metallurgy/xinzuo-blade-steels.md) shows how these choices play out. ZDP-189 offers high hardness and wear resistance. SRS13, M390 and Xinzuo’s proprietary 14Cr14MoVNb illustrate different ways of balancing properties in powder steels. The 10Cr15CoMoV grade combines edge retention with good corrosion resistance. Blue Steel No. 2 responds well to sharpening but can rust quickly. German 1.4116 is relatively easy to sharpen at moderate hardness.
 
 The material strategy is matched by process control. Selected series use **vacuum heat treatment and deep-freeze processing** to obtain more of the performance available from demanding steels, while controlled grinding and sharpening preserve that result through final production. Xinzuo therefore works on both sides of the equation: choosing or developing the alloy balance and then controlling how that material becomes a finished edge.
 

@@ -1,7 +1,7 @@
 // Reviewed Academy certification banks for Base, Intermediate and Advanced.
 // Every final assessment covers 27 level-specific concepts. Correct answers stay server-side;
 // the Worker shuffles option order on delivery to avoid positional shortcuts.
-export const BASE_CERTIFICATION_VERSION = "base-final-2026-10-v3";
+export const BASE_CERTIFICATION_VERSION = "base-final-2026-12-v4";
 
 export const BASE_CERTIFICATION_BANK = [
   {
@@ -36,12 +36,12 @@ export const BASE_CERTIFICATION_BANK = [
   },
   {
     id:"cert-base-004", conceptId:"steel-performance.five-dimensions.base", critical:false,
-    prompt:{en:"Which statement best describes a knife steel?",it:"Quale frase descrive meglio un acciaio da coltello?"},
+    prompt:{en:"How should you compare two kitchen knife steels?",it:"Come confronteresti due acciai per coltelli da cucina?"},
     options:[
-      {id:"a",en:"Price predicts all properties",it:"Il prezzo predice tutte le proprietà"},
-      {id:"b",en:"Stainless means no trade-offs",it:"Inox significa nessun compromesso"},
-      {id:"c",en:"A property balance",it:"Un equilibrio di proprietà"},
-      {id:"d",en:"Hardness alone defines quality",it:"La sola durezza definisce la qualità"}
+      {id:"a",en:"Compare only the hardness ratings",it:"In base alla sola durezza dichiarata"},
+      {id:"b",en:"Compare only their resistance to rust",it:"In base alla sola resistenza alla ruggine"},
+      {id:"c",en:"Weigh several properties against the intended use",it:"Valutando più proprietà in funzione dell’uso"},
+      {id:"d",en:"Choose the highest carbon content",it:"Preferendo il maggior tenore di carbonio"}
     ], correct:"c"
   },
   {
@@ -56,22 +56,22 @@ export const BASE_CERTIFICATION_BANK = [
   },
   {
     id:"cert-base-006", conceptId:"steel-performance.retention-corrosion-sharpening.base", critical:false,
-    prompt:{en:"What can high wear resistance change?",it:"Che cosa può cambiare un'elevata resistenza all'usura?"},
+    prompt:{en:"What can you expect when sharpening a very wear-resistant steel on a stone?",it:"Quando affili sulla pietra un acciaio molto resistente all’usura, cosa puoi aspettarti?"},
     options:[
-      {id:"a",en:"Higher sharpening effort",it:"Maggiore sforzo di affilatura"},
-      {id:"b",en:"It guarantees toughness",it:"Garantisce tenacità"},
-      {id:"c",en:"It prevents all corrosion",it:"Impedisce ogni corrosione"},
-      {id:"d",en:"It fixes poor geometry",it:"Corregge una cattiva geometria"}
+      {id:"a",en:"Removing metal may take longer",it:"Può servire più tempo per asportare metallo"},
+      {id:"b",en:"The blade becomes tougher as you sharpen",it:"La lama diventa più tenace durante l’affilatura"},
+      {id:"c",en:"Sharpening eliminates the risk of rust",it:"L’affilatura elimina il rischio di ruggine"},
+      {id:"d",en:"The steel sets its own sharpening angle",it:"L’acciaio determina da solo l’angolo di affilatura"}
     ], correct:"a"
   },
   {
     id:"cert-base-007", conceptId:"metallurgy.alloying.base", critical:false,
-    prompt:{en:"Which element is strongly linked to corrosion resistance in stainless steel?",it:"Quale elemento è fortemente legato alla resistenza alla corrosione negli inox?"},
+    prompt:{en:"In German 1.4116 steel, which element forms the protective oxide layer that slows corrosion?",it:"Nell’acciaio tedesco 1.4116, quale elemento forma lo strato di ossido protettivo che rallenta la corrosione?"},
     options:[
       {id:"a",en:"Chromium",it:"Cromo"},
-      {id:"b",en:"Copper only",it:"Solo rame"},
-      {id:"c",en:"Aluminum only",it:"Solo alluminio"},
-      {id:"d",en:"Silicon alone",it:"Solo silicio"}
+      {id:"b",en:"Carbon",it:"Carbonio"},
+      {id:"c",en:"Vanadium",it:"Vanadio"},
+      {id:"d",en:"Manganese",it:"Manganese"}
     ], correct:"a"
   },
   {
@@ -96,10 +96,10 @@ export const BASE_CERTIFICATION_BANK = [
   },
   {
     id:"cert-base-010", conceptId:"damascus.damascus-types.base", critical:false,
-    prompt:{en:"What does a core-and-cladding Damascus knife contain at the cutting core?",it:"Che cosa contiene al nucleo tagliente un coltello in Damasco con nucleo e rivestimento?"},
+    prompt:{en:"In a blade with Damascus cladding, what reaches the cutting edge?",it:"In una lama con rivestimento in Damasco, quale materiale arriva fino al filo?"},
     options:[
       {id:"a",en:"The same alternating layers all the way through",it:"Gli stessi strati alternati lungo tutta la sezione"},
-      {id:"b",en:"A separate core steel",it:"Un acciaio del nucleo distinto"},
+      {id:"b",en:"The steel of the central core",it:"L’acciaio dello strato centrale"},
       {id:"c",en:"A monosteel blade with etched decoration",it:"Una lama monolitica con decorazione incisa"},
       {id:"d",en:"A non-metal insert between the layers",it:"Un inserto non metallico tra gli strati"}
     ], correct:"b"
@@ -226,22 +226,22 @@ export const BASE_CERTIFICATION_BANK = [
   },
   {
     id:"cert-base-023", conceptId:"care.wash-dry.base", critical:true,
-    prompt:{en:"What should follow cutting salty or acidic food?",it:"Che cosa va fatto dopo aver tagliato alimenti salati o acidi?"},
+    prompt:{en:"You just sliced a lemon with a stainless steel knife made of German 1.4116. What should you do to reduce the risk of rust?",it:"Hai tagliato un limone con un coltello in acciaio inossidabile tedesco 1.4116. Cosa fai per ridurre il rischio di ruggine?"},
     options:[
-      {id:"a",en:"Rinse and dry",it:"Risciacquare e asciugare"},
-      {id:"b",en:"Soak overnight",it:"Lasciare in ammollo"},
-      {id:"c",en:"Leave residue to dry",it:"Lasciare seccare i residui"},
-      {id:"d",en:"Use the dishwasher",it:"Usare la lavastoviglie"}
+      {id:"a",en:"Hand wash and dry it immediately",it:"Lo lavo a mano e lo asciugo subito"},
+      {id:"b",en:"Leave it in water until after dinner",it:"Lo lascio in ammollo fino a dopo cena"},
+      {id:"c",en:"Wipe off the juice and wash it tomorrow",it:"Tolgo il succo con un panno e lo lavo domani"},
+      {id:"d",en:"Rinse it and put it away wet",it:"Lo sciacquo e lo ripongo ancora bagnato"}
     ], correct:"a"
   },
   {
     id:"cert-base-024", conceptId:"care.storage-inspection.base", critical:true,
     prompt:{en:"Which storage condition is inappropriate?",it:"Quale condizione di conservazione è inappropriata?"},
     options:[
-      {id:"a",en:"Fitted saya",it:"Saya adatta"},
-      {id:"b",en:"Loose drawer contact",it:"Filo libero"},
-      {id:"c",en:"Fitted blade guard",it:"Protezione lama adatta"},
-      {id:"d",en:"Suitable knife block",it:"Ceppo adatto"}
+      {id:"a",en:"A dry, fitted wooden sheath",it:"Fodero di legno asciutto e adatto alla lama"},
+      {id:"b",en:"An unguarded blade loose among cutlery",it:"Lama scoperta tra le posate nel cassetto"},
+      {id:"c",en:"A clean, dry blade guard that fits",it:"Coprilama asciutto della misura giusta"},
+      {id:"d",en:"A clean, dry knife block",it:"Ceppo portacoltelli pulito e asciutto"}
     ], correct:"b"
   },
   {
@@ -276,8 +276,8 @@ export const BASE_CERTIFICATION_BANK = [
   }
 ];
 
-export const INTERMEDIATE_CERTIFICATION_VERSION = "intermediate-final-2026-10-v1";
-export const ADVANCED_CERTIFICATION_VERSION = "advanced-final-2026-10-v1";
+export const INTERMEDIATE_CERTIFICATION_VERSION = "intermediate-final-2026-12-v2";
+export const ADVANCED_CERTIFICATION_VERSION = "advanced-final-2026-12-v2";
 
 export const INTERMEDIATE_CERTIFICATION_BANK = [
   {
@@ -1021,29 +1021,29 @@ export const INTERMEDIATE_CERTIFICATION_BANK = [
     conceptId: "care.board-storage.intermediate",
     critical: true,
     prompt: {
-      en: "Why can a blade guard contribute to corrosion?",
-      it: "Perché una protezione della lama può contribuire alla corrosione?"
+      en: "Why can a damp 14C28N blade develop rust inside a guard?",
+      it: "Perché una lama in 14C28N riposta umida nel coprilama può arrugginire?"
     },
     options: [
       {
         id: "a",
-        en: "It lowers edge hardness",
-        it: "Riduce la durezza del filo"
+        en: "The guard reduces the hardness of the edge",
+        it: "Il coprilama riduce la durezza del filo"
       },
       {
         id: "b",
-        en: "It can trap moisture or residue",
-        it: "Può intrappolare umidità o residui"
+        en: "The guard can trap moisture against the blade",
+        it: "Il coprilama può trattenere umidità sulla lama"
       },
       {
         id: "c",
-        en: "It changes carbide size",
-        it: "Cambia la dimensione dei carburi"
+        en: "Contact with the guard enlarges the steel’s carbides",
+        it: "Il contatto con il coprilama ingrossa i carburi dell’acciaio"
       },
       {
         id: "d",
-        en: "It moves the balance point",
-        it: "Sposta il punto di bilanciamento"
+        en: "The guard pulls chromium out of the steel",
+        it: "Il coprilama assorbe il cromo contenuto nell’acciaio"
       }
     ],
     correct: "b"
@@ -1856,29 +1856,29 @@ export const ADVANCED_CERTIFICATION_BANK = [
     conceptId: "care.corrosion-forensics.advanced",
     critical: true,
     prompt: {
-      en: "Uniform staining follows repeated acidic-food prep with delayed cleaning. What does that suggest?",
-      it: "Macchie uniformi seguono preparazioni acide ripetute con pulizia ritardata. Che cosa suggerisce?"
+      en: "A Blue #2 edge develops an even grey film after repeated contact with lemon juice. There are no orange spots or pits. What is the most likely explanation?",
+      it: "Dopo ripetuti contatti con succo di limone, sul filo in Acciaio Blu n. 2 compare uno strato grigio uniforme. Non si vedono punti arancioni né piccole cavità. Qual è la spiegazione più probabile?"
     },
     options: [
       {
         id: "a",
-        en: "Care too slow for the exposure",
-        it: "Cura troppo lenta per l'esposizione"
+        en: "A patina formed on the exposed steel",
+        it: "Si è formata una patina sull’acciaio esposto"
       },
       {
         id: "b",
-        en: "The tang is too short",
-        it: "Il codolo è troppo corto"
+        en: "The blade has developed deep localized pitting",
+        it: "Sulla lama si sono formate profonde cavità localizzate"
       },
       {
         id: "c",
-        en: "The blade is too balanced",
-        it: "La lama è troppo bilanciata"
+        en: "The acid has softened the entire blade",
+        it: "L’acido ha ridotto la durezza dell’intera lama"
       },
       {
         id: "d",
-        en: "The sharpening stone is too flat",
-        it: "La pietra è troppo piana"
+        en: "Wear has exposed a new layer of cladding",
+        it: "L’usura ha esposto un nuovo strato del rivestimento"
       }
     ],
     correct: "a"
@@ -1888,29 +1888,29 @@ export const ADVANCED_CERTIFICATION_BANK = [
     conceptId: "care.environment-cycle.advanced",
     critical: true,
     prompt: {
-      en: "Corrosion appears only after closed-sheath storage. What should be tested?",
-      it: "La corrosione compare soltanto dopo lo stoccaggio in un fodero chiuso. Che cosa va verificato?"
+      en: "Rust returns only after a knife has been stored in a closed sheath. Which factor should you check first?",
+      it: "La ruggine ricompare soltanto dopo aver riposto il coltello nel fodero chiuso. Cosa controlleresti per prima cosa?"
     },
     options: [
       {
         id: "a",
-        en: "Blade balance",
-        it: "Bilanciamento della lama"
+        en: "The surface finish left by the sharpening stone",
+        it: "La finitura lasciata dalla pietra sul filo"
       },
       {
         id: "b",
-        en: "Storage moisture retention",
-        it: "Ritenzione di umidità in stoccaggio"
+        en: "Moisture trapped inside the sheath",
+        it: "L’umidità rimasta nel fodero"
       },
       {
         id: "c",
-        en: "Food release",
-        it: "Distacco del cibo"
+        en: "The thickness of the steel behind the edge",
+        it: "Lo spessore dell’acciaio dietro il filo"
       },
       {
         id: "d",
-        en: "Handle density",
-        it: "Densità del manico"
+        en: "The hardness specified for the blade core",
+        it: "La durezza dichiarata per il nucleo"
       }
     ],
     correct: "b"

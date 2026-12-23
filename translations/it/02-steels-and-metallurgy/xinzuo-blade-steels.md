@@ -1,5 +1,5 @@
 ---
-source_hash: 6c4698675b479d921026d617699d51d663faca7d420b500264914cf7f87d9336
+source_hash: d9b5135a36ef0151503693a4a4dd2ec92cf95ed9ea5a69f3a27c48212a81142b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -23,24 +23,24 @@ Il lavoro di Xinzuo sui materiali comincia prima che l'acciaio raggiunga la fabb
 <!-- tx-unit:b9aa2f9c52cd9f742fc032fff7ddbd3f1e56f037162e190ce46822ee7d12337f -->
 ## Confronto sintetico
 <!-- /tx-unit -->
-<!-- tx-unit:2ddfa313d963e0e73fc918ae2ec855c4dae9b4a4d53cd2c439fd09f9d39b3adb -->
+<!-- tx-unit:2fb5fa2bf7b42ec29c1be3e998ce860b47cfb3691f1b8986355c23a79ccf7403 -->
 | Acciaio | Origine / provenienza | Durezza pubblicata | Che cosa lo distingue nella pratica | Principale compromesso o limite |
 |---|---|---:|---|---|
 | **ZDP-189** | Giappone | 65-67 HRC | Durezza estrema e resistenza all'usura molto elevata offrono una durata eccezionale del filo in affettatura | Affilatura impegnativa; i fili sottili richiedono uso disciplinato e non devono essere torti o sottoposti a urti |
-| **SRS13 da metallurgia delle polveri** | Giappone | 62-64 HRC | La struttura ottenuta con metallurgia delle polveri offre un forte equilibrio fra risposta fine al taglio, praticità dell'inossidabile e alta tenuta del filo senza arrivare alla durezza estrema dello ZDP-189 | Più resistente all'usura e meno facile da affilare rispetto ad acciai inossidabili o al carbonio più semplici |
-| **Böhler M390** | Austria, Böhler | 60-62 HRC | Inossidabile premium da metallurgia delle polveri con resistenza all'usura molto elevata e forte resistenza alla corrosione; eccellente quando servono insieme lunga durata del filo e praticità dell'inossidabile | Tenacità relativamente modesta rispetto ad acciai per coltelli più tenaci; abrasivi efficienti sono utili per l'affilatura |
-| **Blue Steel No. 2** | Giappone | 62-64 HRC | Acciaio reattivo ad alto tenore di carbonio capace di prendere un filo molto fine e di rispondere insolitamente bene alle pietre ad acqua nonostante l'elevata durezza | Richiede pulizia e asciugatura immediate e sviluppa naturalmente una patina |
-| **14Cr14MoVNb da metallurgia delle polveri** | Proprietario Xinzuo / Cina | 60-64 HRC | Acciaio proprietario da polveri contenente niobio, sviluppato per Xinzuo per unire elevata durezza e tenuta del filo a una struttura di carburi fine e controllata | La maggiore resistenza all'usura rende l'affilatura più impegnativa rispetto agli inossidabili più semplici |
-| **12Cr18MoV** | Xinzuo | 59-61 HRC | Più recente formulazione inossidabile convenzionale e versatile di Xinzuo, progettata intorno a stabilità alla corrosione, durezza utile, tenacità e manutenzione semplice | Resistenza all'usura volutamente meno estrema rispetto agli acciai da polveri più duri |
-| **AUS-10** | Giappone, famiglia Aichi | 58-62 HRC | Inossidabile giapponese ad alto tenore di carbonio con equilibrio pratico vicino alla classe prestazionale comunemente associata al VG10: buona affilatura, durezza, resistenza alla corrosione e manutenzione gestibile | Resistenza all'usura moderata rispetto agli acciai da polveri premium; non è chimicamente identico al VG10 |
-| **10Cr15CoMoV** | Cina / specifica Xinzuo | 58-62 HRC | Storico nucleo inossidabile ad alto tenore di carbonio di Xinzuo, messo a punto per un equilibrio fra tenuta del filo, tenacità, durezza e risposta all'affilatura, con forte stabilità alla corrosione nell'implementazione Xinzuo | Equilibrato anziché estremo; resistenza all'usura e tenuta del filo inferiori agli acciai da polveri premium |
-| **VG10** | Giappone, Takefu Special Steel | HRC 60 o superiore nelle specifiche pubblicate da Takefu | Riferimento consolidato del mercato giapponese per prestazioni equilibrate degli inossidabili ad alto tenore di carbonio: buona resistenza alla corrosione, affilatura durevole, resistenza all'usura e affilatura gestibile | Equilibrato anziché estremo; resistenza all'usura e tenuta del filo inferiori agli acciai da polveri premium |
-| **Sandvik 14C28N** | Svezia | 57-59 HRC | Inossidabile con azoto, struttura fine, forte resistenza alla corrosione e ottima stabilità del filo; adatto a chi affila personalmente i propri coltelli | Resistenza all'usura e durata del filo moderate rispetto agli acciai da polveri ricchi di carburi |
-| **440C** | Grado standard internazionale; fornitura Xinzuo dalla Cina | 56-58 HRC | Inossidabile martensitico ad alto tenore di carbonio collaudato, con utile resistenza all'usura, robustezza e resistenza alla corrosione a costo accessibile | Struttura dei carburi più grossolana e tenuta del filo più modesta rispetto agli acciai moderni ad alte prestazioni alla durezza pubblicata da Xinzuo |
+| **SRS13 da metallurgia delle polveri** | Giappone | 62-64 HRC | Filo fine, buona resistenza alla corrosione e lunga tenuta del filo a una durezza inferiore a quella dello ZDP-189 | La maggiore resistenza all’usura può rendere l’affilatura più impegnativa rispetto agli acciai più semplici |
+| **Böhler M390** | Austria, Böhler | 60-62 HRC | Acciaio da metallurgia delle polveri che unisce un’elevatissima resistenza all’usura a una notevole resistenza alla corrosione | Altri acciai per coltelli tollerano meglio gli urti. Abrasivi adatti aiutano ad affilarlo |
+| **Blue Steel No. 2** | Giappone | 62-64 HRC | Acciaio reattivo ad alto tenore di carbonio con aggiunta di tungsteno. Permette di ottenere un filo fine e risponde bene alle pietre ad acqua nonostante la durezza elevata | Può arrugginire rapidamente. Lavare e asciugare subito. Con l’uso può formarsi una patina grigia |
+| **14Cr14MoVNb da metallurgia delle polveri** | Proprietario Xinzuo / Cina | 60-64 HRC | Acciaio proprietario da polveri contenente niobio, sviluppato per Xinzuo per unire elevata durezza e tenuta del filo a una struttura di carburi fine e controllata | La maggiore resistenza all'usura rende l'affilatura più impegnativa rispetto agli acciai meno resistenti all’usura |
+| **12Cr18MoV** | Xinzuo | 59-61 HRC | Acciaio versatile di produzione convenzionale, usato nel nucleo per l’equilibrio tra resistenza alla corrosione, durezza, tenacità e facilità di manutenzione | Resistenza all'usura volutamente meno estrema rispetto agli acciai da polveri più duri |
+| **AUS-10** | Giappone, famiglia Aichi | 58-62 HRC | Acciaio giapponese ad alto tenore di carbonio con un equilibrio fra durezza, resistenza alla corrosione e facilità di affilatura simile a quello del VG10 | Resistenza all'usura moderata rispetto agli acciai da polveri premium; non è chimicamente identico al VG10 |
+| **10Cr15CoMoV** | Cina / specifica Xinzuo | 58-62 HRC | Acciaio ad alto tenore di carbonio usato da Xinzuo nel nucleo per l’equilibrio tra tenuta del filo, tenacità, resistenza alla corrosione e risposta all’affilatura | Equilibrato anziché estremo; resistenza all'usura e tenuta del filo inferiori agli acciai da polveri premium |
+| **VG10** | Giappone, Takefu Special Steel | HRC 60 o superiore nelle specifiche pubblicate da Takefu | Riferimento giapponese tra gli acciai da coltelleria ad alto tenore di carbonio. Unisce buona resistenza alla corrosione, tenuta del filo e affilatura relativamente semplice | Equilibrato anziché estremo; resistenza all'usura e tenuta del filo inferiori agli acciai da polveri premium |
+| **Sandvik 14C28N** | Svezia | 57-59 HRC | Acciaio legato con azoto, a struttura fine, con elevata resistenza alla corrosione e buona stabilità del filo. Adatto a chi affila personalmente i propri coltelli | Resistenza all'usura e durata del filo moderate rispetto agli acciai da polveri ricchi di carburi |
+| **440C** | Grado standard internazionale; fornitura Xinzuo dalla Cina | 56-58 HRC | Acciaio martensitico ad alto tenore di carbonio, apprezzato per la robustezza, la resistenza all’usura e alla corrosione e il costo accessibile | Struttura dei carburi più grossolana e tenuta del filo più modesta rispetto agli acciai moderni ad alte prestazioni alla durezza pubblicata da Xinzuo |
 | **DIN 1.4116** | Germania | 56-58 HRC | Tenace, resistente alla corrosione e tollerante nell'uso quotidiano, con ampio margine contro scheggiature e uso improprio rispetto a fili molto duri e sottili | Richiede manutenzione del filo più frequente e può formare una bava persistente; durezza moderata non significa automaticamente affilatura senza sforzo |
 <!-- /tx-unit -->
-<!-- tx-unit:ca0bb39460631cfce8827633fe8650ac43d96204e91056a73b28fa83895500d1 -->
-Questa tabella mostra compromessi, non classifiche. Due acciai possono sembrare quasi identici nell'uso quotidiano in cucina e differire nettamente in una prova di laboratorio di usura o corrosione. Due acciai a durezza simile possono inoltre dare sensazioni completamente diverse sulla pietra per affilatura.
+<!-- tx-unit:61650840170353f07e4c0ed49901c7fba05eb0885e9de81b215c4a6db8ab0c5c -->
+Quando confronti questi acciai, considera due aspetti diversi. La **resistenza all’usura** influisce sulla velocità con cui il filo si consuma mentre tagli. La **resistenza alla corrosione** influisce sulla facilità con cui l’acciaio reagisce a umidità, sale e acidi degli alimenti. Anche una lama che rimane affilata a lungo può arrugginire. Lava a mano e asciuga subito anche le lame in acciaio inossidabile tedesco DIN 1.4116 o in Sandvik 14C28N. Due lame di durezza simile possono inoltre comportarsi in modo molto diverso sulla pietra da affilatura.
 <!-- /tx-unit -->
 <!-- tx-unit:c2fe54755cee8af54948c199fe496539cfb3ea95b723a11c3fd73fa32aebf456 -->
 ## Acciai premium da metallurgia delle polveri
@@ -60,14 +60,14 @@ Le stesse proprietà ne riducono la tolleranza all'uso improprio. Durezza elevat
 <!-- tx-unit:f6edfcbd60fdb5c298adecaeb5ca68e4ceb9e6587c2f5fc9eebf0c4519547d44 -->
 SRS13 è specificato a 62-64 HRC e utilizzato come nucleo giapponese da metallurgia delle polveri ad alte prestazioni. La metallurgia delle polveri distribuisce elementi di lega e carburi più uniformemente rispetto alla lavorazione convenzionale da lingotto di acciai fortemente legati, sostenendo un filo raffinato e una forte resistenza all'usura.
 <!-- /tx-unit -->
-<!-- tx-unit:72fabdb31318ff25488cf2e98eab11d9792fe7161415814dff0396f7b4c0b524 -->
-SRS13 rimane un acciaio premium ad alta tenuta del filo senza raggiungere la durezza dello ZDP-189. È adatto a chi desidera un filo inossidabile fine e una lunga vita di taglio senza utilizzare l'acciaio più duro della gamma. L'affilatura richiede comunque più tempo rispetto ad acciai più semplici, quindi abrasivi di qualità e tecnica controllata aiutano.
+<!-- tx-unit:de31b02b6056cb8be88bcee13bfa716027d943ed84b5c5a8ca71c7822db0512b -->
+L’SRS13 è adatto a chi desidera un filo fine che tagli a lungo a una durezza inferiore a quella dello ZDP-189. L’affilatura richiede comunque più tempo rispetto agli acciai più semplici. Aiutano la scelta di un abrasivo adatto e una tecnica controllata.
 <!-- /tx-unit -->
 <!-- tx-unit:8fa4de62931313a35ed8230be70b6c78e4289ad65f3a5d3bcd857df8fd97958d -->
 ### Böhler M390: prima di tutto resistenza all'usura e alla corrosione
 <!-- /tx-unit -->
-<!-- tx-unit:afdf91356fae08652e18ffbe2d7dcd71cd4ec5243f800198dc984088dc96e164 -->
-M390 è un acciaio inossidabile martensitico premium da metallurgia delle polveri prodotto dall'austriaca Böhler. Il suo principale punto di forza è **una resistenza all'usura molto elevata combinata con una forte resistenza alla corrosione**. È adatto a coltelli che richiedono lunga durata del filo operativo insieme alla praticità dell'inossidabile.
+<!-- tx-unit:58f693d90d67a9c21cde7382d493686b2021f51cea6cd874489919cdc197de95 -->
+L’austriaca Böhler produce l’M390 con la metallurgia delle polveri. Questo acciaio unisce **un’elevatissima resistenza all’usura a una notevole resistenza alla corrosione**. Chi passa molto tempo ad affettare apprezzerà la lentezza con cui si consuma il filo. Una volta finito di tagliare, lava e asciuga subito la lama. Anche un acciaio che resiste bene alla corrosione può arrugginire se rimangono sulla superficie sale e umidità.
 <!-- /tx-unit -->
 <!-- tx-unit:627baeff52891d829f688b9d463ca31e48932451fa5618b8a8a565564839dc5a -->
 La tenacità è più modesta. Böhler descrive come buone sia la tenacità sia la **duttilità — la capacità di deformarsi prima di rompersi —**, mentre prove indipendenti d'impatto su scala coltello collocano un M390 ottimizzato nella fascia di tenacità inferiore dello spettro degli acciai per coltelli. Ciò non rende M390 fragile nel normale uso in cucina; significa che le ragioni principali per sceglierlo sono resistenza all'usura, resistenza alla corrosione e tenuta del filo, non una tenacità eccezionale.
@@ -90,32 +90,32 @@ Dal punto di vista metallurgico, il 14Cr14MoVNb utilizza il niobio come forte el
 <!-- tx-unit:91d2c78c3874cbcf991960a87aeaf1a27b7ada19676aa6d5d178229e4352f354 -->
 Il risultato è un'opzione ad alta tenuta del filo orientata a un equilibrio più ampio rispetto a una strategia di massima durezza. Alcune serie selezionate utilizzano inoltre **trattamento termico sottovuoto e processo deep-freeze** come parte del processo Xinzuo per realizzare questo equilibrio nella lama finita.
 <!-- /tx-unit -->
-<!-- tx-unit:b1e451cc3df95898b0fd6f6cfffe640008c9062d73779be17be113304636d6c1 -->
-## Acciai al carbonio e inossidabili versatili ad alte prestazioni
+<!-- tx-unit:522558834cd84352ece4c862402d3aaeda599e2ff056c4769e21ab029ef6c79d -->
+## Acciaio al carbonio reattivo e acciai versatili per la cucina
 <!-- /tx-unit -->
 <!-- tx-unit:3a2e4ba2d9e7290c08ecf79080501a100c5f6cceaf33472bf73660668eeec2fe -->
 ### Blue Steel No. 2: elevata durezza, affilatura reattiva
 <!-- /tx-unit -->
-<!-- tx-unit:5bdecea0c104ac6a4d58fef8c917afaa873b528fb3f7afbc041e186089ae0065 -->
-Blue Steel No. 2, o Aogami #2, è la principale opzione reattiva in acciaio al carbonio della gamma ed è specificato a 62-64 HRC. Raggiunge elevate prestazioni attraverso una strategia di lega più semplice rispetto a M390 o ZDP-189. La sua lega ad alto tenore di carbonio favorisce un filo molto fine e stabile senza fare affidamento su un grande volume di carburi di lega resistenti alla corrosione.
+<!-- tx-unit:326b2ad0e2895458a3d9aebe3de4bfb14717dce46d1b4ead6abcdc8559b976c9 -->
+L’Acciaio Blu n. 2, chiamato anche Blue Steel No. 2 o Aogami #2, è un acciaio ad alto tenore di carbonio con aggiunta di tungsteno. Xinzuo indica una durezza di 62-64 HRC. Permette di ottenere un filo molto fine e il tungsteno contribuisce alla resistenza all’usura. Contiene poco cromo, perciò il filo esposto può arrugginire rapidamente anche quando i lati della lama sono rivestiti.
 <!-- /tx-unit -->
-<!-- tx-unit:f9fa691f1cf0b08c223aa1e36fc726489c3df9f132c3430f5fbf0ae22b27d698 -->
-Blue #2 può rispondere molto rapidamente a pietre ad acqua adatte nonostante la sua durezza. Può raggiungere l'apice del filo e liberarsi della bava in modo pulito, motivo per cui molti affilatori esperti lo trovano più facile da affilare di acciai inossidabili a HRC inferiore ma con maggiore resistenza all'usura abrasiva.
+<!-- tx-unit:14897c818275a05345ddc1a8262b86b00b1a3bae884def738f2dc4808a6861d3 -->
+Nonostante la durezza elevata, l’Acciaio Blu n. 2 risponde rapidamente alle pietre ad acqua adatte. Molti affilatori esperti riescono a ripristinare il filo e a eliminare la bava più facilmente su questo acciaio che su leghe con valori HRC inferiori ma con una maggiore resistenza all’abrasione.
 <!-- /tx-unit -->
-<!-- tx-unit:d54d467530de42465ad2da56d1feb1f5b1bdb5d185a9183e6f8f9e56ac2f9841 -->
-La principale esigenza riguarda la corrosione. Lavalo e asciugalo immediatamente. Aspettati una **patina**, la reazione superficiale stabile grigia, blu o scura che si sviluppa naturalmente sull'acciaio al carbonio reattivo, e distinguila dalla ruggine arancione attiva.
+<!-- tx-unit:88fef2c39609c58367b5f50a3bdc7fc01e3dd0a0363b36ae8e0032f9f1f46062 -->
+Se tagli un limone, lava subito a mano e asciuga tutta la lama, filo compreso. Il succo rimasto sull’acciaio può far comparire macchie già mentre finisci di preparare la cena. Con l’uso può formarsi una **patina** uniforme di colore grigio, blu o scuro. I punti arancioni possono indicare ruggine attiva e richiedono attenzione.
 <!-- /tx-unit -->
 <!-- tx-unit:1c32807d899a49e0d97854c7846667e272e53690b568f2fa337b628235341eaf -->
 ### 10Cr15CoMoV: il riferimento versatile e consolidato di Xinzuo
 <!-- /tx-unit -->
-<!-- tx-unit:0e16923f186b80defa89405cebbcb9c2281fb7419a09479528dd0f8d5a23934b -->
-10Cr15CoMoV è da lungo tempo uno degli acciai caratteristici di Xinzuo e per anni il suo nucleo inossidabile ad alto tenore di carbonio più utilizzato. Xinzuo lo impiega per un ampio equilibrio fra tenuta del filo, tenacità, resistenza alla corrosione e praticità di affilatura, non per una singola proprietà estrema.
+<!-- tx-unit:e052cf7508146be58d0e22c250fac7ad9cc35ec56bc23a8e1069379e4e620860 -->
+Per anni il 10Cr15CoMoV è stato l’acciaio ad alto tenore di carbonio più usato da Xinzuo per il nucleo delle lame. Xinzuo lo ha scelto per l’equilibrio tra tenuta del filo, tenacità, resistenza alla corrosione e facilità di affilatura.
 <!-- /tx-unit -->
-<!-- tx-unit:22009dcf581295aa432912dce33cc322fb10c39b0f4fa1f42143bddb0dcf8381 -->
-Poiché 10Cr15CoMoV è un inossidabile convenzionale ad alto tenore di carbonio e non un acciaio da metallurgia delle polveri, può sostenere fili da cucina sottili e raffinati e uso professionale con un costo del materiale più contenuto e un'affilatura meno impegnativa rispetto agli acciai da polveri premium della gamma. Durezza, tenacità e risposta all'affilatura lo collocano in una classe prestazionale ampiamente equilibrata e versatile.
+<!-- tx-unit:002bf3bbf880150f4d0f1f1f984410435c56872b3343a52f511dddc9d8e4e234 -->
+Xinzuo usa il 10Cr15CoMoV di produzione convenzionale per realizzare lame da cucina con fili sottili, anche per uso professionale. In genere costa meno ed è più facile da affilare degli acciai da polveri più resistenti all’usura presenti nella gamma.
 <!-- /tx-unit -->
-<!-- tx-unit:e567f84064ab48e0bebcb6edf0df21face4b70c3ce68de782d5289dcfd4e8687 -->
-I test comparativi interni di Xinzuo sul 10Cr15CoMoV mostrano un comportamento alla corrosione particolarmente stabile. Nell'uso pratico ciò offre un margine utile in presenza di umidità, acidi alimentari e normale esposizione in cucina, mantenendo al tempo stesso stabilità del filo e caratteristiche di manutenzione attese da un nucleo inossidabile ad alto tenore di carbonio.
+<!-- tx-unit:1ae4499b43b5d67f4dd6ef9d82ec0d048d49a7759040584e9fbc79bad737708f -->
+Nelle prove comparative interne di Xinzuo, il 10Cr15CoMoV ha mostrato una buona resistenza alla corrosione. Questo dà un certo margine durante la preparazione dei cibi. Il sale, l’umidità e i residui acidi possono comunque intaccare il filo esposto. Dopo l’uso lava la lama a mano e asciugala.
 <!-- /tx-unit -->
 <!-- tx-unit:d10429b52155d299e397458993b5889e5492b74e8117891197e7b73c372d3fc3 -->
 L'obiettivo progettuale è l'equilibrio, non la massimizzazione di una singola categoria di laboratorio: prestazioni quotidiane forti senza concentrare l'acciaio intorno a un'unica proprietà estrema.
@@ -123,32 +123,32 @@ L'obiettivo progettuale è l'equilibrio, non la massimizzazione di una singola c
 <!-- tx-unit:ac8fbe534bf573a226fa0e84164a5658fec9998c1e8cfad7da4f4f2bb95038b2 -->
 ### 12Cr18MoV: la formulazione più recente per l'uso quotidiano
 <!-- /tx-unit -->
-<!-- tx-unit:1e699fca70d86735a2181918a0198e24302946f72e3e80a8075beff59fea07cd -->
-12Cr18MoV è la più recente formulazione inossidabile versatile di Xinzuo, utilizzata come nucleo in costruzioni convenzionali e in damasco con rame. Le attuali informazioni di sviluppo prodotto ne collocano l'introduzione intorno al **2024**, rendendolo il più recente acciaio convenzionale inossidabile per nucleo discusso qui. Nella gamma attuale rappresenta uno sviluppo più nuovo dell'approccio inossidabile versatile: la formulazione privilegia l'equilibrio complessivo fra resistenza alla corrosione, stabilità di taglio, tenacità e semplicità di manutenzione anziché massimizzare una singola proprietà.
+<!-- tx-unit:69ea0a4c3b91ae9d68897465852ae9d9bb2c58cbbb102d022915c357f717ea26 -->
+Secondo la documentazione interna sullo sviluppo dei prodotti, Xinzuo ha introdotto il 12Cr18MoV intorno al **2024**. È il più recente degli acciai di produzione convenzionale usati per il nucleo tra quelli descritti qui. Xinzuo lo usa nelle lame di costruzione convenzionale e in quelle in Damasco con rame per combinare resistenza alla corrosione, stabilità del filo, tenacità e semplicità di manutenzione.
 <!-- /tx-unit -->
-<!-- tx-unit:44733de223adb681d392dd868ab000060f3164531e1c1d64908a14574e26d050 -->
-Persegue comunque priorità differenti da M390, ZDP-189 o Blue #2. Questi acciai cercano estremi più specialistici; 12Cr18MoV è progettato per rendere quanto più completa possibile la formula dell'inossidabile versatile senza le esigenze di affilatura degli acciai da polveri più duri.
+<!-- tx-unit:059af5f2732264a44823a0e9b59c2289c8e56264cce80320019301f653a25abb -->
+Per esempio, dopo aver tagliato un limone, un filo in 12Cr18MoV resiste in genere alla corrosione meglio di un filo in Acciaio Blu n. 2. Entrambi possono arrugginire. Lava a mano e asciuga subito la lama in entrambi i casi. In fase di affilatura, il 12Cr18MoV richiede generalmente meno lavoro rispetto ad acciai da polveri molto resistenti all’usura come M390 e ZDP-189.
 <!-- /tx-unit -->
 <!-- tx-unit:7f30b18e54a43acc912483268e2f4eba45abd93e119049f243ba3d42160381dc -->
 ### AUS-10: un versatile giapponese vicino alla classe del VG10
 <!-- /tx-unit -->
-<!-- tx-unit:bfc33565a6ae6869718b9213f8dc3e9a94c66396951865203cf58c64835a0b58 -->
-AUS-10 è un acciaio inossidabile giapponese per coltelleria della famiglia Aichi. Aichi lo include fra i propri acciai per coltelli a più alto tenore di carbonio, con molibdeno e vanadio aggiunti per migliorare durezza, resistenza all'usura e resistenza al rinvenimento. Xinzuo lo specifica comunemente a 58-62 HRC.
+<!-- tx-unit:1b339b22aa35351a3c619f0f172eb0885e2ccdb28e4cadf3b5db5ce4695d7b23 -->
+AUS-10 è un acciaio giapponese per coltelleria della famiglia Aichi. Aichi lo include fra i propri acciai per coltelli a più alto tenore di carbonio, con molibdeno e vanadio aggiunti per migliorare durezza, resistenza all'usura e resistenza al rinvenimento. Xinzuo lo specifica comunemente a 58-62 HRC.
 <!-- /tx-unit -->
-<!-- tx-unit:2d4d69be2df2707e086111578a248ebaf47b87c15e0a67f362a349fd95cd3eff -->
-Per l'uso in cucina, AUS-10 appartiene grosso modo alla stessa classe pratica del **VG10**. Sono chimicamente differenti, ma entrambi sono acciai inossidabili martensitici giapponesi ad alto tenore di carbonio progettati per combinare buona affilatura, durezza utile, resistenza alla corrosione e manutenzione gestibile.
+<!-- tx-unit:1d3a098909a953d3a9460b09cfcaa9316db102509bbe7a4b43b80c0a954bddcd -->
+AUS-10 e **VG10** sono due acciai martensitici giapponesi ad alto tenore di carbonio con composizioni diverse. Entrambi possono offrire una buona combinazione di durezza, resistenza alla corrosione, tenuta del filo e facilità di affilatura.
 <!-- /tx-unit -->
-<!-- tx-unit:d756cf7f6a754d3cd199947a0087074f025e617f0036c987a7922e76a04f9ebe -->
-AUS-10 offre prestazioni superiori agli inossidabili di base pur rimanendo più semplice da mantenere rispetto agli acciai da polveri con la maggiore resistenza all'usura. Il suo punto di forza è l'equilibrio, non il predominio in un singolo parametro.
+<!-- tx-unit:179f3fd0359164c33d98d5c0c0f5b18611c5e289d0f191daa881aba8dc06fb65 -->
+Per chi affila i propri coltelli a casa, l’AUS-10 offre un vantaggio pratico. Per ripristinarne il filo serve in genere meno lavoro rispetto agli acciai da polveri con una resistenza all’usura molto elevata.
 <!-- /tx-unit -->
 <!-- tx-unit:30a7127bc56c82ac380c182ee13a4fd55e0881f69b4d3e1b41e9a9a7674b9a5a -->
 ### VG10: un riferimento che ha spinto avanti lo sviluppo degli acciai
 <!-- /tx-unit -->
-<!-- tx-unit:fd8fab471ae66bb2553fd855249f9df020269a6fda90db31fa82564e594b81eb -->
-VG10 è un acciaio inossidabile giapponese proprietario per coltelleria prodotto da **Takefu Special Steel**. Con circa l'1% di carbonio, il 15% di cromo, molibdeno, vanadio e cobalto, è diventato uno degli acciai più conosciuti nei moderni coltelli da cucina giapponesi.
+<!-- tx-unit:31af86c357acb12dc140aca8066b256566b649af6afe32265cc96ee17e67d4cb -->
+Il VG10 è un acciaio giapponese da coltelleria ad alto tenore di carbonio, una formulazione proprietaria di **Takefu Special Steel**. Con circa l'1% di carbonio, il 15% di cromo, molibdeno, vanadio e cobalto, è diventato uno degli acciai più conosciuti nei moderni coltelli da cucina giapponesi.
 <!-- /tx-unit -->
-<!-- tx-unit:f07719f4945e95e5ae7d14035e9caa539fa411bba2b38eee6b55d5b08850a0bf -->
-Il suo successo nasce dall'equilibrio, non da una proprietà estrema. VG10 combina durezza relativamente elevata, buona resistenza alla corrosione, utile tenuta del filo e affilatura gestibile. Per molti anni questo lo ha reso un importante riferimento per i coltelli da cucina inossidabili premium.
+<!-- tx-unit:3a745e4a38f0f442bc0f9ca329476b65712ed98b552f5da1ab0d85fb5d8c5343 -->
+Il suo successo nasce dall'equilibrio, non da una proprietà estrema. VG10 combina durezza relativamente elevata, buona resistenza alla corrosione, utile tenuta del filo e affilatura gestibile. Per molti anni questo lo ha reso un importante riferimento per i coltelli da cucina ad alte prestazioni.
 <!-- /tx-unit -->
 <!-- tx-unit:2a948eba0551b3905e22e12ae8ef20aca5575b9ce318b883c24b365c58466f8b -->
 Per questo VG10 è utile come termine di confronto quando si discutono altri acciai versatili per coltelli.
@@ -186,8 +186,8 @@ Invece di tentare di riprodurre esattamente il VG10, nuovi acciai potevano esser
 <!-- tx-unit:1b58f5284c401ba90c6b809d6890278a5e6c119115b5f4c122d5d75be3fc86c7 -->
 È in questo contesto che vanno compresi acciai come **10Cr15CoMoV** e formulazioni più recenti come **12Cr18MoV**.
 <!-- /tx-unit -->
-<!-- tx-unit:fbf4d9cba695d9cd562e1f31584748586cbae031fd998c5e7a8a7970d4ac36fb -->
-Non sono concepiti come copie del VG10. Rappresentano soluzioni indipendenti allo stesso problema ingegneristico: creare un acciaio inossidabile per coltelli da cucina ad alte prestazioni con un forte equilibrio complessivo.
+<!-- tx-unit:9eded23fd1368f61acdf1eff0c3fd7f109f89347ff13920e3f0338001fe16d72 -->
+Chi ha sviluppato questi acciai si è posto la stessa domanda pratica dei progettisti del VG10. Come ottenere una buona tenuta del filo e una buona resistenza alla corrosione mantenendo l’affilatura alla portata di chi usa il coltello?
 <!-- /tx-unit -->
 <!-- tx-unit:295bec77d59da905039286ce4ddd0eb6cf4183de0c7e5bfde1a214d60c5052dc -->
 #### Equivalente non significa identico
@@ -201,8 +201,8 @@ Un'alternativa al VG10 può utilizzare un progetto di lega differente per ottene
 <!-- tx-unit:ef94b82fe451a931fcd171f044d6080a2af16710baa62d062e9951ddf5882353 -->
 Per esempio, una formulazione può privilegiare la resistenza alla corrosione, un'altra la tenacità, un'altra ancora la stabilità del filo o una manutenzione più semplice. Queste differenze derivano dalla progettazione della lega e definiscono dove ogni acciaio si colloca all'interno della stessa ampia classe prestazionale.
 <!-- /tx-unit -->
-<!-- tx-unit:fad3cf04edd42224f22bff7d6ab58b183b340a36cce7bd9d0918538eb707dea3 -->
-Per questo VG10 deve essere considerato un **punto di riferimento, non una formula che ogni coltello inossidabile premium debba riprodurre**.
+<!-- tx-unit:d74e1134578d2fbbe3df8837b84227caf17f5d9d1422a7a3f0776f13b173775b -->
+Il VG10 rappresenta un utile **punto di riferimento** per confrontare queste scelte.
 <!-- /tx-unit -->
 <!-- tx-unit:b02db60570824d0b413a59d7068e04a19e8a05b6da7c23ba9b4e9c3f20962506 -->
 La sua importanza va oltre i coltelli realizzati in VG10. Stabilendo un riferimento prestazionale di successo pur rimanendo indisponibile per la produzione cinese di coltelli, ha contribuito anche a stimolare lo sviluppo di acciai alternativi progettati per raggiungere — e in alcuni aspetti potenzialmente superare — le prestazioni associate a quel riferimento.
@@ -216,23 +216,23 @@ Per Xinzuo, VG10 è quindi utile come riferimento, non come formula da riprodurr
 <!-- tx-unit:0b954e826f7e4dc29de350104447fe746a8bafa69559af7d57ba056cecbeb475 -->
 Sandvik ha sviluppato 14C28N specificamente pensando alle applicazioni per coltelli. L'azoto contribuisce a sostenere la resistenza alla corrosione mantenendo al tempo stesso una struttura fine e una buona stabilità del filo.
 <!-- /tx-unit -->
-<!-- tx-unit:4f55a7be7b17f6e7cf1a35cf8367e2d52fba5eda0c8832bb686aca684f6cabe7 -->
-14C28N privilegia un filo pulito e stabile, un forte comportamento inossidabile e una manutenzione semplice, anziché una resistenza all'usura da carburi al livello di M390. È particolarmente adatto a chi affila personalmente i propri coltelli e preferisce un'affilatura prevedibile al massimo intervallo possibile fra le sessioni.
+<!-- tx-unit:9814e4b946fd3951673fac179d93950deeaac253eff38476e17926caa92ffdb5 -->
+Il Sandvik 14C28N è un acciaio inossidabile adatto a chi affila personalmente i propri coltelli. Permette di ottenere un filo fine e stabile e in genere richiede meno lavoro sulla pietra rispetto all’M390. Resiste bene alla corrosione ma può comunque arrugginire. Lava la lama a mano e asciugala subito, soprattutto dopo il contatto con sale o alimenti acidi.
 <!-- /tx-unit -->
 <!-- tx-unit:e3e5b80e36b8a0b978f5566b90345a66c3b7d5ef937b64659b21c2677f462fdd -->
 La sua durezza pubblicata moderata non impedisce un'affilatura estrema. Geometria e affilatura creano l'affilatura; l'acciaio determina come il filo resiste, cede e viene ripristinato.
 <!-- /tx-unit -->
-<!-- tx-unit:55697d6b02c624b5cbe3f666a95d24e45887f5243e73362b9230052135018899 -->
-## Acciai inossidabili più tolleranti
+<!-- tx-unit:fe9711866c560a5b908f282e14cfd2c400e4cefa9e8de8ffd7c51b5a2a96fc94 -->
+## Acciai per l’uso quotidiano
 <!-- /tx-unit -->
-<!-- tx-unit:72762f3a64bec55101aaedac06a83dd8082a9fcbb539bc502d0623b74ffabc8a -->
-### 440C: il classico inossidabile da lavoro ad alto tenore di carbonio
+<!-- tx-unit:acf91770ebfe85a4773d67d134f895e8faa04fe282746b718c41e6668a54204d -->
+### Il 440C e il suo elevato tenore di carbonio
 <!-- /tx-unit -->
-<!-- tx-unit:64bc5d37e52fa7ab17a49be697eb3a6b04c31128a5cbe81b0363c093cd55bb59 -->
-440C è un classico acciaio inossidabile martensitico ad alto tenore di carbonio con una lunga storia in coltelli, cuscinetti e altri componenti resistenti all'usura. Offre più carbonio e resistenza all'usura rispetto a gradi inossidabili più semplici e poveri di carbonio, mantenendo una buona resistenza alla corrosione.
+<!-- tx-unit:a08aad70499a0f89f7f61dbf3d719c660f93793421882fb2f84d8e2d8771b4e1 -->
+Il 440C è un acciaio martensitico ad alto tenore di carbonio usato da tempo per coltelli, cuscinetti e altri componenti soggetti a usura. Rispetto a molti acciai più semplici a basso tenore di carbonio, resiste meglio all’usura e conserva una buona resistenza alla corrosione.
 <!-- /tx-unit -->
-<!-- tx-unit:25849172bad4b682f83bfcfaa03f369c9f3d213d25959df6e0b1fb62e327e53c -->
-La sua struttura dei carburi è generalmente più grossolana e il limite prestazionale inferiore a quello dei più moderni acciai da polveri, ma rimane un utile materiale da lavoro. Alla durezza pubblicata da Xinzuo di 56-58 HRC offre buona robustezza, discreta durata del filo, praticità dell'inossidabile e costo accessibile.
+<!-- tx-unit:25b4b0d71bf460e7bdaa195d63419277acf9226e83565faaa326a37a71df6b76 -->
+I suoi carburi sono generalmente più grossolani di quelli degli acciai da polveri più recenti. Alla durezza di 56-58 HRC indicata da Xinzuo, il 440C offre robustezza e buona tenuta del filo a un costo accessibile.
 <!-- /tx-unit -->
 <!-- tx-unit:653f9a75bca84eb12e22d4a1d9795492480fed134fcb03022af11ee5a75fa195 -->
 Consideralo un acciaio pratico e consolidato anziché un materiale scelto per massimizzare le prestazioni. Scambia una parte della tenuta del filo fine e del potenziale ad alte prestazioni con accessibilità e comportamento prevedibile.
@@ -240,8 +240,8 @@ Consideralo un acciaio pratico e consolidato anziché un materiale scelto per ma
 <!-- tx-unit:e9d3bfc73ef714147d6393f551b31ec712024e7ac3a2af6bc32e57235a91ce01 -->
 ### DIN 1.4116: da dove nasce la sua tolleranza
 <!-- /tx-unit -->
-<!-- tx-unit:6b2aacca320a1f201906bf420a7d2388404e849944c9920d6fc72c3787bca7a6 -->
-Xinzuo specifica DIN 1.4116 a 56-58 HRC in serie come B13S e B35. Privilegia **resistenza alla corrosione, tenacità e tolleranza nell'uso quotidiano**. Si adatta a cucine con tecnica meno disciplinata, lavaggi frequenti o utilizzatori che attribuiscono più valore alla robustezza che alla massima tenuta del filo.
+<!-- tx-unit:7811835d284447a105dcbf4593ae71ba4ac60a6e0e60422b03aea5484aa88aff -->
+Xinzuo indica per l’acciaio inossidabile tedesco DIN 1.4116 una durezza di 56-58 HRC in serie come B13S e B35. Questo acciaio combina **resistenza alla corrosione e tenacità**. È adatto a chi usa spesso il coltello e preferisce un filo robusto anche se dovrà riaffilarlo più spesso. Anche questo acciaio può arrugginire se rimane bagnato, soprattutto in presenza di sale. Dopo aver sfilettato un pesce, per esempio, lava la lama a mano e asciugala subito.
 <!-- /tx-unit -->
 <!-- tx-unit:4ec066b8a738eb6fbfa934c95fbcaf610213785c6965b4af4df952403ba50314 -->
 Una durezza moderata può rendere l'asportazione di materiale più facile rispetto a un acciaio da polveri molto resistente all'usura, ma non garantisce un'affilatura facile. Contano anche struttura dei carburi e comportamento della bava. DIN 1.4116 può formare una bava persistente e risultare meno netto su una pietra ad acqua rispetto al più duro ma relativamente fine Blue Steel No. 2.
@@ -258,8 +258,8 @@ La durezza da sola è quindi un indicatore poco affidabile del comportamento in 
 <!-- tx-unit:0beacf715a086b27572c9b2464f713e1149271581fd6be195e38e6bab7481903 -->
 Xinzuo utilizza anche costruzioni stratificate, fra cui rivestimenti in acciaio Damasco convenzionali, damasco con rame e damasco integrale a 110 strati.
 <!-- /tx-unit -->
-<!-- tx-unit:889d6b120241a0963a5bce1ce3cb86293440ff6e60ce7a1d0bf90f68a59eda4b -->
-Il numero di strati non misura direttamente l'affilatura. In una lama con nucleo e rivestimento, l'acciaio del nucleo controlla il comportamento metallurgico all'apice del filo; costruzione della lama e geometria del filo determinano poi come quel materiale viene utilizzato. Strati decorativi in rame o ottone possono creare un forte contrasto senza rendere il filo intrinsecamente più affilato.
+<!-- tx-unit:4d05812316b4d09dec8dcb090e8bf0f6e1faeae44d8dc244ec990780ad195f21 -->
+In una lama con nucleo e rivestimento, l’acciaio centrale arriva fino al filo. Il numero di strati, da solo, dice poco sull’affilatura o sulla resistenza alla corrosione. Anche quando gli strati esterni sono in acciaio inossidabile, lasciano scoperto il filo e possono arrugginire a loro volta. Lava e asciuga tutta la lama. Gli strati decorativi in rame o ottone creano contrasto visivo, mentre il materiale del nucleo e la geometria del filo determinano come taglia la lama.
 <!-- /tx-unit -->
 <!-- tx-unit:aec4fe06bcb30d2eb0504d17a152d66fd4846dcb37886550856ea6e71d573dee -->
 Le costruzioni in damasco integrale sono differenti perché materiali alternati possono continuare attraverso il filo e influenzarne l'usura. [Usura differenziale nelle lame in damasco integrale](../03-blade-construction/self-sharpening-full-damascus.md) spiega quando può svilupparsi l'usura differenziale e perché deve essere verificata sul materiale stratificato finito. Non significa che la normale affilatura diventi superflua.
@@ -267,8 +267,8 @@ Le costruzioni in damasco integrale sono differenti perché materiali alternati 
 <!-- tx-unit:9971d6d069a0f6314140211e4b3315ba4a01860633057134985efbdda47d4e4a -->
 ## Comprendere la gamma di acciai Xinzuo
 <!-- /tx-unit -->
-<!-- tx-unit:5c2358570ed124f53e451d9744a47fd00cb6572070efd486e5ac6478848ee280 -->
-La gamma utilizza diverse strategie metallurgiche. ZDP-189, SRS13, M390 e 14Cr14MoVNb perseguono una tenuta del filo premium attraverso elevata durezza, metallurgia delle polveri o prestazioni da alto contenuto di carburi, con compromessi differenti. Blue Steel No. 2 raggiunge alta durezza attraverso una via reattiva al carbonio più semplice e rimane molto reattivo sulle pietre ad acqua. VG10 resta un utile riferimento esterno per la consolidata classe degli inossidabili versatili ad alto tenore di carbonio. Il 10Cr15CoMoV di Xinzuo rappresenta un equilibrio interno maturo con stabilità alla corrosione particolarmente forte, mentre 12Cr18MoV sviluppa ulteriormente l'equilibrio convenzionale dell'azienda per l'uso quotidiano. AUS-10 occupa la stessa ampia categoria di inossidabili versatili. 14C28N, 440C e DIN 1.4116 privilegiano maggiore semplicità di cura, maggiore tolleranza e manutenzione più accessibile.
+<!-- tx-unit:b08b85bebde5e7a3a45d1d46e8bc3a0ca59c1e6fdd975c5ef089cd03c60e4a28 -->
+Xinzuo usa ZDP-189, SRS13, M390 e 14Cr14MoVNb per ottenere una lunga tenuta del filo, con equilibri diversi tra durezza, quantità di carburi e tenacità. L’Acciaio Blu n. 2 permette di ottenere un filo fine, risponde bene alle pietre ad acqua e richiede particolare attenzione per evitare la ruggine. Il VG10 è un riferimento esterno utile per confrontare il comportamento quotidiano di 10Cr15CoMoV, 12Cr18MoV e AUS-10. Sandvik 14C28N, 440C e DIN 1.4116 offrono altre possibilità a chi cerca una manutenzione semplice.
 <!-- /tx-unit -->
 <!-- tx-unit:bf1f59bb9ba22195c035a571a2ef511b504677320e64539912884835fd7880c8 -->
 Non scegliere un acciaio soltanto perché occupa il primo posto in una tabella di confronto. Scegli l'acciaio Xinzuo il cui equilibrio fra tenuta del filo, tenacità, resistenza alla corrosione, esigenze di manutenzione e risposta all'affilatura si adatta meglio al lavoro e all'utilizzatore.

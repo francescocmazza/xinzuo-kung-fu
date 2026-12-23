@@ -1,5 +1,5 @@
 ---
-source_hash: fe0cb54a962ef229b5ced4a612cb555883a18178f6900a23b7950f3c3fc64ee9
+source_hash: 18737dd72eb041ccfa78b7c8515c3dcf42f719b27f9b13b8105d179f994d9196
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -11,8 +11,8 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- tx-unit:354a961fd33987fa6d60d4b02efae174731d534feac64ef0a191d9ae88eea839 -->
 Begin bij het werk dat de snede moet verrichten. Langdurig snijden, herhaald contact met zuur voedsel en af en toe werken bij gewrichten stellen verschillende eisen aan het staal. HRC, standtijd en de prijs van de legering beschrijven slechts delen van dat vraagstuk.
 <!-- /tx-unit -->
-<!-- tx-unit:39d7569737ac100cade743105e8a82eb293fab7913e13f8b9794740df3e09fb6 -->
-De ene staalsoort houdt de snede lang scherp, maar vraagt om krachtige slijpmiddelen. Een andere laat zich gemakkelijk slijpen, maar heeft vaker onderhoud nodig. Zeer corrosiebestendig staal kan goed passen in een drukke keuken, terwijl reactief koolstofstaal geschikt kan zijn voor iemand die een directe slijprespons belangrijk vindt en bereid is het lemmet meteen schoon en droog te maken.
+<!-- tx-unit:916efe7fbf7be2607352877f1975935aa51e260d355ed2c6efd055e3693ca363 -->
+De ene staalsoort houdt de snede lang scherp, maar vraagt om een krachtiger slijpmiddel. Een andere laat zich gemakkelijk slijpen, maar heeft vaker onderhoud nodig. Wie vaak citrusvruchten snijdt, geeft misschien de voorkeur aan een staalsoort die goed bestand is tegen corrosie. Wie graag met waterstenen slijpt, geeft misschien de voorkeur aan het slijpgevoel van reactief koolstofstaal. Was en droog beide messen meteen na gebruik.
 <!-- /tx-unit -->
 <!-- tx-unit:b4f991fa34c31e9d1798c6c2ea86ef97e216d16244a3289e154ffb0b77a6df10 -->
 De nuttige vraag is:
@@ -56,8 +56,8 @@ Slijpbaarheid beschrijft hoe gemakkelijk en voorspelbaar een slijpmiddel de uite
 <!-- tx-unit:f668a978fbb1d2701b05890aad2bf3907fee419525692eb66a9acf021fd0da2b -->
 Een hardere matrix verzet zich sterker tegen slijtage door het slijpmiddel, maar carbiden kunnen nog meer invloed hebben. Grote hoeveelheden zeer harde carbiden vertragen de materiaalafname en kunnen efficiënte keramische of diamanten slijpmiddelen vereisen. Ook het gedrag van de braam speelt een rol. Het ene staal vormt een kleine, duidelijke braam die zich gemakkelijk laat verwijderen; het andere vormt een hardnekkig draadbraampje dat extra werk vraagt.
 <!-- /tx-unit -->
-<!-- tx-unit:a8933f713f3cadbf3029472a1ad5d0e1b80c62954fc09538fc6c50a6670bf965 -->
-De vuistregel **‘zachter staal is gemakkelijker te slijpen’ is onbetrouwbaar**. Een matig zacht roestvast staal kan bij het gebruik vergevingsgezind zijn zonder duidelijke terugkoppeling op een watersteen te geven. Goed warmtebehandeld koolstofstaal kan een veel hogere HRC hebben en toch snel afslijpen, duidelijk aanvoelen en gemakkelijk ontbraamd worden.
+<!-- tx-unit:14687f1cbd9362eab0e2fe416197d39938437a44d6a0731d6c9fa8ddf637237d -->
+De vuistregel **‘zachter staal is gemakkelijker te slijpen’ is onbetrouwbaar**. Een wat zachtere staalsoort kan in het gebruik veel verdragen, maar op een watersteen weinig feedback geven. Goed warmtebehandeld koolstofrijk staal kan een veel hogere HRC-waarde hebben en zich toch snel laten slijpen, duidelijke feedback geven en gemakkelijk laten ontbramen.
 <!-- /tx-unit -->
 <!-- tx-unit:3e2b8dee8bf83a7e72b48b98c8c4a8209d07adc3c0cc44a01f4d1a345c380407 -->
 DIN 1.4116 maakt het verschil duidelijk. Keukenmessen gebruiken dit staal vaak bij een gematigde hardheid, waardoor ze bij dagelijks gebruik vergevingsgezind kunnen zijn. Dat betekent niet dat het staal van nature gemakkelijk te slijpen is. Afhankelijk van warmtebehandeling, geometrie en slijpmiddel kan het een hardnekkige braam vormen en minder zuiver aanvoelen dan fijn, eenvoudig koolstofstaal. **Blue Steel No. 2 (Aogami #2) kan uitstekend reageren op geschikte waterstenen, ook al wordt het doorgaans bij een veel hogere hardheid gebruikt.**
@@ -75,11 +75,11 @@ Ze beïnvloeden elkaar, maar zijn niet hetzelfde.
 <!-- tx-unit:0fb0f33e34738d369d92baccecc7f92a421998c080a34ca34364e489eb3de029 -->
 ## 3. Corrosiebestendigheid: wat ‘roestvast’ betekent
 <!-- /tx-unit -->
-<!-- tx-unit:bd1cb7d7ec39a5d08ed9d066995b638abbd093d560855f0d7e046385806aba91 -->
-Corrosiebestendigheid is het vermogen van een lemmet om vocht, zuurstof, zout, zuren en andere stoffen uit de dagelijkse praktijk te weerstaan.
+<!-- tx-unit:d56af7bcfee62d4560be1e241b8d0a365fbe61c9571cebe5e1cf8e47694117be -->
+**Ook roestvast staal kan roesten.** De corrosiebestendigheid geeft aan hoe goed het staal bestand is tegen vocht, zout en zure voedselresten. Vergelijk twee messen nadat je er een citroen mee hebt gesneden. Op het ene lemmet kunnen eerder vlekken ontstaan dan op het andere, ook als beide messen even scherp waren.
 <!-- /tx-unit -->
-<!-- tx-unit:effcf876ad0675a0f22bea5d49abd1e6a1daa81f2fa58f918f9d8635576d6ba4 -->
-De algemeen gebruikte ondergrens voor roestvast staal is **minstens 10,5 massaprocent chroom**. Dat is een classificatiegrens, geen garantie dat alle staalsoorten boven die grens even goed tegen corrosie kunnen.
+<!-- tx-unit:5c24f297c60c81270e2b11af7832877a64f8727fabe76bab56660a4484d22198 -->
+Volgens een gangbare technische definitie bevat roestvast staal **minstens 10,5 massaprocent chroom en hoogstens 1,2 massaprocent koolstof**. Het chroomgehalte alleen zegt niet hoe een snede zich in de keuken zal gedragen.
 <!-- /tx-unit -->
 <!-- tx-unit:8ad90d9a786bd9ddef588f7e1979bac997b0d942a22865ada4e2532e523a5f38 -->
 Chroom werkt vooral via **passivering**. Voldoende beschikbaar chroom aan het oppervlak vormt een uiterst dunne beschermende oxidelaag die verdere corrosie vertraagt. Als deze laag wordt bekrast, kan zij zich onder geschikte omstandigheden opnieuw vormen.
@@ -87,8 +87,8 @@ Chroom werkt vooral via **passivering**. Voldoende beschikbaar chroom aan het op
 <!-- tx-unit:dc2f3c6d930ca1b7f7ecaabfcfab3004cdae95836afc9c7a8cd9631213de128d -->
 Het belangrijkste woord is *beschikbaar*. Chroom dat in de matrix is opgelost kan bijdragen aan passivering; chroom dat in carbiden is gebonden, is daarvoor minder beschikbaar. Koolstofgehalte, warmtebehandeling, molybdeen, stikstof, oppervlakteafwerking en werkomgeving beïnvloeden allemaal het resultaat.
 <!-- /tx-unit -->
-<!-- tx-unit:6723e96cdabcc5787d0330a4208baa7c4a6f0edbeee2361ff6ec3b18285cb607 -->
-Roestvast staal is corrosiebestendig, niet volledig vlekbestendig. Zout, chloriden, zure resten en langdurig vochtig opbergen kunnen nog steeds vlekken of putcorrosie veroorzaken. Reactief koolstofstaal vraagt sneller onderhoud en kan een donkere patina ontwikkelen, wat anders is dan actieve oranje roest.
+<!-- tx-unit:d6a0dc830d9eecd7d284c782cc6cf1cf7ab0ddfe6d4aa49e19204a2e00da31ba -->
+Duits 1.4116 en Sandvik 14C28N zijn voorbeelden van roestvast staal voor keukenmessen. Zout en zure resten kunnen toch roest of kleine putjes in het oppervlak veroorzaken. Was het lemmet met de hand en droog het meteen af. Blue Steel No. 2 kan veel sneller reageren. Bij gebruik kan zich op dit staal een gelijkmatige grijze patina vormen. Controleer oranje of roodachtige plekjes zorgvuldig.
 <!-- /tx-unit -->
 <!-- tx-unit:ed9f360906ce098161daa79b8de21a2c65d407dde5bae693b61368048597cf22 -->
 ## 4. Taaiheid: weerstand tegen breuk
@@ -142,8 +142,8 @@ Deze compromissen verklaren waarom er verschillende staalsoorten en warmtebehand
 <!-- tx-unit:8d3c5e3ab28d90efed4ccb1d467744848d637ee540b47a2a2b0434d847c6925d -->
 Xinzuo gebruikt de vijf eigenschappen als verschillende ontwerprichtingen in plaats van één staalsoort voor alle messen te gebruiken. De breedte van het assortiment is bewust gekozen: **verschillende staalsoorten worden geselecteerd of ontwikkeld omdat gebruikers en snijtaken om verschillende afwegingen vragen**.
 <!-- /tx-unit -->
-<!-- tx-unit:2de8148398dce9431c24d7ce75c9c0f7ded589b2d9584bf3e24dbb3b39944386 -->
-Het hoofdstuk [Xinzuo-lemmetstaal](../02-steels-and-metallurgy/xinzuo-blade-steels.md) laat die strategie in de praktijk zien. ZDP-189 legt de nadruk op zeer hoge hardheid en slijtvastheid; SRS13 en M390 bieden verschillende hoogwaardige balansen van poederstaal; het eigen 14Cr14MoVNb combineert hoge hardheid en standtijd met directe betrokkenheid van Xinzuo bij de ontwikkeling van de legering; 10Cr15CoMoV is breed inzetbaar en bijzonder corrosiebestendig; Blue Steel No. 2 verruilt het gemak van roestvast staal voor de directe slijprespons van koolstofstaal; en DIN 1.4116 vertegenwoordigt de vergevingsgezindere staalsoorten met gematigde hardheid.
+<!-- tx-unit:cad4c6aa30d467a7f743cb88fa3a48478f538128f35534faf9429e8b66ca37a9 -->
+Het hoofdstuk [Xinzuo-lemmetstaal](../02-steels-and-metallurgy/xinzuo-blade-steels.md) laat zien hoe deze keuzes in de praktijk uitpakken. ZDP-189 biedt een hoge hardheid en slijtvastheid. SRS13, M390 en Xinzuo’s eigen 14Cr14MoVNb laten zien hoe je de eigenschappen van poederstaal op verschillende manieren kunt combineren. De staalsoort 10Cr15CoMoV combineert een lange standtijd met een goede corrosiebestendigheid. Blue Steel No. 2 laat zich goed slijpen, maar kan snel roesten. Duits 1.4116 is bij een gematigde hardheid relatief gemakkelijk te slijpen.
 <!-- /tx-unit -->
 <!-- tx-unit:7ecdd33b641a8fd6181f0513a96d33bb5aecf7348d939f3888dc54d15d962167 -->
 De materiaalstrategie gaat samen met procesbeheersing. Bepaalde series gebruiken **vacuümwarmtebehandeling en diepvriesbehandeling** om meer van de mogelijkheden van veeleisende staalsoorten te benutten, terwijl gecontroleerd slijpen en afwerken dat resultaat tijdens de eindproductie behouden. Xinzuo werkt dus aan beide kanten van het vraagstuk: de legering kiezen of ontwikkelen en vervolgens beheersen hoe het materiaal een afgewerkte snede wordt.

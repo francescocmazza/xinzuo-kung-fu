@@ -1,5 +1,5 @@
 ---
-source_hash: 46d6da656373921eb159ecf2405e6191dcc4fa1e9a87622dc2acad2e827fc73f
+source_hash: d855a78293e8dc7b200b2879522e44cfc327b2bf12448dd6f06564c26545e78e
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -44,8 +44,8 @@ Il lavaggio a mano è la regola generale più sicura per i coltelli da cucina di
 <!-- tx-unit:2e1bc675c744badcc79d9d9123e4a7d1e70842105ee26c98f41425dc7e663a0b -->
 ## Anche l'acciaio inossidabile richiede cura
 <!-- /tx-unit -->
-<!-- tx-unit:e76ee6281c46dea52e899696b8f205b072f8a91a265a59203c4ae8c010e33a21 -->
-L'acciaio inossidabile tollera l'umidità meglio di un acciaio al carbonio reattivo, ma *inossidabile* non significa *immune alla corrosione*. Sale, cloruri, residui acidi e una lunga permanenza in condizioni umide possono comunque causare macchie o vaiolatura.
+<!-- tx-unit:e0cc7b9a78e9ea2af4daec26bf28be14214dc3d9192d8bffddcb489732a6e3a0 -->
+**Anche l’acciaio inossidabile può arrugginire.** Una lama in acciaio tedesco 1.4116 resiste meglio alla corrosione di una in Acciaio Blu n. 2, un acciaio al carbonio reattivo. Sale, residui acidi e umidità prolungata possono comunque lasciare macchie o piccole cavità sulla superficie. Dopo aver sfilettato un pesce o tagliato un limone, qualunque dei due coltelli tu abbia usato, lavalo a mano e asciugalo subito, anche lungo il filo e nel punto in cui la lama incontra il manico.
 <!-- /tx-unit -->
 <!-- tx-unit:9edb883a06405bc409aa527c4bd6d1867789af9a8416a9575ae52e6d58973bc6 -->
 Considera una piccola macchia come il segnale che occorre maggiore cura, non come la prova di un acciaio difettoso. Pulisci e asciuga la lama, verifica se la causa è stata il sale, l'acido o un'esposizione prolungata all'umidità ed evita di ripetere la stessa situazione.
@@ -126,8 +126,8 @@ Controlla periodicamente il manico per verificare la presenza di crepe, allentam
 <!-- tx-unit:6e59a9cdb79caf1749039dd285b2449595e6c05fec9415f1e093be39680698cc -->
 ## E l'olio sulla lama?
 <!-- /tx-unit -->
-<!-- tx-unit:c55fac52f8d40ddf9fdaea46c27218da8767211a952a555b83c4e69666175d94 -->
-Un coltello da cucina in acciaio inossidabile, lavato, asciugato e usato regolarmente, normalmente non richiede olio per la conservazione in ambienti interni.
+<!-- tx-unit:0edf4bc1949fbfe63e325da29ef1140f0eb901e33d7645319a09efdccec65d22 -->
+Se usi regolarmente un coltello in acciaio 1.4116, lavalo a mano e asciugalo bene dopo ogni utilizzo. Se lo riponi in un ambiente asciutto, di solito non occorre oliarlo.
 <!-- /tx-unit -->
 <!-- tx-unit:ba27034ab8a9c05e34d70cf99172dba549031a07f742ad3f7c607b67d1a1f119 -->
 Un acciaio al carbonio reattivo, una conservazione prolungata o condizioni molto umide possono giustificare un sottilissimo film protettivo. Usa soltanto un prodotto idoneo al contatto alimentare e adatto alle lame da cucina e rimuovi l'eccesso prima di utilizzare il coltello con gli alimenti.

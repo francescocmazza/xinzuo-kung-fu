@@ -405,86 +405,86 @@
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "L'acciaio da coltello si comprende meglio attraverso più proprietà che possono entrare in tensione tra loro.",
+                "lead": "Per scegliere l’acciaio di un coltello, pensa a come lo usi, a come lo lavi e a chi lo affilerà.",
                 "points": [
                   "La durezza resiste alla deformazione e sostiene un filo sottile sotto carico.",
                   "La tenacità resiste a cricche e fratture sotto impatto o sollecitazione laterale.",
-                  "Tenuta del filo, resistenza alla corrosione e facilità di affilatura completano il quadro pratico."
+                  "La tenuta del filo indica quanto a lungo taglia bene. La resistenza alla corrosione riguarda la tendenza ad arrugginire. La facilità di affilatura indica quanto lavoro serve per rifare il filo."
                 ],
-                "takeaway": "Il profilo di un acciaio è multidimensionale."
+                "takeaway": "Un acciaio può resistere bene all’usura e richiedere molta attenzione dopo aver tagliato un limone."
               },
               "question": {
                 "id": "b-steel-performance-01-q",
-                "prompt": "Quale frase descrive meglio un acciaio da coltello?",
+                "prompt": "Cosa ti aiuta a valutare se l’acciaio di un coltello è adatto a te?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Il prezzo predice tutte le proprietà"
+                    "text": "Il prezzo dei coltelli della stessa misura"
                   },
                   {
                     "id": "b",
-                    "text": "Inox significa nessun compromesso"
+                    "text": "La sola resistenza alla corrosione"
                   },
                   {
                     "id": "c",
-                    "text": "Un equilibrio di proprietà"
+                    "text": "L’insieme delle proprietà e l’uso previsto"
                   },
                   {
                     "id": "d",
-                    "text": "La sola durezza definisce la qualità"
+                    "text": "La durezza più alta indicata in catalogo"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Il profilo di un acciaio è multidimensionale."
+                "explanation": "Resistere alla ruggine, mantenere il filo e lasciarsi affilare facilmente sono qualità diverse. Valuta quali contano di più per te."
               },
               "recovery_questions": [
                 {
                   "id": "b-steel-performance-01-r1",
-                  "prompt": "Verifica: Quale frase descrive meglio un acciaio da coltello?",
+                  "prompt": "Cosa consideri prima di consigliare un acciaio a chi cucina ogni giorno?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Il prezzo predice tutte le proprietà"
+                      "text": "Il prezzo dei coltelli della stessa misura"
                     },
                     {
                       "id": "b",
-                      "text": "Inox significa nessun compromesso"
+                      "text": "La sola resistenza alla corrosione"
                     },
                     {
                       "id": "c",
-                      "text": "Un equilibrio di proprietà"
+                      "text": "L’insieme delle proprietà e l’uso previsto"
                     },
                     {
                       "id": "d",
-                      "text": "La sola durezza definisce la qualità"
+                      "text": "La durezza più alta indicata in catalogo"
                     }
                   ],
                   "correct": "c",
-                  "explanation": "Il profilo di un acciaio è multidimensionale."
+                  "explanation": "Chiedi cosa taglia la persona e come si prende cura del coltello. La durezza da sola non ti dice quanto sarà facile affilarlo o quanto resisterà alla corrosione."
                 },
                 {
                   "id": "b-steel-performance-01-r2",
-                  "prompt": "Controllo applicativo — Conosci le cinque dimensioni prestazionali: quale risposta è corretta?",
+                  "prompt": "Due coltelli hanno la stessa durezza. Su cosa basi la scelta tra i due?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Inox significa nessun compromesso"
+                      "text": "La sola resistenza alla corrosione"
                     },
                     {
                       "id": "b",
-                      "text": "Un equilibrio di proprietà"
+                      "text": "L’insieme delle proprietà e l’uso previsto"
                     },
                     {
                       "id": "c",
-                      "text": "La sola durezza definisce la qualità"
+                      "text": "La durezza più alta indicata in catalogo"
                     },
                     {
                       "id": "d",
-                      "text": "Il prezzo predice tutte le proprietà"
+                      "text": "Il prezzo dei coltelli della stessa misura"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Il profilo di un acciaio è multidimensionale."
+                  "explanation": "A parità di durezza, tenacità, resistenza alla corrosione e facilità di affilatura possono cambiare. Valutale in base a come userai il coltello."
                 }
               ]
             },
@@ -538,7 +538,7 @@
                     },
                     {
                       "id": "b",
-                      "text": "Solo se l'acciaio non è inox"
+                      "text": "Solo se l’acciaio resiste poco alla corrosione"
                     },
                     {
                       "id": "c",
@@ -546,7 +546,7 @@
                     },
                     {
                       "id": "d",
-                      "text": "Sì; durezza e tenacità sono proprietà diverse"
+                      "text": "Sì, durezza e tenacità sono proprietà diverse"
                     }
                   ],
                   "correct": "d",
@@ -581,90 +581,90 @@
             {
               "id": "b-steel-performance-03",
               "concept_id": "steel-performance.retention-corrosion-sharpening.base",
-              "title": "Bilancia tenuta, corrosione e affilatura",
+              "title": "Quanto dura il filo, quanto resiste alla ruggine e come si affila?",
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "Lunga tenuta del filo, resistenza alla corrosione e facilità di affilatura non aumentano sempre insieme.",
+                "lead": "Un coltello che taglia bene a lungo può comunque arrugginire se lo lasci bagnato.",
                 "points": [
-                  "Carburi resistenti all'usura possono sostenere la tenuta del filo ma aumentare lo sforzo di affilatura.",
-                  "Gli acciai inox resistono meglio alla corrosione, ma inox non significa impossibile da macchiare.",
-                  "Il bilanciamento utile dipende da alimenti, abitudini di cura e accesso all'affilatura."
+                  "I carburi sono particelle dure nell’acciaio. Possono rallentare l’usura del filo durante il taglio e rendere più impegnativa l’affilatura sulla pietra.",
+                  "Per esempio, l’acciaio inossidabile tedesco 1.4116 resiste bene alla corrosione. Anche questo acciaio può arrugginire, soprattutto se lasci acqua e sale sulla lama.",
+                  "Lava il coltello a mano, risciacqualo e asciugalo subito dopo l’uso, qualunque sia l’acciaio."
                 ],
-                "takeaway": "Scegli il profilo adatto all'utente, non il valore massimo."
+                "takeaway": "La resistenza all’usura riguarda il consumo del filo. La resistenza alla corrosione riguarda il modo in cui l’acciaio reagisce all’ambiente."
               },
               "question": {
                 "id": "b-steel-performance-03-q",
-                "prompt": "Che cosa può cambiare un'elevata resistenza all'usura?",
+                "prompt": "Che cosa potresti notare quando affili una lama molto resistente all’usura?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Maggiore sforzo di affilatura"
+                    "text": "La pietra impiega più tempo ad asportare acciaio"
                   },
                   {
                     "id": "b",
-                    "text": "Garantisce tenacità"
+                    "text": "Il filo si piega più facilmente sulla pietra"
                   },
                   {
                     "id": "c",
-                    "text": "Impedisce ogni corrosione"
+                    "text": "L’acqua sulla lama non può più causare ruggine"
                   },
                   {
                     "id": "d",
-                    "text": "Corregge una cattiva geometria"
+                    "text": "L’angolo del filo si riduce da solo"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Scegli il profilo adatto all'utente, non il valore massimo."
+                "explanation": "Per rifare il filo la pietra deve asportare metallo. Se l’acciaio resiste molto all’usura, può volerci più tempo. Questo non dice quanto resista alla ruggine."
               },
               "recovery_questions": [
                 {
                   "id": "b-steel-performance-03-r1",
-                  "prompt": "Verifica: Che cosa può cambiare un'elevata resistenza all'usura?",
+                  "prompt": "La scheda di un coltello indica “acciaio inossidabile tedesco 1.4116”. Cosa puoi dire a chi lo acquista?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Maggiore sforzo di affilatura"
+                      "text": "Resiste bene alla corrosione ma può arrugginire"
                     },
                     {
                       "id": "b",
-                      "text": "Garantisce tenacità"
+                      "text": "Il filo resta affilato anche sul vetro"
                     },
                     {
                       "id": "c",
-                      "text": "Impedisce ogni corrosione"
+                      "text": "Si può riporre umido se il fodero è asciutto"
                     },
                     {
                       "id": "d",
-                      "text": "Corregge una cattiva geometria"
+                      "text": "Basta asciugare il manico dopo il lavaggio"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Scegli il profilo adatto all'utente, non il valore massimo."
+                  "explanation": "“Inossidabile” indica una buona resistenza alla corrosione. L’acqua rimasta sulla lama, specialmente in presenza di sale, può comunque favorire la ruggine."
                 },
                 {
                   "id": "b-steel-performance-03-r2",
-                  "prompt": "Controllo applicativo — Bilancia tenuta, corrosione e affilatura: quale risposta è corretta?",
+                  "prompt": "Hai un coltello che resiste bene all’usura. Che cosa sai della sua resistenza alla ruggine?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Garantisce tenacità"
+                      "text": "Sarà maggiore perché il filo si consuma lentamente"
                     },
                     {
                       "id": "b",
-                      "text": "Impedisce ogni corrosione"
+                      "text": "Sarà minore perché la pietra asporta meno acciaio"
                     },
                     {
                       "id": "c",
-                      "text": "Corregge una cattiva geometria"
+                      "text": "Si può dedurre dalla frequenza di affilatura"
                     },
                     {
                       "id": "d",
-                      "text": "Maggiore sforzo di affilatura"
+                      "text": "Va valutata separatamente"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Scegli il profilo adatto all'utente, non il valore massimo."
+                  "explanation": "L’usura è la perdita di materiale per contatto. La ruggine si forma per una reazione dell’acciaio con l’ambiente. Anche un filo molto resistente all’usura va lavato e asciugato subito."
                 }
               ]
             }
@@ -676,27 +676,27 @@
             "questions": [
               {
                 "id": "b-steel-performance-mini-1",
-                "prompt": "Verifica modulo — Conosci le cinque dimensioni prestazionali: quale risposta è corretta?",
+                "prompt": "Su cosa basi il confronto tra due acciai se vuoi scegliere un coltello da usare tutti i giorni?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Il prezzo predice tutte le proprietà"
+                    "text": "Il prezzo dei coltelli della stessa misura"
                   },
                   {
                     "id": "b",
-                    "text": "Inox significa nessun compromesso"
+                    "text": "La sola resistenza alla corrosione"
                   },
                   {
                     "id": "c",
-                    "text": "Un equilibrio di proprietà"
+                    "text": "L’insieme delle proprietà e l’uso previsto"
                   },
                   {
                     "id": "d",
-                    "text": "La sola durezza definisce la qualità"
+                    "text": "La durezza più alta indicata in catalogo"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Il profilo di un acciaio è multidimensionale.",
+                "explanation": "Considera insieme durezza, tenacità, tenuta del filo, resistenza alla corrosione e facilità di affilatura. Ciascuna ti dice qualcosa di diverso sull’uso quotidiano.",
                 "concept_id": "steel-performance.five-dimensions.base",
                 "critical": false
               },
@@ -728,27 +728,27 @@
               },
               {
                 "id": "b-steel-performance-mini-3",
-                "prompt": "Verifica modulo — Bilancia tenuta, corrosione e affilatura: quale risposta è corretta?",
+                "prompt": "Un cliente chiede se il suo coltello in acciaio inossidabile 1.4116 può arrugginire. Cosa gli rispondi?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Maggiore sforzo di affilatura"
+                    "text": "Sì, soprattutto se rimangono acqua e sale sulla lama"
                   },
                   {
                     "id": "b",
-                    "text": "Garantisce tenacità"
+                    "text": "No, purché il bordo sia appena affilato"
                   },
                   {
                     "id": "c",
-                    "text": "Impedisce ogni corrosione"
+                    "text": "Solo se lo strato esterno della lama si scheggia"
                   },
                   {
                     "id": "d",
-                    "text": "Corregge una cattiva geometria"
+                    "text": "No, se la lama è stata temprata correttamente"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Scegli il profilo adatto all'utente, non il valore massimo.",
+                "explanation": "L’acciaio 1.4116 resiste bene alla corrosione, ma può comunque arrugginire. Dopo l’uso, lava il coltello a mano, risciacqualo e asciugalo subito.",
                 "concept_id": "steel-performance.retention-corrosion-sharpening.base",
                 "critical": false
               }
@@ -777,14 +777,14 @@
                 "lead": "Gli elementi di lega modificano temprabilità, formazione di carburi, resistenza alla corrosione e altri comportamenti.",
                 "points": [
                   "Il carbonio è centrale per durezza e formazione dei carburi.",
-                  "Il cromo sostiene la resistenza alla corrosione e può anche formare carburi.",
+                  "Il cromo disponibile nell’acciaio aiuta a formare una sottile pellicola superficiale che rallenta la corrosione. Una parte del cromo può anche legarsi al carbonio e formare carburi.",
                   "Vanadio, molibdeno e tungsteno possono contribuire al comportamento dei carburi e alle prestazioni ad alta temperatura."
                 ],
                 "takeaway": "La composizione crea possibilità; non completa da sola l'acciaio."
               },
               "question": {
                 "id": "b-metallurgy-01-q",
-                "prompt": "Quale elemento è fortemente legato alla resistenza alla corrosione negli inox?",
+                "prompt": "Quale elemento aiuta a formare la sottile pellicola superficiale che rallenta la corrosione dell’acciaio 1.4116?",
                 "options": [
                   {
                     "id": "a",
@@ -792,24 +792,24 @@
                   },
                   {
                     "id": "b",
-                    "text": "Solo rame"
+                    "text": "Tungsteno"
                   },
                   {
                     "id": "c",
-                    "text": "Solo alluminio"
+                    "text": "Vanadio"
                   },
                   {
                     "id": "d",
-                    "text": "Solo silicio"
+                    "text": "Carbonio"
                   }
                 ],
                 "correct": "a",
-                "explanation": "La composizione crea possibilità; non completa da sola l'acciaio."
+                "explanation": "Il cromo contribuisce a formare la pellicola protettiva. Anche sull’acciaio 1.4116, sale e umidità possono favorire la ruggine."
               },
               "recovery_questions": [
                 {
                   "id": "b-metallurgy-01-r1",
-                  "prompt": "Verifica: Quale elemento è fortemente legato alla resistenza alla corrosione negli inox?",
+                  "prompt": "Nel Sandvik 14C28N, quale elemento è alla base della pellicola protettiva ricca di ossidi che si forma sulla superficie?",
                   "options": [
                     {
                       "id": "a",
@@ -817,35 +817,35 @@
                     },
                     {
                       "id": "b",
-                      "text": "Solo rame"
+                      "text": "Tungsteno"
                     },
                     {
                       "id": "c",
-                      "text": "Solo alluminio"
+                      "text": "Vanadio"
                     },
                     {
                       "id": "d",
-                      "text": "Solo silicio"
+                      "text": "Carbonio"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "La composizione crea possibilità; non completa da sola l'acciaio."
+                  "explanation": "Il cromo contribuisce a formare la pellicola che rallenta la corrosione. Anche il Sandvik 14C28N può arrugginire se viene lasciato bagnato."
                 },
                 {
                   "id": "b-metallurgy-01-r2",
-                  "prompt": "Controllo applicativo — Conosci che cosa cambiano gli elementi di lega: quale risposta è corretta?",
+                  "prompt": "Quale elemento può sia contribuire alla resistenza alla corrosione formando una pellicola superficiale sia formare carburi nell’acciaio?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Solo rame"
+                      "text": "Tungsteno"
                     },
                     {
                       "id": "b",
-                      "text": "Solo alluminio"
+                      "text": "Vanadio"
                     },
                     {
                       "id": "c",
-                      "text": "Solo silicio"
+                      "text": "Carbonio"
                     },
                     {
                       "id": "d",
@@ -853,7 +853,7 @@
                     }
                   ],
                   "correct": "d",
-                  "explanation": "La composizione crea possibilità; non completa da sola l'acciaio."
+                  "explanation": "Il cromo disponibile nella matrice contribuisce alla protezione superficiale. Quello legato nei carburi non svolge la stessa funzione."
                 }
               ]
             },
@@ -1013,7 +1013,7 @@
                 },
                 {
                   "id": "b-metallurgy-03-r2",
-                  "prompt": "Controllo applicativo — Distingui metallurgia convenzionale e delle polveri: quale risposta è corretta?",
+                  "prompt": "Quando confronti due lame, cosa puoi concludere dalla sola dicitura “metallurgia delle polveri”?",
                   "options": [
                     {
                       "id": "a",
@@ -1033,7 +1033,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Il processo produttivo è una variabile dell'intero sistema acciaio."
+                  "explanation": "La dicitura descrive come è stato prodotto l’acciaio. Per valutare la resistenza all’usura e alla corrosione considera la lega e il trattamento termico. Per capire come taglia la lama osserva anche la sua geometria."
                 }
               ]
             }
@@ -1045,15 +1045,15 @@
             "questions": [
               {
                 "id": "b-metallurgy-mini-1",
-                "prompt": "Verifica modulo — Conosci che cosa cambiano gli elementi di lega: quale risposta è corretta?",
+                "prompt": "Quale elemento contribuisce in particolare alla pellicola che rallenta la corrosione dell’acciaio Sandvik 14C28N?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Solo alluminio"
+                    "text": "Vanadio"
                   },
                   {
                     "id": "b",
-                    "text": "Solo silicio"
+                    "text": "Carbonio"
                   },
                   {
                     "id": "c",
@@ -1061,11 +1061,11 @@
                   },
                   {
                     "id": "d",
-                    "text": "Solo rame"
+                    "text": "Tungsteno"
                   }
                 ],
                 "correct": "c",
-                "explanation": "La composizione crea possibilità; non completa da sola l'acciaio.",
+                "explanation": "Il cromo aiuta a formare una pellicola superficiale protettiva. Anche un acciaio resistente alla corrosione può arrugginire. Lava e asciuga subito la lama.",
                 "concept_id": "metallurgy.alloying.base",
                 "critical": false
               },
@@ -1097,7 +1097,7 @@
               },
               {
                 "id": "b-metallurgy-mini-3",
-                "prompt": "Verifica modulo — Distingui metallurgia convenzionale e delle polveri: quale risposta è corretta?",
+                "prompt": "Quando confronti due lame, cosa puoi concludere dalla sola dicitura “metallurgia delle polveri”?",
                 "options": [
                   {
                     "id": "a",
@@ -1117,7 +1117,7 @@
                   }
                 ],
                 "correct": "a",
-                "explanation": "Il processo produttivo è una variabile dell'intero sistema acciaio.",
+                "explanation": "La dicitura descrive come è stato prodotto l’acciaio. Per valutare la resistenza all’usura e alla corrosione considera la lega e il trattamento termico. Per capire come taglia la lama osserva anche la sua geometria.",
                 "concept_id": "metallurgy.steelmaking-routes.base",
                 "critical": false
               }
@@ -1143,7 +1143,7 @@
               "content": {
                 "lead": "La parola Damasco può descrivere costruzioni diverse che non vanno trattate come identiche.",
                 "points": [
-                  "Il Damasco con nucleo e rivestimento usa un nucleo tagliente con rivestimento stratificato a motivo.",
+                  "In una lama in Damasco con nucleo separato, gli strati esterni rivestono i lati. Al filo rimane esposto l’acciaio centrale.",
                   "Il Damasco integrale saldato a pacchetto usa materiale stratificato attraverso la sezione della lama, non solo come rivestimento esterno.",
                   "Gli acciai storici a motivo da crogiolo appartengono a un processo metallurgico differente."
                 ],
@@ -1151,7 +1151,7 @@
               },
               "question": {
                 "id": "b-damascus-01-q",
-                "prompt": "Che cosa contiene al nucleo tagliente un coltello in Damasco con nucleo e rivestimento?",
+                "prompt": "In una lama con rivestimento in Damasco, quale materiale arriva fino al filo?",
                 "options": [
                   {
                     "id": "a",
@@ -1159,7 +1159,7 @@
                   },
                   {
                     "id": "b",
-                    "text": "Un acciaio del nucleo distinto"
+                    "text": "L’acciaio dello strato centrale"
                   },
                   {
                     "id": "c",
@@ -1171,7 +1171,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "La costruzione con nucleo e rivestimento inserisce un acciaio dedicato al taglio all'interno del materiale esterno stratificato."
+                "explanation": "Lo strato centrale arriva fino al filo. Anche se i lati sono rivestiti con strati in acciaio inossidabile, il filo rimane esposto e tutta la lama può arrugginire."
               },
               "recovery_questions": [
                 {
@@ -1204,7 +1204,7 @@
                   "options": [
                     {
                       "id": "a",
-                      "text": "No; il solo aspetto non basta a provare la struttura interna"
+                      "text": "No, il disegno da solo non rivela la struttura interna"
                     },
                     {
                       "id": "b",
@@ -1216,7 +1216,7 @@
                     },
                     {
                       "id": "d",
-                      "text": "Solo se la lama è inox"
+                      "text": "Solo se il motivo è visibile su entrambi i lati"
                     }
                   ],
                   "correct": "a",
@@ -1290,7 +1290,7 @@
                 },
                 {
                   "id": "b-damascus-02-r2",
-                  "prompt": "Controllo applicativo — Separa motivo e prestazione: quale risposta è corretta?",
+                  "prompt": "Quale caratteristica della lama puoi riconoscere con certezza da un disegno in stile Damasco realizzato al laser?",
                   "options": [
                     {
                       "id": "a",
@@ -1310,7 +1310,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Il motivo è un'evidenza da interpretare, non un certificato di prestazione."
+                  "explanation": "Si può incidere al laser anche una lama in un solo pezzo di acciaio. Il disegno non ti dice quale acciaio forma il filo né quanto resiste alla corrosione."
                 }
               ]
             },
@@ -1380,7 +1380,7 @@
                 },
                 {
                   "id": "b-damascus-03-r2",
-                  "prompt": "Controllo applicativo — Comprendi le affermazioni sull'usura differenziale: quale risposta è corretta?",
+                  "prompt": "In una lama in Damasco integrale, cosa si intende per usura differenziale del filo?",
                   "options": [
                     {
                       "id": "a",
@@ -1400,7 +1400,7 @@
                     }
                   ],
                   "correct": "c",
-                  "explanation": "Descrivi con precisione il meccanismo ed evita affermazioni magiche."
+                  "explanation": "Gli strati di acciai diversi possono consumarsi a velocità diverse. Il filo richiede comunque cura e affilatura."
                 }
               ]
             }
@@ -1412,7 +1412,7 @@
             "questions": [
               {
                 "id": "b-damascus-mini-1",
-                "prompt": "Che cosa contiene al nucleo tagliente un coltello in Damasco con nucleo e rivestimento?",
+                "prompt": "In una lama con rivestimento in Damasco, quale materiale arriva fino al filo?",
                 "options": [
                   {
                     "id": "a",
@@ -1428,17 +1428,17 @@
                   },
                   {
                     "id": "d",
-                    "text": "Un acciaio del nucleo distinto"
+                    "text": "L’acciaio dello strato centrale"
                   }
                 ],
                 "correct": "d",
-                "explanation": "La costruzione con nucleo e rivestimento inserisce un acciaio dedicato al taglio all'interno del materiale esterno stratificato.",
+                "explanation": "Gli strati esterni coprono i lati. L’acciaio centrale resta esposto sul filo. Dopo l’uso lava e asciuga subito tutta la lama.",
                 "concept_id": "damascus.damascus-types.base",
                 "critical": false
               },
               {
                 "id": "b-damascus-mini-2",
-                "prompt": "Verifica modulo — Separa motivo e prestazione: quale risposta è corretta?",
+                "prompt": "Quale caratteristica della lama puoi riconoscere con certezza da un disegno in stile Damasco realizzato al laser?",
                 "options": [
                   {
                     "id": "a",
@@ -1458,13 +1458,13 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "Il motivo è un'evidenza da interpretare, non un certificato di prestazione.",
+                "explanation": "Si può incidere al laser anche una lama in un solo pezzo di acciaio. Il disegno non ti dice quale acciaio forma il filo né quanto resiste alla corrosione.",
                 "concept_id": "damascus.pattern-vs-performance.base",
                 "critical": false
               },
               {
                 "id": "b-damascus-mini-3",
-                "prompt": "Verifica modulo — Comprendi le affermazioni sull'usura differenziale: quale risposta è corretta?",
+                "prompt": "In una lama in Damasco integrale, cosa si intende per usura differenziale del filo?",
                 "options": [
                   {
                     "id": "a",
@@ -1484,7 +1484,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "Descrivi con precisione il meccanismo ed evita affermazioni magiche.",
+                "explanation": "Gli strati di acciai diversi possono consumarsi a velocità diverse. Il filo richiede comunque cura e affilatura.",
                 "concept_id": "damascus.differential-wear.base",
                 "critical": false
               }
@@ -2698,86 +2698,86 @@
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "La cura quotidiana previene danni evitabili da umidità, sostanze chimiche, calore e urti.",
+                "lead": "Usare un acciaio resistente alla corrosione riduce il rischio di ruggine, ma non lo elimina. Fai particolare attenzione dopo aver tagliato alimenti salati o acidi.",
                 "points": [
-                  "Lava tempestivamente a mano con detergente delicato e risciacqua sale o acidi.",
-                  "Asciuga completamente lama e manico prima della conservazione.",
+                  "Lava subito il coltello a mano con un detergente delicato. Risciacqua bene per eliminare i residui di cibo e di detergente.",
+                  "Asciuga subito lama e manico. Prima di riporre il coltello, controlla anche che l’interno del coprilama sia asciutto.",
                   "La lavastoviglie combina detergente aggressivo, calore, umidità e rischio di urti."
                 ],
-                "takeaway": "Lava, risciacqua e asciuga tempestivamente."
+                "takeaway": "Anche l’acciaio inossidabile tedesco 1.4116 può arrugginire. Lava, risciacqua e asciuga subito il coltello."
               },
               "question": {
                 "id": "b-care-02-q",
-                "prompt": "Che cosa va fatto dopo aver tagliato alimenti salati o acidi?",
+                "prompt": "Hai tagliato un limone. Come ti prendi cura della lama appena finisci?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Risciacquare e asciugare"
+                    "text": "La lavi a mano, la risciacqui e la asciughi subito"
                   },
                   {
                     "id": "b",
-                    "text": "Lasciare in ammollo"
+                    "text": "La lasci a bagno fino alla fine della cena"
                   },
                   {
                     "id": "c",
-                    "text": "Lasciare seccare i residui"
+                    "text": "La riponi dopo aver tolto il succo con un panno"
                   },
                   {
                     "id": "d",
-                    "text": "Usare la lavastoviglie"
+                    "text": "La metti in lavastoviglie con un programma breve"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Lava, risciacqua e asciuga tempestivamente."
+                "explanation": "Il succo di limone può macchiare la lama. Lava il coltello a mano, risciacqualo e asciugalo subito anche se resiste bene alla corrosione."
               },
               "recovery_questions": [
                 {
                   "id": "b-care-02-r1",
-                  "prompt": "Verifica: Che cosa va fatto dopo aver tagliato alimenti salati o acidi?",
+                  "prompt": "Hai tagliato del pesce sotto sale con un coltello in acciaio 1.4116. Qual è la prima cosa da fare?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Risciacquare e asciugare"
+                      "text": "Lavarlo a mano, risciacquarlo e asciugarlo subito"
                     },
                     {
                       "id": "b",
-                      "text": "Lasciare in ammollo"
+                      "text": "Lasciarlo in ammollo per sciogliere il sale residuo"
                     },
                     {
                       "id": "c",
-                      "text": "Lasciare seccare i residui"
+                      "text": "Asciugare la lama con carta e lavarla più tardi"
                     },
                     {
                       "id": "d",
-                      "text": "Usare la lavastoviglie"
+                      "text": "Fare un ciclo di lavastoviglie a bassa temperatura"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Lava, risciacqua e asciuga tempestivamente."
+                  "explanation": "Anche l’acciaio 1.4116 può arrugginire se sale e umidità restano sulla lama. Rimuovi i residui lavando a mano e asciuga bene il coltello dopo il risciacquo."
                 },
                 {
                   "id": "b-care-02-r2",
-                  "prompt": "Controllo applicativo — Lava a mano e asciuga completamente: quale risposta è corretta?",
+                  "prompt": "Hai tagliato un limone con una lama resistente alla corrosione. Cosa fai prima di riporla?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Lasciare in ammollo"
+                      "text": "La lasci a bagno fino alla fine della cena"
                     },
                     {
                       "id": "b",
-                      "text": "Lasciare seccare i residui"
+                      "text": "La riponi dopo aver tolto il succo con un panno"
                     },
                     {
                       "id": "c",
-                      "text": "Usare la lavastoviglie"
+                      "text": "La metti in lavastoviglie con un programma breve"
                     },
                     {
                       "id": "d",
-                      "text": "Risciacquare e asciugare"
+                      "text": "La lavi a mano, la risciacqui e la asciughi subito"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Lava, risciacqua e asciuga tempestivamente."
+                  "explanation": "Resistere meglio alla corrosione non significa poter lasciare succo o acqua sul filo. Lava a mano, risciacqua e asciuga subito."
                 }
               ]
             },
@@ -2790,7 +2790,7 @@
               "content": {
                 "lead": "La conservazione deve proteggere sia il filo sia l'utente tra una sessione di taglio e l'altra.",
                 "points": [
-                  "Usa un ceppo, protezione lama, saya, rotolo portacoltelli o soluzione magnetica adatta che eviti contatti duri del filo.",
+                  "Scegli un ceppo, un coprilama, un fodero, un rotolo portacoltelli o una barra magnetica che protegga il filo. Riponi la lama solo quando è pulita e asciutta.",
                   "Non lasciare il filo libero tra utensili metallici.",
                   "Controlla perdita di affilatura, ripiegamenti, scheggiature, corrosione e cambiamenti del manico prima di decidere la manutenzione."
                 ],
@@ -2802,19 +2802,19 @@
                 "options": [
                   {
                     "id": "a",
-                    "text": "Saya adatta"
+                    "text": "Fodero di legno asciutto e adatto alla lama"
                   },
                   {
                     "id": "b",
-                    "text": "Filo libero"
+                    "text": "Lama scoperta tra le posate nel cassetto"
                   },
                   {
                     "id": "c",
-                    "text": "Protezione lama adatta"
+                    "text": "Coprilama asciutto della misura giusta"
                   },
                   {
                     "id": "d",
-                    "text": "Ceppo adatto"
+                    "text": "Ceppo portacoltelli pulito e asciutto"
                   }
                 ],
                 "correct": "b",
@@ -2827,19 +2827,19 @@
                   "options": [
                     {
                       "id": "a",
-                      "text": "Protezione lama adatta"
+                      "text": "Coprilama asciutto della misura giusta"
                     },
                     {
                       "id": "b",
-                      "text": "Ceppo adatto"
+                      "text": "Ceppo portacoltelli pulito e asciutto"
                     },
                     {
                       "id": "c",
-                      "text": "Saya adatta"
+                      "text": "Fodero di legno asciutto e adatto alla lama"
                     },
                     {
                       "id": "d",
-                      "text": "Filo libero"
+                      "text": "Lama scoperta tra le posate nel cassetto"
                     }
                   ],
                   "correct": "d",
@@ -2847,27 +2847,27 @@
                 },
                 {
                   "id": "b-care-03-r2",
-                  "prompt": "Controllo applicativo — Conserva e ispeziona il filo in sicurezza: quale risposta è corretta?",
+                  "prompt": "Quale sistemazione espone il filo agli urti dopo che hai lavato e asciugato il coltello?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Filo libero"
+                      "text": "Lama scoperta tra le posate nel cassetto"
                     },
                     {
                       "id": "b",
-                      "text": "Protezione lama adatta"
+                      "text": "Coprilama asciutto della misura giusta"
                     },
                     {
                       "id": "c",
-                      "text": "Ceppo adatto"
+                      "text": "Ceppo portacoltelli pulito e asciutto"
                     },
                     {
                       "id": "d",
-                      "text": "Saya adatta"
+                      "text": "Fodero di legno asciutto e adatto alla lama"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Proteggi, ispeziona, poi intervieni solo dove serve."
+                  "explanation": "In un cassetto, il filo scoperto può urtare le altre posate. Usa una protezione pulita e asciutta che tenga il bordo al riparo."
                 }
               ]
             }
@@ -2905,53 +2905,53 @@
               },
               {
                 "id": "b-care-mini-2",
-                "prompt": "Verifica modulo — Lava a mano e asciuga completamente: quale risposta è corretta?",
+                "prompt": "Hai appena affettato un limone con un coltello in acciaio inossidabile tedesco 1.4116. Come pulisci la lama?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Risciacquare e asciugare"
+                    "text": "La lavi a mano, la risciacqui e la asciughi subito"
                   },
                   {
                     "id": "b",
-                    "text": "Lasciare in ammollo"
+                    "text": "La lasci a bagno fino alla fine della cena"
                   },
                   {
                     "id": "c",
-                    "text": "Lasciare seccare i residui"
+                    "text": "La riponi dopo aver tolto il succo con un panno"
                   },
                   {
                     "id": "d",
-                    "text": "Usare la lavastoviglie"
+                    "text": "La metti in lavastoviglie con un programma breve"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Lava, risciacqua e asciuga tempestivamente.",
+                "explanation": "“Inossidabile” indica una buona resistenza alla corrosione, ma anche questo acciaio può arrugginire. Lava a mano per eliminare il succo, poi risciacqua e asciuga subito.",
                 "concept_id": "care.wash-dry.base",
                 "critical": true
               },
               {
                 "id": "b-care-mini-3",
-                "prompt": "Verifica modulo — Conserva e ispeziona il filo in sicurezza: quale risposta è corretta?",
+                "prompt": "Quale di queste sistemazioni eviteresti per proteggere il filo di un coltello pulito e asciutto?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Protezione lama adatta"
+                    "text": "Coprilama asciutto della misura giusta"
                   },
                   {
                     "id": "b",
-                    "text": "Ceppo adatto"
+                    "text": "Ceppo portacoltelli pulito e asciutto"
                   },
                   {
                     "id": "c",
-                    "text": "Saya adatta"
+                    "text": "Fodero di legno asciutto e adatto alla lama"
                   },
                   {
                     "id": "d",
-                    "text": "Filo libero"
+                    "text": "Lama scoperta tra le posate nel cassetto"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Proteggi, ispeziona, poi intervieni solo dove serve.",
+                "explanation": "In un cassetto senza protezione il filo può urtare altri utensili. Un coprilama adatto protegge il filo, ma prima controlla che lama e coprilama siano entrambi asciutti.",
                 "concept_id": "care.storage-inspection.base",
                 "critical": true
               }
@@ -3758,7 +3758,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "La scelta utile è un equilibrio adatto alle abitudini di manutenzione, non il massimo di una sola proprietà."
+                "explanation": "Chi affila di rado apprezza un filo durevole. Una buona resistenza alla corrosione aiuta nella cura quotidiana, ma resta necessario lavare e asciugare subito il coltello."
               },
               "recovery_questions": [
                 {
@@ -3918,7 +3918,7 @@
                 "points": [
                   "Un'elevata resistenza all'usura può estendere la durata del filo ma richiedere più lavoro in affilatura.",
                   "Chi affila spesso può dare più valore a un ripristino facile che alla massima tenuta.",
-                  "La resistenza alla corrosione conta di più quando pulizia e asciugatura non sono rigorose."
+                  "Se tagli spesso agrumi o alimenti salati, valuta la resistenza alla corrosione. Anche la lama più resistente va lavata a mano e asciugata subito."
                 ],
                 "takeaway": "Scegli l'equilibrio di proprietà in funzione delle reali abitudini di manutenzione."
               },
@@ -3940,11 +3940,11 @@
                   },
                   {
                     "id": "d",
-                    "text": "Resistenza alla corrosione con buona tenuta"
+                    "text": "Resistenza alla corrosione con buona tenuta del filo"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Scegli l'equilibrio di proprietà in funzione delle reali abitudini di manutenzione.",
+                "explanation": "Un filo che si mantiene bene richiede meno interventi di affilatura. La resistenza alla corrosione riduce il rischio di ruggine, senza eliminare la necessità di lavare e asciugare subito la lama.",
                 "concept_id": "steel-performance.maintenance-profile.intermediate",
                 "critical": false
               },
@@ -4031,7 +4031,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "Un'elevata resistenza all'usura può rallentare l'asportazione abrasiva; non obbliga le altre proprietà a cambiare in una direzione prestabilita.",
+                "explanation": "L’acciaio che si consuma lentamente durante il taglio può richiedere più lavoro sulla pietra. La sua resistenza alla corrosione va valutata separatamente.",
                 "concept_id": "steel-performance.integrated.intermediate",
                 "critical": false
               },
@@ -4041,7 +4041,7 @@
                 "options": [
                   {
                     "id": "a",
-                    "text": "La durezza riduce sempre la resistenza alla corrosione"
+                    "text": "Una durezza maggiore impedisce la ruggine"
                   },
                   {
                     "id": "b",
@@ -4111,7 +4111,7 @@
               "content": {
                 "lead": "La metallurgia intermedia spiega perché acciai nominalmente simili possono comportarsi diversamente dopo il processo.",
                 "points": [
-                  "Più elementi di lega possono aumentare volume dei carburi o resistenza alla corrosione, ma cambiare anche la risposta all'affilatura.",
+                  "La composizione e il trattamento termico influenzano sia i carburi sia la quantità di cromo disponibile nella matrice. Resistenza all’usura e alla corrosione vanno valutate separatamente.",
                   "Il trattamento termico determina quanta parte del potenziale della lega diventa microstruttura utile.",
                   "Le vie da polveri sono particolarmente utili quando la solidificazione convenzionale produrrebbe segregazioni grossolane in acciai molto legati."
                 ],
@@ -4201,7 +4201,7 @@
               "content": {
                 "lead": "Gli elementi di lega contano perché modificano fasi, popolazioni di carburi, comportamento alla corrosione e risposta ai processi.",
                 "points": [
-                  "Il cromo contribuisce fortemente al comportamento inox quando una quantità sufficiente resta disponibile nella matrice.",
+                  "Il cromo disciolto nella matrice, cioè nella parte metallica che circonda i carburi, favorisce la formazione di una pellicola protettiva. La percentuale totale di cromo da sola non basta a prevedere la resistenza alla corrosione.",
                   "Vanadio, tungsteno, molibdeno e niobio possono partecipare alla formazione di carburi duri.",
                   "Più elementi formatori di carburi non significano automaticamente prestazioni migliori se la scala dei carburi contrasta con il filo desiderato."
                 ],
@@ -4225,7 +4225,7 @@
                   },
                   {
                     "id": "d",
-                    "text": "Rendono ogni acciaio inox"
+                    "text": "Eliminano il rischio di corrosione"
                   }
                 ],
                 "correct": "a",
@@ -4236,11 +4236,11 @@
               "recovery_questions": [
                 {
                   "id": "i-metallurgy-carbides-r1",
-                  "prompt": "Quale elemento è fortemente associato alla resistenza alla corrosione degli inox?",
+                  "prompt": "Quale elemento disciolto nella matrice è particolarmente importante per la pellicola superficiale che rallenta la corrosione?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Solo tungsteno"
+                      "text": "Tungsteno"
                     },
                     {
                       "id": "b",
@@ -4248,15 +4248,15 @@
                     },
                     {
                       "id": "c",
-                      "text": "Solo vanadio"
+                      "text": "Vanadio"
                     },
                     {
                       "id": "d",
-                      "text": "Solo niobio"
+                      "text": "Niobio"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Interpreta gli elementi di lega attraverso la microstruttura che possono creare, non contando gli ingredienti.",
+                  "explanation": "Conta il cromo disponibile nella matrice. Una parte può essere legata nei carburi. Anche quando si forma la pellicola protettiva, sale e umidità possono favorire la corrosione.",
                   "concept_id": "metallurgy.alloying-carbides.intermediate",
                   "critical": false
                 },
@@ -4408,7 +4408,7 @@
                   },
                   {
                     "id": "d",
-                    "text": "Solo se l'acciaio è definito inox"
+                    "text": "Solo la percentuale totale di cromo"
                   }
                 ],
                 "correct": "b",
@@ -4490,7 +4490,7 @@
               "content": {
                 "lead": "La conoscenza intermedia separa motivo visibile, costruzione metallurgica e ruolo del nucleo tagliente.",
                 "points": [
-                  "Un rivestimento a motivo può influenzare rigidità, corrosione o estetica, mentre il nucleo controlla gran parte del comportamento del filo.",
+                  "Il rivestimento può cambiare la rigidità, l’aspetto e la resistenza alla corrosione dei lati. L’acciaio del nucleo rimane esposto sul filo.",
                   "Più strati cambiano scala e distribuzione del motivo ma non migliorano automaticamente il filo.",
                   "Un'affermazione funzionale dovrebbe indicare il meccanismo e il limite delle evidenze."
                 ],
@@ -4581,7 +4581,7 @@
                 "lead": "Nel Damasco con nucleo e rivestimento, il mantello stratificato visibile e il nucleo tagliente svolgono funzioni diverse.",
                 "points": [
                   "Il nucleo dedicato arriva al filo e domina gran parte del comportamento di taglio.",
-                  "Il rivestimento può influire su rigidità, corrosione e aspetto senza sostituire il ruolo del nucleo.",
+                  "Se gli strati esterni sono in acciaio inossidabile, resistono bene alla corrosione ma possono comunque arrugginire. Il filo resta esposto e richiede le attenzioni adatte all’acciaio del nucleo.",
                   "Il numero degli strati descrive costruzione e scala del motivo, non un punteggio universale di prestazione."
                 ],
                 "takeaway": "Chiedi quale materiale arriva al filo prima di attribuire il comportamento di taglio al motivo."
@@ -4615,27 +4615,27 @@
               "recovery_questions": [
                 {
                   "id": "i-damascus-core-r1",
-                  "prompt": "Che cosa può influenzare il rivestimento senza diventare il nucleo tagliente?",
+                  "prompt": "Su quali aspetti può influire il rivestimento esterno, anche se non forma il filo?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Posizione della presa dell'utilizzatore"
+                      "text": "L’angolo scelto per l’affilatura del nucleo"
                     },
                     {
                       "id": "b",
-                      "text": "Planarità della pietra di affilatura"
+                      "text": "La quantità di cromo nell’acciaio del nucleo"
                     },
                     {
                       "id": "c",
-                      "text": "Metodo di fissaggio del codolo"
+                      "text": "La percentuale di carbonio dichiarata per il nucleo"
                     },
                     {
                       "id": "d",
-                      "text": "Rigidità, corrosione e aspetto"
+                      "text": "Rigidità, aspetto e corrosione dei lati"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Chiedi quale materiale arriva al filo prima di attribuire il comportamento di taglio al motivo.",
+                  "explanation": "Il rivestimento copre i lati della lama. La sua resistenza alla corrosione non si trasferisce al filo. Dopo l’uso lava e asciuga subito tutta la lama.",
                   "concept_id": "damascus.core-cladding.intermediate",
                   "critical": false
                 },
@@ -6005,7 +6005,7 @@
               "content": {
                 "lead": "La manutenzione intermedia varia con acciaio, materiale del manico, tagliere, chimica degli alimenti e condizioni di conservazione.",
                 "points": [
-                  "Acciai al carbonio o meno resistenti alla corrosione richiedono pulizia più rapida dopo alimenti reattivi.",
+                  "Dopo aver tagliato alimenti acidi o salati, lava a mano, risciacqua e asciuga subito la lama. Alcuni acciai, come l’Acciaio Blu n. 2, possono macchiarsi già mentre prepari il resto del pasto.",
                   "I materiali naturali del manico possono richiedere una gestione dell'umidità diversa dai compositi stabilizzati.",
                   "Un tagliere danneggiato o molto inciso può creare problemi igienici e di stabilità anche se il materiale è normalmente adatto."
                 ],
@@ -6013,7 +6013,7 @@
               },
               "question": {
                 "id": "i-care-integrated-q",
-                "prompt": "Un coltello in acciaio al carbonio ha appena tagliato un alimento acido. Che cosa deve cambiare nella routine di cura?",
+                "prompt": "Hai tagliato un limone con una lama in Acciaio Blu n. 2. Come ti prendi cura del filo esposto?",
                 "options": [
                   {
                     "id": "a",
@@ -6025,15 +6025,15 @@
                   },
                   {
                     "id": "c",
-                    "text": "Risciacquo e asciugatura rapidi"
+                    "text": "Lava a mano, risciacqua e asciuga subito"
                   },
                   {
                     "id": "d",
-                    "text": "Ritardare l'asciugatura perché la patina impedisce ogni corrosione"
+                    "text": "Se c’è già una patina, passa un panno asciutto"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Gli alimenti reattivi aumentano la necessità di una pulizia rapida sugli acciai meno resistenti alla corrosione."
+                "explanation": "L’Acciaio Blu n. 2 è un acciaio al carbonio con tungsteno. Una patina grigia può comparire con l’uso, ma il filo può comunque arrugginire. Elimina subito i residui e asciuga bene la lama."
               },
               "recovery_questions": [
                 {
@@ -6093,9 +6093,9 @@
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "La routine di cura deve cambiare in funzione della resistenza alla corrosione, della stabilità del manico e della chimica degli alimenti tagliati.",
+                "lead": "Materiali e alimenti cambiano la velocità con cui possono comparire macchie e ruggine. Per tutti i coltelli, lava a mano e asciuga subito lama e manico.",
                 "points": [
-                  "Un acciaio meno resistente alla corrosione richiede pulizia più rapida dopo alimenti salati o acidi.",
+                  "In una lama in Damasco con nucleo in Acciaio Blu n. 2, gli strati esterni rivestono i lati ma lasciano scoperto il filo. Sale, umidità e succo di limone possono favorire la corrosione proprio lì.",
                   "I materiali naturali del manico possono rispondere ai cicli bagnato-asciutto più dei compositi stabilizzati.",
                   "La lavastoviglie combina calore, chimica e movimento in modo sfavorevole per coltelli fini."
                 ],
@@ -6103,27 +6103,27 @@
               },
               "question": {
                 "id": "i-care-material-q",
-                "prompt": "Un coltello in acciaio al carbonio taglia un alimento acido. Che cosa cambia?",
+                "prompt": "Il tuo Bunka ha il nucleo in Acciaio Blu n. 2 e i lati rivestiti. Dopo aver affettato un agrume, cosa fai?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Lascia i residui fino a fine servizio"
+                    "text": "Pulisci solo i lati, dove si vede il succo"
                   },
                   {
                     "id": "b",
-                    "text": "Mettilo in ammollo tutta la notte"
+                    "text": "Lasci la lama in ammollo per sciogliere i residui"
                   },
                   {
                     "id": "c",
-                    "text": "Risciacqualo e asciugalo rapidamente"
+                    "text": "Lavi a mano, risciacqui e asciughi subito tutta la lama"
                   },
                   {
                     "id": "d",
-                    "text": "Usa subito la lavastoviglie"
+                    "text": "Aspetti la fine del pasto se il filo ha già una patina"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Adatta velocità e metodo di manutenzione ai materiali realmente presenti.",
+                "explanation": "Il rivestimento lascia esposto l’acciaio che forma il filo. Anche con una patina, l’Acciaio Blu n. 2 può arrugginire rapidamente se resta umido o sporco di succo.",
                 "concept_id": "care.material-response.intermediate",
                 "critical": true
               },
@@ -6185,17 +6185,17 @@
             {
               "id": "i-care-board-storage",
               "concept_id": "care.board-storage.intermediate",
-              "title": "Diagnostica tagliere e condizioni di stoccaggio",
+              "title": "Come controllare il tagliere e il posto in cui riponi il coltello",
               "critical": true,
               "source_path": "09-maintenance/cutting-boards.md",
               "content": {
-                "lead": "Anche materiali adatti possono diventare cattivi ambienti di lavoro o stoccaggio quando la superficie è danneggiata o trattiene umidità.",
+                "lead": "Un tagliere adatto può rovinare il filo se la superficie è danneggiata. Anche un buon coprilama può favorire la corrosione se trattiene umidità.",
                 "points": [
                   "Superfici dure come vetro o pietra accelerano il danno al filo rispetto a taglieri resilienti.",
                   "Taglieri profondamente incisi possono creare problemi di igiene e stabilità.",
-                  "Protezioni e foderi devono essere puliti e asciutti prima dello stoccaggio."
+                  "Prima di riporre il coltello controlla che la lama e l’interno del fodero o del coprilama siano puliti e asciutti."
                 ],
-                "takeaway": "Valuta lo stato della superficie e dell'ambiente di stoccaggio, non soltanto l'etichetta del materiale."
+                "takeaway": "Controlla lo stato del tagliere e assicurati che la lama e il suo alloggiamento siano asciutti."
               },
               "question": {
                 "id": "i-care-board-storage-q",
@@ -6219,7 +6219,7 @@
                   }
                 ],
                 "correct": "d",
-                "explanation": "Valuta lo stato della superficie e dell'ambiente di stoccaggio, non soltanto l'etichetta del materiale.",
+                "explanation": "Controlla lo stato del tagliere e assicurati che la lama e il suo alloggiamento siano asciutti.",
                 "concept_id": "care.board-storage.intermediate",
                 "critical": true
               },
@@ -6246,7 +6246,7 @@
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Valuta lo stato della superficie e dell'ambiente di stoccaggio, non soltanto l'etichetta del materiale.",
+                  "explanation": "Controlla lo stato del tagliere e assicurati che la lama e il suo alloggiamento siano asciutti.",
                   "concept_id": "care.board-storage.intermediate",
                   "critical": true
                 },
@@ -6272,7 +6272,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Valuta lo stato della superficie e dell'ambiente di stoccaggio, non soltanto l'etichetta del materiale.",
+                  "explanation": "Controlla lo stato del tagliere e assicurati che la lama e il suo alloggiamento siano asciutti.",
                   "concept_id": "care.board-storage.intermediate",
                   "critical": true
                 }
@@ -6286,7 +6286,7 @@
             "questions": [
               {
                 "id": "i-care-mini-1",
-                "prompt": "Un coltello pulito sviluppa corrosione localizzata dopo lo stoccaggio. Quale causa va indagata per prima?",
+                "prompt": "Quando riprendi un coltello che avevi riposto pulito, noti alcuni punti di ruggine. Cosa controlli per prima cosa?",
                 "options": [
                   {
                     "id": "a",
@@ -6306,7 +6306,7 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "La corrosione localizzata indica spesso condizioni locali di esposizione, come umidità o residui intrappolati.",
+                "explanation": "Se la ruggine compare solo in alcuni punti, cerca umidità o residui nelle zone di contatto con la protezione. Anche un acciaio che resiste bene alla corrosione può arrugginire.",
                 "concept_id": "care.integrated.intermediate",
                 "critical": true
               },
@@ -6358,7 +6358,7 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "Valuta lo stato della superficie e dell'ambiente di stoccaggio, non soltanto l'etichetta del materiale.",
+                "explanation": "Controlla lo stato del tagliere e assicurati che la lama e il suo alloggiamento siano asciutti.",
                 "concept_id": "care.board-storage.intermediate",
                 "critical": true
               }
@@ -7575,7 +7575,7 @@
                     },
                     {
                       "id": "c",
-                      "text": "Solo se l'acciaio è inox"
+                      "text": "Solo la percentuale nominale di cromo"
                     },
                     {
                       "id": "d",
@@ -9425,7 +9425,7 @@
                 "lead": "La manutenzione avanzata diagnostica se un problema deriva da contatto con superfici, umidità, chimica, conservazione o intervallo di affilatura.",
                 "points": [
                   "Una rapida perdita di affilatura su un tagliere duro può imitare una scarsa prestazione dell'acciaio.",
-                  "Corrosione localizzata può rivelare umidità o residui intrappolati, non soltanto una lega insufficiente.",
+                  "Macchie localizzate possono indicare umidità o residui rimasti in un punto della lama. La sola sigla dell’acciaio non basta per stabilire la causa.",
                   "Movimenti o fessure del manico vanno ricondotti a materiale, assemblaggio e cicli ambientali."
                 ],
                 "takeaway": "Diagnostica l'esposizione prima di incolpare il materiale."
@@ -9477,7 +9477,7 @@
                     }
                   ],
                   "correct": "c",
-                  "explanation": "La posizione della corrosione è una prova sulle condizioni locali di esposizione."
+                  "explanation": "Se le macchie coincidono con i punti di contatto, controlla prima l’interno del fodero. Anche su una lama pulita, l’umidità rimasta nella protezione può favorire la ruggine."
                 },
                 {
                   "id": "a-care-integrated-r2",
@@ -9508,94 +9508,94 @@
             {
               "id": "a-care-corrosion",
               "concept_id": "care.corrosion-forensics.advanced",
-              "title": "Leggi i pattern di corrosione come prove",
+              "title": "Dove sono comparse le macchie sulla lama?",
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "Il punto in cui compare la corrosione può rivelare il meccanismo di esposizione più chiaramente del solo nome della lega.",
+                "lead": "Osserva il colore e la posizione delle macchie e chiedi quando sono comparse. Sono indizi che ti aiutano a risalire alla causa.",
                 "points": [
-                  "Macchie localizzate sotto una protezione suggeriscono umidità o residui intrappolati.",
-                  "Una reazione uniforme dopo alimenti acidi suggerisce pulizia tardiva o resistenza alla corrosione insufficiente per quella routine.",
-                  "Confrontare utilizzatori con lo stesso acciaio può isolare differenze ambientali e di manutenzione."
+                  "Se le macchie compaiono solo sotto il coprilama, controlla che sia pulito e asciutto anche all’interno.",
+                  "Su un acciaio al carbonio può formarsi una patina grigia uniforme dopo il contatto con alimenti acidi. Punti arancioni possono indicare ruggine. La patina non esclude questa possibilità.",
+                  "A parità di acciaio, confronta i cibi tagliati, il tempo prima del lavaggio, l’asciugatura e le condizioni del fodero."
                 ],
-                "takeaway": "Usa posizione e tempi della corrosione per ricostruire la storia di esposizione."
+                "takeaway": "Prima di attribuire le macchie all’acciaio, controlla cosa è rimasto a contatto con la lama e per quanto tempo."
               },
               "question": {
                 "id": "a-care-corrosion-q",
-                "prompt": "La ruggine compare soltanto dove una protezione tocca la lama. Qual è la causa principale?",
+                "prompt": "Su un coltello in acciaio inossidabile tedesco 1.4116 compare ruggine solo sotto il coprilama. Cosa controlli per prima cosa?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Angolo del filo"
+                    "text": "La finitura del resto della lama"
                   },
                   {
                     "id": "b",
-                    "text": "Lunghezza del codolo"
+                    "text": "La durezza dichiarata per quella serie"
                   },
                   {
                     "id": "c",
-                    "text": "Umidità intrappolata"
+                    "text": "Umidità e residui dentro il coprilama"
                   },
                   {
                     "id": "d",
-                    "text": "Bilanciamento del manico"
+                    "text": "Lo spessore dell’acciaio dietro il filo"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Usa posizione e tempi della corrosione per ricostruire la storia di esposizione.",
+                "explanation": "L’acciaio 1.4116 resiste bene alla corrosione, ma può arrugginire. Se le macchie coincidono con il coprilama, cerca umidità e residui prima di pensare a un difetto.",
                 "concept_id": "care.corrosion-forensics.advanced",
                 "critical": true
               },
               "recovery_questions": [
                 {
                   "id": "a-care-corrosion-r1",
-                  "prompt": "Due utilizzatori possiedono lo stesso acciaio; solo uno ha puntinature di ruggine. Che cosa confronti?",
+                  "prompt": "Due persone usano coltelli dello stesso modello. Solo una nota punti di ruggine. Cosa confronti prima di valutare la lega?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Solo lunghezza della lama"
+                      "text": "L’angolo del filo scelto dall’affilatore"
                     },
                     {
                       "id": "b",
-                      "text": "Solo numero degli strati"
+                      "text": "La frequenza con cui ravvivano il filo"
                     },
                     {
                       "id": "c",
-                      "text": "Solo peso del manico"
+                      "text": "La pressione esercitata durante il taglio"
                     },
                     {
                       "id": "d",
-                      "text": "Esposizione e cura"
+                      "text": "Alimenti, lavaggio, asciugatura e conservazione"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Usa posizione e tempi della corrosione per ricostruire la storia di esposizione.",
+                  "explanation": "Il tempo di contatto con residui salati o acidi e l’umidità nella protezione possono spiegare perché solo una delle due lame si è arrugginita.",
                   "concept_id": "care.corrosion-forensics.advanced",
                   "critical": true
                 },
                 {
                   "id": "a-care-corrosion-r2",
-                  "prompt": "Macchie uniformi seguono preparazioni acide ripetute con pulizia ritardata. Che cosa suggerisce?",
+                  "prompt": "Dopo aver tagliato limoni, una lama in Acciaio Blu n. 2 presenta una patina grigia uniforme con alcuni punti arancioni. Come interpreti questi segni?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Cura troppo lenta per l'esposizione"
+                      "text": "La patina è possibile, ma i punti potrebbero essere ruggine"
                     },
                     {
                       "id": "b",
-                      "text": "Il codolo è troppo corto"
+                      "text": "La patina già presente esclude che si tratti di ruggine"
                     },
                     {
                       "id": "c",
-                      "text": "La lama è troppo bilanciata"
+                      "text": "Il colore grigio dimostra che tutta la lama è arrugginita"
                     },
                     {
                       "id": "d",
-                      "text": "La pietra è troppo piana"
+                      "text": "Le due tonalità indicano una differenza di durezza dell’acciaio"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Usa posizione e tempi della corrosione per ricostruire la storia di esposizione.",
+                  "explanation": "Una patina grigia può svilupparsi con l’uso. Se noti punti arancioni, sospendi l’uso e fai controllare la lama. Una patina non impedisce all’acciaio di arrugginire.",
                   "concept_id": "care.corrosion-forensics.advanced",
                   "critical": true
                 }
@@ -9612,7 +9612,7 @@
                 "points": [
                   "I cicli bagnato-asciutto possono muovere materiali naturali del manico e sollecitare le giunzioni.",
                   "Il contatto ripetuto con taglieri duri può accelerare la perdita del filo senza difetti dell'acciaio.",
-                  "Lo stoccaggio in spazi chiusi e umidi può creare corrosione assente durante l'uso all'aria aperta."
+                  "Un fodero umido può trattenere acqua contro la lama e favorire la corrosione anche dopo il lavaggio."
                 ],
                 "takeaway": "Cerca cicli ambientali ripetuti prima di attribuire il problema a qualità incoerente del materiale."
               },
@@ -9671,7 +9671,7 @@
                 },
                 {
                   "id": "a-care-cycles-r2",
-                  "prompt": "La corrosione compare soltanto dopo lo stoccaggio in un fodero chiuso. Che cosa va verificato?",
+                  "prompt": "La ruggine compare solo dopo che hai riposto il coltello nel fodero chiuso. Cosa controlli per prima cosa?",
                   "options": [
                     {
                       "id": "a",
@@ -9679,7 +9679,7 @@
                     },
                     {
                       "id": "b",
-                      "text": "Ritenzione di umidità in stoccaggio"
+                      "text": "Se nel fodero è rimasta umidità"
                     },
                     {
                       "id": "c",
@@ -9691,7 +9691,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Cerca cicli ambientali ripetuti prima di attribuire il problema a qualità incoerente del materiale.",
+                  "explanation": "Un fodero chiuso può trattenere umidità. Controlla che l’interno sia asciutto prima di riporvi una lama pulita e asciutta.",
                   "concept_id": "care.environment-cycle.advanced",
                   "critical": true
                 }
@@ -9705,7 +9705,7 @@
             "questions": [
               {
                 "id": "a-care-mini-1",
-                "prompt": "Due utilizzatori possiedono lo stesso acciaio; solo uno osserva frequenti puntinature di ruggine. Che cosa va confrontato prima di incolpare una qualità incoerente della lega?",
+                "prompt": "Due coltelli dello stesso acciaio vengono usati in cucine diverse. Solo uno mostra frequenti punti di ruggine. Quali informazioni raccogli per prime?",
                 "options": [
                   {
                     "id": "a",
@@ -9717,7 +9717,7 @@
                   },
                   {
                     "id": "c",
-                    "text": "Esposizione, pulizia, asciugatura e stoccaggio"
+                    "text": "Cosa tagliano e come lavano, asciugano e ripongono la lama"
                   },
                   {
                     "id": "d",
@@ -9725,33 +9725,33 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "I sintomi di corrosione dipendono molto dalla storia di esposizione, quindi uso e cura vanno confrontati per primi.",
+                "explanation": "Sale, acidi e umidità possono favorire la corrosione. Chiedi come vengono pulite, asciugate e riposte le lame prima di concludere che la differenza dipenda dall’acciaio.",
                 "concept_id": "care.integrated.advanced",
                 "critical": true
               },
               {
                 "id": "a-care-mini-2",
-                "prompt": "Perché la distribuzione della corrosione è utile nella diagnosi?",
+                "prompt": "Perché è utile annotare in quali punti della lama compare la ruggine?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Fornisce l'HRC esatto"
+                    "text": "Permette di ricavare il contenuto totale di cromo"
                   },
                   {
                     "id": "b",
-                    "text": "La posizione identifica l'esposizione"
+                    "text": "Aiuta a individuare cosa è rimasto a contatto con la lama"
                   },
                   {
                     "id": "c",
-                    "text": "Prova la dimensione dei carburi"
+                    "text": "Permette di riconoscere con precisione il trattamento termico"
                   },
                   {
                     "id": "d",
-                    "text": "Misura la tenacità"
+                    "text": "Permette di stabilire quanto tempo manca alla prossima affilatura"
                   }
                 ],
                 "correct": "b",
-                "explanation": "Usa posizione e tempi della corrosione per ricostruire la storia di esposizione.",
+                "explanation": "Una zona arrugginita in corrispondenza del fodero suggerisce umidità trattenuta in quel punto. La posizione è un indizio da verificare insieme al modo in cui è stato usato e riposto il coltello.",
                 "concept_id": "care.corrosion-forensics.advanced",
                 "critical": true
               },
@@ -10171,10 +10171,10 @@
     "source_locale": "en",
     "engine": "chatgpt-differential-v1",
     "prompt_revision": "2026-10-02-academy-full-depth-v4",
-    "source_blob_sha": "72165d0b679be7685826f6380f66b526eaa5ae99",
-    "reviewed_at": "2026-12-18",
+    "source_blob_sha": "e8fe2ce3b5a02e413c0bb564446fe1b4d0887155",
+    "reviewed_at": "2026-12-23",
     "guidance": "localization/locales.yml#it",
-    "note": "Italian Academy v0.3 reviewed with the current ChatGPT translation workflow; Base, Intermediate and Advanced each contain 27 aligned lessons with reviewed assessment wording.",
+    "note": "English and Italian corrosion terminology, care advice, quizzes and answer explanations reviewed together. IDs, answer keys and scoring retained.",
     "reviewed_translatable_strings": 2519
   }
 }

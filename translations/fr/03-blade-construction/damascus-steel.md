@@ -1,5 +1,5 @@
 ---
-source_hash: 1f99d6595f0ca8360c5c56a5e88b0ce541d796f9d5bdba776a354999fc384005
+source_hash: f0f0238840447beab7c134f040afeae7f01f9a86cdab9090a64672e2d3ee52b0
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -48,8 +48,8 @@ Exemples de lames Xinzuo à motifs. Comparez les dessins visibles, puis utilisez
 <!-- tx-unit:531b33a3fd2f8bec281db99ee0ec20254575c26b3afe2bd60700d7a9c6b017dd -->
 Sur un couteau à parements, recherchez la ligne où la matière extérieure rejoint le noyau. Le noyau se prolonge jusqu’au sommet du fil et accomplit l’essentiel du travail de coupe. Sa composition, son traitement thermique, sa dureté et sa géométrie comptent davantage pour le comportement du tranchant que le motif décoratif extérieur.
 <!-- /tx-unit -->
-<!-- tx-unit:a21b92cf46856223f6d2915cecd37cb3ba77c2620a5c2af5ff32bbe30c37f91d -->
-Les parements peuvent toutefois avoir une valeur pratique. Une matière extérieure plus tendre peut soutenir un noyau dur, faciliter l’émouture et la fabrication, modifier rigidité et poids et protéger une partie du corps de lame. Des parements à motifs donnent également au couteau son identité visuelle.
+<!-- tx-unit:85ca9092bc6a4969cebaa0c0c2fb93d1b279a51c28efcf5b726850db8fddd460 -->
+Des parements plus tendres peuvent soutenir un noyau dur, faciliter l’émouture, modifier la rigidité et le poids et protéger les flancs de la lame. Les couches à motifs donnent au Damas son aspect caractéristique. **Le fil reste exposé.** Même si les couches extérieures sont en acier inoxydable, elles peuvent rouiller et ne protègent pas le fil du jus de citron ou du sel. Vérifiez quel acier forme le fil, puis lavez et séchez toute la lame sans attendre.
 <!-- /tx-unit -->
 <!-- tx-unit:a83f9d4623e98c4ba0a2e2780266532562670d2bafcc62f2bccc1afa229bc790 -->
 Dans une lame intégralement soudée en couches, les aciers alternés se prolongent jusqu’au tranchant. Leur compatibilité, dureté relative, comportement à l’usure, épaisseur et orientation peuvent donc influencer directement le sommet. Après les bases de métallurgie, un chapitre explique comment une usure inégale de ces couches peut modifier le comportement de coupe.

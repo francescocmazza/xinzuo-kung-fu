@@ -405,86 +405,86 @@
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "Knife steel is best understood through several properties that pull in different directions.",
+                "lead": "To choose a knife steel, think about how you cut, how you care for the knife and who will sharpen it.",
                 "points": [
                   "Hardness resists indentation and supports a thin edge under load.",
                   "Toughness resists cracking and fracture under impact or lateral stress.",
-                  "Edge retention, corrosion resistance and ease of sharpening complete the practical picture."
+                  "Edge retention describes how long a knife cuts well. Corrosion resistance affects how readily it rusts. Ease of sharpening tells you how much work it takes to restore the edge."
                 ],
-                "takeaway": "A steel profile is multi-dimensional."
+                "takeaway": "A steel can resist wear well and still need close attention after slicing a lemon."
               },
               "question": {
                 "id": "b-steel-performance-01-q",
-                "prompt": "Which statement best describes a knife steel?",
+                "prompt": "What helps you decide whether a knife steel suits you?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Price predicts all properties"
+                    "text": "The price of knives of the same size"
                   },
                   {
                     "id": "b",
-                    "text": "Stainless means no trade-offs"
+                    "text": "Corrosion resistance on its own"
                   },
                   {
                     "id": "c",
-                    "text": "A property balance"
+                    "text": "Its properties and the intended use"
                   },
                   {
                     "id": "d",
-                    "text": "Hardness alone defines quality"
+                    "text": "The highest hardness rating in the catalogue"
                   }
                 ],
                 "correct": "c",
-                "explanation": "A steel profile is multi-dimensional."
+                "explanation": "Resisting rust, holding an edge and being easy to sharpen are different qualities. Consider which matter most to you."
               },
               "recovery_questions": [
                 {
                   "id": "b-steel-performance-01-r1",
-                  "prompt": "Review: Which statement best describes a knife steel?",
+                  "prompt": "What do you consider before recommending a steel for everyday cooking?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Price predicts all properties"
+                      "text": "The price of knives of the same size"
                     },
                     {
                       "id": "b",
-                      "text": "Stainless means no trade-offs"
+                      "text": "Corrosion resistance on its own"
                     },
                     {
                       "id": "c",
-                      "text": "A property balance"
+                      "text": "Its properties and the intended use"
                     },
                     {
                       "id": "d",
-                      "text": "Hardness alone defines quality"
+                      "text": "The highest hardness rating in the catalogue"
                     }
                   ],
                   "correct": "c",
-                  "explanation": "A steel profile is multi-dimensional."
+                  "explanation": "Ask what the person cuts and how they look after their knife. Hardness alone won’t tell you how easy the knife is to sharpen or how well it resists corrosion."
                 },
                 {
                   "id": "b-steel-performance-01-r2",
-                  "prompt": "Application check — Know the five performance dimensions: which answer is correct?",
+                  "prompt": "Two knives have the same hardness. How do you choose between them?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Stainless means no trade-offs"
+                      "text": "Corrosion resistance on its own"
                     },
                     {
                       "id": "b",
-                      "text": "A property balance"
+                      "text": "Its properties and the intended use"
                     },
                     {
                       "id": "c",
-                      "text": "Hardness alone defines quality"
+                      "text": "The highest hardness rating in the catalogue"
                     },
                     {
                       "id": "d",
-                      "text": "Price predicts all properties"
+                      "text": "The price of knives of the same size"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "A steel profile is multi-dimensional."
+                  "explanation": "At the same hardness, toughness, corrosion resistance and ease of sharpening can still differ. Consider them in light of how you use the knife."
                 }
               ]
             },
@@ -538,7 +538,7 @@
                     },
                     {
                       "id": "b",
-                      "text": "Only if the steel is not stainless"
+                      "text": "Only if the steel has low corrosion resistance"
                     },
                     {
                       "id": "c",
@@ -581,90 +581,90 @@
             {
               "id": "b-steel-performance-03",
               "concept_id": "steel-performance.retention-corrosion-sharpening.base",
-              "title": "Balance retention, corrosion and sharpening",
+              "title": "How long will the edge last, how well will it resist rust and how easily will it sharpen?",
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "Long edge life, corrosion resistance and easy sharpening do not always rise together.",
+                "lead": "A knife that stays sharp for a long time can still rust if you leave it wet.",
                 "points": [
-                  "Wear-resistant carbides can support edge retention but can raise sharpening effort.",
-                  "Stainless steels resist corrosion better, but stainless does not mean stain-proof.",
-                  "The useful balance depends on food, maintenance habits and sharpening access."
+                  "Carbides are hard particles in steel. They can slow edge wear as you cut and make it harder to sharpen the knife on a stone.",
+                  "German 1.4116 stainless steel, for example, resists corrosion well. Even this steel can rust, especially if salt and moisture stay on the blade.",
+                  "Whatever the steel, wash the knife by hand, rinse it and dry it straight after use."
                 ],
-                "takeaway": "Choose the profile that fits the user, not the maximum value."
+                "takeaway": "Wear resistance concerns how slowly the edge wears away. Corrosion resistance concerns how the steel reacts to its surroundings."
               },
               "question": {
                 "id": "b-steel-performance-03-q",
-                "prompt": "What can high wear resistance change?",
+                "prompt": "What might you notice when sharpening a blade with high wear resistance?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Higher sharpening effort"
+                    "text": "The stone takes longer to remove steel"
                   },
                   {
                     "id": "b",
-                    "text": "It guarantees toughness"
+                    "text": "The edge bends more easily on the stone"
                   },
                   {
                     "id": "c",
-                    "text": "It prevents all corrosion"
+                    "text": "Water left on the blade can no longer cause rust"
                   },
                   {
                     "id": "d",
-                    "text": "It fixes poor geometry"
+                    "text": "The edge angle decreases by itself"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Choose the profile that fits the user, not the maximum value."
+                "explanation": "A stone removes metal to restore the edge. A wear-resistant steel can make that job take longer. This tells you little about its resistance to rust."
               },
               "recovery_questions": [
                 {
                   "id": "b-steel-performance-03-r1",
-                  "prompt": "Review: What can high wear resistance change?",
+                  "prompt": "A knife is labelled “German 1.4116 stainless steel”. What can you tell the buyer?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Higher sharpening effort"
+                      "text": "It resists corrosion well but can still rust"
                     },
                     {
                       "id": "b",
-                      "text": "It guarantees toughness"
+                      "text": "Its edge stays sharp even on glass"
                     },
                     {
                       "id": "c",
-                      "text": "It prevents all corrosion"
+                      "text": "It can be put away damp in a dry sheath"
                     },
                     {
                       "id": "d",
-                      "text": "It fixes poor geometry"
+                      "text": "Only the handle needs drying after washing"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Choose the profile that fits the user, not the maximum value."
+                  "explanation": "“Stainless” indicates good resistance to corrosion. Water left on the blade can still encourage rust, especially in the presence of salt."
                 },
                 {
                   "id": "b-steel-performance-03-r2",
-                  "prompt": "Application check — Balance retention, corrosion and sharpening: which answer is correct?",
+                  "prompt": "Your knife resists wear well. What does that tell you about its resistance to rust?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "It guarantees toughness"
+                      "text": "It will be higher because the edge wears slowly"
                     },
                     {
                       "id": "b",
-                      "text": "It prevents all corrosion"
+                      "text": "It will be lower because the stone removes less steel"
                     },
                     {
                       "id": "c",
-                      "text": "It fixes poor geometry"
+                      "text": "You can infer it from how often you sharpen"
                     },
                     {
                       "id": "d",
-                      "text": "Higher sharpening effort"
+                      "text": "It needs a separate assessment"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Choose the profile that fits the user, not the maximum value."
+                  "explanation": "Wear involves material lost through contact. Rust forms as steel reacts with its surroundings. Even a very wear-resistant edge needs washing and drying straight away."
                 }
               ]
             }
@@ -676,27 +676,27 @@
             "questions": [
               {
                 "id": "b-steel-performance-mini-1",
-                "prompt": "Module check — Know the five performance dimensions: which answer is correct?",
+                "prompt": "When choosing an everyday knife, what do you base your comparison of two steels on?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Price predicts all properties"
+                    "text": "The price of knives of the same size"
                   },
                   {
                     "id": "b",
-                    "text": "Stainless means no trade-offs"
+                    "text": "Corrosion resistance on its own"
                   },
                   {
                     "id": "c",
-                    "text": "A property balance"
+                    "text": "Its properties and the intended use"
                   },
                   {
                     "id": "d",
-                    "text": "Hardness alone defines quality"
+                    "text": "The highest hardness rating in the catalogue"
                   }
                 ],
                 "correct": "c",
-                "explanation": "A steel profile is multi-dimensional.",
+                "explanation": "Consider hardness, toughness, edge retention, corrosion resistance and ease of sharpening together. Each tells you something different about everyday use.",
                 "concept_id": "steel-performance.five-dimensions.base",
                 "critical": false
               },
@@ -728,27 +728,27 @@
               },
               {
                 "id": "b-steel-performance-mini-3",
-                "prompt": "Module check — Balance retention, corrosion and sharpening: which answer is correct?",
+                "prompt": "A customer asks if their 1.4116 stainless steel knife can rust. What do you tell them?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Higher sharpening effort"
+                    "text": "Yes, particularly if it stays wet and salty"
                   },
                   {
                     "id": "b",
-                    "text": "It guarantees toughness"
+                    "text": "No, as long as the edge is freshly sharpened"
                   },
                   {
                     "id": "c",
-                    "text": "It prevents all corrosion"
+                    "text": "Only if the outer layer of the blade chips"
                   },
                   {
                     "id": "d",
-                    "text": "It fixes poor geometry"
+                    "text": "No, if the blade was hardened correctly"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Choose the profile that fits the user, not the maximum value.",
+                "explanation": "1.4116 resists corrosion well but can still rust. Hand wash, rinse and dry the knife straight after use.",
                 "concept_id": "steel-performance.retention-corrosion-sharpening.base",
                 "critical": false
               }
@@ -777,14 +777,14 @@
                 "lead": "Alloying elements modify hardenability, carbide formation, corrosion resistance and other behaviors.",
                 "points": [
                   "Carbon is central to hardness and carbide formation.",
-                  "Chromium supports corrosion resistance and can also form carbides.",
+                  "Chromium available in the steel helps form a thin surface film that slows corrosion. Some chromium can also combine with carbon to form carbides.",
                   "Vanadium, molybdenum and tungsten can contribute to carbide behavior and high-temperature performance."
                 ],
                 "takeaway": "Composition sets possibilities; it does not finish the steel."
               },
               "question": {
                 "id": "b-metallurgy-01-q",
-                "prompt": "Which element is strongly linked to corrosion resistance in stainless steel?",
+                "prompt": "Which element helps form the thin surface film that slows corrosion in 1.4116 steel?",
                 "options": [
                   {
                     "id": "a",
@@ -792,24 +792,24 @@
                   },
                   {
                     "id": "b",
-                    "text": "Copper only"
+                    "text": "Tungsten"
                   },
                   {
                     "id": "c",
-                    "text": "Aluminum only"
+                    "text": "Vanadium"
                   },
                   {
                     "id": "d",
-                    "text": "Silicon alone"
+                    "text": "Carbon"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Composition sets possibilities; it does not finish the steel."
+                "explanation": "Chromium helps form the protective film. Salt and moisture can still encourage rust on 1.4116 steel."
               },
               "recovery_questions": [
                 {
                   "id": "b-metallurgy-01-r1",
-                  "prompt": "Review: Which element is strongly linked to corrosion resistance in stainless steel?",
+                  "prompt": "In Sandvik 14C28N, which element is central to the oxide-rich protective film on the surface?",
                   "options": [
                     {
                       "id": "a",
@@ -817,35 +817,35 @@
                     },
                     {
                       "id": "b",
-                      "text": "Copper only"
+                      "text": "Tungsten"
                     },
                     {
                       "id": "c",
-                      "text": "Aluminum only"
+                      "text": "Vanadium"
                     },
                     {
                       "id": "d",
-                      "text": "Silicon alone"
+                      "text": "Carbon"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Composition sets possibilities; it does not finish the steel."
+                  "explanation": "Chromium helps form the film that slows corrosion. Even Sandvik 14C28N can rust if left wet."
                 },
                 {
                   "id": "b-metallurgy-01-r2",
-                  "prompt": "Application check — Know what alloying elements change: which answer is correct?",
+                  "prompt": "Which element can help resist corrosion by forming a surface film and also form carbides within the steel?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Copper only"
+                      "text": "Tungsten"
                     },
                     {
                       "id": "b",
-                      "text": "Aluminum only"
+                      "text": "Vanadium"
                     },
                     {
                       "id": "c",
-                      "text": "Silicon alone"
+                      "text": "Carbon"
                     },
                     {
                       "id": "d",
@@ -853,7 +853,7 @@
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Composition sets possibilities; it does not finish the steel."
+                  "explanation": "Chromium available in the steel matrix helps protect the surface. Chromium bound in carbides does not serve the same purpose."
                 }
               ]
             },
@@ -1013,7 +1013,7 @@
                 },
                 {
                   "id": "b-metallurgy-03-r2",
-                  "prompt": "Application check — Distinguish conventional and powder metallurgy: which answer is correct?",
+                  "prompt": "What can you conclude from the words “powder metallurgy” alone when comparing two blades?",
                   "options": [
                     {
                       "id": "a",
@@ -1033,7 +1033,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Process route is one variable in the whole steel system."
+                  "explanation": "The process describes how the steel was made. Compare the alloy, heat treatment and blade geometry before drawing conclusions about wear or corrosion."
                 }
               ]
             }
@@ -1045,15 +1045,15 @@
             "questions": [
               {
                 "id": "b-metallurgy-mini-1",
-                "prompt": "Module check — Know what alloying elements change: which answer is correct?",
+                "prompt": "Which element is particularly important to the film that slows corrosion in Sandvik 14C28N steel?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Aluminum only"
+                    "text": "Vanadium"
                   },
                   {
                     "id": "b",
-                    "text": "Silicon alone"
+                    "text": "Carbon"
                   },
                   {
                     "id": "c",
@@ -1061,11 +1061,11 @@
                   },
                   {
                     "id": "d",
-                    "text": "Copper only"
+                    "text": "Tungsten"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Composition sets possibilities; it does not finish the steel.",
+                "explanation": "Chromium helps form a protective surface film. Even a corrosion-resistant steel can rust. Wash and dry the blade straight away.",
                 "concept_id": "metallurgy.alloying.base",
                 "critical": false
               },
@@ -1097,7 +1097,7 @@
               },
               {
                 "id": "b-metallurgy-mini-3",
-                "prompt": "Module check — Distinguish conventional and powder metallurgy: which answer is correct?",
+                "prompt": "What can you conclude from the words “powder metallurgy” alone when comparing two blades?",
                 "options": [
                   {
                     "id": "a",
@@ -1117,7 +1117,7 @@
                   }
                 ],
                 "correct": "a",
-                "explanation": "Process route is one variable in the whole steel system.",
+                "explanation": "The process describes how the steel was made. Compare the alloy, heat treatment and blade geometry before drawing conclusions about wear or corrosion.",
                 "concept_id": "metallurgy.steelmaking-routes.base",
                 "critical": false
               }
@@ -1143,7 +1143,7 @@
               "content": {
                 "lead": "The word Damascus can describe different constructions that should not be treated as identical.",
                 "points": [
-                  "Core-and-cladding Damascus uses a cutting core with patterned layered cladding.",
+                  "In a Damascus blade with a separate core, the outer layers cover the sides. The core steel remains exposed at the cutting edge.",
                   "Full pattern-welded Damascus uses layered material through the blade section rather than only as outer cladding.",
                   "Historical crucible-pattern steels are a different metallurgical route."
                 ],
@@ -1151,7 +1151,7 @@
               },
               "question": {
                 "id": "b-damascus-01-q",
-                "prompt": "What does a core-and-cladding Damascus knife contain at the cutting core?",
+                "prompt": "In a blade with Damascus cladding, what reaches the cutting edge?",
                 "options": [
                   {
                     "id": "a",
@@ -1159,7 +1159,7 @@
                   },
                   {
                     "id": "b",
-                    "text": "A separate core steel"
+                    "text": "The steel of the central core"
                   },
                   {
                     "id": "c",
@@ -1171,7 +1171,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "Core-and-cladding construction places a dedicated cutting steel inside layered outer material."
+                "explanation": "The core extends to the edge. Even when the outer layers are stainless steel, the edge remains exposed and any part of the blade can rust."
               },
               "recovery_questions": [
                 {
@@ -1216,7 +1216,7 @@
                     },
                     {
                       "id": "d",
-                      "text": "Only if the blade is stainless"
+                      "text": "Only if the pattern is visible on both sides"
                     }
                   ],
                   "correct": "a",
@@ -1290,7 +1290,7 @@
                 },
                 {
                   "id": "b-damascus-02-r2",
-                  "prompt": "Application check — Separate pattern from performance: which answer is correct?",
+                  "prompt": "What does a Damascus pattern applied by laser tell you about the blade?",
                   "options": [
                     {
                       "id": "a",
@@ -1310,7 +1310,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Pattern is evidence to interpret, not a performance certificate."
+                  "explanation": "A laser can mark a single piece of steel. The pattern does not tell you which steel forms the cutting edge or how well it resists corrosion."
                 }
               ]
             },
@@ -1380,7 +1380,7 @@
                 },
                 {
                   "id": "b-damascus-03-r2",
-                  "prompt": "Application check — Understand differential wear claims: which answer is correct?",
+                  "prompt": "In a full Damascus blade, what does differential wear mean at the cutting edge?",
                   "options": [
                     {
                       "id": "a",
@@ -1400,7 +1400,7 @@
                     }
                   ],
                   "correct": "c",
-                  "explanation": "Describe the mechanism precisely and avoid magical claims."
+                  "explanation": "Layers of different steels can wear at different rates. The edge still needs care and sharpening."
                 }
               ]
             }
@@ -1412,7 +1412,7 @@
             "questions": [
               {
                 "id": "b-damascus-mini-1",
-                "prompt": "What does a core-and-cladding Damascus knife contain at the cutting core?",
+                "prompt": "In a blade with Damascus cladding, what reaches the cutting edge?",
                 "options": [
                   {
                     "id": "a",
@@ -1428,17 +1428,17 @@
                   },
                   {
                     "id": "d",
-                    "text": "A separate core steel"
+                    "text": "The steel of the central core"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Core-and-cladding construction places a dedicated cutting steel inside layered outer material.",
+                "explanation": "The outer layers cover the sides. The core steel remains exposed at the edge, so wash and dry the entire blade after use.",
                 "concept_id": "damascus.damascus-types.base",
                 "critical": false
               },
               {
                 "id": "b-damascus-mini-2",
-                "prompt": "Module check — Separate pattern from performance: which answer is correct?",
+                "prompt": "What does a Damascus pattern applied by laser tell you about the blade?",
                 "options": [
                   {
                     "id": "a",
@@ -1458,13 +1458,13 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "Pattern is evidence to interpret, not a performance certificate.",
+                "explanation": "A laser can mark a single piece of steel. The pattern does not tell you which steel forms the cutting edge or how well it resists corrosion.",
                 "concept_id": "damascus.pattern-vs-performance.base",
                 "critical": false
               },
               {
                 "id": "b-damascus-mini-3",
-                "prompt": "Module check — Understand differential wear claims: which answer is correct?",
+                "prompt": "In a full Damascus blade, what does differential wear mean at the cutting edge?",
                 "options": [
                   {
                     "id": "a",
@@ -1484,7 +1484,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "Describe the mechanism precisely and avoid magical claims.",
+                "explanation": "Layers of different steels can wear at different rates. The edge still needs care and sharpening.",
                 "concept_id": "damascus.differential-wear.base",
                 "critical": false
               }
@@ -2698,86 +2698,86 @@
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "Routine care prevents avoidable moisture, chemical, heat and impact damage.",
+                "lead": "Corrosion-resistant steel reduces the risk of rust, but it can still rust. Take particular care after cutting salty or acidic foods.",
                 "points": [
-                  "Wash promptly by hand with mild cleaning and rinse away salt or acids.",
-                  "Dry blade and handle completely before storage.",
+                  "Wash the knife by hand straight away with a mild detergent. Rinse off food and detergent thoroughly.",
+                  "Dry the blade and handle straight away. Check that the inside of the blade guard is dry too before storing the knife.",
                   "Dishwashers combine aggressive detergent, heat, moisture and collision risk."
                 ],
-                "takeaway": "Wash, rinse and dry promptly."
+                "takeaway": "Even German 1.4116 stainless steel can rust. Wash, rinse and dry the knife straight away."
               },
               "question": {
                 "id": "b-care-02-q",
-                "prompt": "What should follow cutting salty or acidic food?",
+                "prompt": "You’ve just sliced a lemon. What do you do with the blade next?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Rinse and dry"
+                    "text": "Hand wash, rinse and dry it straight away"
                   },
                   {
                     "id": "b",
-                    "text": "Soak overnight"
+                    "text": "Leave it to soak until the end of dinner"
                   },
                   {
                     "id": "c",
-                    "text": "Leave residue to dry"
+                    "text": "Put it away after wiping off the juice with a cloth"
                   },
                   {
                     "id": "d",
-                    "text": "Use the dishwasher"
+                    "text": "Run it through a short dishwasher cycle"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Wash, rinse and dry promptly."
+                "explanation": "Lemon juice can stain the blade. Hand wash, rinse and dry the knife straight away, even if it resists corrosion well."
               },
               "recovery_questions": [
                 {
                   "id": "b-care-02-r1",
-                  "prompt": "Review: What should follow cutting salty or acidic food?",
+                  "prompt": "You’ve used a 1.4116 steel knife to cut salted fish. What should you do first?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Rinse and dry"
+                      "text": "Hand wash, rinse and dry it straight away"
                     },
                     {
                       "id": "b",
-                      "text": "Soak overnight"
+                      "text": "Leave it soaking to dissolve the remaining salt"
                     },
                     {
                       "id": "c",
-                      "text": "Leave residue to dry"
+                      "text": "Wipe the blade with paper and wash it later"
                     },
                     {
                       "id": "d",
-                      "text": "Use the dishwasher"
+                      "text": "Run a low-temperature cycle in the dishwasher"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Wash, rinse and dry promptly."
+                  "explanation": "Even 1.4116 can rust if salt and moisture stay on the blade. Remove residue by hand washing and dry thoroughly after rinsing."
                 },
                 {
                   "id": "b-care-02-r2",
-                  "prompt": "Application check — Wash by hand and dry completely: which answer is correct?",
+                  "prompt": "You’ve sliced a lemon with a corrosion-resistant blade. What do you do before putting it away?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Soak overnight"
+                      "text": "Leave it to soak until the end of dinner"
                     },
                     {
                       "id": "b",
-                      "text": "Leave residue to dry"
+                      "text": "Put it away after wiping off the juice with a cloth"
                     },
                     {
                       "id": "c",
-                      "text": "Use the dishwasher"
+                      "text": "Run it through a short dishwasher cycle"
                     },
                     {
                       "id": "d",
-                      "text": "Rinse and dry"
+                      "text": "Hand wash, rinse and dry it straight away"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Wash, rinse and dry promptly."
+                  "explanation": "Even a corrosion-resistant edge can be affected by juice or moisture. Hand wash, rinse and dry straight away."
                 }
               ]
             },
@@ -2790,7 +2790,7 @@
               "content": {
                 "lead": "Storage should protect both the edge and the user between cutting sessions.",
                 "points": [
-                  "Use a suitable block, guard, saya, roll or magnetic solution that prevents hard edge contact.",
+                  "Choose a block, guard, sheath, knife roll or magnetic strip that protects the edge. Put the blade away only when clean and dry.",
                   "Do not leave an edge loose among metal utensils.",
                   "Inspect for dulling, rolls, chips, corrosion and handle changes before deciding what maintenance is needed."
                 ],
@@ -2802,19 +2802,19 @@
                 "options": [
                   {
                     "id": "a",
-                    "text": "Fitted saya"
+                    "text": "A dry, fitted wooden sheath"
                   },
                   {
                     "id": "b",
-                    "text": "Loose drawer contact"
+                    "text": "An unguarded blade loose among cutlery"
                   },
                   {
                     "id": "c",
-                    "text": "Fitted blade guard"
+                    "text": "A clean, dry blade guard that fits"
                   },
                   {
                     "id": "d",
-                    "text": "Suitable knife block"
+                    "text": "A clean, dry knife block"
                   }
                 ],
                 "correct": "b",
@@ -2827,19 +2827,19 @@
                   "options": [
                     {
                       "id": "a",
-                      "text": "Fitted blade guard"
+                      "text": "A clean, dry blade guard that fits"
                     },
                     {
                       "id": "b",
-                      "text": "Suitable knife block"
+                      "text": "A clean, dry knife block"
                     },
                     {
                       "id": "c",
-                      "text": "Fitted saya"
+                      "text": "A dry, fitted wooden sheath"
                     },
                     {
                       "id": "d",
-                      "text": "Loose drawer contact"
+                      "text": "An unguarded blade loose among cutlery"
                     }
                   ],
                   "correct": "d",
@@ -2847,27 +2847,27 @@
                 },
                 {
                   "id": "b-care-03-r2",
-                  "prompt": "Application check — Store and inspect the edge safely: which answer is correct?",
+                  "prompt": "After you wash and dry a knife, which storage method leaves its edge exposed to knocks?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Loose drawer contact"
+                      "text": "An unguarded blade loose among cutlery"
                     },
                     {
                       "id": "b",
-                      "text": "Fitted blade guard"
+                      "text": "A clean, dry blade guard that fits"
                     },
                     {
                       "id": "c",
-                      "text": "Suitable knife block"
+                      "text": "A clean, dry knife block"
                     },
                     {
                       "id": "d",
-                      "text": "Fitted saya"
+                      "text": "A dry, fitted wooden sheath"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Protect, inspect, then maintain only what needs attention."
+                  "explanation": "An uncovered edge can hit other utensils in a drawer. Use a clean, dry guard that shields the edge."
                 }
               ]
             }
@@ -2905,53 +2905,53 @@
               },
               {
                 "id": "b-care-mini-2",
-                "prompt": "Module check — Wash by hand and dry completely: which answer is correct?",
+                "prompt": "You’ve just sliced a lemon with a German 1.4116 stainless steel knife. How do you clean the blade?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Rinse and dry"
+                    "text": "Hand wash, rinse and dry it straight away"
                   },
                   {
                     "id": "b",
-                    "text": "Soak overnight"
+                    "text": "Leave it to soak until the end of dinner"
                   },
                   {
                     "id": "c",
-                    "text": "Leave residue to dry"
+                    "text": "Put it away after wiping off the juice with a cloth"
                   },
                   {
                     "id": "d",
-                    "text": "Use the dishwasher"
+                    "text": "Run it through a short dishwasher cycle"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Wash, rinse and dry promptly.",
+                "explanation": "“Stainless” means the steel resists corrosion well, but it can still rust. Hand wash to remove the juice, then rinse and dry straight away.",
                 "concept_id": "care.wash-dry.base",
                 "critical": true
               },
               {
                 "id": "b-care-mini-3",
-                "prompt": "Module check — Store and inspect the edge safely: which answer is correct?",
+                "prompt": "Which storage method would you avoid to protect the edge of a clean, dry knife?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Fitted blade guard"
+                    "text": "A clean, dry blade guard that fits"
                   },
                   {
                     "id": "b",
-                    "text": "Suitable knife block"
+                    "text": "A clean, dry knife block"
                   },
                   {
                     "id": "c",
-                    "text": "Fitted saya"
+                    "text": "A dry, fitted wooden sheath"
                   },
                   {
                     "id": "d",
-                    "text": "Loose drawer contact"
+                    "text": "An unguarded blade loose among cutlery"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Protect, inspect, then maintain only what needs attention.",
+                "explanation": "An unprotected edge can knock against other utensils in a drawer. A fitted guard protects the edge. Check that both the blade and the guard are dry first.",
                 "concept_id": "care.storage-inspection.base",
                 "critical": true
               }
@@ -3758,7 +3758,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "The useful choice is a balance matched to maintenance habits, not the maximum of one property."
+                "explanation": "Someone who rarely sharpens benefits from a long-lasting edge. Good corrosion resistance helps with daily care, but you still need to wash and dry the knife straight away."
               },
               "recovery_questions": [
                 {
@@ -3918,7 +3918,7 @@
                 "points": [
                   "High wear resistance can extend abrasive edge life but can also require more sharpening effort.",
                   "A frequent sharpener may value easy restoration more than maximum retention.",
-                  "Corrosion resistance matters more when cleaning or drying discipline is inconsistent."
+                  "If you often cut citrus or salty food, consider corrosion resistance. Even a highly resistant blade needs hand washing and drying straight away."
                 ],
                 "takeaway": "Choose the property balance for the owner's real maintenance habits."
               },
@@ -3940,11 +3940,11 @@
                   },
                   {
                     "id": "d",
-                    "text": "Corrosion resistance with useful retention"
+                    "text": "Corrosion resistance with useful edge retention"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Choose the property balance for the owner's real maintenance habits.",
+                "explanation": "Good edge retention means less frequent sharpening. Corrosion resistance lowers the risk of rust. The blade still needs washing and drying straight away.",
                 "concept_id": "steel-performance.maintenance-profile.intermediate",
                 "critical": false
               },
@@ -4031,7 +4031,7 @@
                   }
                 ],
                 "correct": "b",
-                "explanation": "High wear resistance can slow abrasive removal; it does not force the other properties to move in one predetermined direction.",
+                "explanation": "Steel that wears slowly during cutting can take more work on a stone. Its corrosion resistance needs a separate assessment.",
                 "concept_id": "steel-performance.integrated.intermediate",
                 "critical": false
               },
@@ -4041,7 +4041,7 @@
                 "options": [
                   {
                     "id": "a",
-                    "text": "Hardness always lowers corrosion"
+                    "text": "Higher hardness prevents rust"
                   },
                   {
                     "id": "b",
@@ -4111,7 +4111,7 @@
               "content": {
                 "lead": "Intermediate metallurgy explains why nominally similar steels can behave differently after processing.",
                 "points": [
-                  "More alloying can increase carbide volume or corrosion behavior but can also change sharpening response.",
+                  "Composition and heat treatment affect both carbides and the amount of chromium available in the matrix. Assess wear resistance and corrosion resistance separately.",
                   "Heat treatment determines how much of the alloy potential becomes useful microstructure.",
                   "Powder routes are especially useful when conventional solidification would create coarse segregation in highly alloyed grades."
                 ],
@@ -4201,7 +4201,7 @@
               "content": {
                 "lead": "Alloying elements matter because they change phases, carbide populations, corrosion behavior and processing response.",
                 "points": [
-                  "Chromium contributes strongly to stainless behavior when enough remains available in the matrix.",
+                  "Chromium dissolved in the matrix, the metal surrounding the carbides, helps form a protective film. Total chromium content alone cannot predict corrosion resistance.",
                   "Vanadium, tungsten, molybdenum and niobium can participate in hard carbide formation.",
                   "More carbide-forming alloy is not automatically better if carbide scale conflicts with the intended edge."
                 ],
@@ -4225,7 +4225,7 @@
                   },
                   {
                     "id": "d",
-                    "text": "They make every steel stainless"
+                    "text": "They eliminate the risk of corrosion"
                   }
                 ],
                 "correct": "a",
@@ -4236,11 +4236,11 @@
               "recovery_questions": [
                 {
                   "id": "i-metallurgy-carbides-r1",
-                  "prompt": "Which element is strongly associated with stainless corrosion resistance?",
+                  "prompt": "Which element in solid solution in the matrix is particularly important for the surface film that slows corrosion?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Tungsten alone"
+                      "text": "Tungsten"
                     },
                     {
                       "id": "b",
@@ -4248,15 +4248,15 @@
                     },
                     {
                       "id": "c",
-                      "text": "Vanadium alone"
+                      "text": "Vanadium"
                     },
                     {
                       "id": "d",
-                      "text": "Niobium alone"
+                      "text": "Niobium"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Interpret alloying by the microstructure it can create, not by ingredient count.",
+                  "explanation": "Chromium available in the matrix matters. Some can be bound in carbides. Even when a protective film forms, salt and moisture can encourage corrosion.",
                   "concept_id": "metallurgy.alloying-carbides.intermediate",
                   "critical": false
                 },
@@ -4408,7 +4408,7 @@
                   },
                   {
                     "id": "d",
-                    "text": "Only whether the steel is called stainless"
+                    "text": "Only the total chromium content"
                   }
                 ],
                 "correct": "b",
@@ -4490,7 +4490,7 @@
               "content": {
                 "lead": "Intermediate knowledge separates visible pattern, metallurgical construction and the role of the cutting core.",
                 "points": [
-                  "A patterned cladding can influence stiffness, corrosion behavior or aesthetics while the core controls most edge behavior.",
+                  "The cladding can affect stiffness, appearance and corrosion resistance on the sides. The core steel remains exposed at the cutting edge.",
                   "More layers change scale and distribution of the pattern but do not automatically improve the edge.",
                   "A functional claim should identify the mechanism and the boundary of the evidence."
                 ],
@@ -4581,7 +4581,7 @@
                 "lead": "In core-and-cladding Damascus, the visible layered jacket and the cutting core have different jobs.",
                 "points": [
                   "The dedicated core reaches the cutting edge and dominates most edge behavior.",
-                  "Cladding can influence stiffness, corrosion behavior and appearance without replacing the core's role.",
+                  "When the outer layers are stainless steel, they resist corrosion well but can still rust. The exposed edge needs care appropriate to the core steel.",
                   "Layer count describes construction and pattern scale, not a universal performance score."
                 ],
                 "takeaway": "Ask which material reaches the edge before attributing cutting behavior to the pattern."
@@ -4615,27 +4615,27 @@
               "recovery_questions": [
                 {
                   "id": "i-damascus-core-r1",
-                  "prompt": "What can cladding influence without becoming the cutting core?",
+                  "prompt": "What can the outer cladding affect even though it does not form the edge?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "The user's grip position"
+                      "text": "The sharpening angle chosen for the core"
                     },
                     {
                       "id": "b",
-                      "text": "The sharpening stone flatness"
+                      "text": "The chromium content of the core steel"
                     },
                     {
                       "id": "c",
-                      "text": "The tang fastening method"
+                      "text": "The specified carbon content of the core"
                     },
                     {
                       "id": "d",
-                      "text": "Stiffness, corrosion and appearance"
+                      "text": "Stiffness, appearance and corrosion of the sides"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Ask which material reaches the edge before attributing cutting behavior to the pattern.",
+                  "explanation": "Cladding covers the sides. Its corrosion resistance does not extend to the exposed edge. Wash and dry the entire blade straight after use.",
                   "concept_id": "damascus.core-cladding.intermediate",
                   "critical": false
                 },
@@ -6005,7 +6005,7 @@
               "content": {
                 "lead": "Intermediate care varies with steel, handle material, board surface, food chemistry and storage conditions.",
                 "points": [
-                  "Carbon-rich or less corrosion-resistant steels demand faster cleanup after reactive foods.",
+                  "After cutting acidic or salty food, hand wash, rinse and dry the blade straight away. Some steels, such as Blue #2, can stain while you’re still preparing the meal.",
                   "Natural handle materials may need different moisture management from stabilized composites.",
                   "A damaged or deeply scored board can create hygiene and stability issues even when its material is normally suitable."
                 ],
@@ -6013,7 +6013,7 @@
               },
               "question": {
                 "id": "i-care-integrated-q",
-                "prompt": "A carbon-steel knife has just cut acidic food. What should change in the care routine?",
+                "prompt": "You’ve sliced a lemon with a Blue #2 steel blade. How do you care for the exposed edge?",
                 "options": [
                   {
                     "id": "a",
@@ -6025,15 +6025,15 @@
                   },
                   {
                     "id": "c",
-                    "text": "Prompt rinsing and drying"
+                    "text": "Hand wash, rinse and dry straight away"
                   },
                   {
                     "id": "d",
-                    "text": "Delay drying because patina prevents all corrosion"
+                    "text": "If a patina has developed, just wipe it dry"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Reactive food increases the need for prompt cleanup on less corrosion-resistant steels."
+                "explanation": "Blue #2 is a carbon steel with added tungsten. A grey patina may develop with use, but the edge can still rust. Remove residue and dry the blade straight away."
               },
               "recovery_questions": [
                 {
@@ -6093,9 +6093,9 @@
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "Care routines should change with corrosion resistance, handle stability and the chemistry of what was cut.",
+                "lead": "The materials and the foods you cut affect how quickly stains and rust can develop. Hand wash every knife and dry the blade and handle straight away.",
                 "points": [
-                  "Less corrosion-resistant steel needs faster cleanup after salty or acidic food.",
+                  "On a Damascus blade with a Blue #2 core, the outer layers cover the sides but leave the cutting edge exposed. Salt, moisture and lemon juice can encourage corrosion there.",
                   "Natural handle materials can respond more strongly to wet-dry cycling than stabilized composites.",
                   "Dishwashers combine heat, chemistry and movement in ways that are poor for fine knives."
                 ],
@@ -6103,27 +6103,27 @@
               },
               "question": {
                 "id": "i-care-material-q",
-                "prompt": "A carbon-steel knife cuts acidic food. What should change?",
+                "prompt": "Your Bunka has a Blue #2 core and clad sides. What do you do after slicing citrus?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Leave residue until service ends"
+                    "text": "Clean only the sides with visible juice"
                   },
                   {
                     "id": "b",
-                    "text": "Soak it overnight"
+                    "text": "Soak the blade to loosen the residue"
                   },
                   {
                     "id": "c",
-                    "text": "Rinse and dry it promptly"
+                    "text": "Hand wash, rinse and dry the whole blade promptly"
                   },
                   {
                     "id": "d",
-                    "text": "Use the dishwasher immediately"
+                    "text": "Wait until after the meal if the edge has a patina"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Match maintenance speed and method to the materials actually present.",
+                "explanation": "Cladding leaves the cutting steel exposed at the edge. Even with a patina, Blue #2 can rust quickly if moisture or juice stays on it.",
                 "concept_id": "care.material-response.intermediate",
                 "critical": true
               },
@@ -6189,13 +6189,13 @@
               "critical": true,
               "source_path": "09-maintenance/cutting-boards.md",
               "content": {
-                "lead": "Even suitable materials can become poor working or storage environments when surfaces are damaged or moisture is trapped.",
+                "lead": "A damaged board can harm the edge even if the material is suitable. A well-fitting blade guard can encourage corrosion if it traps moisture.",
                 "points": [
                   "Hard glass or stone surfaces accelerate edge damage compared with resilient boards.",
                   "Deeply scored boards can create hygiene and stability problems.",
-                  "Blade guards and sheaths must be clean and dry before storage."
+                  "Before storing the knife, check that the blade and the inside of its sheath or guard are clean and dry."
                 ],
-                "takeaway": "Evaluate the condition of the surface and storage environment, not just its label."
+                "takeaway": "Check the condition of the board and make sure the knife and its holder are dry."
               },
               "question": {
                 "id": "i-care-board-storage-q",
@@ -6219,7 +6219,7 @@
                   }
                 ],
                 "correct": "d",
-                "explanation": "Evaluate the condition of the surface and storage environment, not just its label.",
+                "explanation": "Check the condition of the board and make sure the knife and its holder are dry.",
                 "concept_id": "care.board-storage.intermediate",
                 "critical": true
               },
@@ -6246,7 +6246,7 @@
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Evaluate the condition of the surface and storage environment, not just its label.",
+                  "explanation": "Check the condition of the board and make sure the knife and its holder are dry.",
                   "concept_id": "care.board-storage.intermediate",
                   "critical": true
                 },
@@ -6272,7 +6272,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Evaluate the condition of the surface and storage environment, not just its label.",
+                  "explanation": "Check the condition of the board and make sure the knife and its holder are dry.",
                   "concept_id": "care.board-storage.intermediate",
                   "critical": true
                 }
@@ -6306,7 +6306,7 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "Localized corrosion often points to local exposure conditions such as trapped moisture or residue.",
+                "explanation": "If rust appears only in certain spots, check for moisture or residue where the guard touches the blade. Even a corrosion-resistant steel can rust.",
                 "concept_id": "care.integrated.intermediate",
                 "critical": true
               },
@@ -6358,7 +6358,7 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "Evaluate the condition of the surface and storage environment, not just its label.",
+                "explanation": "Check the condition of the board and make sure the knife and its holder are dry.",
                 "concept_id": "care.board-storage.intermediate",
                 "critical": true
               }
@@ -7575,7 +7575,7 @@
                     },
                     {
                       "id": "c",
-                      "text": "Only whether the steel is stainless"
+                      "text": "Only the nominal chromium percentage"
                     },
                     {
                       "id": "d",
@@ -9425,7 +9425,7 @@
                 "lead": "Advanced care diagnoses whether a problem comes from surface contact, moisture, chemistry, storage or sharpening interval.",
                 "points": [
                   "Rapid dulling on a hard board can mimic poor steel performance.",
-                  "Localized corrosion patterns can reveal trapped moisture or residue rather than insufficient alloy alone.",
+                  "Localised spots can point to moisture or residue left against part of the blade. The steel name alone cannot establish the cause.",
                   "Handle movement or cracking should be traced to material, assembly and environmental cycles."
                 ],
                 "takeaway": "Diagnose the exposure before blaming the material."
@@ -9477,7 +9477,7 @@
                     }
                   ],
                   "correct": "c",
-                  "explanation": "The location of the corrosion is evidence about the local exposure condition."
+                  "explanation": "If the marks line up with the points of contact, check inside the sheath first. Even a clean blade can rust if the guard traps moisture."
                 },
                 {
                   "id": "a-care-integrated-r2",
@@ -9508,94 +9508,94 @@
             {
               "id": "a-care-corrosion",
               "concept_id": "care.corrosion-forensics.advanced",
-              "title": "Read corrosion patterns as evidence",
+              "title": "Where did the spots appear on the blade?",
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "Where corrosion appears can reveal the exposure mechanism more clearly than the alloy name alone.",
+                "lead": "Check the colour and location of marks and ask when they appeared. These clues can help you narrow down the cause.",
                 "points": [
-                  "Localized spots under a guard suggest trapped moisture or residue.",
-                  "Uniform reaction after acidic food suggests delayed cleaning or insufficient corrosion resistance for the routine.",
-                  "Comparing users with the same steel can isolate environmental and care differences."
+                  "If spots appear only under the blade guard, check that the inside is clean and dry.",
+                  "Carbon steel can develop an even grey patina after contact with acidic foods. Orange spots may indicate rust. A patina does not rule out rust.",
+                  "For knives of the same steel, compare foods cut, time before washing, drying habits and the condition of the sheath."
                 ],
-                "takeaway": "Use corrosion location and timing to reconstruct the exposure history."
+                "takeaway": "Before attributing the marks to the steel, check what stayed in contact with the blade and for how long."
               },
               "question": {
                 "id": "a-care-corrosion-q",
-                "prompt": "Rust appears only where a blade guard touches the steel. What is the leading cause?",
+                "prompt": "A German 1.4116 stainless steel knife shows rust only under the blade guard. What do you check first?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Edge angle"
+                    "text": "The finish on the rest of the blade"
                   },
                   {
                     "id": "b",
-                    "text": "Tang length"
+                    "text": "The hardness specified for that series"
                   },
                   {
                     "id": "c",
-                    "text": "Trapped moisture"
+                    "text": "Moisture and residue inside the guard"
                   },
                   {
                     "id": "d",
-                    "text": "Handle balance"
+                    "text": "Steel thickness just behind the edge"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Use corrosion location and timing to reconstruct the exposure history.",
+                "explanation": "1.4116 steel resists corrosion well but can rust. If the spots match the area under the guard, check for trapped moisture and residue before assuming a defect.",
                 "concept_id": "care.corrosion-forensics.advanced",
                 "critical": true
               },
               "recovery_questions": [
                 {
                   "id": "a-care-corrosion-r1",
-                  "prompt": "Two users own the same steel; only one gets rust spots. What should you compare?",
+                  "prompt": "Two people use the same model of knife. Only one notices rust spots. What do you compare before assessing the alloy?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Only blade length"
+                      "text": "The edge angle used by the sharpener"
                     },
                     {
                       "id": "b",
-                      "text": "Only layer count"
+                      "text": "How often they touch up the edge"
                     },
                     {
                       "id": "c",
-                      "text": "Only handle weight"
+                      "text": "The pressure applied during cutting"
                     },
                     {
                       "id": "d",
-                      "text": "Exposure and care"
+                      "text": "Foods, washing, drying and storage"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Use corrosion location and timing to reconstruct the exposure history.",
+                  "explanation": "Time in contact with salty or acidic residue and moisture in a guard may explain why just one blade rusted.",
                   "concept_id": "care.corrosion-forensics.advanced",
                   "critical": true
                 },
                 {
                   "id": "a-care-corrosion-r2",
-                  "prompt": "Uniform staining follows repeated acidic-food prep with delayed cleaning. What does that suggest?",
+                  "prompt": "After slicing lemons, a Blue #2 blade shows an even grey patina with a few orange spots. How do you interpret the marks?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Care too slow for the exposure"
+                      "text": "A patina can develop, but the spots may be rust"
                     },
                     {
                       "id": "b",
-                      "text": "The tang is too short"
+                      "text": "The existing patina rules out rust on the blade"
                     },
                     {
                       "id": "c",
-                      "text": "The blade is too balanced"
+                      "text": "The grey colour proves the whole blade has rusted"
                     },
                     {
                       "id": "d",
-                      "text": "The sharpening stone is too flat"
+                      "text": "The two colours indicate different hardness levels in the steel"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Use corrosion location and timing to reconstruct the exposure history.",
+                  "explanation": "A grey patina can develop with use. If you see orange spots, stop using the knife and have the blade checked. A patina doesn’t prevent rust.",
                   "concept_id": "care.corrosion-forensics.advanced",
                   "critical": true
                 }
@@ -9612,7 +9612,7 @@
                 "points": [
                   "Wet-dry cycling can move natural handle materials and stress joints.",
                   "Repeated hard-board contact can accelerate dulling without any steel defect.",
-                  "Storage in closed damp spaces can create corrosion that is absent during open-air use."
+                  "A damp sheath can trap water against a blade and encourage corrosion even after washing."
                 ],
                 "takeaway": "Look for repeated environmental cycles before blaming inconsistent material quality."
               },
@@ -9671,7 +9671,7 @@
                 },
                 {
                   "id": "a-care-cycles-r2",
-                  "prompt": "Corrosion appears only after closed-sheath storage. What should be tested?",
+                  "prompt": "Rust appears only after you store the knife in a closed sheath. What do you check first?",
                   "options": [
                     {
                       "id": "a",
@@ -9679,7 +9679,7 @@
                     },
                     {
                       "id": "b",
-                      "text": "Storage moisture retention"
+                      "text": "Whether the sheath is trapping moisture"
                     },
                     {
                       "id": "c",
@@ -9691,7 +9691,7 @@
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Look for repeated environmental cycles before blaming inconsistent material quality.",
+                  "explanation": "An enclosed sheath can retain moisture. Check that the inside is dry before inserting a clean, dry blade.",
                   "concept_id": "care.environment-cycle.advanced",
                   "critical": true
                 }
@@ -9705,7 +9705,7 @@
             "questions": [
               {
                 "id": "a-care-mini-1",
-                "prompt": "Two users own the same steel; only one sees frequent rust spotting. What should be compared before blaming inconsistent alloy quality?",
+                "prompt": "Two knives made from the same steel are used in different kitchens. Only one frequently shows rust spots. What information do you collect first?",
                 "options": [
                   {
                     "id": "a",
@@ -9725,33 +9725,33 @@
                   }
                 ],
                 "correct": "c",
-                "explanation": "Corrosion symptoms depend strongly on exposure history, so usage and care must be compared first.",
+                "explanation": "Salt, acids and moisture can encourage corrosion. Compare cleaning, drying and storage before attributing the difference to the steel.",
                 "concept_id": "care.integrated.advanced",
                 "critical": true
               },
               {
                 "id": "a-care-mini-2",
-                "prompt": "Why is corrosion pattern useful diagnostically?",
+                "prompt": "Why is it useful to record where rust appears on a blade?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "It gives exact HRC"
+                    "text": "It reveals the total chromium content"
                   },
                   {
                     "id": "b",
-                    "text": "Location identifies exposure conditions"
+                    "text": "It helps identify what stayed in contact with the blade"
                   },
                   {
                     "id": "c",
-                    "text": "It proves carbide size"
+                    "text": "It identifies exactly which heat treatment was used"
                   },
                   {
                     "id": "d",
-                    "text": "It measures toughness"
+                    "text": "It tells you how long until the next sharpening"
                   }
                 ],
                 "correct": "b",
-                "explanation": "Use corrosion location and timing to reconstruct the exposure history.",
+                "explanation": "Rust under a sheath suggests moisture trapped in that area. Check this clue against how the knife was used and stored.",
                 "concept_id": "care.corrosion-forensics.advanced",
                 "critical": true
               },

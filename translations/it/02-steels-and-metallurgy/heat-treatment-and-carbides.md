@@ -1,5 +1,5 @@
 ---
-source_hash: 679cc20e24c6531d1cc5c72a549c0ec2d9cf6b98c522e89beaf3d13301402df8
+source_hash: a75d9530ab1b0fb5b2d999e374f47cbba5e14ba78fd4a1842f6f5fe61a997456
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -107,8 +107,8 @@ La corretta temperatura e durata dell'austenitizzazione dipendono quindi dall'ac
 <!-- tx-unit:112356089d367f775a7203f6a79861617e7e4cd6115e7ad1e8277b7cc377acca -->
 Alle temperature di austenitizzazione, l'acciaio esposto può reagire fortemente con l'aria. Può ossidarsi e può perdere carbonio dalla superficie, un processo chiamato **decarburazione**.
 <!-- /tx-unit -->
-<!-- tx-unit:44817318f467a55819ccc788809ce47312d93facaf0d211139c0813bd5331884 -->
-Un **forno sottovuoto** o un'altra atmosfera protettiva controllata riducono notevolmente queste reazioni. Nella produzione di coltelli ciò aiuta a preservare la chimica superficiale desiderata, limita ossidazione e calamina, mantiene più pulita la lama e offre un ambiente più controllato e ripetibile durante le fasi ad alta temperatura. Questi vantaggi sono particolarmente utili per acciai inossidabili e da utensili fortemente legati che richiedono temperature di indurimento impegnative.
+<!-- tx-unit:defddf3b62ad547f082adad7ded20bcf80af76b5818d01286c3d801e29475b5b -->
+Un **forno sottovuoto** o un’atmosfera protettiva controllata limitano l’ossidazione e la perdita di carbonio durante il riscaldamento. Questo aiuta il produttore a conservare la composizione chimica superficiale desiderata, a ridurre la calamina e a ripetere il trattamento in condizioni controllate. È particolarmente utile per gli acciai altolegati che richiedono temperature di tempra elevate. La protezione agisce all’interno del forno. In cucina la lama finita può comunque arrugginire se rimane bagnata.
 <!-- /tx-unit -->
 <!-- tx-unit:af59fbca33ae4b127bf47765a5550f633d5c0d8432898b0919fc91c300ca6ec7 -->
 Il trattamento termico sottovuoto è quindi un ulteriore strumento di controllo del processo utilizzato per ricavare quante più prestazioni utili possibile dall'acciaio scelto. Non sostituisce il ciclo di indurimento e non crea qualità da solo; permette di eseguire quel ciclo in condizioni più pulite e strettamente controllate.
@@ -125,8 +125,8 @@ Quando il raffreddamento è sufficientemente rapido, gran parte dell'austenite s
 <!-- tx-unit:915505c6de319c9cd03ba883f8867600d6949d8c1d0f4a4e8869ce72fa87ffb7 -->
 Questa distorsione è una delle principali ragioni per cui la martensite appena formata è così dura. Oppone una forte resistenza alla deformazione permanente, qualità utile sul filo di un coltello.
 <!-- /tx-unit -->
-<!-- tx-unit:a989eea3942787c9f82a5f6dd1e31523c8e43dfd76b285d41773531d1394495a -->
-La velocità di raffreddamento necessaria dipende dalla lega. Alcuni semplici acciai al carbonio richiedono un raffreddamento molto rapido. Acciai inossidabili e da utensili fortemente legati possono indurirsi con raffreddamenti più lenti perché i loro elementi di lega rendono l'austenite più resistente ad altre trasformazioni. Questa capacità è chiamata **temprabilità**.
+<!-- tx-unit:539de65c9569716fe1e3ffe2e8f1ea3d767b0bc993f7bb516cfd6f214baa9d87 -->
+La velocità di raffreddamento necessaria dipende dalla lega. Alcuni semplici acciai al carbonio richiedono un raffreddamento molto rapido. Alcuni acciai altolegati possono indurirsi con raffreddamenti più lenti perché i loro elementi di lega rendono l'austenite più resistente ad altre trasformazioni. Questa capacità è chiamata **temprabilità**.
 <!-- /tx-unit -->
 <!-- tx-unit:972f578ea40bb75a0a3ed58f434b0827dbf316a4ad0020602f59ad1bef6b5ec8 -->
 La martensite appena formata è molto dura ma anche fortemente tensionata e relativamente fragile. Normalmente non è la condizione finale desiderata in un coltello da cucina.
@@ -236,11 +236,11 @@ I carburi sono cristalli con composizioni chimiche differenti e le diverse famig
 <!-- tx-unit:644da0794772907106c38332d66a6ccd7bd2493c4748cf48faa02a1a0d22439e -->
 Nomi metallurgici come **M7C3**, **M23C6**, **M6C** e **MC** sono formule. La lettera **M** indica uno o più metalli. Per esempio, un carburo M23C6 ricco di cromo può contenere nelle proprie posizioni anche ferro, molibdeno o altri elementi metallici.
 <!-- /tx-unit -->
-<!-- tx-unit:307ae7f14bb7c7ac44bc77174801c49ca5641714069686560509b8c575887594 -->
+<!-- tx-unit:1ae73c5140aa22098c2849c824c86d69c83bc4afe4e3ef99dc86940cac54354a -->
 | Famiglia di carburi | Elementi tipici che li formano negli acciai per coltelli | Importanza pratica |
 |---|---|---|
 | **Cementite, Fe3C** | Ferro + carbonio | Comune negli acciai al carbonio e basso-legati; aumenta la resistenza all'usura ma è molto più morbida dei carburi di vanadio o niobio |
-| **M7C3 / M23C6 ricchi di cromo** | Principalmente cromo + carbonio, spesso con altri metalli | Aumentano la resistenza all'usura; il cromo legato in questi carburi non è disponibile per la passivazione dell'acciaio inossidabile |
+| **M7C3 / M23C6 ricchi di cromo** | Principalmente cromo + carbonio, spesso con altri metalli | Contribuiscono alla resistenza all’usura. Il cromo legato nei carburi non è disponibile per formare lo strato protettivo superficiale |
 | **MC ricchi di vanadio** | Vanadio + carbonio | Estremamente duri; aumentano fortemente la resistenza all'usura abrasiva e possono far lavorare lentamente gli abrasivi comuni |
 | **MC ricchi di niobio** | Niobio + carbonio | Estremamente duri; sostengono la resistenza all'usura e possono aiutare a mantenere fini le strutture di carburi nelle leghe adatte |
 | **M6C e carburi correlati di Mo/W** | Molibdeno e/o tungsteno con carbonio e altri metalli | Importanti in molti sistemi di acciai da utensili fortemente legati; contribuiscono alla resistenza all'usura e all'indurimento secondario |

@@ -1,5 +1,5 @@
 ---
-source_hash: 582612884bb013423ebfe7c93e2fdb7d8ab2fcad9ed353b3b155f69611c79852
+source_hash: 5b13b6ea9da167742488ba6172e01cd1c7dc05df3fbffaa9cd02f6dac4a26550
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -197,8 +197,8 @@ Het blijft natuurlijk hout en vraagt dus bescherming tegen langdurig nat worden 
 <!-- tx-unit:2939c78374c83ce57faa3dce892f8f4bfe9c031286561652d1d9304a2456df82 -->
 Ebbenhout komt van verschillende boomsoorten uit het geslacht *Diospyros*, vooral uit tropische gebieden van Afrika en Azië. Het heeft doorgaans een zeer donkere kleur, fijne nerf en hoge dichtheid.
 <!-- /tx-unit -->
-<!-- tx-unit:02bfd9400be2ee1fed65b99fac92b5c83721d949a4e980ff9802db44da920684 -->
-Deze eigenschappen maken een nauwkeurige, gladde afwerking mogelijk die goed past bij sobere geometrische vormen, zoals achthoekige Aziatische handvatten. Xinzuo gebruikt ebbenhout bij damastmessen en conventionele roestvaste staalseries.
+<!-- tx-unit:e52af50dfc0d700a6020ea2f18fec01af45acfc2598e0e4614ce78ba694e6ec0 -->
+Deze eigenschappen maken een nauwkeurige, gladde afwerking mogelijk en passen bij strakke geometrische vormen, waaronder achthoekige Aziatische handgrepen. Xinzuo combineert ebbenhouten handgrepen met zowel damastlemmeten als conventioneel opgebouwde lemmeten.
 <!-- /tx-unit -->
 <!-- tx-unit:2fffbe16669187472dfc6f50be870f4144cb92e8a408cc070d8ad662bac7b6fc -->
 De dichtheid helpt slijtvastheid en stabiel gedrag, maar voegt ook gewicht toe. Bescherm ebbenhout tegen weken, herhaald nat en droog worden en overdreven uitdrogen. Het is doorgaans duurder dan gewone houtsoorten.

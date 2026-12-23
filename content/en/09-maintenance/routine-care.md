@@ -33,7 +33,7 @@ Hand washing is the safest general rule for quality kitchen knives, even when th
 
 ## Stainless steel still needs care
 
-Stainless steel tolerates moisture better than reactive carbon steel, but *stainless* does not mean *corrosion-proof*. Salt, chlorides, acidic residue and long wet storage can still cause staining or pitting.
+**Even stainless steel can rust.** A German 1.4116 blade resists corrosion better than a reactive carbon steel such as Blue Steel No. 2. Salt, acidic residues and prolonged moisture can still leave marks or tiny pits. After filleting fish or slicing a lemon, wash either knife by hand and dry it straight away, including the edge and the area where the blade meets the handle.
 
 Treat a small stain as a sign that care is needed, not as proof of defective steel. Clean and dry the blade, identify whether salt, acid or prolonged moisture caused it, and avoid repeating the exposure.
 
@@ -89,7 +89,7 @@ Inspect the handle occasionally for cracks, looseness or gaps where food and moi
 
 ## What about oiling the blade?
 
-A stainless kitchen knife that is washed, dried and used regularly usually needs no oil for normal indoor storage.
+If you use a 1.4116 kitchen knife regularly, hand wash it and dry it thoroughly after each use. It usually needs no oil for storage in a dry kitchen.
 
 Reactive carbon steel, long-term storage or humid conditions may justify a very thin protective film. Use only a food-safe product suitable for kitchen blades and wipe off excess before using the knife with food.
 

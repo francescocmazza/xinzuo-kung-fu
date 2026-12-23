@@ -1,5 +1,5 @@
 ---
-source_hash: d88abb4c72933a88d8fc0fbe288b373e868973ef07073039807a93eb2974c172
+source_hash: bfab6c5ee4315d6b76cdea22a3f9c9e0b4483dc242e9b847ba7a663e8095588b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Twee messen van nominaal dezelfde staalsoort kunnen daarom heel verschillend zij
 <!-- tx-unit:4231f91c0091000f4d2744a80ce3f45f4bd156ce81177df0f9cf1901ae9d1e78 -->
 Houd drie beginselen in gedachten: geen legeringselement werkt alleen; meer is niet automatisch beter; en de samenstelling schept mogelijkheden die door warmtebehandeling en lemmetgeometrie moeten worden omgezet in nuttige prestaties.
 <!-- /tx-unit -->
-<!-- tx-unit:b2022ea00fd979b0177f25cec3766d427d7b4c837ff25ebb847802554603104b -->
-Het assortiment van Xinzuo maakt die wisselwerking concreet. Het bevat chroomrijke roestvaste staalsoorten, 10Cr15CoMoV met kobalt, 14Cr14MoVNb met niobium, 14C28N met stikstof, Blue Steel No. 2 met wolfraam en poederstaalsoorten zoals SRS13, M390 en ZDP-189. Elk is een andere metallurgische samenstelling voor een andere balans van eigenschappen.
+<!-- tx-unit:05b3df6a6b96070284b4024d853397ffa2ffd9ab3798a23d810f772617fc8b54 -->
+Het assortiment van Xinzuo maakt die wisselwerking concreet. Het bevat chroomrijke staalsoorten, 10Cr15CoMoV met kobalt, 14Cr14MoVNb met niobium, 14C28N met stikstof, Blue Steel No. 2 met wolfraam en poederstaalsoorten zoals SRS13, M390 en ZDP-189. Elk is een andere metallurgische samenstelling voor een andere balans van eigenschappen.
 <!-- /tx-unit -->
 <!-- tx-unit:c56f29ef7385acdb099e7dec3125e305aeb135365671f9157361edf40cde65dc -->
 ## Hoe elk element staal beïnvloedt
@@ -75,23 +75,23 @@ Hoeveel koolstof in die ruimten kan blijven, verandert met de temperatuur en de 
 <!-- tx-unit:0c1f740ce2e68819308dfd146c5fc620a6111ed33610433bd65492446aa6fe39 -->
 Koolstof heeft dus twee heel verschillende functies in staal. Het kan opgelost blijven in de ijzermatrix, zoals in austeniet of martensiet, of deel uitmaken van een afzonderlijk carbidekristal. De warmtebehandeling helpt bepalen hoe koolstof over die toestanden wordt verdeeld. De volgende hoofdstukken leggen die veranderingen uitgebreid uit.
 <!-- /tx-unit -->
-<!-- tx-unit:0c30dfc0c3db1518a710373e51c427ca55573f983dcf71b2f40ed3ee9bdfe696 -->
-Meer koolstof kan een hogere hardheid en slijtvastheid mogelijk maken, maar alleen binnen de balans van de volledige legering en de warmtebehandeling. Te veel carbiden of een ongunstige matrix kunnen de taaiheid verminderen, het slijpen vertragen en bij roestvast staal chroom binden in chroomrijke carbiden.
+<!-- tx-unit:2f87864cfe96e1098c7b5f4dcb8c99e508886cb84d1a5cf4c7c6b1815db9f721 -->
+Meer koolstof kan een lemmet harder en slijtvaster maken. Het resultaat hangt af van de andere legeringselementen en de warmtebehandeling. Een groot volumeaandeel aan carbiden kan de taaiheid verminderen en het slijpen vertragen.
 <!-- /tx-unit -->
-<!-- tx-unit:8b6a928a47a5b13468be001688f6267c344193ef97a2899938c7c1f59f5d0794 -->
-De wisselwerking tussen koolstof en chroom is bijzonder belangrijk. Koolstof ondersteunt de hardheid; chroom de corrosiebestendigheid. Meer koolstof kan meer chroom vastleggen in carbiden, waardoor minder beschikbaar blijft voor passivering. Een koolstofrijk roestvast messenstaal heeft dus voldoende chroom en een geschikte warmtebehandeling nodig om sterke corrosiebestendigheid te behouden.
+<!-- tx-unit:c7fe233fe4d6766d738680001ba4652144be799fa090d9617c4bbf01993c4a33 -->
+De wisselwerking tussen koolstof en chroom helpt verklaren waarom twee messen soms in een verschillend tempo slijten of roesten. Harde chroomcarbiden maken de snede beter bestand tegen schurende slijtage. Het chroom dat in deze carbiden is gebonden, is niet meer beschikbaar om het omringende staal tegen corrosie te beschermen.
 <!-- /tx-unit -->
-<!-- tx-unit:8aaa6889c947df301099d2d528dab4cfc0435bca0c38be9cbe191c85d1a68c23 -->
-## Chroom: de basis van roestvast gedrag
+<!-- tx-unit:409c5cc68683ccb5ee5ac2f587d842dafe96fcff065b400e3d3a4234ebd1ecc2 -->
+## Hoe chroom het lemmet tegen corrosie helpt beschermen
 <!-- /tx-unit -->
-<!-- tx-unit:1a12ce8ebb2de5c0719268a868aea2766489dce534386607404eaa620faa067b -->
-Chroom maakt roestvast staal mogelijk. De algemeen gebruikte grens is **minstens 10,5 massaprocent chroom**. Dit deelt het staal in een categorie in, maar garandeert niet dat alle staalsoorten boven die grens even corrosiebestendig zijn.
+<!-- tx-unit:4202a80115b563f1956907e6a2f85b95ee231c94e285fa0183ff30b7d0287092 -->
+Volgens een gangbare definitie bevat roestvast staal **minstens 10,5 massaprocent chroom en hoogstens 1,2 massaprocent koolstof**. Deze grenswaarden beschrijven de samenstelling van het staal. Ze vertellen je niet hoeveel chroom er beschikbaar is om het lemmet te beschermen of hoelang het nat mag blijven.
 <!-- /tx-unit -->
 <!-- tx-unit:70811595dccd7144e297df2812fa3530c818e9a227fef824d6d5f21a7382a13d -->
 Chroom werkt door **passivering**: er ontstaat een heel dun beschermend, chroomrijk oxidelaagje aan het oppervlak. Dat laagje helpt het onderliggende ijzer van de omgeving af te schermen. Als het wordt bekrast, vormt het zich doorgaans opnieuw wanneer voldoende chroom en zuurstof beschikbaar zijn.
 <!-- /tx-unit -->
-<!-- tx-unit:9306516eea83290859a63170ab81e6325b7c2fb3f80c69e117cd484f39e7431c -->
-Dit verklaart zowel het nut als de beperking van het woord *roestvast*. Door de passieve laag verdraagt het lemmet normaal keukenvocht vaak goed, maar zout, langdurig vocht, zuren en verontreinigingen kunnen de laag nog altijd beschadigen.
+<!-- tx-unit:be7fd6d0d9b1836abcc5e56edbfbf68aa87067612c353e9a92e57e7be050ea67 -->
+Wat betekent *roestvast* als je een mes koopt? Een lemmet van Duits DIN 1.4116 of Sandvik 14C28N is goed bestand tegen corrosie, maar **ook roestvast staal kan roesten**. Zout, zure voedselresten en langdurig contact met vocht kunnen de beschermlaag aantasten. Was het mes na het snijden van een citroen of het fileren van vis met de hand en droog het meteen af.
 <!-- /tx-unit -->
 <!-- tx-unit:fc409334886d84debbb235a25478b49aa606bebf203c69afc59b9999b06441c0 -->
 Het nominale chroomgehalte laat niet zien hoeveel chroom voor passivering overblijft. Chroom dat in carbiden vastzit, kan niet volledig bijdragen aan de beschermende laag. Naarmate er meer koolstof is, kan meer chroom in carbiden worden gebonden. Twee staalsoorten met hetzelfde nominale chroomgehalte kunnen daardoor verschillend corroderen.
@@ -102,8 +102,8 @@ Warmtebehandeling verandert dit evenwicht opnieuw. Tijdens **austenitiseren**, d
 <!-- tx-unit:0234d602bce50d30821121777759e00ba95ad39960d15656c1aa363167e3349c -->
 Corrosiebestendigheid komt voort uit het hele systeem: chroom, koolstof, opgelost chroom, carbiden, molybdeen, stikstof, warmtebehandeling, oppervlakteafwerking en omgeving.
 <!-- /tx-unit -->
-<!-- tx-unit:191a22ef0124ffe5fac6f9f7e411a93fe40b53ba792de8658eb314f79261bf3a -->
-De geschiedenis van roestvast bestek illustreert die chemie. In 1913 maakte Harry Brearley in Sheffield een chroomstaal met ongeveer 12,8 procent chroom en 0,24 procent koolstof, dat nauw verbonden raakte met de praktische geboorte van roestvast bestek. Andere onderzoekers hadden eerder al corrosiebestendige ijzer-chroomlegeringen bestudeerd, maar Brearleys werk hielp het principe in een dagelijks voordeel om te zetten. De legering was niet immuun voor corrosie; ze was gemakkelijker te onderhouden doordat het oppervlak een stabiele passieve laag kon vormen.
+<!-- tx-unit:db47e0fac7ce3c27f395c7b7f73c0f040d0460183d2d44642d1232708f654a95 -->
+In 1913 maakte Harry Brearley in Sheffield staal met ongeveer 12,8% chroom en 0,24% koolstof. Andere onderzoekers hadden al corrosiebestendige ijzer-chroomlegeringen bestudeerd, maar Brearley hielp die kennis toe te passen bij de productie van bestek. Door de stabiele passieve laag waren de messen gemakkelijker te onderhouden, al konden ze nog steeds roesten.
 <!-- /tx-unit -->
 <!-- tx-unit:515de3daecfdfd450fd419f394d560eaecf2cc7c718921ebd9715e24a1566b6c -->
 Chroom kan ook harde carbiden vormen die de slijtvastheid verhogen. Maar een chroomatoom dat in een carbide is gebonden, kan niet tegelijk beschikbaar zijn in de matrix voor passivering. Die concurrentie laat duidelijk zien dat legeringsontwerp om een balans draait.
@@ -114,8 +114,8 @@ Chroom kan ook harde carbiden vormen die de slijtvastheid verhogen. Maar een chr
 <!-- tx-unit:08145bc1b76d185814d11487fc126268cd8c9bafeb93e4e0c50aa5bd803746d2 -->
 Molybdeen heeft verschillende nuttige ondersteunende functies. Het verbetert de **doorhardbaarheid**: het vermogen van staal om bij afkoeling na de hoge hardingstemperatuur betrouwbaar de beoogde harde structuur te vormen. Het helpt ook de sterkte en stabiliteit bij hoge temperaturen te behouden.
 <!-- /tx-unit -->
-<!-- tx-unit:7741e3b6591e6265d7a4fd3952906faea8aaca2828e7bf033e7ddcbda150e830 -->
-In roestvast staal verbetert molybdeen de weerstand tegen plaatselijke corrosie zoals **putcorrosie**, waarbij kleine plekken worden aangetast en minuscule putjes in het oppervlak ontstaan. Het versterkt de bescherming van chroom, maar vervangt die niet.
+<!-- tx-unit:973016016759a21f7e0f966a15f6397413b72507e193a3a4961355d7d996841d -->
+Molybdeen kan de weerstand tegen plaatselijke corrosie verbeteren in staal dat chroom bevat. Een voorbeeld is **putcorrosie**, waarbij kleine holtes in het oppervlak ontstaan. Molybdeen helpt de beschermende werking van chroom te versterken.
 <!-- /tx-unit -->
 <!-- tx-unit:63a39d4375b61dfa06bfa70548ec9e744267461f99aa180a470eeb44966e7d64 -->
 Dat helpt verklaren waarom staalsoorten met vergelijkbare chroomgehalten anders reageren op zout en vocht. Molybdeen kan ook invloed hebben op het geschikte bereik van warmtebehandelingsomstandigheden en bij sommige legeringen op slijtagegedrag. Daartegenover staan hogere materiaalkosten en meer complexiteit.
@@ -177,8 +177,8 @@ Bij veel met damast beklede messen liggen de patroonvormende lagen rond een afzo
 <!-- tx-unit:12b1571a4fa88d06dcb6b3bfacad6f4103815b68151458ef2d779d5907d4fcac -->
 Stikstof kan sommige functies van koolstof vervullen terwijl meer chroom beschikbaar blijft voor corrosiebestendigheid. In geschikte staalsoorten draagt het bij aan de hardheid en kan het **nitriden** vormen, harde verbindingen die ontstaan wanneer stikstof zich aan bepaalde metalen bindt. Nitriden lijken in beginsel op carbiden, maar bevatten stikstof in plaats van koolstof.
 <!-- /tx-unit -->
-<!-- tx-unit:7576681d379cf6f0cc5e368d9fb3ea4e12c4a5d5913f8dc2ca77578960697e96 -->
-Dat kan fijn snijgedrag combineren met sterke roestbestendigheid. Sandvik 14C28N, gebruikt door Xinzuo, is een toegankelijk voorbeeld van een messenstaal dat is ontworpen rond een beheerste balans tussen koolstof en stikstof, in plaats van het koolstofgehalte zo hoog mogelijk te maken.
+<!-- tx-unit:d368393cbd0d319668c7e6eb1814fedf92275fbc9ab0af44ccd1d8c78915bb58 -->
+Sandvik 14C28N is een voorbeeld van dit evenwicht in het assortiment van Xinzuo. Door het gehalte aan koolstof en stikstof zorgvuldig af te stemmen, kan het staal een fijne, stabiele snede combineren met een goede corrosiebestendigheid.
 <!-- /tx-unit -->
 <!-- tx-unit:f5ff664ce708ca2f4a432ad7da551b8d7b5553c6769bd012c890bcedb2da0624 -->
 Stikstofgelegeerde staalsoorten vereisen gecontroleerde industriële staalproductie. Hun uiteindelijke prestaties hangen nog steeds af van warmtebehandeling en geometrie.

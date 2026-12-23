@@ -1,5 +1,5 @@
 ---
-source_hash: f97cde95387fde988172c55f8ce473be0d656fbaeeaf6482c9f7de7516fcce5c
+source_hash: fdc0b542661d1c659e8d5ccd553dab76dfeb42b795e496faa4d92858463db85c
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -197,8 +197,8 @@ Il nécessite tout de même les soins d’un bois naturel : éviter l’immersio
 <!-- tx-unit:8e5f90cf9b87a2a972e9843d25bc223ef5ea258b8623985c365fc4acb05bd3ac -->
 L’ébène provient de plusieurs espèces du genre *Diospyros*, principalement des régions tropicales d’Afrique et d’Asie. Il se distingue par sa couleur très sombre, son grain fin et sa forte densité.
 <!-- /tx-unit -->
-<!-- tx-unit:36eeda0a36589a1dda601db4ef167fc1f01395c37822508334ece3bf4be703b2 -->
-Ces propriétés donnent des surfaces précises et lisses qui conviennent aux formes géométriques sobres, notamment aux manches asiatiques octogonaux. Xinzuo utilise l’ébène sur des lames Damas et des aciers inoxydables classiques.
+<!-- tx-unit:2bb43fc08a264281849b342e1eee042cbd5a08901219ead59c99a0398f275336 -->
+Ces propriétés permettent d’obtenir des surfaces lisses et précises et se prêtent aux formes géométriques sobres, notamment aux manches asiatiques octogonaux. Xinzuo associe des manches en ébène aussi bien à des lames en acier de Damas qu’à des lames de construction classique.
 <!-- /tx-unit -->
 <!-- tx-unit:b479b379766ddda7dfba691492454229d46ddc80c9130e4c26f2f556a3f91d87 -->
 Sa densité favorise résistance à l’usure et stabilité, mais augmente le poids. Il faut le protéger de l’immersion, des cycles répétés humide-sec et du dessèchement excessif. Son coût dépasse généralement celui des bois courants.

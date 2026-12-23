@@ -1,5 +1,5 @@
 ---
-source_hash: 63981e07cd5010f388d0a515b415a0284ff08adc59878ca7df2853580ad4ef7a
+source_hash: 39dc5fede48a9d97bd476843c2bf7dc130848f1235114cddb15efac64caf355e
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -44,8 +44,8 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- tx-unit:e8fe4eb1644bc0224e515930f0f8696da2031fc957af18bb506bd105c3bcd19c -->
 ## 不锈钢也需要保养
 <!-- /tx-unit -->
-<!-- tx-unit:5d2c505ca6efa7da3a2d19dc2a438ceedf916358963475d3e5cf905b1c9bab1d -->
-不锈钢比活性较高的碳钢更耐湿，但“不锈”并不等于“不会腐蚀”。盐、氯化物、酸性残留物和长期潮湿存放仍然可能让不锈钢刀身出现斑点或点蚀。
+<!-- tx-unit:eb8daa1cbd84c6384f54728d95a9bed5f57ed30cb241decd139f0b386af9e879 -->
+**不锈钢也会生锈。** 德国 1.4116 刀身通常比青纸二号钢这类活性较高的碳钢更耐腐蚀。但盐、酸性残留物和长时间受潮仍可能留下斑痕或微小的蚀坑。剔下鱼片或切完柠檬后，无论用的是哪一种钢，都要立即手洗并擦干刀身，包括刃口和刀身与刀柄相接的部位。
 <!-- /tx-unit -->
 <!-- tx-unit:58a7ab2d3815334b1b342b15e621dd0fb165ec99a2607f41701f4cbca126e16b -->
 小斑点首先应该被看作需要改善保养的信号，而不是钢材有缺陷的证明。清洁并擦干刀身，判断原因是否来自盐、酸或长时间受潮，然后避免重复同样的暴露条件。
@@ -126,8 +126,8 @@ Pakka wood、Micarta、G10、树脂复合材料和碳纤维复合材料，通常
 <!-- tx-unit:bd7873f5cc5d24a09ce0a2ed3221a8e4751e10c22c6000f62ff6106580f678eb -->
 ## 刀身需要上油吗？
 <!-- /tx-unit -->
-<!-- tx-unit:ced6c6c52f6cd179567a9207d1ca1ed4b2675a00e998231b1342c3be49f80664 -->
-一把经常使用、清洗后彻底擦干的不锈钢厨房刀，在普通室内存放条件下一般不需要给刀身上油。
+<!-- tx-unit:46317e2ef1351fc2cdafd0fc6e5da7836cba6cd706ce63e3feb331b0bb3b3bdc -->
+如果你经常使用 1.4116 厨房刀，每次使用后都应手洗并彻底擦干。存放在干燥的厨房里时，通常无需额外涂油。
 <!-- /tx-unit -->
 <!-- tx-unit:88541a318fb1d937f717d2d951151cc75d684ef6d5cfd9c5da85762b3a1565fb -->
 对于活性碳钢、长期存放或非常潮湿的环境，可以考虑涂极薄的保护膜。只能使用适合厨房刀具且食品接触安全的产品，并在再次接触食物前擦去多余油膜。

@@ -1,5 +1,5 @@
 ---
-source_hash: bdc2214ca803b636bce88afbfff07b57ef80157da9db54b00098abe1d1ac24e3
+source_hash: 53df92bdef878bb3edad239b8c6d7cad2d71a6f89cdc54d7f507b59f4da4b587
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -107,8 +107,8 @@ Les bons paramètres d’austénitisation dépendent donc de l’acier et de l�
 <!-- tx-unit:9e5d2bae8468a8b7804648fad38a59992682fe80a7936a04956249f4208bcf79 -->
 Aux températures d’austénitisation, l’acier exposé à l’air peut réagir fortement. Il peut s’oxyder et perdre du carbone en surface : c’est **la décarburation**.
 <!-- /tx-unit -->
-<!-- tx-unit:c72d2ca8a9275f7b8325225d22af2ed281f02d5c8d5a845a643a06385cbd8942 -->
-Un **four sous vide**, ou une autre atmosphère protectrice contrôlée, réduit fortement ces réactions. En coutellerie, cela préserve mieux la composition superficielle, limite oxydation et calamine, maintient la lame plus propre et offre au spécialiste un environnement plus maîtrisé et reproductible pendant les étapes à haute température. Ces avantages sont particulièrement précieux avec les inox fortement alliés et les aciers à outils exigeant de hautes températures de durcissement.
+<!-- tx-unit:1e360a41affe836a955d20730e9f2c872754618578ae2275f0276f0362cadb74 -->
+Un **four sous vide** ou une atmosphère protectrice contrôlée limite l’oxydation et la perte de carbone pendant le chauffage. Le fabricant peut ainsi préserver la composition chimique recherchée en surface, limiter la formation de calamine et reproduire le procédé dans des conditions maîtrisées. C’est particulièrement utile pour les aciers fortement alliés qui exigent des températures de trempe élevées. Cette protection agit dans le four. Une fois en cuisine, la lame terminée peut rouiller si on la laisse humide.
 <!-- /tx-unit -->
 <!-- tx-unit:10d1a624022f01d0d8125f611eee0ea43331254784dee18e0e102e1de94cd16e -->
 Le traitement sous vide est donc une étape supplémentaire de maîtrise des procédés permettant de tirer le meilleur parti de l’acier choisi. Il ne remplace pas la recette de durcissement et ne crée pas la qualité à lui seul ; il permet d’exécuter cette recette dans des conditions plus propres et mieux maîtrisées.
@@ -125,8 +125,8 @@ Lorsque le refroidissement est suffisamment rapide, une grande partie de l’aus
 <!-- tx-unit:6f18268b5327999e43275416290920126f5c4623331daf014394de8b61fbf93f -->
 Cette distorsion explique largement pourquoi la martensite fraîche est si dure. Elle résiste fortement à la déformation permanente, propriété utile pour le tranchant.
 <!-- /tx-unit -->
-<!-- tx-unit:3a06ed749fe1130872b1fc9cfde63614f526af49edcfc10f0989027faa6bc7bd -->
-La vitesse de refroidissement nécessaire dépend de l’alliage. Certains aciers au carbone simples exigent un refroidissement très rapide. Les inox et aciers à outils fortement alliés peuvent durcir à des vitesses plus faibles, car leurs éléments d’alliage rendent l’austénite plus résistante aux transformations concurrentes. Cette aptitude est appelée **trempabilité**.
+<!-- tx-unit:7c463571d8866dff34f10d8dcfa8d9c8522f6e55bf72fd94000c99f7fe456583 -->
+La vitesse de refroidissement requise dépend de l’alliage. Certains aciers au carbone simples exigent un refroidissement très rapide. Certains aciers fortement alliés peuvent durcir même si le refroidissement est plus lent, car leurs éléments d’alliage freinent les autres transformations de l’austénite. Cette aptitude porte le nom de **trempabilité**.
 <!-- /tx-unit -->
 <!-- tx-unit:5c96ab24347a0ed337dd2434e384d0d2b998c9ab0318ceb60b626b9a6c6d6ff5 -->
 La martensite fraîche est très dure, mais aussi fortement contrainte et relativement fragile. Ce n’est normalement pas l’état final souhaité pour un couteau de cuisine.
@@ -236,15 +236,15 @@ Les carbures sont des cristaux de compositions chimiques différentes, et leurs 
 <!-- tx-unit:1e66a5e500a0340d4f0f970ef5562c1905be7c0897bc094762f75bf05affd7dd -->
 Les appellations métallurgiques **M7C3**, **M23C6**, **M6C** et **MC** sont des formules. La lettre **M** désigne un ou plusieurs métaux. Un carbure M23C6 riche en chrome peut ainsi contenir aussi du fer, du molybdène ou d’autres éléments métalliques sur certains sites.
 <!-- /tx-unit -->
-<!-- tx-unit:5b9dbdab6424a483fb3550182501ae215441210809695ba3f2a82ed8092ea46b -->
-| Famille de carbures | Éléments formateurs typiques dans les aciers de coutellerie | Importance pratique |
+<!-- tx-unit:afe22d46b09a803eccb49d4ad782124528bb97f97eccdbb26c3ba7901b2f7241 -->
+| Famille de carbures | Éléments qui les forment généralement dans les aciers de coutellerie | Importance pratique |
 |---|---|---|
-| **Cémentite, Fe3C** | Fer + carbone | Courante dans les aciers au carbone et faiblement alliés ; contribue à l’usure, mais est bien moins dure que les carbures de vanadium ou de niobium |
-| **M7C3 / M23C6 riches en chrome** | Surtout chrome + carbone, souvent avec d’autres métaux | Augmentent la résistance à l’usure ; le chrome immobilisé n’est plus disponible pour la passivation inoxydable |
-| **MC riches en vanadium** | Vanadium + carbone | Extrêmement durs ; augmentent fortement l’usure abrasive et ralentissent les abrasifs ordinaires |
-| **MC riches en niobium** | Niobium + carbone | Extrêmement durs ; favorisent la résistance à l’usure et peuvent contribuer à une structure de carbures fine dans des alliages adaptés |
-| **M6C et carbures Mo/W apparentés** | Molybdène et/ou tungstène, carbone et autres métaux | Importants dans de nombreux aciers à outils fortement alliés ; favorisent résistance à l’usure et durcissement secondaire |
-| **Carbures fins de revenu** | Composition variable selon acier et température de revenu | Très petits carbures formés au revenu qui renforcent ou stabilisent la matrice martensitique |
+| **Cémentite, Fe3C** | Fer + carbone | Courante dans les aciers au carbone et les aciers faiblement alliés. Elle accroît la résistance à l’usure mais reste bien moins dure que les carbures de vanadium ou de niobium |
+| **M7C3 / M23C6 riches en chrome** | Surtout chrome + carbone, souvent avec d’autres métaux | Améliorent la résistance à l’usure. Le chrome lié aux carbures n’est plus disponible pour former le film protecteur en surface |
+| **MC riches en vanadium** | Vanadium + carbone | Extrêmement durs. Ils renforcent considérablement la résistance à l’usure abrasive et peuvent ralentir l’action des abrasifs courants |
+| **MC riches en niobium** | Niobium + carbone | Extrêmement durs. Ils améliorent la résistance à l’usure et peuvent aider les carbures à rester fins dans certains alliages |
+| **M6C et carbures apparentés de Mo/W** | Molybdène et/ou tungstène avec du carbone et d’autres métaux | Importants dans de nombreux aciers à outils fortement alliés. Ils contribuent à la résistance à l’usure et au durcissement secondaire |
+| **Carbures fins de revenu** | Composition variable selon l’acier et la température de revenu | Très petits carbures qui se forment pendant le revenu et renforcent ou stabilisent la matrice martensitique |
 <!-- /tx-unit -->
 <!-- tx-unit:59f7a9cd5e7e53e45d13fd63a4f935049c87378a0f2bbf1babcbe94b43473be6 -->
 Ce sont des familles, pas la promesse que chaque acier contenant un élément formera un carbure pur distinct de cet élément. Selon la composition et le traitement thermique, un élément peut rester dissous dans la matrice, entrer dans une autre famille de carbures ou former une phase différente.

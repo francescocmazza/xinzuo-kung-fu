@@ -1,5 +1,5 @@
 ---
-source_hash: d4458ebf8d0c14b9914dd94e2bc8060f41910aa07ff8baafe2b7a66213c5600a
+source_hash: 94dbe842b18aba802915457441d0913fd5c3a0a2b9b7967cccbd874e5a5a31c8
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -11,8 +11,8 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- tx-unit:1298a62d38519d507e8ecb64e2cccae429ae5cb7cd5e488a47e905d10405a326 -->
 Partiamo dal lavoro che il tagliente deve svolgere. Una lunga sessione di affettatura, il contatto ripetuto con alimenti acidi e il lavoro occasionale vicino alle articolazioni impongono all'acciaio esigenze diverse. HRC, tenuta del filo e prezzo della lega descrivono soltanto una parte del problema.
 <!-- /tx-unit -->
-<!-- tx-unit:914b529eac6b1e3c8595ba78784a98ad7ba9021b71e05ecec50ea039b6a16951 -->
-Un acciaio può mantenere il filo molto a lungo ma richiedere abrasivi impegnativi. Un altro può essere facile da affilare ma necessitare di manutenzione più frequente. Un acciaio con elevata resistenza alla corrosione può essere adatto a una cucina molto intensa, mentre un acciaio al carbonio reattivo può essere preferito da chi apprezza una buona risposta all'affilatura ed è disposto a pulire e asciugare subito la lama.
+<!-- tx-unit:a4e0e1ffdaec56e226a3ffd9938f36b1213b26a479ee1facd7ae451550f996dc -->
+Un acciaio può mantenere il filo a lungo ma richiedere un abrasivo più efficace. Un altro può essere facile da affilare e richiedere ritocchi più frequenti. Chi taglia spesso agrumi può preferire un acciaio che resiste bene alla corrosione. Chi ama affilare sulle pietre ad acqua può apprezzare la risposta di un acciaio al carbonio reattivo. In entrambi i casi, lava e asciuga subito il coltello.
 <!-- /tx-unit -->
 <!-- tx-unit:0e316766f4de4d61d5814c8a46f93621154e3ca55322738c78efb1b4c36bdbcf -->
 La domanda utile è:
@@ -56,8 +56,8 @@ La risposta all'affilatura descrive quanto facilmente e prevedibilmente un abras
 <!-- tx-unit:15f2f1c438fca9b9a4a521558d173bd07f865059c0e3fcd9b583abddd5c95b49 -->
 Una matrice più dura resiste maggiormente all'abrasione, ma i carburi possono contare ancora di più. Elevati volumi di carburi molto duri rallentano l'asportazione di materiale e possono richiedere abrasivi ceramici o diamantati efficienti. Conta anche il comportamento della bava di affilatura. Un acciaio può formare una bava piccola e netta che si stacca con facilità; un altro può creare un tenace filo di bava che richiede più lavoro per essere eliminato.
 <!-- /tx-unit -->
-<!-- tx-unit:eab108ac827109abea96684a89ecc61430901be1961fcb44f46a5869f33001da -->
-La scorciatoia **“un acciaio più morbido è più facile da affilare” non è affidabile**. Un acciaio inossidabile moderatamente morbido può essere tollerante nell'uso senza offrire un riscontro chiaro su una pietra ad acqua. Un acciaio ad alto tenore di carbonio ben trattato termicamente può avere un HRC molto più elevato e tuttavia abradersi rapidamente, offrire un feedback netto e consentire una rimozione pulita della bava di affilatura.
+<!-- tx-unit:33f5005f9aa158e54b0ce0e3f92fb2098246a72f40a4a31a09548f7ae5770984 -->
+La regola **“un acciaio più morbido è più facile da affilare” ha molte eccezioni**. Un acciaio di durezza moderata può tollerare bene i piccoli errori durante il taglio, ma rendere difficile sentire come lavora la pietra ad acqua. Un acciaio ad alto tenore di carbonio ben trattato termicamente può avere una durezza HRC molto più elevata e tuttavia lasciarsi affilare facilmente, offrire un riscontro netto sulla pietra e permettere di rimuovere bene la bava.
 <!-- /tx-unit -->
 <!-- tx-unit:739e6a26692b621b8ee941f6d2f5e9ec198c22bf15f8fc24bfb97b5a390a1c0c -->
 Il DIN 1.4116 mostra bene questa differenza. Nei coltelli da cucina viene spesso utilizzato a durezza moderata, caratteristica che può renderlo tollerante nell'uso quotidiano. Ciò non significa che l'acciaio sia intrinsecamente facile da affilare. A seconda del trattamento termico, della geometria e dell'abrasivo, può sviluppare una bava di affilatura tenace e dare sulla pietra una sensazione meno pulita rispetto a un acciaio al carbonio semplice e fine. **Il Blue Steel No. 2 (Aogami #2) può rispondere con grande prontezza a pietre ad acqua adatte, pur essendo normalmente utilizzato a durezze molto più elevate.**
@@ -75,11 +75,11 @@ I due aspetti si influenzano, ma non sono la stessa proprietà.
 <!-- tx-unit:64e79441e0591f76560cf5e2f4d902f6d61aa859de207ff7bc5a127ab5f54b01 -->
 ## 3. Resistenza alla corrosione: che cosa significa “inossidabile”
 <!-- /tx-unit -->
-<!-- tx-unit:44452fd71b9b20b601da33311cf3d89e42358d402c8871c0a89170de3224d34f -->
-La resistenza alla corrosione è la capacità di una lama di resistere a umidità, ossigeno, sale, acidi e altre sostanze incontrate durante l'uso.
+<!-- tx-unit:7f4d2ca2fcdeae9c4fa555b60e6312c5349a00550fadb35916b366d26c872ec7 -->
+**Anche l’acciaio inossidabile può arrugginire.** La resistenza alla corrosione indica quanto bene l’acciaio sopporta il contatto con umidità, sale e residui di alimenti acidi. Dopo aver tagliato un limone, su una lama possono comparire macchie prima che sull’altra, anche se entrambe erano affilate altrettanto bene.
 <!-- /tx-unit -->
-<!-- tx-unit:d59b11a29f2fa9937b9156d395a1825f2ac4013bb19bfa63c383c44fb7863dea -->
-La soglia compositiva ampiamente utilizzata per definire un acciaio inossidabile è **almeno il 10,5% di cromo in massa**. Questa soglia classifica l'acciaio; non significa che tutti gli acciai al di sopra di essa resistano alla corrosione nello stesso modo.
+<!-- tx-unit:31e5c582cf7da0ccb2a7c948a329b23339530b871c742bd2b627d132d2fb124d -->
+Una definizione tecnica comune degli acciai inossidabili prevede **almeno il 10,5% di cromo e al massimo l’1,2% di carbonio in massa**. La sola percentuale di cromo non basta a prevedere come si comporterà il filo in cucina.
 <!-- /tx-unit -->
 <!-- tx-unit:09c3d8ed7a0b3cf2689721c5a18ab5a370faa9659b3f03738bcb90d7fa1c75f4 -->
 Il cromo agisce soprattutto tramite **passivazione**. Ciò significa che una quantità sufficiente di cromo sulla superficie forma uno strato di ossido protettivo estremamente sottile che rallenta l'ulteriore corrosione. Se viene graffiato, il film può riformarsi quando tornano condizioni favorevoli.
@@ -87,8 +87,8 @@ Il cromo agisce soprattutto tramite **passivazione**. Ciò significa che una qua
 <!-- tx-unit:bd5ea42d390468e1d9f284953a83ddbbedf96b873c33875c2ad02f72d7ff7f82 -->
 La parola chiave è *disponibile*. Il cromo disciolto nella matrice può sostenere la passivazione; quello legato nei carburi è meno disponibile per questo compito. Tenore di carbonio, trattamento termico, molibdeno, azoto, finitura superficiale e ambiente di lavoro influenzano tutti il risultato.
 <!-- /tx-unit -->
-<!-- tx-unit:2dae45b3d239f482b3bf850a63b3bc044a7b5950c669edbfcfd8c62597da5bf5 -->
-L'acciaio inossidabile è resistente alla corrosione, non immune alle macchie. Sale, cloruri, residui acidi e una prolungata conservazione in condizioni umide possono comunque macchiare o intaccare una lama inossidabile. Gli acciai al carbonio reattivi richiedono cure più rapide e possono sviluppare una patina scura, diversa dalla ruggine arancione attiva.
+<!-- tx-unit:ed54eedd708829cb3a91cb176c35a51d01466f41744cf69fc238057954d2b28a -->
+L’acciaio tedesco 1.4116 e il Sandvik 14C28N sono esempi di acciai inossidabili usati per i coltelli da cucina. Sale e residui acidi possono comunque favorire la formazione di ruggine o di piccole cavità sulla superficie. Lava la lama a mano e asciugala subito. L’Acciaio Blu n. 2 può reagire molto più rapidamente. Con l’uso può formarsi una patina grigia uniforme. Se compaiono punti arancioni o rossastri, verifica se si tratta di ruggine.
 <!-- /tx-unit -->
 <!-- tx-unit:8163e8e6e20885ca24ae0f06f8a2d57cbd1838bd53496add5dd0fad585f28584 -->
 ## 4. Tenacità: resistenza alla frattura
@@ -142,8 +142,8 @@ Sono questi compromessi a spiegare l'esistenza di acciai e trattamenti termici d
 <!-- tx-unit:025bf80c9bc35023aaa8d94af3c5f4289bc36cae35b5db181639222a893dd3a7 -->
 Xinzuo utilizza le cinque dimensioni come differenti direzioni progettuali, invece di cercare di far svolgere a un solo acciaio ogni possibile compito. L'ampiezza della gamma è intenzionale: **acciai diversi vengono selezionati o sviluppati perché utilizzatori e lavori di taglio differenti richiedono equilibri differenti**.
 <!-- /tx-unit -->
-<!-- tx-unit:d0b53c333fbdd9138d3aa8c089ccff02dbbba6938ec6a363e52875d83f73d5ce -->
-Il capitolo [Acciai per lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) mostra questa strategia nella pratica. ZDP-189 privilegia durezza e resistenza all'usura molto elevate; SRS13 e M390 perseguono equilibri differenti fra le qualità proprie degli acciai premium da metallurgia delle polveri; il 14Cr14MoVNb proprietario combina elevata durezza e tenuta del filo con il coinvolgimento diretto di Xinzuo nello sviluppo della lega; il 10Cr15CoMoV occupa una posizione versatile, con una resistenza alla corrosione particolarmente elevata; il Blue Steel No. 2 rinuncia alla praticità dell'inossidabile in cambio del comportamento reattivo di un acciaio al carbonio; il DIN 1.4116 rappresenta invece l'estremità più tollerante e a durezza moderata della gamma.
+<!-- tx-unit:88c654b5e7634d96ded6078273d70485625adec1d1f1a7c18315780e3747934f -->
+Il capitolo [Acciai per lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) mostra come cambiano le priorità. Lo ZDP-189 offre durezza e resistenza all’usura elevate. SRS13, M390 e il 14Cr14MoVNb sviluppato per Xinzuo illustrano equilibri diversi tra le proprietà degli acciai da metallurgia delle polveri. Il 10Cr15CoMoV abbina la tenuta del filo a una buona resistenza alla corrosione. L’Acciaio Blu n. 2 risponde bene all’affilatura, ma può arrugginire rapidamente. Il tedesco 1.4116, di durezza moderata, si riaffila con relativa facilità.
 <!-- /tx-unit -->
 <!-- tx-unit:7464b7a07878a10d12132d6a6618f7f540202f96d2af34c88c630fefb55c83cf -->
 La strategia dei materiali è accompagnata dal controllo dei processi. Alcune serie selezionate utilizzano **trattamento termico sottovuoto e trattamento criogenico profondo** per ottenere una quota maggiore delle prestazioni disponibili negli acciai più esigenti, mentre molatura e affilatura controllate preservano questo risultato nelle fasi finali della produzione. Xinzuo lavora quindi su entrambi i lati dell'equazione: seleziona o sviluppa l'equilibrio della lega e controlla poi il modo in cui quel materiale diventa un filo finito.

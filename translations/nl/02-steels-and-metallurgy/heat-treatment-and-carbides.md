@@ -1,5 +1,5 @@
 ---
-source_hash: 37ffbc7697c2d6dfa6126bc685af4995bb174432a9d008f872e3b691682e0fc2
+source_hash: b3918f7aca5edfb44b118854c56b838dfbc5083825a4ead942f6747b88144d4c
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -107,8 +107,8 @@ De juiste temperatuur en duur van austenitiseren hangen dus af van het staal en 
 <!-- tx-unit:739931426ed8babe172a14910a78cc7984ab5970efb7bac40387eebc310fc17e -->
 Bij austenitiseertemperaturen reageert staal dat aan lucht wordt blootgesteld sterk. Het kan oxideren en koolstof aan het oppervlak verliezen, een proces dat **ontkoling** heet.
 <!-- /tx-unit -->
-<!-- tx-unit:5ebd0a9ce8714d7b89404cdc533876ec71f47c5b4917ad478e385d9f9aaba58c -->
-Een **vacuümoven** of andere gecontroleerde beschermende atmosfeer vermindert deze reacties sterk. Bij messenproductie helpt dit de bedoelde oppervlaktesamenstelling te behouden, oxidatie en aanslag te beperken, het lemmet schoner te houden en de warmtebehandeling bij hoge temperaturen in een beter beheersbare en herhaalbare omgeving uit te voeren. Deze voordelen zijn vooral waardevol voor hooggelegeerd roestvast staal en gereedschapsstaal dat hoge hardingstemperaturen vereist.
+<!-- tx-unit:9416a7a0b8d660e410e2aa9c90a6fc60bd2cc61371e828433d43b2be07c73138 -->
+Een **vacuümoven** of een gecontroleerde beschermende atmosfeer beperkt oxidatie en koolstofverlies tijdens het verwarmen. Zo kan de producent de gewenste samenstelling aan het oppervlak behouden, de vorming van een oxidelaag beperken en dezelfde behandeling onder beheerste omstandigheden herhalen. Dat is vooral nuttig bij hooggelegeerd staal dat een hoge hardingstemperatuur vereist. Die bescherming geldt in de oven. Het afgewerkte lemmet kan in de keuken nog steeds roesten als het nat blijft.
 <!-- /tx-unit -->
 <!-- tx-unit:02674b3248e563dace763bec3a780848d694b64ffda0d48bce93ddd41b45e3a0 -->
 Vacuümwarmtebehandeling is daarom een extra vorm van procesbeheersing om zoveel mogelijk bruikbare prestaties uit het gekozen staal te halen. Ze vervangt de eigenlijke hardingsmethode niet en schept niet vanzelf kwaliteit; ze zorgt ervoor dat die methode onder schonere, beter beheerste omstandigheden wordt uitgevoerd.
@@ -125,8 +125,8 @@ Bij voldoende snelle afkoeling verandert een groot deel van het austeniet in **m
 <!-- tx-unit:d99b1ba7bc6ef0caaa138f254acfeb0ddc6db41c4990e564485cf2fe49a1791f -->
 Die vervorming is een belangrijke reden waarom vers gevormd martensiet zo hard is. Het is bijzonder goed bestand tegen blijvende vervorming, wat nuttig is bij een snede.
 <!-- /tx-unit -->
-<!-- tx-unit:f3230a9f84c117b4bc7d98edc30fa26155fb3e299df512b71573a5cd8201d4ca -->
-De noodzakelijke afkoelsnelheid verschilt per legering. Sommige eenvoudige koolstofstaalsoorten moeten zeer snel afkoelen. Sterk gelegeerde roestvaste en gereedschapsstaalsoorten kunnen bij langzamere afkoeling hard worden omdat de legeringselementen het austeniet beter bestand maken tegen andere omzettingen. Dat vermogen heet **doorhardbaarheid**.
+<!-- tx-unit:84229a809505a0e8852ca78d992faac07deacabbff5f2f39e2bf0d2eb7a12d49 -->
+De noodzakelijke afkoelsnelheid verschilt per legering. Sommige eenvoudige koolstofstaalsoorten moeten zeer snel afkoelen. Sommige hooggelegeerde staalsoorten kunnen bij langzamere afkoeling hard worden omdat de legeringselementen het austeniet beter bestand maken tegen andere omzettingen. Dat vermogen heet **doorhardbaarheid**.
 <!-- /tx-unit -->
 <!-- tx-unit:b983bdfe1b8b176b4dd9db7e51c882464161af4a49b9c554c8ab6846369fd579 -->
 Vers martensiet is zeer hard, maar heeft ook veel interne spanning en is relatief bros. Dit is normaal gesproken niet de gewenste eindtoestand van een keukenmes.
@@ -236,11 +236,11 @@ Carbiden zijn kristallen met verschillende chemische samenstellingen; de familie
 <!-- tx-unit:7b9cc97df24b7040193367f25f30711f4bc41abfeabaa89b164b3c27e4de63b3 -->
 Metallurgische namen zoals **M7C3**, **M23C6**, **M6C** en **MC** zijn formules. De letter **M** staat voor één of meer metalen. Een chroomrijk M23C6-carbide kan bijvoorbeeld op sommige posities ook ijzer, molybdeen of andere metalen bevatten.
 <!-- /tx-unit -->
-<!-- tx-unit:1dd49484b58b8a0b1764c5b477b6f424f523e7c6cd0a9d287278bf0f6cb20a04 -->
+<!-- tx-unit:51aeb9a33cd6f1d6eca4d46dda4d7a23de916fa541847c7b8c86b5610930df3e -->
 | Carbidefamilie | Typische vormende elementen in messenstaal | Praktische betekenis |
 |---|---|---|
 | **Cementiet, Fe3C** | IJzer + koolstof | Vaak aanwezig in koolstof- en laaggelegeerd staal; draagt bij aan slijtvastheid maar is veel zachter dan vanadium- of niobiumcarbiden |
-| **Chroomrijke M7C3 / M23C6** | Vooral chroom + koolstof, vaak met andere metalen | Verhogen slijtvastheid; chroom dat hierin zit is niet beschikbaar voor passivering |
+| **Chroomrijke M7C3 / M23C6** | Vooral chroom + koolstof, vaak met andere metalen | Helpen slijtage beperken. Chroom dat in carbiden is gebonden, is niet beschikbaar voor de vorming van de beschermlaag |
 | **Vanadiumrijke MC** | Vanadium + koolstof | Uiterst hard; verhogen weerstand tegen schurende slijtage sterk en vertragen gewone slijpmiddelen |
 | **Niobiumrijke MC** | Niobium + koolstof | Uiterst hard; ondersteunen slijtvastheid en kunnen in passende legeringen helpen een fijne carbidestructuur te behouden |
 | **M6C en verwante Mo/W-carbiden** | Molybdeen en/of wolfraam met koolstof en andere metalen | Belangrijk in veel hooggelegeerde gereedschapsstaalsoorten; dragen bij aan slijtvastheid en secundaire harding |

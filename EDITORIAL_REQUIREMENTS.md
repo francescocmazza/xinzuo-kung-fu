@@ -52,6 +52,13 @@ This file records the current editorial constraints for *The Gongfu of Xinzuo*. 
 - Prefer explicit physical descriptions over impressionistic English when both express the same idea. For example, prefer **stable and forceful in motion** to **authoritative**, **mass distributed toward the blade** to **planted**, and **overcome resistance** to **attack resistance**.
 - During every editorial pass, check for common English words carrying an unusual figurative meaning, especially **read, sit, carry, push, drive, live with, attack, chase, tell, reward, badge, window, route, tier, ceiling** and similar words. Keep them when their literal meaning is intended; replace them when a clearer direct expression exists.
 
+## Corrosion terminology in the book and Academy
+
+- Explain to readers that even stainless steel can rust, especially after prolonged contact with moisture, salt or acidic residue. Recommend hand washing and prompt drying. Keep corrosion resistance distinct from wear resistance, hardness and the shape of the blade.
+- In English and Italian product explanations, reserve *stainless steel* / *acciaio inossidabile* for documented examples such as German 1.4116, Sandvik 14C28N and confirmed stainless outer layers. On a clad knife the cutting edge remains exposed. Explain the core and the outer layers separately.
+- For specialty and high-carbon blade steels use the exact grade and describe its corrosion behaviour and care. Do not present every high-carbon grade as rust-prone or classify a steel on total chromium alone. Keep formal definitions and bibliographic titles accurate.
+- Apply the same distinctions to lessons, catalogue labels, questions, distractors, answer feedback and certification exams in both languages.
+
 ## Preserve useful content during rewrites
 
 - A structural rewrite, shortening pass or chapter merge must not silently delete useful explanatory content simply because it is absent from the new outline.

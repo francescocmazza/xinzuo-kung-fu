@@ -1,5 +1,5 @@
 ---
-source_hash: 03f5a1e301224aef3bb060e310eedcf29fa9ab50c4e26cafacddce9ebdbd9d0b
+source_hash: f8e509f01ff3076ccf33fbd2f85b7417f0eec57909611906856b2177c2d4901b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Deux couteaux fabriqués dans un acier de même dénomination peuvent donc se co
 <!-- tx-unit:868d8fdf56eaf93678a8d3291c249d26e4a438f002d535a80f363b67345051c2 -->
 Gardez trois principes à l’esprit : aucun élément d’alliage n’agit isolément ; une quantité supérieure n’est pas automatiquement meilleure ; et la composition crée des possibilités que le traitement thermique et la géométrie doivent transformer en performances utiles.
 <!-- /tx-unit -->
-<!-- tx-unit:2b897029897caf96c43a7efc6c66c209b438d077fd167c6a8c53f333a5cfb26d -->
-La gamme Xinzuo permet d’observer ces interactions. Elle comprend des inox riches en chrome, le 10Cr15CoMoV contenant du cobalt, le 14Cr14MoVNb contenant du niobium, le 14C28N allié à l’azote, le Blue Steel No. 2 contenant du tungstène et des aciers issus de la métallurgie des poudres tels que SRS13, M390 et ZDP-189. Chaque composition cherche un équilibre différent de propriétés.
+<!-- tx-unit:5b6494b7a26e7fe4b290f5e91f26fcee6bef35cb0c0978558621948232881a6f -->
+La gamme Xinzuo illustre ces interactions. Elle comprend des aciers riches en chrome, le 10Cr15CoMoV contenant du cobalt, le 14Cr14MoVNb contenant du niobium, le 14C28N allié à l’azote, le Blue Steel No. 2 contenant du tungstène et des aciers issus de la métallurgie des poudres comme le SRS13, le M390 et le ZDP-189. Chaque composition vise un équilibre différent entre les propriétés de l’acier.
 <!-- /tx-unit -->
 <!-- tx-unit:e1d9e2ce064bb6aa4cbda3f9eefe964e6dddf11d0aa16cc955aa1416825b9d9d -->
 ## Effet de chaque élément sur l’acier
@@ -75,23 +75,23 @@ La quantité de carbone pouvant rester dans ces espaces varie selon la températ
 <!-- tx-unit:ed38816714f355b89656f33d2acbddfaa3c848205b322aa6e1cd834ca79a6736 -->
 Le carbone remplit ainsi deux rôles très différents. Il peut rester dissous dans la matrice de fer, notamment dans l’austénite ou la martensite, ou faire partie d’un cristal de carbure distinct. Le traitement thermique contribue à fixer la répartition entre ces états. Les chapitres suivants expliquent ces transformations.
 <!-- /tx-unit -->
-<!-- tx-unit:26824366eb66afd76d8d93a872b06a0337f48c37389c677a208dffdf6be109d5 -->
-Davantage de carbone peut permettre une dureté et une résistance à l’usure supérieures, mais uniquement dans l’équilibre de l’alliage complet et du traitement thermique. Trop de carbures ou une matrice défavorable peuvent réduire la ténacité, ralentir l’affûtage et, dans les inox, consommer le chrome en formant des carbures riches en chrome.
+<!-- tx-unit:c57dc74915a7e9b1b7ca135c61bc228b5c9326cc1d98a788305759736499e2de -->
+Une teneur plus élevée en carbone peut aider la lame à atteindre une dureté supérieure et à mieux résister à l’usure. Le résultat dépend des autres éléments de l’acier et du traitement thermique. Une proportion élevée de carbures peut réduire la ténacité et ralentir l’affûtage.
 <!-- /tx-unit -->
-<!-- tx-unit:43422ed44338e5058d7db954f3430834e6a8f92f6b77258afec76dd395a97eaf -->
-L’interaction carbone-chrome est particulièrement importante. Le carbone contribue à la dureté ; le chrome à la résistance à la corrosion. Plus de carbone peut immobiliser davantage de chrome dans des carbures, ce qui en laisse moins pour la passivation. Un acier inoxydable de coutellerie très riche en carbone a donc besoin de suffisamment de chrome et d’un traitement thermique adapté pour conserver une forte résistance à la corrosion.
+<!-- tx-unit:030530d669d61eddeac980bdc271fbe0130ad3a81d9fb3fb28e33238521d95eb -->
+Pour comprendre pourquoi deux lames peuvent s’user ou rouiller à des vitesses différentes, regardons comment le carbone et le chrome interagissent. Les carbures de chrome, très durs, aident le fil à résister à l’abrasion. Le chrome lié à ces carbures n’est plus disponible pour contribuer à protéger l’acier qui les entoure contre la corrosion.
 <!-- /tx-unit -->
-<!-- tx-unit:2e98c65e7bd6bf329b2ac86e9d4f3984ea8dca97983fce436f55664971d67dd4 -->
-## Chrome : la base du comportement inoxydable
+<!-- tx-unit:29157c70ee81a1d8613265717e4b760ec2efd3ceb0fd4995589e1d808fa876ee -->
+## Comment le chrome aide la lame à résister à la corrosion
 <!-- /tx-unit -->
-<!-- tx-unit:b42174ee05a5efb96a97169309c2e044f95c98ba71701afed32733a1aaea7906 -->
-Le chrome rend possible l’acier inoxydable. Le seuil de composition couramment retenu est **au moins 10,5 % de chrome en masse**. C’est une classification, pas la garantie que tous les aciers au-dessus de ce seuil résistent également bien à la corrosion.
+<!-- tx-unit:d99d3378660094eecb0040f29d8e273d3c6feb8dd7288ac9cac1883ce1e83b43 -->
+Selon une définition courante fondée sur sa composition, un acier inoxydable contient **au moins 10,5 % de chrome et au plus 1,2 % de carbone en masse**. Ces seuils décrivent la composition. Ils ne précisent ni la quantité de chrome disponible pour protéger la lame, ni le temps qu’elle peut rester humide.
 <!-- /tx-unit -->
 <!-- tx-unit:e33e715acc37fbbfd475503428f687a97da090bb04bf3e720818c6ada9ba8683 -->
 Le chrome fonctionne par **passivation**, en formant à la surface un film d’oxyde protecteur très mince et riche en chrome. Il contribue à isoler le fer sous-jacent de l’environnement. Si ce film est rayé, il peut normalement se reformer lorsque chrome et oxygène sont suffisamment disponibles.
 <!-- /tx-unit -->
-<!-- tx-unit:f59f8308bf78620c4aa7e8d2fe2261cca16e3d636e42a087f95a6b43a6945c12 -->
-Cela explique à la fois l’intérêt et la limite du mot *inoxydable*. Le film passif permet à une lame de bien supporter l’humidité ordinaire en cuisine, mais le sel, une humidité prolongée, les acides et certaines contaminations peuvent encore l’endommager.
+<!-- tx-unit:cd57103269ede8fdc7f81d08e0b70bdff2876bd264cbfad59521c668d051b861 -->
+Que signifie *inoxydable* quand on achète un couteau ? Une lame en acier allemand DIN 1.4116 ou en Sandvik 14C28N résiste bien à la corrosion, mais **même l’acier inoxydable peut rouiller**. Le sel, les résidus d’aliments acides et une exposition prolongée à l’humidité peuvent endommager le film protecteur. Après avoir coupé un citron ou levé les filets d’un poisson, lavez le couteau à la main et séchez-le immédiatement.
 <!-- /tx-unit -->
 <!-- tx-unit:1bcd6296036ad45668260b9a01841e515dddcf4535f2efe7e3e72da1057b919c -->
 La teneur nominale en chrome n’indique pas non plus la quantité restant disponible pour la passivation. Le chrome fixé dans des carbures ne peut contribuer pleinement au film protecteur. Lorsque la teneur en carbone augmente, davantage de chrome peut être consommé par les carbures. Deux aciers affichant le même chrome nominal peuvent donc se corroder différemment.
@@ -102,8 +102,8 @@ Le traitement thermique modifie encore cet équilibre. Pendant **l’austénitis
 <!-- tx-unit:a5b279c18b3e0c07f7034c3114ffbfbc11ea779aecfb507eb96769716f3cbf8b -->
 La résistance à la corrosion résulte d’un système complet : chrome, carbone, chrome dissous, carbures, molybdène, azote, traitement thermique, finition et environnement.
 <!-- /tx-unit -->
-<!-- tx-unit:471dfd71bc8822bcbbf35f52ae4ec003c9671e1d109a5dba88b20fdd2a328c26 -->
-L’histoire de la coutellerie inoxydable illustre cette chimie. En 1913, Harry Brearley a produit à Sheffield un acier chromé contenant environ 12,8 % de chrome et 0,24 % de carbone, étroitement associé à l’apparition de la coutellerie inoxydable pratique. D’autres chercheurs avaient déjà étudié les alliages fer-chrome résistants à la corrosion, mais ses travaux ont contribué à transformer le principe en avantage quotidien. L’alliage n’était pas immunisé contre la corrosion ; il était plus facile à entretenir grâce à un film passif stable.
+<!-- tx-unit:af3abcd5d307cdc248d73a936f3beb9a1909077cbc2af6db478642a66e6dcef7 -->
+En 1913 à Sheffield, Harry Brearley a produit un acier contenant environ 12,8 % de chrome et 0,24 % de carbone. D’autres chercheurs avaient étudié les alliages fer-chrome résistants à la corrosion. Brearley a contribué à mettre ces connaissances au service de la coutellerie. Grâce à un film passif stable, les couteaux étaient plus faciles à entretenir, même s’ils pouvaient encore rouiller.
 <!-- /tx-unit -->
 <!-- tx-unit:296af75e6f9efb5c37b0d3f909d9be34011a79cad362b60cf77a4d071b298e28 -->
 Le chrome peut aussi former des carbures durs qui augmentent la résistance à l’usure. Mais un atome de chrome immobilisé dans un carbure ne peut en même temps demeurer disponible dans la matrice pour la passivation. Cette concurrence montre clairement la nécessité d’équilibrer un alliage.
@@ -114,8 +114,8 @@ Le chrome peut aussi former des carbures durs qui augmentent la résistance à l
 <!-- tx-unit:e04e9557dc472bd8433a0abfb6afc14fc6c1347cf3e6764bacadad40d5d56fd7 -->
 Le molybdène remplit plusieurs fonctions d’appui utiles. Il améliore la **trempabilité**, c’est-à-dire la capacité de l’acier à former de manière fiable la structure dure recherchée au refroidissement après la phase de durcissement à haute température. Il favorise aussi résistance mécanique et stabilité à température élevée.
 <!-- /tx-unit -->
-<!-- tx-unit:920a144bcb538bda4643e7d2e3a0416b214e70340e950079dca0b52ca522ed8a -->
-Dans les inox, le molybdène augmente la résistance à la corrosion localisée, comme **la corrosion par piqûres**, qui attaque de petits points et creuse de minuscules cavités à la surface. Il renforce la protection du chrome plutôt que de le remplacer.
+<!-- tx-unit:7ff5c9d1a8a7e2b017a175f38d493cc4c55023e9dbfbded882f6c8738fcf298a -->
+Dans les aciers contenant du chrome, le molybdène peut améliorer la résistance à la corrosion localisée. La **corrosion par piqûres** en est un exemple. Elle creuse de petites cavités en surface. Le molybdène contribue à renforcer la protection assurée par le chrome.
 <!-- /tx-unit -->
 <!-- tx-unit:c62ddc081d4da1de1e249058988d17a4391d44b404d66d4b8062a44342771853 -->
 Cela explique en partie pourquoi des aciers de teneurs voisines en chrome réagissent différemment au sel et à l’humidité. Le molybdène peut aussi agir sur la plage de traitements thermiques possibles et, dans certains alliages, sur l’usure. Les contreparties sont un coût de matière et une complexité d’alliage plus élevés.
@@ -177,8 +177,8 @@ Dans beaucoup de couteaux à parements Damas, les couches à motifs entourent un
 <!-- tx-unit:4c1a6a9633fbf67bc8d24202a82e636bfe303cd7c34930a90385469966349d8e -->
 L’azote peut remplir une partie des rôles associés au carbone tout en laissant davantage de chrome disponible pour résister à la corrosion. Dans certains aciers, il contribue à la dureté et peut former des **nitrures**, composés durs issus de l’association de l’azote avec certains métaux. Les nitrures ressemblent conceptuellement aux carbures, mais contiennent de l’azote au lieu du carbone.
 <!-- /tx-unit -->
-<!-- tx-unit:579a527a820ce955d0c6a45efc2183aea833df5f0ed66706d5e0285880426ccc -->
-Cela peut associer une bonne finesse de fil à une forte résistance à la rouille. Le Sandvik 14C28N, utilisé par Xinzuo, illustre un acier de coutellerie conçu autour d’un équilibre maîtrisé entre carbone et azote plutôt que d’une maximisation du carbone.
+<!-- tx-unit:c61ae0138906d8339e327eb144b78db62b8df98aa0350215ea66d6df066ad121 -->
+Le Sandvik 14C28N utilisé par Xinzuo illustre cet équilibre. La maîtrise des teneurs en carbone et en azote permet d’obtenir un fil fin et stable tout en conservant une bonne résistance à la corrosion.
 <!-- /tx-unit -->
 <!-- tx-unit:73c5dbfbf7a40e6ea3b2a098e42f632c886ae5fa945db03023ddba07a5436d72 -->
 Les aciers alliés à l’azote exigent une production sidérurgique industrielle contrôlée ; leurs performances finales dépendent encore du traitement thermique et de la géométrie.

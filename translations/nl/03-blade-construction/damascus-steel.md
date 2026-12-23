@@ -1,5 +1,5 @@
 ---
-source_hash: 3593f1333f133cd42dd0583148fc61ef1413fb9c2e0e0e698718a9f6bf0d4fa6
+source_hash: bbea3029797dc007ce2cd86a8d9c66f33a7eb940bd4b4884e6ae267e12add8ca
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -48,8 +48,8 @@ Voorbeelden van Xinzuo-lemmeten met patronen. Vergelijk de zichtbare ontwerpen e
 <!-- tx-unit:d39aa45f965853b5e6772b56cb393e40cc8b41843bfacbd824b8202cb0dd5547 -->
 Zoek bij een bekleed mes de lijn waar het buitenmateriaal de kern raakt. De kern loopt door tot de uiterste snijkant en verricht het grootste deel van het snijwerk. De samenstelling, warmtebehandeling, hardheid en geometrie van die kern zijn belangrijker voor het gedrag van de snede dan het decoratieve buitenpatroon.
 <!-- /tx-unit -->
-<!-- tx-unit:d5537fe58ab99926976601538a24a0a4af72f4270862f29c174e4d7589c9dc93 -->
-De bekleding kan wel degelijk praktisch nut hebben. Zachter buitenmateriaal kan een harde kern ondersteunen, het slijpen en vervaardigen vereenvoudigen, stijfheid en gewicht veranderen en een deel van het lemmet beschermen. Gepatroneerde bekleding geeft het mes bovendien zijn herkenbare uitstraling.
+<!-- tx-unit:e2b674fb8fdc49ba9a80f1da166195d82cec8f6881f9fe9a12bb985abb3afdb5 -->
+Zachtere buitenlagen kunnen een harde kern ondersteunen, het slijpen vergemakkelijken, de stijfheid en het gewicht beïnvloeden en de zijkanten van het lemmet beschermen. De lagen geven damast zijn karakteristieke patroon. **De snede blijft onbedekt.** Ook buitenlagen van roestvast staal kunnen roesten en beschermen de snede niet tegen citroensap of zout. Controleer welk staal de snede vormt en was en droog het hele lemmet meteen na gebruik.
 <!-- /tx-unit -->
 <!-- tx-unit:13ba70dad2363ccdd1b02475ca3a0cb3c3f92e5ba4180bc169dc7394df3f2a6d -->
 Bij een volledig patroongeweld mes lopen de afwisselende staalsoorten door tot in de snede. Hun verenigbaarheid, relatieve hardheid, slijtagegedrag, laagdikte en oriëntatie kunnen de uiterste snijkant dus direct beïnvloeden. Een later hoofdstuk legt, na de metallurgische basis, uit hoe ongelijke slijtage tussen de lagen het snijgedrag kan veranderen.

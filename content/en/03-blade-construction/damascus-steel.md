@@ -39,7 +39,7 @@ Examples of Xinzuo patterned blades. Use the image to compare visible designs, t
 
 On a clad knife, look for the line where the outer material meets the core. The core continues to the apex and performs most of the cutting work. Its composition, heat treatment, hardness and geometry matter more to edge behaviour than the decorative outer pattern.
 
-Cladding still has practical value. Softer outer material can support a hard core, simplify grinding and manufacturing, change stiffness and weight, and protect part of the blade body. Patterned cladding also gives the knife its visual identity.
+Softer cladding can support a hard core, simplify grinding, change stiffness and weight and protect the sides of the blade. Patterned layers give Damascus its appearance. **The cutting edge remains exposed.** Even when the outer layers are stainless steel, they can develop rust and cannot protect the edge from lemon juice or salt. Check which steel forms the edge, then wash and dry the whole blade promptly.
 
 On a full pattern-welded knife, alternating steels continue into the edge region. Their compatibility, relative hardness, wear behaviour, layer thickness and orientation can therefore affect the apex directly. A later chapter, after the metallurgy foundation, explains how unequal wear between those layers can influence cutting behaviour.
 

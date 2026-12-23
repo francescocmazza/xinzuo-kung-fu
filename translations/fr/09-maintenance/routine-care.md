@@ -1,5 +1,5 @@
 ---
-source_hash: 62113dd3c791f780ec7dee0ea7a95c9c26be60dcc6104306371ed5649acf7f14
+source_hash: ec55b0675d22cd6259cd78cf980826a149c6c9f14cc1920a03d9e2eba671f0de
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -44,8 +44,8 @@ Pour les couteaux de cuisine de qualité, le lavage à la main est la règle gé
 <!-- tx-unit:2a8a3e8f1a396edba13e708f1eeff12c8fc4185a81d7a7b341d8be215a11ffc3 -->
 ## Même l’acier inoxydable demande des soins
 <!-- /tx-unit -->
-<!-- tx-unit:befd302283d493d31ab3e4ec6511507f2325509ecd42b35c304278a3555dc06b -->
-L’acier inoxydable résiste mieux à l’humidité qu’un acier au carbone réactif, mais *inoxydable* ne veut pas dire *totalement insensible à la corrosion*. Le sel, les chlorures, les résidus acides et un rangement humide prolongé peuvent encore provoquer taches ou piqûres.
+<!-- tx-unit:3a9af6ef2272bad9cffad14d20d9a430700c834159565a0a5dfd861667beef24 -->
+**Même l’acier inoxydable peut rouiller.** Une lame en acier allemand 1.4116 résiste mieux à la corrosion qu’une lame en acier au carbone réactif comme le Blue Steel No. 2. Le sel, les résidus acides et une humidité prolongée peuvent malgré tout laisser des traces ou creuser de minuscules cavités. Après avoir levé les filets d’un poisson ou coupé un citron, quel que soit le couteau, lavez-le à la main et séchez-le immédiatement, sans oublier le fil et la jonction entre la lame et le manche.
 <!-- /tx-unit -->
 <!-- tx-unit:b6840e3b45c6b6fa67f6682c75f81ad5c3289f2fb3a8d599f05e7e1e8ed80289 -->
 Considérez une petite tache comme un signal invitant à mieux entretenir le couteau, pas comme la preuve d’un acier défectueux. Nettoyez et séchez la lame, cherchez si le sel, l’acide ou l’humidité persistante en sont responsables, puis évitez de répéter cette exposition.
@@ -126,8 +126,8 @@ Vérifiez occasionnellement que le manche ne présente ni fissure, ni jeu, ni in
 <!-- tx-unit:aa322bb14c7ca259dbee83a5880dab98725a9d9ad2e772d0fa907c022a94269c -->
 ## Faut-il huiler la lame ?
 <!-- /tx-unit -->
-<!-- tx-unit:6f51d1d3d0d15d7b4bd35dfb295efcdbf42913af2d14cbdf2efdf1edfa4609f1 -->
-Un couteau de cuisine en inox lavé, séché et utilisé régulièrement ne nécessite généralement aucune huile pour un rangement intérieur normal.
+<!-- tx-unit:1c43a45f3da5176987fa26a2ddf74353a3c109d7fe91cb5ad3d65e31c1fba386 -->
+Si vous utilisez régulièrement un couteau de cuisine en 1.4116, lavez-le à la main et séchez-le soigneusement après chaque utilisation. Si vous le rangez dans une cuisine sèche, il est généralement inutile de l’huiler.
 <!-- /tx-unit -->
 <!-- tx-unit:4543c581fc52ac1a3e4405c226bbe8056d63b5c48d9688271dc7daad8b9fec45 -->
 L’acier au carbone réactif, un stockage prolongé ou un environnement humide peuvent justifier un film protecteur très mince. Utilisez uniquement un produit compatible avec le contact alimentaire et destiné aux lames de cuisine ; essuyez l’excédent avant de couper des aliments.

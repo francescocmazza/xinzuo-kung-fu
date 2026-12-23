@@ -1,5 +1,5 @@
 ---
-source_hash: 45920bcb96bed2678373084bccf3fc51d728d29fe4f725989cab1b6b71cd8194
+source_hash: 5c0be1505dcaeb4b4383e8822528c3dcf28b5690ce8b2824123aa6630086bb05
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Due coltelli realizzati nominalmente con lo stesso acciaio possono quindi compor
 <!-- tx-unit:2d63730d2e528930ffb5144251f1d36a02145966de21becd769d8ce9a3b0ceb0 -->
 Tieni a mente tre principi: nessun elemento di lega agisce da solo; una quantità maggiore non è automaticamente migliore; e la composizione crea possibilità che il trattamento termico e la geometria della lama devono trasformare in prestazioni utili.
 <!-- /tx-unit -->
-<!-- tx-unit:743666a0b1f8e163f1de6951aa95ffe30df2af3bba95c7fa013b4173ad6c1e24 -->
-La gamma Xinzuo rende concrete queste interazioni. Comprende acciai inossidabili ricchi di cromo, 10Cr15CoMoV contenente cobalto, 14Cr14MoVNb contenente niobio, 14C28N legato con azoto, Blue Steel No. 2 contenente tungsteno e acciai da metallurgia delle polveri come SRS13, M390 e ZDP-189. Ognuno rappresenta una diversa composizione metallurgica progettata per un diverso equilibrio di proprietà.
+<!-- tx-unit:4022d2e0b2b3555eb0fbccb1b64df7c96008b6e7076cba1ab1b9b790417f1c28 -->
+La gamma Xinzuo rende concrete queste interazioni. Comprende acciai ricchi di cromo, 10Cr15CoMoV contenente cobalto, 14Cr14MoVNb contenente niobio, 14C28N legato con azoto, Blue Steel No. 2 contenente tungsteno e acciai da metallurgia delle polveri come SRS13, M390 e ZDP-189. Ognuno rappresenta una diversa composizione metallurgica progettata per un diverso equilibrio di proprietà.
 <!-- /tx-unit -->
 <!-- tx-unit:b3a5f23d88ecbde1a49dfe99e55ed0a4f6d60b68d19fcf31926d08e6b04dc957 -->
 ## Come ogni elemento influenza l'acciaio
@@ -75,23 +75,23 @@ La quantità di carbonio che può rimanere in questi spazi cambia con la tempera
 <!-- tx-unit:d0a06e68dc6d48b870b6446a4691391f807d4aa2725d3a2a9343d1269b9c85dc -->
 Il carbonio ha quindi due ruoli molto diversi nell'acciaio. Può rimanere disciolto nella matrice di ferro, come nell'austenite o nella martensite, oppure diventare parte di un cristallo di carburo separato. Il trattamento termico contribuisce a determinare come il carbonio si distribuisce fra questi stati. I capitoli successivi spiegano in dettaglio queste trasformazioni.
 <!-- /tx-unit -->
-<!-- tx-unit:662c9aa756a1afe8991b6ee0034d9f81e892e7621fcd5372cfa8b962aa55e65a -->
-Una maggiore quantità di carbonio può sostenere durezza e resistenza all'usura superiori, ma soltanto nell'equilibrio dell'intera lega e del trattamento termico. Un volume eccessivo di carburi o una matrice sfavorevole possono ridurre la tenacità, rallentare l'affilatura e, negli acciai inossidabili, consumare cromo nei carburi ricchi di cromo.
+<!-- tx-unit:810ebe31f45382ae696c0d549d56130d45abfd862724fa278a3bce04d2311777 -->
+Una maggiore quantità di carbonio può permettere di raggiungere una durezza più elevata e una maggiore resistenza all’usura. Il risultato dipende dagli altri elementi della lega e dal trattamento termico. Un volume elevato di carburi può ridurre la tenacità e rallentare l’affilatura.
 <!-- /tx-unit -->
-<!-- tx-unit:1363414391f7bbaa021039b2414b3ca0129cdb83493f60c3046b6daa84c56046 -->
-L'interazione fra carbonio e cromo è particolarmente importante. Il carbonio sostiene la durezza; il cromo sostiene la resistenza alla corrosione. Più carbonio può legare una quantità maggiore di cromo nei carburi, lasciandone meno disponibile per la passivazione. Un acciaio inossidabile per coltelli ad alto tenore di carbonio necessita quindi di cromo sufficiente e di un trattamento termico adatto per mantenere una forte resistenza alla corrosione.
+<!-- tx-unit:23f6eb9279239b2bdc85ac1be1f8b6b04805d332a480905d414f2b7e032fa6ae -->
+Per capire perché due lame si consumano o arrugginiscono a velocità diverse, osserva come interagiscono carbonio e cromo. I carburi di cromo sono duri e aiutano il filo a resistere all’abrasione. Il cromo legato in questi carburi, però, non è più disponibile per contribuire a proteggere dalla corrosione l’acciaio circostante.
 <!-- /tx-unit -->
-<!-- tx-unit:8c0b4dbb9522851cd86922322275072cea1e77278bba6b4f385b0263a241c6dc -->
-## Cromo: la base del comportamento inossidabile
+<!-- tx-unit:fac1c562aa8b1b2a39b4a13d3b5f2fc96138a719d7f62e798c0f59694a142879 -->
+## Come il cromo aiuta la lama a resistere alla corrosione
 <!-- /tx-unit -->
-<!-- tx-unit:b6debb8c435fb8f51724f6c801102f27da5d3f4f4509530a8f7dc0d250ff8a32 -->
-Il cromo rende possibile l'acciaio inossidabile. La soglia compositiva ampiamente utilizzata è **almeno il 10,5% di cromo in massa**. Questa soglia classifica l'acciaio; non significa che tutti gli acciai che la superano resistano alla corrosione nello stesso modo.
+<!-- tx-unit:f334f96cb9df49c5d27b2ce0f49c1673c26fa50940848cbf8367fd22bb1a0878 -->
+Una definizione comune dell’acciaio inossidabile prevede **almeno il 10,5% di cromo e non più dell’1,2% di carbonio in massa**. Questi limiti descrivono la composizione. Da soli non dicono quanto cromo sia disponibile per proteggere la lama, né quanto a lungo si possa lasciarla bagnata.
 <!-- /tx-unit -->
 <!-- tx-unit:41952b5c676a38b231379ef69cc3b40f014f2b6ee7c5cf91b6f2c28567c9d7ec -->
 Il cromo agisce attraverso la **passivazione**, cioè la formazione sulla superficie di un sottilissimo film protettivo di ossido ricco di cromo. Questo film contribuisce a separare dall'ambiente il ferro sottostante. Se viene graffiato, normalmente si riforma quando sono disponibili cromo e ossigeno sufficienti.
 <!-- /tx-unit -->
-<!-- tx-unit:c1c02e1609391556b8ec53133294dcb6d14bffc0be1fed8af9d0c53408f1e466 -->
-Ciò spiega sia il valore sia il limite della parola *inossidabile*. Il film passivo può rendere una lama molto tollerante alla normale umidità di cucina, ma sale, umidità prolungata, acidi e contaminanti possono comunque danneggiarla.
+<!-- tx-unit:a1e2f4a73ef2bc8e8800edf2753dd0dae7e9858ff75e353c1919b878517871ca -->
+Quando acquisti un coltello, cosa significa *inossidabile*? Una lama in acciaio tedesco DIN 1.4116 o in Sandvik 14C28N resiste bene alla corrosione, ma **anche l’acciaio inossidabile può arrugginire**. Il sale, i residui di alimenti acidi e il contatto prolungato con l’umidità possono danneggiare lo strato protettivo. Dopo aver tagliato un limone o sfilettato un pesce, lava il coltello a mano e asciugalo subito.
 <!-- /tx-unit -->
 <!-- tx-unit:ecb84819d29536f1c8c06298492a5b32a4b2a6087cfd6f59eaa389d13635926d -->
 Il tenore nominale di cromo non mostra inoltre quanto cromo rimanga disponibile per la passivazione. Il cromo legato nei carburi non può contribuire pienamente al film protettivo. Con l'aumento del carbonio, una quantità maggiore di cromo può essere consumata nei carburi. Due acciai con lo stesso tenore nominale di cromo possono quindi corrodersi in modo differente.
@@ -102,8 +102,8 @@ Il trattamento termico modifica nuovamente l'equilibrio. Durante l'**austenitizz
 <!-- tx-unit:c770321f929dd018b8506bee86a24ed7cc976f3b59ac497ec3e17978f25fa92b -->
 La resistenza alla corrosione nasce dall'intero sistema: cromo, carbonio, cromo in soluzione, carburi, molibdeno, azoto, trattamento termico, finitura superficiale e ambiente.
 <!-- /tx-unit -->
-<!-- tx-unit:1233e2c6dbc06cecbe3f598bc287e2f36f5580a372694f953deeeb505188475c -->
-La storia della coltelleria inossidabile illustra bene questa chimica. Nel 1913 Harry Brearley produsse a Sheffield un acciaio al cromo contenente circa il 12,8% di cromo e lo 0,24% di carbonio, strettamente associato alla nascita pratica della coltelleria inossidabile. Altri ricercatori avevano già studiato leghe ferro-cromo resistenti alla corrosione, ma il lavoro di Brearley contribuì a trasformare il principio in un vantaggio quotidiano. La lega non era immune alla corrosione; era più facile da mantenere perché la sua superficie poteva formare un film passivo stabile.
+<!-- tx-unit:b8e50a5cccb61f436c0fb23725ea88d4fbee8a4f268263c5b9b0b633de5a88bb -->
+Nel 1913 a Sheffield Harry Brearley produsse un acciaio che conteneva circa il 12,8% di cromo e lo 0,24% di carbonio. Altri ricercatori avevano già studiato leghe di ferro e cromo resistenti alla corrosione, ma Brearley contribuì a trasformare queste conoscenze in un vantaggio pratico per la coltelleria. La formazione di uno strato passivo stabile semplificava la manutenzione dei coltelli, anche se le lame potevano comunque arrugginire.
 <!-- /tx-unit -->
 <!-- tx-unit:4799a829741b75073491efb6cc3d3c458779a611dad14fbc4139aeb5844ae771 -->
 Il cromo può anche formare carburi duri che aumentano la resistenza all'usura. Ma un atomo di cromo legato in un carburo non può contemporaneamente rimanere disponibile nella matrice per la passivazione. Questa competizione è un chiaro esempio di come la progettazione di una lega sia una questione di equilibrio.
@@ -114,8 +114,8 @@ Il cromo può anche formare carburi duri che aumentano la resistenza all'usura. 
 <!-- tx-unit:3ed9d2dddbb2b0df61a66c14697972534f15d35ba1b9d86b7dcfe627ed7d3dd5 -->
 Il molibdeno svolge diversi utili ruoli di supporto. Migliora la **temprabilità**, cioè la capacità dell'acciaio di formare in modo affidabile la struttura dura desiderata durante il raffreddamento successivo alla fase di indurimento ad alta temperatura. Sostiene inoltre resistenza e stabilità a temperature elevate.
 <!-- /tx-unit -->
-<!-- tx-unit:91829efc60e9fab9b7fddb6f3ca6bc73edd2f2a717103f225fda2fd87ff84a0e -->
-Negli acciai inossidabili, il molibdeno migliora la resistenza alla corrosione localizzata, come la **vaiolatura**, nella quale la corrosione attacca piccoli punti creando minuscole cavità sulla superficie. Rafforza la protezione offerta dal cromo, non la sostituisce.
+<!-- tx-unit:dc9978e3c99a2451db85b2717ea129b90f2aaa3adf55f19eb376287e3f790a8e -->
+Negli acciai contenenti cromo, il molibdeno può migliorare la resistenza alla corrosione localizzata. Un esempio è la **vaiolatura**, in cui la corrosione crea minuscole cavità sulla superficie. Il molibdeno contribuisce a rafforzare la protezione offerta dal cromo.
 <!-- /tx-unit -->
 <!-- tx-unit:6242a41b9fcb99d4db561d211effd2e5138a6201f6baebe72232b99003c300fe -->
 Questo contribuisce a spiegare perché acciai con tenori di cromo simili possano comportarsi diversamente in presenza di sale e umidità. Il molibdeno può anche influenzare l'intervallo delle condizioni di trattamento termico adatte e, in alcune leghe, il comportamento all'usura. I compromessi sono un costo del materiale più elevato e una maggiore complessità della lega.
@@ -177,8 +177,8 @@ In molti coltelli con rivestimento in acciaio Damasco, gli strati decorati si tr
 <!-- tx-unit:400d9d20d6d4fd16ca99cfb48fa9160c0ce7510e29bd6c762ae6e5729b30dac5 -->
 L'azoto può svolgere alcuni dei ruoli associati al carbonio lasciando al tempo stesso una quantità maggiore di cromo disponibile per la resistenza alla corrosione. Negli acciai adatti contribuisce alla durezza e può formare **nitruri**, composti duri creati quando l'azoto si lega a determinati metalli. I nitruri sono concettualmente simili ai carburi, ma contengono azoto anziché carbonio.
 <!-- /tx-unit -->
-<!-- tx-unit:7a628dc2b2fd918f9e4b8c5d157ea2b55e3315da70efa8e9f91647e5e4779831 -->
-Ciò può combinare un comportamento fine del filo con una forte resistenza alla ruggine. Il Sandvik 14C28N, utilizzato da Xinzuo, è un esempio accessibile di acciaio per coltelli progettato intorno a un equilibrio controllato fra carbonio e azoto, anziché massimizzare semplicemente il carbonio.
+<!-- tx-unit:495f961d348b04a8d8e7c8d004d8e8e165e7f0bfb85a69b9883858de5186f765 -->
+Un esempio di questo equilibrio nella gamma Xinzuo è il Sandvik 14C28N. Dosare il carbonio e l’azoto permette di ottenere un filo fine e stabile e una buona resistenza alla corrosione.
 <!-- /tx-unit -->
 <!-- tx-unit:ace21c03da697d1a00d128df9c09ad1c8fe366a7441a62c8afaa9928697014e9 -->
 Gli acciai legati con azoto richiedono una produzione industriale controllata e le loro prestazioni finali continuano a dipendere da trattamento termico e geometria.

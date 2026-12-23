@@ -1,5 +1,5 @@
 ---
-source_hash: bb8c87ab7745278f037d9c1b2b53661202dc77c920f6cbf8fecc9b8710f50e04
+source_hash: 821807991180749760f6e4ccb060747fa31fcd69ec6f2d210c25486df6a06db5
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -48,8 +48,8 @@ Esempi di lame Xinzuo con motivi Damasco. Usa l'immagine per confrontare i diseg
 <!-- tx-unit:9837a821754a1199276b921b6219fcf701048e653e292a17f92cfe0f0dc8a196 -->
 In una lama rivestita, cerca la linea in cui il materiale esterno incontra il nucleo. Il nucleo prosegue fino all'apice del tagliente e svolge la maggior parte del lavoro di taglio. Composizione, trattamento termico, durezza e geometria dell'acciaio del nucleo incidono sul comportamento del tagliente più del motivo decorativo esterno.
 <!-- /tx-unit -->
-<!-- tx-unit:0f9f05ae83d7563bab8d8360994f02f10d09be44cef5aa572bce55b290c268eb -->
-Il rivestimento ha comunque un valore pratico. Un materiale esterno più morbido può sostenere un nucleo duro, semplificare molatura e produzione, modificare rigidità e peso e proteggere parte del corpo della lama. Un rivestimento in acciaio Damasco conferisce inoltre al coltello la sua identità visiva.
+<!-- tx-unit:7e52ec85a4503608d9372ee4c9dd32260de5df34f95fb40e805ab9ed0f1e95ad -->
+Un rivestimento più morbido può sostenere un nucleo duro, facilitare la molatura, modificare rigidità e peso e proteggere i lati della lama. Gli strati esterni danno al Damasco il suo disegno. **Il filo rimane esposto.** Anche quando sono in acciaio inossidabile, gli strati esterni possono arrugginire e non proteggono il filo dal succo di limone o dal sale. Verifica quale acciaio forma il filo e lava e asciuga subito tutta la lama.
 <!-- /tx-unit -->
 <!-- tx-unit:9580d237229c803a2a9c8419a9cbb67f4508be688fddbc1ef4c645eb90775876 -->
 In una lama interamente in damasco saldato, gli acciai alternati proseguono fino alla zona del tagliente. Compatibilità, durezza relativa, comportamento all'usura, spessore e orientamento degli strati possono quindi influenzare direttamente l'apice del tagliente. Un capitolo successivo, dopo le basi di metallurgia, spiega come l'usura differenziale fra questi strati possa influenzare il comportamento di taglio.

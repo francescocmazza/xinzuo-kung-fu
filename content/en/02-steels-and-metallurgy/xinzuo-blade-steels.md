@@ -23,19 +23,19 @@ Xinzuo's materials work begins before steel reaches the knife factory. Alongside
 | Steel | Origin / source | Published hardness | What makes it distinctive in practice | Main compromise or limitation |
 |---|---|---:|---|---|
 | **ZDP-189** | Japan | 65-67 HRC | Extreme hardness and very high wear resistance give exceptionally long slicing-edge life | Demanding sharpening; thin edges require disciplined use and should not be twisted or impacted |
-| **SRS13 powder steel** | Japan | 62-64 HRC | Powder-metallurgy structure gives a strong combination of fine cutting response, stainless care and high retention without reaching the extreme hardness of ZDP-189 | More wear-resistant and less forgiving to sharpen than simpler stainless or carbon steels |
-| **Böhler M390** | Austria, Böhler | 60-62 HRC | Premium powder-metallurgy stainless with very high wear resistance and strong corrosion resistance; excellent when long edge life and stainless care matter together | Relatively modest toughness compared with tougher knife steels; efficient abrasives are useful for sharpening |
-| **Blue Steel No. 2** | Japan | 62-64 HRC | Reactive high-carbon steel that can take a very keen edge and respond unusually well to water stones despite high hardness | Requires immediate cleaning and drying and will naturally develop patina |
-| **14Cr14MoVNb powder steel** | Xinzuo proprietary / China | 60-64 HRC | Proprietary niobium-bearing powder steel developed for Xinzuo to combine high hardness and retention with a fine, controlled carbide structure | Higher wear resistance makes sharpening more demanding than on simpler stainless steels |
-| **12Cr18MoV** | Xinzuo | 59-61 HRC | Xinzuo's newer all-round conventional stainless formulation, designed around corrosion stability, useful hardness, toughness and straightforward maintenance | Less extreme wear resistance than the hardest powder steels, by design |
-| **AUS-10** | Japan, Aichi family | 58-62 HRC | Japanese high-carbon stainless with a practical balance close to the performance class commonly associated with VG10: good sharpness, hardness, corrosion resistance and manageable maintenance | Moderate wear resistance compared with premium powder steels; not chemically identical to VG10 |
-| **10Cr15CoMoV** | China / Xinzuo specification | 58-62 HRC | Xinzuo's long-standing high-carbon stainless core, tuned for balanced edge retention, toughness, hardness and sharpening response, with strong corrosion stability in Xinzuo's implementation | Balanced rather than extreme; lower wear resistance and edge retention than premium powder steels |
-| **VG10** | Japan, Takefu Special Steel | HRC 60 or higher in Takefu's published specification | Established Japanese market benchmark for balanced high-carbon stainless performance: good corrosion resistance, durable sharpness, wear resistance and manageable sharpening | Balanced rather than extreme; lower wear resistance and edge retention than premium powder steels |
-| **Sandvik 14C28N** | Sweden | 57-59 HRC | Nitrogen-assisted stainless design with fine structure, strong corrosion resistance and very good edge stability; suitable for users who maintain their own knives | Moderate wear resistance and edge life compared with high-carbide powder steels |
-| **440C** | International standard grade; Xinzuo supply from China | 56-58 HRC | Proven high-carbon martensitic stainless with useful wear resistance, strength and corrosion resistance at an accessible cost | Coarser carbide structure and more modest retention than newer high-performance steels at Xinzuo's published hardness |
+| **SRS13 powder steel** | Japan | 62-64 HRC | A fine edge, good corrosion resistance and long edge life at a lower hardness than ZDP-189 | Greater wear resistance can make sharpening more demanding than with simpler steels |
+| **Böhler M390** | Austria, Böhler | 60-62 HRC | Powder steel combining very high wear resistance with strong corrosion resistance | Some other knife steels withstand impacts better. Efficient abrasives help when sharpening |
+| **Blue Steel No. 2** | Japan | 62-64 HRC | Reactive high-carbon steel with added tungsten. Takes a fine edge and responds well to water stones despite its high hardness | Can rust quickly. Wash and dry immediately. A grey patina may form with use |
+| **14Cr14MoVNb powder steel** | Xinzuo proprietary / China | 60-64 HRC | Proprietary niobium-bearing powder steel developed for Xinzuo to combine high hardness and retention with a fine, controlled carbide structure | Higher wear resistance makes sharpening more demanding than on less wear-resistant steels |
+| **12Cr18MoV** | Xinzuo | 59-61 HRC | A versatile conventionally produced core steel that balances corrosion resistance, hardness, toughness and ease of maintenance | Less extreme wear resistance than the hardest powder steels, by design |
+| **AUS-10** | Japan, Aichi family | 58-62 HRC | Japanese high-carbon steel with a balance of hardness, corrosion resistance and ease of sharpening similar to VG10 | Moderate wear resistance compared with premium powder steels; not chemically identical to VG10 |
+| **10Cr15CoMoV** | China / Xinzuo specification | 58-62 HRC | A high-carbon core steel used by Xinzuo for its balance of edge retention, toughness, corrosion resistance and sharpening response | Balanced rather than extreme; lower wear resistance and edge retention than premium powder steels |
+| **VG10** | Japan, Takefu Special Steel | HRC 60 or higher in Takefu's published specification | Established Japanese benchmark for high-carbon knife steels. Combines good corrosion resistance, edge retention and manageable sharpening | Balanced rather than extreme; lower wear resistance and edge retention than premium powder steels |
+| **Sandvik 14C28N** | Sweden | 57-59 HRC | Nitrogen-alloyed steel with a fine structure, strong corrosion resistance and good edge stability. Suits users who sharpen their own knives | Moderate wear resistance and edge life compared with high-carbide powder steels |
+| **440C** | International standard grade; Xinzuo supply from China | 56-58 HRC | Established high-carbon martensitic steel with useful wear resistance, strength and corrosion resistance at an accessible price | Coarser carbide structure and more modest retention than newer high-performance steels at Xinzuo's published hardness |
 | **DIN 1.4116** | Germany | 56-58 HRC | Tough, corrosion-resistant and forgiving in everyday use, with a large margin against chipping and misuse compared with very hard thin-edge steels | Needs more frequent edge maintenance and can form a persistent burr; moderate hardness does not automatically mean effortless sharpening |
 
-This table shows compromises, not rankings. Two steels can feel almost identical in ordinary kitchen use yet differ clearly in a laboratory wear or corrosion test. Two steels at similar hardness can also feel completely different on a sharpening stone.
+Consider two different questions when comparing these steels. **Wear resistance** affects how quickly the edge wears as you cut. **Corrosion resistance** affects how readily the steel reacts to moisture, salt and food acids. A blade that stays sharp for a long time can still rust. Even the German DIN 1.4116 and Sandvik 14C28N stainless steels need hand washing and prompt drying. Two blades of similar hardness may also feel very different on a sharpening stone.
 
 ## Premium powder-metallurgy steels
 
@@ -49,11 +49,11 @@ The same properties reduce its tolerance for misuse. High hardness and a large c
 
 SRS13 is specified at 62-64 HRC and used as a high-performance Japanese powder-steel core. Powder metallurgy distributes alloying elements and carbides more evenly than conventional high-alloy ingot processing, supporting a refined edge and strong wear resistance.
 
-SRS13 remains a premium high-retention steel without reaching ZDP-189's hardness. It suits users who want a fine stainless edge and long cutting life without using the hardest steel in the range. Sharpening still takes more time than with simpler steels, so good abrasives and controlled technique help.
+SRS13 suits cooks who want a fine edge that keeps cutting for a long time at a lower hardness than ZDP-189. Sharpening still takes more time than with simpler steels, so suitable abrasives and controlled technique help.
 
 ### Böhler M390: wear and corrosion resistance first
 
-M390 is a premium Austrian powder-metallurgy martensitic stainless steel from Böhler. Its main strength is **very high wear resistance combined with strong corrosion resistance**. It suits knives that need long working-edge life with stainless convenience.
+Böhler produces M390 in Austria using powder metallurgy. It combines **very high wear resistance with strong corrosion resistance**. A cook who spends a long time slicing may appreciate how slowly the edge wears. After cutting, wash and dry the blade promptly. Even a steel with good corrosion resistance can rust if salt and moisture remain on its surface.
 
 Its toughness is more modest. Böhler describes both its toughness and **ductility—the ability to deform before breaking—as good**, while independent knife-scale impact testing places optimized M390 on the lower-toughness side of the knife-steel spectrum. This does not make M390 fragile in normal kitchen use; it means its strongest reasons for selection are wear resistance, corrosion resistance and retention rather than exceptional toughness.
 
@@ -69,45 +69,45 @@ Metallurgically, 14Cr14MoVNb uses niobium as a strong carbide-forming element. N
 
 The result is a high-retention option aimed at a broader balance than a maximum-hardness strategy. Selected series also use **vacuum heat treatment and deep-freeze processing** as part of Xinzuo's process for realizing this balance in the finished blade.
 
-## Carbon and all-round high-performance stainless steels
+## Reactive carbon steel and versatile kitchen knife steels
 
 ### Blue Steel No. 2: high hardness, responsive sharpening
 
-Blue Steel No. 2, or Aogami #2, is the main reactive carbon-steel option in the range and is specified at 62-64 HRC. It achieves high performance through a simpler alloy strategy than M390 or ZDP-189. Its high-carbon alloy favours a keen, stable edge without relying on a large volume of corrosion-resistant alloy carbides.
+Blue Steel No. 2, also known as Aogami #2, is a high-carbon steel with added tungsten. Xinzuo specifies it at 62-64 HRC. It can take a very fine edge, and the tungsten contributes to wear resistance. It contains little chromium, so the exposed edge can rust quickly even when the sides of the blade are clad.
 
-Blue #2 can respond very quickly to suitable water stones despite its hardness. It can reach the apex and deburr cleanly, which is why many experienced sharpeners find it easier to sharpen than lower-HRC stainless steels with greater abrasive wear resistance.
+Blue #2 can respond quickly to suitable water stones despite its hardness. Many experienced sharpeners find it easier to restore the edge and remove the burr on Blue #2 than on steels with lower HRC ratings but higher resistance to abrasion.
 
-Its main demand is corrosion care. Wash and dry it immediately. Expect a **patina**, the stable grey, blue or dark surface reaction that develops naturally on reactive carbon steel, and distinguish it from active orange rust.
+If you slice a lemon, hand wash and dry the entire blade immediately, including the edge. Lemon juice left on the steel can cause marks before you finish preparing the meal. An even grey, blue or dark **patina** may develop with use. Orange spots can indicate active rust and need attention.
 
 ### 10Cr15CoMoV: the long-standing Xinzuo all-round reference
 
-10Cr15CoMoV has long been one of Xinzuo's characteristic steels and, for years, its most widely used high-carbon stainless core. Xinzuo uses it for a broad balance of edge retention, toughness, corrosion resistance and sharpening practicality rather than one extreme property.
+For years, 10Cr15CoMoV was Xinzuo's most widely used high-carbon core steel. Xinzuo chose it for its balance of edge retention, toughness, corrosion resistance and ease of sharpening.
 
-Because 10Cr15CoMoV is a conventional high-carbon stainless rather than a powder-metallurgy steel, it can support thin, refined kitchen edges and professional use with lower material cost and less demanding sharpening than the premium powder steels in the range. Its hardness, toughness and sharpening response place it in a broadly balanced all-round performance class.
+Xinzuo uses conventionally produced 10Cr15CoMoV for thin kitchen edges, including knives for professional use. It generally costs less and is easier to sharpen than the most wear-resistant powder steels in the range.
 
-Internal comparative testing of Xinzuo's 10Cr15CoMoV shows particularly stable corrosion behaviour. In practical use, this provides a useful margin around moisture, food acids and ordinary kitchen exposure while retaining the edge stability and maintenance characteristics expected from a high-carbon stainless core.
+In Xinzuo's internal comparative tests, 10Cr15CoMoV showed good corrosion resistance. That gives the cook some margin during ordinary food preparation. Salt, moisture and acidic residues can still attack the exposed edge, so hand wash and dry the blade after use.
 
 The design target is balance rather than maximizing one isolated laboratory category: strong everyday performance without concentrating the steel around one extreme property.
 
 ### 12Cr18MoV: the newer everyday-use formulation
 
-12Cr18MoV is Xinzuo's newer all-round stainless formulation, used as a core in conventional and copper-Damascus constructions. Current product-development information dates its introduction to around **2024**, making it the newest conventional stainless core steel discussed here. Within Xinzuo's current range, it represents a newer development of the all-round stainless approach: its formulation emphasizes the combined balance of corrosion resistance, cutting stability, toughness and straightforward maintenance rather than maximizing one individual property.
+Xinzuo introduced 12Cr18MoV around **2024**, according to its product development records. It is the newest conventionally produced core steel discussed here. Xinzuo uses it in conventional and copper-Damascus constructions to balance corrosion resistance, edge stability, toughness and ease of maintenance.
 
-It still targets different priorities from M390, ZDP-189 or Blue #2. Those steels pursue more specialized extremes; 12Cr18MoV is designed to make the all-round stainless formula as complete as possible without the sharpening demands of the hardest powder steels.
+For example, after slicing a lemon, a 12Cr18MoV edge generally resists corrosion better than a Blue #2 edge. Both can rust. Wash either blade by hand and dry it straight away. When it comes to sharpening, 12Cr18MoV generally requires less effort than highly wear-resistant powder steels such as M390 and ZDP-189.
 
 ### AUS-10: a Japanese all-rounder near the VG10 class
 
-AUS-10 is a Japanese stainless cutlery steel from the Aichi family. Aichi lists it among its higher-carbon knife steels, with molybdenum and vanadium added to improve hardness, wear resistance and tempering resistance. Xinzuo commonly specifies it at 58-62 HRC.
+AUS-10 is a Japanese cutlery steel from the Aichi family. Aichi lists it among its higher-carbon knife steels, with molybdenum and vanadium added to improve hardness, wear resistance and tempering resistance. Xinzuo commonly specifies it at 58-62 HRC.
 
-For kitchen use, AUS-10 belongs to much the same practical class as **VG10**. They are chemically different, but both are Japanese high-carbon martensitic stainless steels designed to combine good sharpness, useful hardness, corrosion resistance and manageable maintenance.
+AUS-10 and **VG10** are Japanese high-carbon martensitic steels with different compositions. Both can provide a useful combination of hardness, corrosion resistance, edge retention and manageable sharpening.
 
-AUS-10 offers more performance than basic stainless steels while remaining easier to maintain than the highest-wear powder steels. Its strength is balance rather than dominance in one metric.
+For a cook who sharpens at home, AUS-10 can offer a practical advantage. It generally takes less effort to restore the edge than on powder steels with very high wear resistance.
 
 ### VG10: a benchmark that pushed steel development forward
 
-VG10 is a proprietary Japanese stainless cutlery steel produced by **Takefu Special Steel**. With approximately 1% carbon, 15% chromium, molybdenum, vanadium and cobalt, it became one of the best-known steels in modern Japanese kitchen knives.
+VG10 is a proprietary Japanese high-carbon cutlery steel produced by **Takefu Special Steel**. With approximately 1% carbon, 15% chromium, molybdenum, vanadium and cobalt, it became one of the best-known steels in modern Japanese kitchen knives.
 
-Its success came from balance rather than from one extreme property. VG10 combines relatively high hardness, good corrosion resistance, useful edge retention and manageable sharpening. For many years, this made it an important reference point for premium stainless kitchen knives.
+Its success came from balance rather than from one extreme property. VG10 combines relatively high hardness, good corrosion resistance, useful edge retention and manageable sharpening. For many years, this made it an important reference point for high-performance kitchen knives.
 
 For this reason, VG10 is useful as a benchmark when discussing other all-round knife steels.
 
@@ -135,7 +135,7 @@ Rather than attempting to reproduce VG10 exactly, new steels could be designed a
 
 This is the context in which steels such as **10Cr15CoMoV** and more recent formulations such as **12Cr18MoV** should be understood.
 
-They are not intended to be copies of VG10. They represent independent solutions to the same engineering problem: creating a high-performance stainless kitchen-knife steel with a strong overall balance.
+The designers of these steels addressed the same practical question as the developers of VG10. How can a knife hold its edge, resist corrosion and remain manageable to sharpen?
 
 #### Equivalent does not mean identical
 
@@ -145,7 +145,7 @@ An alternative to VG10 may use a different alloy design to achieve comparable ov
 
 For example, one formulation may emphasize corrosion resistance, another toughness, another edge stability or easier maintenance. These differences come from the alloy design itself and define where each steel sits within the same broad performance class.
 
-This is why VG10 should be treated as a **reference point, not as a formula that every premium stainless knife must reproduce**.
+VG10 is a useful **point of comparison** when discussing these choices.
 
 Its importance extends beyond the knives made from VG10 itself. By establishing a successful performance benchmark while remaining unavailable to Chinese knife production, it has also helped stimulate the development of alternative steels designed to reach—and in some areas potentially exceed—the performance associated with that benchmark.
 
@@ -155,23 +155,23 @@ For Xinzuo, VG10 is therefore useful as a benchmark rather than a formula to rep
 
 Sandvik developed 14C28N specifically with knife applications in mind. Nitrogen helps support corrosion resistance while maintaining a fine structure and good edge stability.
 
-14C28N favours a clean, stable edge, strong stainless behaviour and straightforward maintenance rather than M390-level carbide wear resistance. It is especially suitable for users who sharpen their own knives and prefer predictable sharpening to the longest possible interval between sessions.
+Sandvik 14C28N is a stainless steel that suits cooks who sharpen their own knives. It supports a fine, stable edge and generally takes less effort to sharpen than M390. It resists corrosion well but can still rust. Hand wash and dry the blade promptly, especially after contact with salt or acidic foods.
 
 Its moderate published hardness does not prevent extreme sharpness. Geometry and sharpening create sharpness; steel affects how the edge survives, fails and is restored.
 
-## More forgiving stainless steels
+## Steels for everyday use
 
-### 440C: the classic high-carbon stainless work steel
+### 440C and its high carbon content
 
-440C is a classic high-carbon martensitic stainless steel with a long history in knives, bearings and other wear-resistant components. It provides more carbon and wear resistance than simpler low-carbon stainless grades while retaining good corrosion resistance.
+440C is a high-carbon martensitic steel with a long history in knives, bearings and other wear-resistant components. Compared with many simpler low-carbon steels, it provides greater wear resistance while retaining good resistance to corrosion.
 
-Its carbide structure is generally coarser and its performance limit lower than newer powder steels, but it remains a useful working material. At Xinzuo's published 56-58 HRC, it offers useful strength, decent edge life, good stainless care and accessible cost.
+Its carbides are generally coarser than those of newer powder steels. At Xinzuo's published 56-58 HRC, 440C offers useful strength, good edge life and an accessible price.
 
 Think of it as an established practical steel rather than a steel selected for maximum performance. It trades some fine-edge retention and high-performance potential for accessibility and predictable service.
 
 ### DIN 1.4116: where its forgiveness comes from
 
-Xinzuo specifies DIN 1.4116 at 56-58 HRC in series such as B13S and B35. It emphasizes **corrosion resistance, toughness and forgiving everyday use**. It suits kitchens with less disciplined technique, frequent washing or users who value robustness more than maximum retention.
+Xinzuo specifies German DIN 1.4116 stainless steel at 56-58 HRC in series such as B13S and B35. It combines **corrosion resistance and toughness**. It suits cooks who value a robust edge and frequent use more than the longest possible interval between sharpenings. Even this steel can rust when left wet, especially in the presence of salt. After filleting a fish, for example, hand wash the blade and dry it straight away.
 
 Moderate hardness can make material removal easier than on a very wear-resistant powder steel, but it does not guarantee easy sharpening. Carbide structure and burr behaviour also matter. DIN 1.4116 can form a persistent burr and may feel less clean on a water stone than the harder but comparatively fine Blue Steel No. 2.
 
@@ -183,13 +183,13 @@ Hardness alone is therefore an unreliable guide to sharpening behaviour.
 
 Xinzuo also uses layered constructions including conventional Damascus cladding, copper-Damascus designs and 110-layer full Damascus.
 
-Layer count does not directly measure sharpness. In a core-and-cladding blade, the core steel controls the metallurgical behaviour at the apex; the blade construction and edge geometry then determine how that material is used. Decorative copper or brass layers can create strong contrast without making the edge inherently sharper.
+In a clad blade, the core steel reaches the cutting edge. Layer count alone tells you little about sharpness or corrosion resistance. Even if the outer layers are stainless steel, they leave the edge exposed and can themselves rust. Wash and dry the whole blade. Decorative copper or brass layers add visual contrast, while the core material and edge geometry determine how the edge cuts.
 
 Full-Damascus constructions differ because alternating materials can continue through the edge and affect wear there. [Differential Wear in Full-Damascus Blades](../03-blade-construction/self-sharpening-full-damascus.md) explains when differential wear can develop and why it must be verified on the finished layered material. It does not mean normal sharpening becomes unnecessary.
 
 ## Understanding the Xinzuo steel range
 
-The range uses several metallurgical strategies. ZDP-189, SRS13, M390 and 14Cr14MoVNb pursue premium retention through high hardness, powder metallurgy or high-carbide performance, with different trade-offs. Blue Steel No. 2 reaches high hardness through a simpler reactive-carbon route and remains highly responsive on water stones. VG10 remains a useful external benchmark for the established all-round high-carbon stainless class. Xinzuo's 10Cr15CoMoV represents a mature in-house balance with particularly strong corrosion stability, while 12Cr18MoV further develops the company's conventional everyday-use balance. AUS-10 occupies the same broad all-round stainless category. 14C28N, 440C and DIN 1.4116 emphasize easier care, greater forgiveness and more accessible maintenance.
+Xinzuo uses ZDP-189, SRS13, M390 and 14Cr14MoVNb for long edge life, with different balances of hardness, carbide content and toughness. Blue Steel No. 2 takes a fine edge, responds well to water stones and needs particular care to prevent rust. VG10 is a useful external benchmark when comparing the everyday performance of 10Cr15CoMoV, 12Cr18MoV and AUS-10. Sandvik 14C28N, 440C and DIN 1.4116 offer further choices for cooks who value straightforward maintenance.
 
 Do not choose a steel only because it ranks highest in a comparison table. Choose the Xinzuo steel whose balance of edge retention, toughness, corrosion resistance, maintenance needs and sharpening response best fits the work and the user.
 

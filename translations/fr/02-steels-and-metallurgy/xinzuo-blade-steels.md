@@ -1,5 +1,5 @@
 ---
-source_hash: a44345c750542ff59901dcc11fd6bdbc2b3dc2f7d9bdaa6bd460929d40113b4d
+source_hash: d301ae0e5eb2a3f821cc50c7bbb38990d1bcd29ea78708e359745709908e4420
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -23,24 +23,24 @@ Cette partie utilise les données techniques et produits Xinzuo pour comprendre 
 <!-- tx-unit:a230bf777931c991e7801552968a70141100ec3b255c02bb006da25077525af4 -->
 ## Tableau comparatif des aciers de lame Xinzuo
 <!-- /tx-unit -->
-<!-- tx-unit:51e11253d7e7a58c05d94c3ad34ddd55b32a849ccd4a7705e6037213f0fa5ab1 -->
-| Acier | Famille et construction typique | Dureté publiée | Point fort principal | Compromis essentiel |
-|---|---|---|---|---|
-| **ZDP-189** | Acier inoxydable haut carbone issu des poudres, souvent noyau de lame multicouche | **66–68 HRC** | Dureté et tenue du fil exceptionnelles | Exige une technique soigneuse et des abrasifs adaptés |
-| **SRS13** | Acier des poudres, souvent en noyau multicouche | **62–64 HRC** | Bonne association de dureté, résistance à l’usure et finesse | Moins tolérant aux efforts abusifs qu’un acier plus tendre |
-| **M390** | Acier des poudres Böhler, souvent en noyau multicouche | **60–62 HRC** | Excellente résistance à l’usure et à la corrosion | Carbures très durs et affûtage plus exigeant |
-| **14Cr14MoVNb** | Acier des poudres développé par Xinzuo avec des partenaires métallurgiques | **62–64 HRC** | Haute dureté et tenue du fil dans une composition propre | Demande un traitement thermique et un affûtage adaptés |
-| **Blue Steel No. 2 (Aogami #2)** | Acier au carbone réactif, souvent associé à des couches protectrices | **62–64 HRC** | Haute dureté et excellente réponse sur pierre à eau | Faible résistance à la corrosion, séchage immédiat |
-| **10Cr15CoMoV** | Inox martensitique haut carbone, utilisé en noyau ou en lame composite | **60–62 HRC** | Équilibre polyvalent avec forte stabilité face à la corrosion | Moins d’endurance extrême que les aciers des poudres les plus résistants |
-| **12Cr18MoV** | Inox martensitique développé pour Xinzuo, alliage classique | **59–61 HRC** | Bonne association d’entretien facile, robustesse et corrosion | Tenue du fil inférieure aux aciers les plus durs |
-| **AUS-10** | Inox japonais Aichi à haut carbone, souvent construction san-mai | **59–61 HRC** | Polyvalence entre dureté, résistance à la corrosion et entretien | Ne vise pas la résistance maximale à l’usure |
-| **VG10** | Inox japonais Takefu, référence externe et non acier Xinzuo actuellement disponible en Chine | **Variable selon fabricant** | Référence d’équilibre d’un inox haut de gamme | Vérifier l’authenticité et la provenance de la matière |
-| **Sandvik 14C28N** | Inox martensitique contenant de l’azote | **58–60 HRC** | Structure fine, stabilité du fil et résistance à la corrosion | Résistance à l’usure moindre que les poudres fortement carburées |
-| **440C** | Inox martensitique classique riche en carbone | **56–58 HRC** | Acier de travail fiable, entretien pratique et coût accessible | Moins de finesse structurelle et de tenue extrême que les poudres modernes |
-| **DIN 1.4116** | Inox martensitique classique | **56–58 HRC** | Tolérance à l’usage, résistance à la corrosion et robustesse | Fil à entretenir plus souvent ; bavure parfois tenace |
+<!-- tx-unit:1f884cc31c22c0d14d326aaa6e40ab556c29ab0abea067e1139a1462ea5c0592 -->
+| Acier | Origine ou fournisseur | Dureté publiée | Ce qui le distingue à l’usage | Principal compromis ou limite |
+|---|---|---:|---|---|
+| **ZDP-189** | Japon | 65–67 HRC | Sa dureté extrême et sa très grande résistance à l’usure assurent une tenue du fil exceptionnelle lors du tranchage | Affûtage exigeant. Les fils fins demandent un geste maîtrisé, sans torsion ni choc |
+| **Acier des poudres SRS13** | Japon | 62–64 HRC | Fil fin, bonne résistance à la corrosion et longue tenue du fil à une dureté inférieure à celle du ZDP-189 | Sa résistance à l’usure peut rendre l’affûtage plus exigeant qu’avec des aciers plus simples |
+| **Böhler M390** | Autriche, Böhler | 60–62 HRC | Acier issu de la métallurgie des poudres qui allie une très grande résistance à l’usure à une forte résistance à la corrosion | Certains autres aciers de coutellerie supportent mieux les chocs. Des abrasifs efficaces facilitent l’affûtage |
+| **Blue Steel No. 2** | Japon | 62–64 HRC | Acier réactif riche en carbone avec ajout de tungstène. Il prend un fil fin et réagit bien à la pierre à eau malgré sa dureté élevée | Peut rouiller rapidement. Laver et sécher immédiatement. Une patine grise peut se former à l’usage |
+| **Acier des poudres 14Cr14MoVNb** | Alliage exclusif de Xinzuo, Chine | 60–64 HRC | Acier des poudres au niobium développé pour Xinzuo afin d’associer dureté élevée et bonne tenue du fil à une structure fine et maîtrisée des carbures | Sa résistance à l’usure accrue rend l’affûtage plus exigeant qu’avec des aciers moins résistants à l’usure |
+| **12Cr18MoV** | Xinzuo | 59–61 HRC | Acier de noyau polyvalent élaboré par voie conventionnelle. Il offre un équilibre entre résistance à la corrosion, dureté, ténacité et facilité d’entretien | Sa conception privilégie cet équilibre au détriment de la résistance extrême à l’usure des aciers des poudres les plus durs |
+| **AUS-10** | Japon, famille Aichi | 58–62 HRC | Acier japonais riche en carbone. L’équilibre entre dureté, résistance à la corrosion et facilité d’affûtage est proche de celui du VG10 | Résistance à l’usure modérée face aux aciers des poudres haut de gamme. Composition différente de celle du VG10 |
+| **10Cr15CoMoV** | Chine, selon les spécifications de Xinzuo | 58–62 HRC | Acier de noyau riche en carbone choisi par Xinzuo pour son équilibre entre tenue du fil, ténacité, résistance à la corrosion et réponse à l’affûtage | Résistance à l’usure et tenue du fil inférieures à celles des aciers des poudres haut de gamme |
+| **VG10** | Japon, Takefu Special Steel | 60 HRC ou plus selon la fiche publiée par Takefu | Référence japonaise parmi les aciers de coutellerie riches en carbone. Il allie bonne résistance à la corrosion, tenue du fil et affûtage accessible | Résistance à l’usure et tenue du fil inférieures à celles des aciers des poudres haut de gamme |
+| **Sandvik 14C28N** | Suède | 57–59 HRC | Acier allié à l’azote à structure fine, très résistant à la corrosion, au fil stable. Il convient à ceux qui affûtent eux-mêmes leurs couteaux | Résistance à l’usure et tenue du fil modérées par rapport aux aciers des poudres riches en carbures |
+| **440C** | Nuance normalisée au niveau international, approvisionnement de Xinzuo en Chine | 56–58 HRC | Acier martensitique éprouvé, riche en carbone, qui allie résistance à l’usure, solidité et résistance à la corrosion à un prix accessible | À la dureté publiée par Xinzuo, ses carbures sont plus grossiers et sa tenue du fil plus modeste que chez les aciers hautes performances récents |
+| **DIN 1.4116** | Allemagne | 56–58 HRC | Tenace, résistant à la corrosion et tolérant au quotidien. Il supporte mieux les erreurs de manipulation et s’ébrèche moins facilement que les aciers très durs à fil fin | Entretien du fil plus fréquent et morfil parfois tenace. Une dureté modérée ne garantit pas un affûtage sans effort |
 <!-- /tx-unit -->
-<!-- tx-unit:2010ef68e603fa8436dd22e721320417a2613c88342b1da4d7586b51e8c52b72 -->
-Ces chiffres permettent de situer les familles mais ne remplacent ni le traitement thermique réel, ni la géométrie du couteau, ni les essais de coupe.
+<!-- tx-unit:f2666efa0a8c1e7543f980260aa5599af69b0817793359f433fa83f59a062f6f -->
+Pour comparer ces aciers, distinguez deux questions. La **résistance à l’usure** influe sur la vitesse à laquelle le fil s’use quand vous coupez. La **résistance à la corrosion** détermine dans quelle mesure l’acier réagit à l’humidité, au sel et aux acides des aliments. Une lame qui reste longtemps affûtée peut tout de même rouiller. Même les lames en acier inoxydable allemand DIN 1.4116 ou en Sandvik 14C28N doivent être lavées à la main et séchées immédiatement. Deux lames de dureté voisine peuvent aussi donner des sensations très différentes sur la pierre à affûter.
 <!-- /tx-unit -->
 <!-- tx-unit:2d78794b51cc3ff4beec8ebeabd50903bcccc50df04407c3a82844c56c3272a1 -->
 ## Les aciers haut de gamme à longue tenue du fil
@@ -49,8 +49,7 @@ Ces chiffres permettent de situer les familles mais ne remplacent ni le traiteme
 ### ZDP-189 : lorsque dureté et résistance à l’usure dominent
 <!-- /tx-unit -->
 <!-- tx-unit:15096770d55eed11ef2e869fbcce50b0f3db6c45beda856a5fd66fee9c7721b0 -->
-Le ZDP-189 est un acier inoxydable des poudres japonais très riche en carbone et en chrome. Sa composition et son procédé métallurgique permettent de produire des lames à **66–68 HRC**, dureté supérieure à celle de la plupart des couteaux de cuisine courants.
-La dureté contribue à limiter la déformation du fil, tandis que les carbures participent à la tenue face à l’abrasion. Le ZDP-189 peut donc conserver longtemps une géométrie de coupe efficace dans les tâches adaptées.
+Le ZDP-189 compte parmi les aciers les plus durs de la gamme. À 65–67 HRC, son fil résiste très bien à la déformation et peut couper efficacement pendant très longtemps. Cette performance repose à la fois sur sa dureté et sur sa résistance à l’usure. La valeur HRC seule ne suffit pas à l’expliquer.
 <!-- /tx-unit -->
 <!-- tx-unit:6bed902fc26101047f6db4e66f2bd944936031c67c04a86c5a960956ed9a7236 -->
 Mais cette performance exige des compromis. Un fil très dur et fin n’est pas destiné aux torsions, aux chocs latéraux ni au contact avec os et surfaces dures. La forte proportion de carbures peut ralentir l’affûtage et justifie des abrasifs très performants. Un utilisateur appréciant le ZDP-189 doit aussi accepter les soins qu’exige un tranchant de précision.
@@ -62,15 +61,14 @@ La composition élevée en chrome ne signifie pas une résistance absolue à la 
 <!-- tx-unit:e66292489c3551048dbaad496900ab0ecd395ba644c1f9fbad5da8f20141ae22 -->
 Le SRS13 est un acier des poudres hautes performances utilisé par Xinzuo autour de **62–64 HRC**. L’objectif est de combiner bonne dureté, tenue du fil et structure interne fine avec une réponse exploitable en cuisine.
 <!-- /tx-unit -->
-<!-- tx-unit:4d4e61563165a2ba6adbae3b0d235b7eb253a02df598ed24cd14748e66f4811d -->
-La métallurgie des poudres aide à répartir plus régulièrement les carbures et à limiter les grandes ségrégations, ce qui permet de rechercher des performances élevées dans un matériau homogène. Elle ne garantit pas à elle seule une ténacité supérieure dans toutes les conditions : l’alliage, le traitement thermique et la géométrie restent déterminants.
-SRS13 convient aux cuisiniers recherchant un fil précis et durable, avec un compromis moins extrême que le ZDP-189.
+<!-- tx-unit:f6ee35a509485140adef70d7951132268fb89233531c88c4083b22df28e35b34 -->
+Le SRS13 convient aux cuisiniers qui recherchent un fil fin et durable à une dureté inférieure à celle du ZDP-189. Son affûtage reste plus long qu’avec des aciers plus simples. Des abrasifs adaptés et un geste maîtrisé facilitent le travail.
 <!-- /tx-unit -->
 <!-- tx-unit:9b2b88f0b5606e1dc4cf4f6f7d8ab7eef569042c6f961a061060df047238f6bc -->
 ### Böhler M390 : forte résistance à l’usure et à la corrosion
 <!-- /tx-unit -->
-<!-- tx-unit:1015cdf99e8a53db9bd7d061add1b7091e538353dfedb3990491f9aa41ac16b7 -->
-Le **M390 MICROCLEAN** de Böhler est un acier inoxydable issu de la métallurgie des poudres, conçu pour associer une très bonne résistance à l’usure à une forte résistance à la corrosion. Xinzuo l’emploie sur certaines séries haut de gamme autour de **60–62 HRC**.
+<!-- tx-unit:e0df8eaf60e0121a7e8005031cd4da1ebd90b0832f03e0a4d416254f20d205f4 -->
+Böhler produit le M390 en Autriche par métallurgie des poudres. Cet acier associe **une très grande résistance à l’usure et une forte résistance à la corrosion**. Un cuisinier qui passe beaucoup de temps à trancher appréciera la lenteur avec laquelle le fil s’use. Après la coupe, lavez et séchez la lame sans attendre. Même un acier qui résiste bien à la corrosion peut rouiller si du sel et de l’humidité persistent à sa surface.
 <!-- /tx-unit -->
 <!-- tx-unit:28b9a6aca2bfc284fc9b353cf80c37914cb451084209c81b6bcae0f902da10fc -->
 Sa teneur en chrome et ses carbures d’alliage permettent d’obtenir une excellente stabilité en usage normal. Les carbures durs contribuent aussi à la difficulté de l’affûtage. Un abrasif diamanté ou adapté aux aciers très résistants à l’usure peut travailler plus efficacement qu’une pierre ordinaire.
@@ -94,66 +92,65 @@ La présence de niobium ne suffit pas à garantir un comportement précis sans c
 <!-- tx-unit:4f8dc80a87c4c787c38a49a1e240322bb2db7816f4eb41cc0bab41c9ef054e47 -->
 Pour Xinzuo, le 14Cr14MoVNb illustre surtout une capacité : participer à la conception même de l’acier plutôt que se limiter à utiliser des nuances commerciales.
 <!-- /tx-unit -->
-<!-- tx-unit:b414b72781a666e0edf957f5ae724dccd315d1d75844d23f68688d760f272a4b -->
-## Acier au carbone réactif : une autre stratégie de haute dureté
+<!-- tx-unit:7e404d2e1599123447d825251b7f8c13f1c4ee4a8d5e57c879ec32ddfc366021 -->
+## Acier au carbone réactif et aciers polyvalents pour couteaux de cuisine
 <!-- /tx-unit -->
 <!-- tx-unit:b32a67a4b99063d408929d44a052558283cc386d8e1ee243c2946d287fbb905a -->
 ### Blue Steel No. 2 : dureté et excellente réponse à l’affûtage
 <!-- /tx-unit -->
-<!-- tx-unit:1be8dbed002b5cd1d8472b31cb1a00c8a2c0f83d5cfb186ce4ce05c55092403a -->
-Le **Blue Steel No. 2**, aussi nommé **Aogami #2**, est un acier japonais au carbone avec notamment du tungstène et du chrome en faible quantité. Il ne se comporte pas comme un inox : il peut former une patine et rouiller si l’humidité reste sur la lame.
+<!-- tx-unit:0ce35d3c8e70ca056a11e87783cc9b935ec196e68eca2e3e5ad202dec21a1778 -->
+Le Blue Steel No. 2, aussi appelé Aogami #2, est un acier riche en carbone avec ajout de tungstène. Xinzuo indique une dureté de 62–64 HRC. Cet acier peut prendre un fil très fin et le tungstène contribue à sa résistance à l’usure. Comme il contient peu de chrome, le fil exposé peut rouiller rapidement, même si les flancs de la lame sont recouverts de parements.
 <!-- /tx-unit -->
-<!-- tx-unit:d7712c1fca0e101323dd7c397059331e8bc1af49bbff3baff6fafcc59de28ace -->
-Dans des couteaux bien traités thermiquement, il atteint des duretés élevées, autour de **62–64 HRC** pour les séries Xinzuo concernées, tout en pouvant offrir une réponse remarquable sur les pierres à eau. C’est une différence fondamentale par rapport au raccourci selon lequel un acier plus dur serait nécessairement plus difficile à affûter.
+<!-- tx-unit:1e33beae91c4fcf3f3724665329d6d85bc0efd44296f9670163f102bcd06e911 -->
+Malgré sa dureté, le Blue #2 peut réagir rapidement sur une pierre à eau adaptée. Beaucoup d’affûteurs expérimentés trouvent plus facile de reformer le fil et d’éliminer le morfil sur le Blue #2 que sur des aciers dont la dureté en HRC est inférieure mais qui résistent davantage à l’abrasion.
 <!-- /tx-unit -->
-<!-- tx-unit:ac9ab8d3cc34556ea179679f14fc0f29d31662a3d62d2100c7be1a665ca9a262 -->
-Sa structure de carbures et sa matrice permettent de retirer le métal avec un retour net et d’obtenir un tranchant très fin. En revanche, il demande un séchage immédiat et un entretien attentif. Le Blue Steel No. 2 est adapté aux cuisiniers disposés à échanger la commodité de l’inox contre cette expérience d’affûtage et de coupe.
+<!-- tx-unit:6298d7ef2d0db26d1a93408832bcef617cabc95baa8ae263f61517216e1ebf3f -->
+Après avoir coupé un citron, lavez immédiatement la lame à la main et séchez-la entièrement, y compris le fil. Le jus de citron resté sur l’acier peut laisser des traces avant même la fin de la préparation du repas. Une **patine** uniforme, grise, bleue ou sombre, peut se former à l’usage. Des taches orangées peuvent signaler une rouille active et méritent votre attention.
 <!-- /tx-unit -->
 <!-- tx-unit:85094c1eb501bf368837a691f812e569470711a95bb5bcb99f3ccccf36a4373d -->
 ### 10Cr15CoMoV : une voie mature dans l’offre Xinzuo
 <!-- /tx-unit -->
-<!-- tx-unit:b6fc5b53d3647b1ecf22a95600245da079fec64f05c1bf102a553ae5a25e41c0 -->
-Le **10Cr15CoMoV** est un acier inoxydable haut carbone contenant notamment du chrome, du cobalt, du molybdène et du vanadium. Xinzuo l’emploie dans de nombreuses constructions avec noyau et parements, généralement autour de **60–62 HRC**.
+<!-- tx-unit:20217e8b13e0f012595fd420e47cc80a6277506bb4ff15731cf44070ded59691 -->
+Pendant des années, le 10Cr15CoMoV a été l’acier riche en carbone le plus utilisé par Xinzuo pour le noyau de ses lames. Xinzuo l’a choisi pour son équilibre entre tenue du fil, ténacité, résistance à la corrosion et facilité d’affûtage.
 <!-- /tx-unit -->
-<!-- tx-unit:6558cf0db02b6f241716b6704f6d1d0a847c88f278caaad734c7a2b35aaeb7ee -->
-Son intérêt est son équilibre. Il peut associer une très bonne résistance à la corrosion à une dureté utile, une tenue du fil élevée pour les tâches courantes et un entretien plus accessible que celui des aciers des poudres les plus extrêmes.
+<!-- tx-unit:bde1968e4c1645092fc06a383c52c0c0b64805c39684ec1fb828cb650e1ff30b -->
+Xinzuo utilise le 10Cr15CoMoV, élaboré par voie conventionnelle, pour les fils fins de ses couteaux de cuisine, y compris ceux destinés aux professionnels. Il est généralement moins coûteux et plus facile à affûter que les aciers des poudres de la gamme qui résistent le mieux à l’usure.
 <!-- /tx-unit -->
-<!-- tx-unit:c0159a242d2b7b1b068be3e753f27e48a85b13bdf837cbbc305d2c43a07916f7 -->
-Xinzuo dispose aussi d’essais internes de corrosion sur ce matériau et le présente comme particulièrement stable dans son segment de gamme. Ces informations doivent être interprétées comme un positionnement et des essais du fabricant, non comme une garantie de résistance absolue dans toutes les conditions.
+<!-- tx-unit:77759e1414584f5c43b2a21f8862a9c1b2996fdbf479473d5d1f0adf433b0f26 -->
+Lors des essais comparatifs internes de Xinzuo, le 10Cr15CoMoV a montré une bonne résistance à la corrosion. Le cuisinier dispose ainsi d’une certaine marge de manœuvre pendant les préparations courantes. Le sel, l’humidité et les résidus acides peuvent tout de même attaquer le fil exposé. Après usage, lavez la lame à la main et séchez-la.
 <!-- /tx-unit -->
 <!-- tx-unit:6d021348c6c359a38f75379e5730dfdfa7c41b62d2c5d4abecafb0d851399f31 -->
 Un acier de cette catégorie convient au cuisinier qui souhaite un couteau précis, utilisable tous les jours, sans accepter les contraintes d’un matériau extrême.
 <!-- /tx-unit -->
 <!-- tx-unit:d71dac12b5787b37179fe977844e461299d06e6297c5341e78b834a463fcbbe3 -->
-### 12Cr18MoV : une autre interprétation du compromis inox
+### 12Cr18MoV, une formulation plus récente pour le quotidien
 <!-- /tx-unit -->
-<!-- tx-unit:310226e319df8dd37fe685af376362a6eb14371d4b46914e3c4c0d578d895629 -->
-Le **12Cr18MoV** est une formulation mise au point pour Xinzuo et introduite vers **2024** selon les informations de développement internes. Il vise un équilibre pratique entre résistance à la corrosion, ténacité et entretien, avec une dureté publiée de l’ordre de **59–61 HRC**.
+<!-- tx-unit:31f38baf0e923a9271303aa2000dc0eb7c48e77043faa0c341fd4e3270ea316b -->
+D’après ses dossiers de développement, Xinzuo a introduit le 12Cr18MoV vers **2024**. C’est le plus récent des aciers de noyau élaborés par voie conventionnelle présentés ici. Xinzuo l’emploie dans des lames de construction classique et dans des lames en Damas au cuivre pour concilier résistance à la corrosion, stabilité du fil, ténacité et facilité d’entretien.
 <!-- /tx-unit -->
-<!-- tx-unit:6b9ec6ccf04d0ab73904aa19a969f364498ad5d7b579d394b3c2ad6ee407539c -->
-Il ne s’agit pas de classer automatiquement 12Cr18MoV au-dessus de 10Cr15CoMoV ou de VG10 sur la base d’un chiffre dans le nom. Le choix d’alliage définit un compromis : un cuisinier peut bénéficier davantage d’un acier tolérant et résistant à la corrosion que d’un gain marginal de tenue du fil.
-L’acier représente ainsi une stratégie de conception indépendante pour des couteaux destinés à l’utilisation quotidienne.
+<!-- tx-unit:98987637581ee5d927f6296509b475ecb66894f7b1437802dc9f4b7974be0533 -->
+Après la coupe d’un citron, par exemple, un fil en 12Cr18MoV résiste généralement mieux à la corrosion qu’un fil en Blue #2. Les deux peuvent rouiller. Dans les deux cas, lavez la lame à la main et séchez-la immédiatement. Le 12Cr18MoV demande généralement moins d’effort à l’affûtage que des aciers des poudres très résistants à l’usure comme le M390 et le ZDP-189.
 <!-- /tx-unit -->
 <!-- tx-unit:4efc146b3c5c9f644907b79f2db7b43da0c8c7aa4ae09f0e2fd929cf3dd03d4a -->
-### AUS-10 : polyvalence d’un inox japonais
+### AUS-10, un acier japonais polyvalent aux propriétés proches de celles du VG10
 <!-- /tx-unit -->
-<!-- tx-unit:01a5f8b9a74f4f1aeea25d45bf13316950d097acf821ed15417c7d17c7713e76 -->
-L’**AUS-10** est un acier de coutellerie inoxydable japonais de **Aichi Steel**, riche en carbone et conçu pour offrir un équilibre entre bonne acuité, dureté utile, résistance à la corrosion et entretien maîtrisable. Xinzuo l’utilise notamment pour des constructions san-mai et des projets de fabrication.
+<!-- tx-unit:67c34a687ba669c34fb6ec5b34fe6a2e9450c8aec8e636c96d53b85d56c31dab -->
+L’AUS-10 est un acier japonais de coutellerie de la famille Aichi. Aichi le classe parmi ses aciers de coutellerie les plus riches en carbone. Le molybdène et le vanadium y sont ajoutés pour améliorer la dureté, la résistance à l’usure et la résistance à l’adoucissement au revenu. Xinzuo indique généralement une dureté de 58–62 HRC.
 <!-- /tx-unit -->
-<!-- tx-unit:6b61091b5c43fb8d8c61ea1deaa740eda4e662c2b490c7ede4724aee12a76cbf -->
-Il se situe dans la famille des inox martensitiques haut carbone performants qui associent bonne acuité, dureté et résistance à la corrosion.
+<!-- tx-unit:8b976575776f8f00efcbd22c2e4103f9573e07a799fea57db0b784b2d3f1f3fe -->
+L’AUS-10 et le **VG10** sont deux aciers martensitiques japonais riches en carbone, de compositions différentes. Tous deux peuvent allier dureté, résistance à la corrosion et tenue du fil tout en restant relativement faciles à affûter.
 <!-- /tx-unit -->
-<!-- tx-unit:5bf902b6092e8d874c41bd89fee8b12e73bac300fe0e77154d4c6f921a757c49 -->
-AUS-10 offre davantage de potentiel que de nombreux inox d’entrée de gamme tout en restant généralement plus facile à entretenir que les poudres à résistance extrême à l’usure. Son point fort est l’équilibre, pas la domination d’un seul indicateur.
+<!-- tx-unit:098a0b67170a69ba502c2bb44dde8e7f9209bc508e3105728020162d065b3a60 -->
+Si vous affûtez vos couteaux à la maison, l’AUS-10 présente un avantage pratique. Refaire le fil demande généralement moins d’effort qu’avec des aciers des poudres très résistants à l’usure.
 <!-- /tx-unit -->
 <!-- tx-unit:b7f89cd43dc12b7d1b6b6f2945039c92190127ef1dc4b7bfa78faa626251d463 -->
 ### VG10 : une référence qui a stimulé le développement d’autres aciers
 <!-- /tx-unit -->
-<!-- tx-unit:9624fc163d0a812b4c9e5cfadfa26712167e9f08f84385f274dacd46e1dc8788 -->
-Le VG10 est un acier inoxydable japonais de coutellerie fabriqué par **Takefu Special Steel**. Avec environ 1 % de carbone, 15 % de chrome, du molybdène, du vanadium et du cobalt, il est devenu l’un des aciers les plus connus de la coutellerie japonaise moderne.
+<!-- tx-unit:76623c2ec81bfbe33c91b57f7790d427be12aeb89d9375cd6bda4b96c31858bc -->
+Le VG10 est un acier japonais de coutellerie riche en carbone, de formulation exclusive, produit par **Takefu Special Steel**. Avec environ 1 % de carbone et 15 % de chrome, ainsi que du molybdène, du vanadium et du cobalt, il est devenu l’un des aciers les plus connus de la coutellerie de cuisine japonaise moderne.
 <!-- /tx-unit -->
-<!-- tx-unit:4735704b786485bca00eda080b5606bf04a2ff818b95fe4a820a618f12a3d1ce -->
-Son succès repose sur une bonne combinaison de propriétés plutôt que sur un seul extrême. Le VG10 associe dureté assez élevée, résistance à la corrosion, tenue du fil et affûtage gérable. Pendant de nombreuses années, il a donc constitué une référence pour les couteaux de cuisine inox haut de gamme.
+<!-- tx-unit:547140bac269ae073d40b34b92995dff307333d6cf6c809a063815620471fc6b -->
+Son succès tient à l’équilibre de ses propriétés. Le VG10 associe une dureté relativement élevée, une bonne résistance à la corrosion et une bonne tenue du fil tout en restant accessible à l’affûtage. Pendant de nombreuses années, ces qualités en ont fait une référence pour les couteaux de cuisine hautes performances.
 <!-- /tx-unit -->
 <!-- tx-unit:68d6b37bf82ee23f960ff02f049fa327da0132b84b44b6d57a7373028df638e3 -->
 Il reste utile comme point de comparaison avec d’autres aciers polyvalents.
@@ -191,8 +188,8 @@ Plutôt que de reproduire exactement le VG10, de nouveaux aciers pouvaient cherc
 <!-- tx-unit:f909cd854e210ba24d567ef6172055f53f4a05a1c8a028f546513eafa6bc845a -->
 C’est dans ce contexte qu’il faut comprendre les aciers **10Cr15CoMoV** et les formulations plus récentes comme **12Cr18MoV**.
 <!-- /tx-unit -->
-<!-- tx-unit:9e45383c5e85babf10023e15043ce547bac7f43866ef5c7e1dde389b2cc02708 -->
-Ce ne sont pas nécessairement des copies du VG10. Ils proposent des solutions indépendantes au même problème d’ingénierie : créer un acier inoxydable de cuisine performant, avec une bonne combinaison générale de propriétés.
+<!-- tx-unit:d7c6228fa48e3ae304a1b72161901219de9268a33c1226820e29e52cf27e05df -->
+Les concepteurs de ces aciers ont cherché à répondre à la même question pratique que ceux du VG10. Comment obtenir un couteau qui garde son fil, résiste à la corrosion et reste relativement facile à affûter ?
 <!-- /tx-unit -->
 <!-- tx-unit:47fe984c0c6053409e9139a3327f689c91f29a632affd2f5d662f019af8e26cf -->
 #### Équivalent ne signifie pas identique
@@ -206,8 +203,8 @@ Une alternative au VG10 peut employer une conception d’alliage différente pou
 <!-- tx-unit:05d1d8f9ef834d02e2c7b5091ad025f210146a9b60142649bf24894fc8e033c2 -->
 Une formulation peut par exemple privilégier la corrosion, une autre la ténacité, une autre la stabilité du fil ou l’entretien facile. Ces différences viennent des choix d’alliage et déterminent la place de chaque acier dans une même famille de performances.
 <!-- /tx-unit -->
-<!-- tx-unit:5549fcd21e7caa06684a61afe0df9d03f2bbd7231897b3c1b7d8621bb46c88cd -->
-Le VG10 doit donc rester **une référence, pas une formule que chaque couteau inox haut de gamme doit reproduire**.
+<!-- tx-unit:4cdc7fe8822722ace0d1a10701330e43cc72cb511c27dc7eca613c389309fdd3 -->
+Le VG10 offre un **point de comparaison** utile pour comprendre ces choix.
 <!-- /tx-unit -->
 <!-- tx-unit:80b1b99a3a8e70ce69656f926ff5cfc98cc29b7a1283e11c3d80f952a5197d09 -->
 Son importance dépasse les couteaux fabriqués en VG10. En établissant une référence de performances réussie tout en restant indisponible pour la production chinoise, il a contribué à stimuler la conception d’alliages alternatifs visant des performances comparables, voire supérieures sur certains points.
@@ -221,23 +218,23 @@ Pour Xinzuo, la question utile reste donc de savoir quel équilibre d’alliage 
 <!-- tx-unit:cd3ccb86bb19416cc023ce0f8d9482c8e23368e033e6dcd6a46a1a31b65a181f -->
 Sandvik a développé le **14C28N** spécifiquement en pensant aux couteaux. L’azote favorise la résistance à la corrosion tout en permettant une structure fine et une bonne stabilité du fil.
 <!-- /tx-unit -->
-<!-- tx-unit:283467898d19fe3b07ca1b429ad3e4c02619cf7b6b438aaa205bc8aed08a4946 -->
-Le 14C28N privilégie un sommet de fil net et stable, une bonne résistance à la rouille et un entretien direct plutôt que la résistance aux carbures du M390. Il convient particulièrement aux personnes qui affûtent elles-mêmes leurs couteaux et préfèrent une réponse prévisible à un intervalle maximal entre affûtages.
+<!-- tx-unit:f06f580fba174549dd78fd2bf0e47a30fa006609ad82e317f786b757095d4bd5 -->
+Le Sandvik 14C28N est un acier inoxydable qui convient aux cuisiniers qui affûtent eux-mêmes leurs couteaux. Il permet d’obtenir un fil fin et stable et demande généralement moins d’effort à l’affûtage que le M390. Il résiste bien à la corrosion mais peut tout de même rouiller. Lavez la lame à la main et séchez-la sans attendre, surtout après un contact avec du sel ou des aliments acides.
 <!-- /tx-unit -->
 <!-- tx-unit:b8b18998ef3787e235e9342b5d913dbc1e6eca52ef5250b1a20bd13686efb279 -->
 Une dureté publiée modérée n’empêche pas d’obtenir une acuité extrême. Géométrie et affûtage créent l’acuité ; l’acier détermine comment le fil la conserve, la perd et peut être restauré.
 <!-- /tx-unit -->
-<!-- tx-unit:4801e0380ffd55613bf0901d71d62ba48b1d71d5e4769b1248d9f7f9e8ccb0fb -->
-## Aciers inox plus tolérants
+<!-- tx-unit:fe3cf46bbe92505258ea52751baaa84dfae074745f7c8f85c7c3180a792e0ac9 -->
+## Aciers pour un usage quotidien
 <!-- /tx-unit -->
-<!-- tx-unit:c72bfa0c55cd0516a232a578c40f54df4d49c014ad49721fc6b8ba8b5e7e7b2c -->
-### 440C : un acier inox haut carbone classique
+<!-- tx-unit:2adc12aa8f551d35f9917f0652da279477363a2b38176b8adf9fde87a9bb4606 -->
+### Le 440C et sa forte teneur en carbone
 <!-- /tx-unit -->
-<!-- tx-unit:3fe01fd48fea8a2f365f8d14935788370674c4ea70ccff62021ad338b6dd2cdb -->
-Le 440C est un acier inoxydable martensitique haut carbone possédant une longue histoire dans les couteaux, roulements et autres pièces résistantes à l’usure. Il contient davantage de carbone et résiste mieux à l’usure que de nombreux inox plus simples, tout en conservant une bonne résistance à la corrosion.
+<!-- tx-unit:6b2bc2aac88d1988a097f1714cfc465e7a2256b1b9037895d47717801a98987b -->
+Le 440C est un acier martensitique riche en carbone utilisé depuis longtemps en coutellerie et dans la fabrication de roulements et d’autres pièces soumises à l’usure. Il résiste mieux à l’usure que de nombreux aciers plus simples à faible teneur en carbone, tout en offrant une bonne résistance à la corrosion.
 <!-- /tx-unit -->
-<!-- tx-unit:4be33da81fdfe279dad7ed5a5c765c20636dcd866456fa88b59e33167f45dfd8 -->
-Sa structure en carbures est généralement plus grossière et ses limites de performance inférieures à celles des poudres modernes, mais il reste un matériau de travail utile. À **56–58 HRC** dans les fiches Xinzuo, il offre solidité, bonne durée du fil, entretien inox pratique et coût accessible.
+<!-- tx-unit:1ed4437a7fbdbdb25fdf436882480d200ea6e344528ee35ac895cfb5f7bbd5e2 -->
+Ses carbures sont généralement plus grossiers que ceux des aciers des poudres récents. À la dureté de 56–58 HRC publiée par Xinzuo, le 440C offre une bonne solidité et une bonne tenue du fil à un prix accessible.
 <!-- /tx-unit -->
 <!-- tx-unit:dfbc6ae2f89b89ad710c650565714f281104028c0dcdcdeeb3f864400b9840e7 -->
 Pensez à un acier fonctionnel éprouvé plutôt qu’à un choix visant les performances maximales. Il échange une partie de la tenue d’un fil très fin contre une utilisation et un coût accessibles.
@@ -245,8 +242,8 @@ Pensez à un acier fonctionnel éprouvé plutôt qu’à un choix visant les per
 <!-- tx-unit:16c419e2303ed51b21d08b44316ecbab25f550bd8293c1e5a671e7a687e5d982 -->
 ### DIN 1.4116 : d’où vient sa tolérance
 <!-- /tx-unit -->
-<!-- tx-unit:a6c0dc6a4b21e31056637847656b3cc288eb89f5b1346797760db5d1c645f218 -->
-Xinzuo spécifie le **DIN 1.4116 à 56–58 HRC** dans des séries telles que B13S et B35. Il privilégie **résistance à la corrosion, ténacité et usage quotidien tolérant**. Il convient aux cuisines dont les gestes sont moins disciplinés, aux lavages fréquents ou aux utilisateurs donnant plus d’importance à la robustesse qu’à la tenue extrême du fil.
+<!-- tx-unit:2770b77f4398c57cccdd8034f4247e2206fd5827bd7a551ee7398dc6553aaa98 -->
+Pour des séries comme la B13S et la B35, Xinzuo indique une dureté de 56–58 HRC pour l’acier inoxydable allemand DIN 1.4116. Il allie **résistance à la corrosion et ténacité**. Il convient aux cuisiniers qui privilégient un fil robuste pour un usage fréquent, même s’ils doivent l’affûter plus souvent. Cet acier peut lui aussi rouiller si on le laisse humide, surtout en présence de sel. Après avoir levé les filets d’un poisson, par exemple, lavez la lame à la main et séchez-la aussitôt.
 <!-- /tx-unit -->
 <!-- tx-unit:15080f11649fff2b52d368ae928e5dcc7bb6e0d2b23c7cecea7a07c265c0eba9 -->
 La dureté modérée peut permettre un enlèvement de matière plus facile que celui d’un acier des poudres très résistant à l’usure, sans garantir un affûtage facile. Structure des carbures et comportement de bavure comptent également. Le DIN 1.4116 peut former une bavure tenace et donner sur pierre à eau une sensation moins nette que le Blue Steel No. 2, pourtant plus dur mais à structure relativement fine.
@@ -263,8 +260,8 @@ La dureté seule n’est donc pas un guide fiable pour la réponse à l’affût
 <!-- tx-unit:97f6983f2d701121ce5b988ebb5acff2ecfb568366f109ef3c9ba307e30ae349 -->
 Xinzuo utilise aussi des constructions multicouches : parements Damas conventionnels, Damas avec cuivre et Damas intégral à 110 couches.
 <!-- /tx-unit -->
-<!-- tx-unit:84c29b926a5566c58e34ebcb68d5713ad47badc0c1e03e93f0dad132bb1d1297 -->
-Le nombre de couches ne mesure pas directement l’acuité. Dans une lame à noyau et parements, l’acier du noyau détermine les propriétés métallurgiques du sommet ; construction et géométrie du fil déterminent ensuite comment ce matériau travaille. Les couches décoratives de cuivre ou de laiton créent parfois un contraste spectaculaire, mais ne rendent pas le fil intrinsèquement plus affûté.
+<!-- tx-unit:0eb82a2b17074962ab0941bb949e5a6f9a9dbab2427b673590be613847b35e90 -->
+Dans une lame à parements, l’acier du noyau forme le fil. Le nombre de couches renseigne peu à lui seul sur l’acuité ou la résistance à la corrosion. Même en acier inoxydable, les couches extérieures laissent le fil exposé et peuvent elles-mêmes rouiller. Lavez et séchez toute la lame. Les couches décoratives de cuivre ou de laiton créent un contraste visuel. Le matériau du noyau et la géométrie du fil déterminent le comportement à la coupe.
 <!-- /tx-unit -->
 <!-- tx-unit:0c0f09fab3ec2cbffcb1328b0d66cfe605bca78423d0dba9f93837b27037c4c7 -->
 Le Damas intégral diffère parce que les matériaux alternés peuvent traverser le tranchant et influencer son usure. [Usure différentielle des lames entièrement en Damas](../03-blade-construction/self-sharpening-full-damascus.md) explique dans quelles conditions cette usure apparaît et pourquoi il faut la vérifier sur le matériau multicouche fini. Cela ne rend pas l’affûtage normal inutile.
@@ -272,8 +269,8 @@ Le Damas intégral diffère parce que les matériaux alternés peuvent traverser
 <!-- tx-unit:201dca9887cfdf00007132076669b25aaf7ce9ac0a6db5074d6744442146485a -->
 ## Comprendre l’offre d’aciers Xinzuo
 <!-- /tx-unit -->
-<!-- tx-unit:d8f53ebfb0cfae9f44df055e6e92d75052ebe99401cd5966897c0116537efae8 -->
-L’offre utilise plusieurs stratégies métallurgiques. ZDP-189, SRS13, M390 et 14Cr14MoVNb recherchent une tenue du fil haut de gamme par dureté élevée, métallurgie des poudres ou forte résistance des carbures, avec des compromis différents. Blue Steel No. 2 atteint une haute dureté par la voie plus simple de l’acier au carbone réactif, tout en réagissant remarquablement bien aux pierres à eau. VG10 reste une référence extérieure utile pour la famille des inox haut carbone polyvalents. Le 10Cr15CoMoV de Xinzuo constitue un équilibre interne mature avec une résistance à la corrosion particulièrement solide, tandis que le 12Cr18MoV poursuit le développement du compromis classique pour l’usage quotidien. AUS-10 appartient à la même grande famille polyvalente. 14C28N, 440C et DIN 1.4116 privilégient entretien facile, tolérance et accessibilité.
+<!-- tx-unit:b1e7eb5f321ebf46c44e3f9436cabfe7a066dc3244723b47ce8234f3d990ff91 -->
+Pour obtenir une longue tenue du fil, Xinzuo emploie le ZDP-189, le SRS13, le M390 et le 14Cr14MoVNb. Chacun présente un équilibre différent entre dureté, teneur en carbures et ténacité. Le Blue Steel No. 2 prend un fil fin, réagit bien aux pierres à eau et demande des soins particuliers pour éviter la rouille. Le VG10 constitue une référence externe utile pour comparer les performances quotidiennes du 10Cr15CoMoV, du 12Cr18MoV et de l’AUS-10. Le Sandvik 14C28N, le 440C et le DIN 1.4116 offrent d’autres choix aux cuisiniers qui privilégient la simplicité d’entretien.
 <!-- /tx-unit -->
 <!-- tx-unit:27e1f11048513a2fb1c258c8acfe6558a69d5b9848c1b0637de703a1396a742e -->
 Ne choisissez pas un acier simplement parce qu’il occupe la meilleure place dans un tableau. Choisissez l’acier Xinzuo dont l’équilibre entre tenue du fil, ténacité, résistance à la corrosion, entretien et réponse à l’affûtage convient le mieux à la tâche et à la personne.

@@ -1,5 +1,5 @@
 ---
-source_hash: bd060a227c1071a05701c4c89b1199c5d3ebf46ce500182a85368d5784d3ffd1
+source_hash: dc3703463ce87e20ce78463fba69367a28e488a7c0713a5e6818d50645718a7c
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -44,8 +44,8 @@ Met de hand afwassen is de veiligste algemene regel voor kwaliteitskeukenmessen,
 <!-- tx-unit:b9d2f1520a900f2c1b3b9e4502429c04dbaa6449e116a34a2663e61d683fb5b4 -->
 ## Ook roestvast staal heeft onderhoud nodig
 <!-- /tx-unit -->
-<!-- tx-unit:7c0566125ca6b76c3ea33f2c102c7fcf1deb785596f374bee388ceb0595078db -->
-Roestvast staal verdraagt vocht beter dan reactief koolstofstaal, maar *roestvast* betekent niet *volledig corrosievrij*. Zout, chloriden, zure resten en langdurig vochtig opbergen kunnen nog steeds vlekken of putcorrosie veroorzaken.
+<!-- tx-unit:39f7eac147f59675e23193ae95e9d7dd6ca958ce441eb58679e9d59e395273c6 -->
+**Ook roestvast staal kan roesten.** Een lemmet van Duits 1.4116 is beter bestand tegen corrosie dan reactief koolstofstaal zoals Blue Steel No. 2. Zout, zure resten en langdurig contact met vocht kunnen toch vlekken of kleine putjes achterlaten. Was beide messen na het fileren van vis of het snijden van een citroen met de hand en droog ze meteen af. Vergeet de snede en de overgang van lemmet naar handgreep niet.
 <!-- /tx-unit -->
 <!-- tx-unit:182f0ffd516b595d546dc08c1c3ab713c2fb1a16c5be41d2c444ccb4f9b1320a -->
 Zie een kleine vlek als teken dat meer aandacht nodig is, niet als bewijs van ondeugdelijk staal. Maak het lemmet schoon en droog, bepaal of zout, zuur of langdurig vocht de oorzaak was en voorkom dat het opnieuw gebeurt.
@@ -126,8 +126,8 @@ Controleer het handvat af en toe op scheuren, loszitten of kieren waarin voedsel
 <!-- tx-unit:31608bb7a0ca4fdaab9212906dae01becfec6559b901e3004e180cfd8b2ad264 -->
 ## Moet je het lemmet oliën?
 <!-- /tx-unit -->
-<!-- tx-unit:8dbe7597675d8519701df54805e00855495e1af6471044d1b06c15537666956d -->
-Een roestvast keukenmes dat regelmatig wordt gewassen, gedroogd en gebruikt, heeft voor normale opslag binnenshuis doorgaans geen olie nodig.
+<!-- tx-unit:680ae77fc9c9c5288c7b09e8e1e62ab1f7dab008d0aaa3cd18aed1e0a0e2addb -->
+Gebruik je een keukenmes van 1.4116 regelmatig, was het dan na elk gebruik met de hand en droog het zorgvuldig af. In een droge keuken is het meestal niet nodig om het voor het opbergen in te oliën.
 <!-- /tx-unit -->
 <!-- tx-unit:85dee497765a50badead8928c785f1c31bbe64065e1635e62a693cedeb8afa26 -->
 Reactief koolstofstaal, langdurige opslag of een vochtige omgeving kunnen een zeer dun beschermlaagje rechtvaardigen. Gebruik uitsluitend een voedselveilig product dat geschikt is voor keukenlemmeten en veeg overtollige olie af voordat je voedsel snijdt.
