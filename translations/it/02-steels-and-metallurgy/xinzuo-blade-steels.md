@@ -1,5 +1,5 @@
 ---
-source_hash: d9b5135a36ef0151503693a4a4dd2ec92cf95ed9ea5a69f3a27c48212a81142b
+source_hash: ed2d3968d666f131fd9bc6fdcf34ad3cc010fcf2c0d0569825e6cdbf34648633
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -14,8 +14,8 @@ Xinzuo utilizza numerosi acciai per lame perché coltelli, utilizzatori e compit
 <!-- tx-unit:0dade7f5c2519e14f60cdaac291b6088a61485af2df8bf8c70ac2ca5b92b1642 -->
 Nessun acciaio massimizza ogni proprietà desiderabile. Un affettatore sottile, un coltello da chef generalista e un coltello pesante da taglio richiedono equilibri differenti. La domanda utile non è quale acciaio occupi il primo posto, ma quale equilibrio di proprietà si adatti meglio al lavoro previsto e all'utilizzatore.
 <!-- /tx-unit -->
-<!-- tx-unit:5fe260658c867f10fe2de9a39a11500a08b327178ee619cdaee9988992fefb2a -->
-Per rendere significativo il confronto, le descrizioni seguenti considerano gli acciai **a parità di altre condizioni**: con un trattamento termico appropriato e geometrie di lama e filo ampiamente comparabili. Trattamento termico e geometria contano per ogni acciaio, non soltanto per alcuni tipi. Questi fattori universali sono spiegati altrove nella guida e non vengono ripetuti qui come avvertenza sotto ogni singolo acciaio. Questo capitolo si concentra sul carattere metallurgico e sui compromessi pratici dei materiali stessi.
+<!-- tx-unit:e62b52412d81a267f531be3fb328d5180b2b7b8d347c87da861d1aea349d725e -->
+Per confrontare gli acciai, immagina due coltelli con lame di spessore simile e lo stesso angolo del filo. Ciascun acciaio ha ricevuto il trattamento termico adatto. Anche a parità di acciaio, cambiando lo spessore, l’angolo o il trattamento termico puoi ottenere risultati diversi nel taglio e nella durata del filo.
 <!-- /tx-unit -->
 <!-- tx-unit:e681b140c851d96cd487493dba6ed089ae0950b56122f2766bd0fcedd830e11d -->
 Il lavoro di Xinzuo sui materiali comincia prima che l'acciaio raggiunga la fabbrica di coltelli. Accanto a tipi consolidati di produttori specializzati, l'azienda sviluppa formulazioni proprietarie insieme ad acciaierie, specialisti di metallurgia e partner accademici di ricerca. Invece di limitare lo sviluppo prodotto alla scelta di un acciaio commerciale esistente, questo approccio integra progettazione della lega e obiettivi di produzione dell'acciaio nello stesso processo che comprende trattamento termico, progettazione della lama e prestazioni ricercate nel coltello finito. L'acciaio da metallurgia delle polveri proprietario 14Cr14MoVNb è l'esempio più chiaro di questo approccio.
@@ -29,7 +29,7 @@ Il lavoro di Xinzuo sui materiali comincia prima che l'acciaio raggiunga la fabb
 | **ZDP-189** | Giappone | 65-67 HRC | Durezza estrema e resistenza all'usura molto elevata offrono una durata eccezionale del filo in affettatura | Affilatura impegnativa; i fili sottili richiedono uso disciplinato e non devono essere torti o sottoposti a urti |
 | **SRS13 da metallurgia delle polveri** | Giappone | 62-64 HRC | Filo fine, buona resistenza alla corrosione e lunga tenuta del filo a una durezza inferiore a quella dello ZDP-189 | La maggiore resistenza all’usura può rendere l’affilatura più impegnativa rispetto agli acciai più semplici |
 | **Böhler M390** | Austria, Böhler | 60-62 HRC | Acciaio da metallurgia delle polveri che unisce un’elevatissima resistenza all’usura a una notevole resistenza alla corrosione | Altri acciai per coltelli tollerano meglio gli urti. Abrasivi adatti aiutano ad affilarlo |
-| **Blue Steel No. 2** | Giappone | 62-64 HRC | Acciaio reattivo ad alto tenore di carbonio con aggiunta di tungsteno. Permette di ottenere un filo fine e risponde bene alle pietre ad acqua nonostante la durezza elevata | Può arrugginire rapidamente. Lavare e asciugare subito. Con l’uso può formarsi una patina grigia |
+| **Acciaio Blu n. 2** | Giappone | 62-64 HRC | Acciaio reattivo ad alto tenore di carbonio con aggiunta di tungsteno. Permette di ottenere un filo fine e risponde bene alle pietre ad acqua nonostante la durezza elevata | Può arrugginire rapidamente. Lavare e asciugare subito. Con l’uso può formarsi una patina grigia |
 | **14Cr14MoVNb da metallurgia delle polveri** | Proprietario Xinzuo / Cina | 60-64 HRC | Acciaio proprietario da polveri contenente niobio, sviluppato per Xinzuo per unire elevata durezza e tenuta del filo a una struttura di carburi fine e controllata | La maggiore resistenza all'usura rende l'affilatura più impegnativa rispetto agli acciai meno resistenti all’usura |
 | **12Cr18MoV** | Xinzuo | 59-61 HRC | Acciaio versatile di produzione convenzionale, usato nel nucleo per l’equilibrio tra resistenza alla corrosione, durezza, tenacità e facilità di manutenzione | Resistenza all'usura volutamente meno estrema rispetto agli acciai da polveri più duri |
 | **AUS-10** | Giappone, famiglia Aichi | 58-62 HRC | Acciaio giapponese ad alto tenore di carbonio con un equilibrio fra durezza, resistenza alla corrosione e facilità di affilatura simile a quello del VG10 | Resistenza all'usura moderata rispetto agli acciai da polveri premium; non è chimicamente identico al VG10 |
@@ -37,10 +37,13 @@ Il lavoro di Xinzuo sui materiali comincia prima che l'acciaio raggiunga la fabb
 | **VG10** | Giappone, Takefu Special Steel | HRC 60 o superiore nelle specifiche pubblicate da Takefu | Riferimento giapponese tra gli acciai da coltelleria ad alto tenore di carbonio. Unisce buona resistenza alla corrosione, tenuta del filo e affilatura relativamente semplice | Equilibrato anziché estremo; resistenza all'usura e tenuta del filo inferiori agli acciai da polveri premium |
 | **Sandvik 14C28N** | Svezia | 57-59 HRC | Acciaio legato con azoto, a struttura fine, con elevata resistenza alla corrosione e buona stabilità del filo. Adatto a chi affila personalmente i propri coltelli | Resistenza all'usura e durata del filo moderate rispetto agli acciai da polveri ricchi di carburi |
 | **440C** | Grado standard internazionale; fornitura Xinzuo dalla Cina | 56-58 HRC | Acciaio martensitico ad alto tenore di carbonio, apprezzato per la robustezza, la resistenza all’usura e alla corrosione e il costo accessibile | Struttura dei carburi più grossolana e tenuta del filo più modesta rispetto agli acciai moderni ad alte prestazioni alla durezza pubblicata da Xinzuo |
-| **DIN 1.4116** | Germania | 56-58 HRC | Tenace, resistente alla corrosione e tollerante nell'uso quotidiano, con ampio margine contro scheggiature e uso improprio rispetto a fili molto duri e sottili | Richiede manutenzione del filo più frequente e può formare una bava persistente; durezza moderata non significa automaticamente affilatura senza sforzo |
+| **DIN 1.4116** | Germania | 56-58 HRC | Tenace, resistente alla corrosione e più adatto a sopportare piccoli errori nell’uso quotidiano rispetto a fili molto duri e sottili | Richiede manutenzione del filo più frequente e può formare una bava persistente; durezza moderata non significa automaticamente affilatura senza sforzo |
 <!-- /tx-unit -->
 <!-- tx-unit:61650840170353f07e4c0ed49901c7fba05eb0885e9de81b215c4a6db8ab0c5c -->
 Quando confronti questi acciai, considera due aspetti diversi. La **resistenza all’usura** influisce sulla velocità con cui il filo si consuma mentre tagli. La **resistenza alla corrosione** influisce sulla facilità con cui l’acciaio reagisce a umidità, sale e acidi degli alimenti. Anche una lama che rimane affilata a lungo può arrugginire. Lava a mano e asciuga subito anche le lame in acciaio inossidabile tedesco DIN 1.4116 o in Sandvik 14C28N. Due lame di durezza simile possono inoltre comportarsi in modo molto diverso sulla pietra da affilatura.
+<!-- /tx-unit -->
+<!-- tx-unit:8ed78c8243c99c205a07ae02feadb3c11c50e29a66481068e1774c1b6888ae36 -->
+**Tutti gli acciai ad alto tenore di carbonio arrugginiscono facilmente?** L’Acciaio Blu n. 2, il 10Cr15CoMoV e l’M390 sono tutti ricchi di carbonio. Dopo aver tagliato un limone, però, sul filo esposto dell’Acciaio Blu n. 2 possono comparire macchie molto prima che sugli altri due, che in genere resistono meglio alla corrosione. La composizione della lega e il trattamento termico determinano quanto cromo resta disponibile per formare un sottile strato protettivo sulla superficie.
 <!-- /tx-unit -->
 <!-- tx-unit:c2fe54755cee8af54948c199fe496539cfb3ea95b723a11c3fd73fa32aebf456 -->
 ## Acciai premium da metallurgia delle polveri
@@ -51,8 +54,14 @@ Quando confronti questi acciai, considera due aspetti diversi. La **resistenza a
 <!-- tx-unit:f1f7b615d18a0b711d71548679ad1dee4ce60c44468ae04d603faeb0b98efd32 -->
 ZDP-189 è fra gli acciai più duri della gamma. A 65-67 HRC resiste fortemente alla deformazione del filo e può continuare a tagliare per molto tempo. Le sue prestazioni derivano dall'insieme di durezza e resistenza all'usura, non dall'HRC da solo.
 <!-- /tx-unit -->
-<!-- tx-unit:cced1d5e14860fea7f31d70f575ed01cdf145dea2df2a192005437dfba81a250 -->
-Le stesse proprietà ne riducono la tolleranza all'uso improprio. Durezza elevata e grande popolazione di carburi rallentano l'affilatura, mentre un filo molto sottile tollera male i carichi laterali. ZDP-189 è adatto a un taglio controllato, non a torsioni dentro alimenti duri, leve, colpi contro ossa o abusi generici.
+<!-- tx-unit:eeaec9e58363c709c3bd549f27cef7985da403bc81e1e2b2c1c67ac47264b1ac -->
+La durezza elevata e la grande quantità di carburi duri rallentano l’affilatura. Se spingi di lato, il filo sottile può scheggiarsi. Affetta con movimenti regolari. Se la lama si blocca, sfilala lungo il taglio. Evita le torsioni, non fare leva e non colpire le ossa.
+<!-- /tx-unit -->
+<!-- tx-unit:54799c9cf35ee91fca1897d3ccc6300499fbae3293d619954654f72345dd4b53 -->
+**Perché lo ZDP-189 può arrugginire anche con il 20% di cromo?** La composizione nominale prevede circa il 3% di carbonio e il 20% di cromo in massa. Gran parte del cromo si lega al carbonio formando particelle dure, i carburi. Queste particelle rallentano l’usura del filo, ma il cromo che contengono non è disponibile per formare lo strato protettivo.
+<!-- /tx-unit -->
+<!-- tx-unit:f42e4366632d5a12d35a14c23e140a9c3b38ce28ebce65a2c5eb022d5b2e2890 -->
+Nel campione di ZDP-189 che ha esaminato, il metallurgista Larrin Thomas ha misurato **l’8,6% di cromo in soluzione** nella matrice, cioè nel metallo che circonda i carburi. Il dato vale per quel campione. Il trattamento termico può cambiare la quantità di cromo in soluzione. Dopo aver tagliato alimenti salati o acidi, lava la lama a mano e asciugala subito, filo compreso.
 <!-- /tx-unit -->
 <!-- tx-unit:8146e9b51b22a8e0cc4e95102968dd0bf543b822b6b9795ad74ff5cd38c3f8f6 -->
 ### SRS13: prestazioni premium senza la durezza estrema dello ZDP-189
@@ -69,11 +78,11 @@ L’SRS13 è adatto a chi desidera un filo fine che tagli a lungo a una durezza 
 <!-- tx-unit:58f693d90d67a9c21cde7382d493686b2021f51cea6cd874489919cdc197de95 -->
 L’austriaca Böhler produce l’M390 con la metallurgia delle polveri. Questo acciaio unisce **un’elevatissima resistenza all’usura a una notevole resistenza alla corrosione**. Chi passa molto tempo ad affettare apprezzerà la lentezza con cui si consuma il filo. Una volta finito di tagliare, lava e asciuga subito la lama. Anche un acciaio che resiste bene alla corrosione può arrugginire se rimangono sulla superficie sale e umidità.
 <!-- /tx-unit -->
-<!-- tx-unit:627baeff52891d829f688b9d463ca31e48932451fa5618b8a8a565564839dc5a -->
-La tenacità è più modesta. Böhler descrive come buone sia la tenacità sia la **duttilità — la capacità di deformarsi prima di rompersi —**, mentre prove indipendenti d'impatto su scala coltello collocano un M390 ottimizzato nella fascia di tenacità inferiore dello spettro degli acciai per coltelli. Ciò non rende M390 fragile nel normale uso in cucina; significa che le ragioni principali per sceglierlo sono resistenza all'usura, resistenza alla corrosione e tenuta del filo, non una tenacità eccezionale.
+<!-- tx-unit:6a9349fad296aea03fa95905d9a25af5000f14149375f34e6390f4b3444a77c5 -->
+Böhler giudica buone sia la tenacità sia la **duttilità**, cioè la capacità di deformarsi prima di rompersi. Nelle prove d’urto indipendenti sugli acciai da coltelleria, l’M390 con trattamento termico ottimizzato ha mostrato una tenacità inferiore a quella di molte altre leghe. Un filo sottile in M390 è adatto ad affettare, ma se torci la lama in un alimento duro rischi di scheggiarlo.
 <!-- /tx-unit -->
-<!-- tx-unit:01a268e38284884e96fab57a45af5e7515faae53f84cd71770cca4cf5bcbe257 -->
-Anche la sua popolazione di carburi resiste agli abrasivi comuni. Abrasivi ceramici duri, diamantati o in **nitruro cubico di boro (CBN)** possono rendere l'affilatura molto più efficiente. Il CBN è un abrasivo sintetico estremamente duro utilizzato per acciai difficili da abradere.
+<!-- tx-unit:e6d3e3d0fa049ac148339780fee77cbd689a485bea1299e5bf2abe2da967bc31 -->
+Le pietre comuni asportano lentamente i carburi duri dell’M390. Per ridurre i tempi di affilatura puoi usare abrasivi ceramici duri, diamantati o in **nitruro cubico di boro (CBN)**, un abrasivo sintetico estremamente duro.
 <!-- /tx-unit -->
 <!-- tx-unit:911bb252ca7945d22c7808e6a84336f77d6dd49ac06774d90565fc48c779a662 -->
 ### 14Cr14MoVNb: l'acciaio proprietario Xinzuo da metallurgia delle polveri
@@ -93,8 +102,8 @@ Il risultato è un'opzione ad alta tenuta del filo orientata a un equilibrio pi�
 <!-- tx-unit:522558834cd84352ece4c862402d3aaeda599e2ff056c4769e21ab029ef6c79d -->
 ## Acciaio al carbonio reattivo e acciai versatili per la cucina
 <!-- /tx-unit -->
-<!-- tx-unit:3a2e4ba2d9e7290c08ecf79080501a100c5f6cceaf33472bf73660668eeec2fe -->
-### Blue Steel No. 2: elevata durezza, affilatura reattiva
+<!-- tx-unit:520e24cb59a42121945a1f32cae50e8eb925aee4d40c9a4c00a93e9160147fea -->
+### L’Acciaio Blu n. 2 si affila rapidamente sulla pietra ad acqua
 <!-- /tx-unit -->
 <!-- tx-unit:326b2ad0e2895458a3d9aebe3de4bfb14717dce46d1b4ead6abcdc8559b976c9 -->
 L’Acciaio Blu n. 2, chiamato anche Blue Steel No. 2 o Aogami #2, è un acciaio ad alto tenore di carbonio con aggiunta di tungsteno. Xinzuo indica una durezza di 62-64 HRC. Permette di ottenere un filo molto fine e il tungsteno contribuisce alla resistenza all’usura. Contiene poco cromo, perciò il filo esposto può arrugginire rapidamente anche quando i lati della lama sono rivestiti.
@@ -102,8 +111,8 @@ L’Acciaio Blu n. 2, chiamato anche Blue Steel No. 2 o Aogami #2, è un acciaio
 <!-- tx-unit:14897c818275a05345ddc1a8262b86b00b1a3bae884def738f2dc4808a6861d3 -->
 Nonostante la durezza elevata, l’Acciaio Blu n. 2 risponde rapidamente alle pietre ad acqua adatte. Molti affilatori esperti riescono a ripristinare il filo e a eliminare la bava più facilmente su questo acciaio che su leghe con valori HRC inferiori ma con una maggiore resistenza all’abrasione.
 <!-- /tx-unit -->
-<!-- tx-unit:88fef2c39609c58367b5f50a3bdc7fc01e3dd0a0363b36ae8e0032f9f1f46062 -->
-Se tagli un limone, lava subito a mano e asciuga tutta la lama, filo compreso. Il succo rimasto sull’acciaio può far comparire macchie già mentre finisci di preparare la cena. Con l’uso può formarsi una **patina** uniforme di colore grigio, blu o scuro. I punti arancioni possono indicare ruggine attiva e richiedono attenzione.
+<!-- tx-unit:11d0b331a420390a5742677382f0975ef3bfb1701477c3cead0740a288729882 -->
+Se tagli un limone, lava subito a mano e asciuga tutta la lama, filo compreso. Il succo rimasto sull’acciaio può far comparire macchie già mentre finisci di preparare la cena. Con l’uso può formarsi una **patina** uniforme grigia, blu o scura. I punti arancioni possono indicare ruggine attiva. Sospendi l’uso, lava e asciuga la lama. Se i punti rimangono, chiedi consiglio al rivenditore.
 <!-- /tx-unit -->
 <!-- tx-unit:1c32807d899a49e0d97854c7846667e272e53690b568f2fa337b628235341eaf -->
 ### 10Cr15CoMoV: il riferimento versatile e consolidato di Xinzuo
@@ -117,8 +126,8 @@ Xinzuo usa il 10Cr15CoMoV di produzione convenzionale per realizzare lame da cuc
 <!-- tx-unit:1ae4499b43b5d67f4dd6ef9d82ec0d048d49a7759040584e9fbc79bad737708f -->
 Nelle prove comparative interne di Xinzuo, il 10Cr15CoMoV ha mostrato una buona resistenza alla corrosione. Questo dà un certo margine durante la preparazione dei cibi. Il sale, l’umidità e i residui acidi possono comunque intaccare il filo esposto. Dopo l’uso lava la lama a mano e asciugala.
 <!-- /tx-unit -->
-<!-- tx-unit:d10429b52155d299e397458993b5889e5492b74e8117891197e7b73c372d3fc3 -->
-L'obiettivo progettuale è l'equilibrio, non la massimizzazione di una singola categoria di laboratorio: prestazioni quotidiane forti senza concentrare l'acciaio intorno a un'unica proprietà estrema.
+<!-- tx-unit:5004a2747a4c4c8617914c0cdf369ee276784db54c836b3f82d7850c0bcfdb01 -->
+Se usi un unico coltello per gran parte delle preparazioni quotidiane e lo affili tu, questo equilibrio rende il 10Cr15CoMoV una scelta pratica.
 <!-- /tx-unit -->
 <!-- tx-unit:ac8fbe534bf573a226fa0e84164a5658fec9998c1e8cfad7da4f4f2bb95038b2 -->
 ### 12Cr18MoV: la formulazione più recente per l'uso quotidiano
@@ -237,20 +246,20 @@ I suoi carburi sono generalmente più grossolani di quelli degli acciai da polve
 <!-- tx-unit:653f9a75bca84eb12e22d4a1d9795492480fed134fcb03022af11ee5a75fa195 -->
 Consideralo un acciaio pratico e consolidato anziché un materiale scelto per massimizzare le prestazioni. Scambia una parte della tenuta del filo fine e del potenziale ad alte prestazioni con accessibilità e comportamento prevedibile.
 <!-- /tx-unit -->
-<!-- tx-unit:e9d3bfc73ef714147d6393f551b31ec712024e7ac3a2af6bc32e57235a91ce01 -->
-### DIN 1.4116: da dove nasce la sua tolleranza
+<!-- tx-unit:e76a929804e76dc0c2b1161ab57433ffb58172ec03a2e5cf5bc5cb646675053c -->
+### Il DIN 1.4116 nell’uso quotidiano
 <!-- /tx-unit -->
 <!-- tx-unit:7811835d284447a105dcbf4593ae71ba4ac60a6e0e60422b03aea5484aa88aff -->
 Xinzuo indica per l’acciaio inossidabile tedesco DIN 1.4116 una durezza di 56-58 HRC in serie come B13S e B35. Questo acciaio combina **resistenza alla corrosione e tenacità**. È adatto a chi usa spesso il coltello e preferisce un filo robusto anche se dovrà riaffilarlo più spesso. Anche questo acciaio può arrugginire se rimane bagnato, soprattutto in presenza di sale. Dopo aver sfilettato un pesce, per esempio, lava la lama a mano e asciugala subito.
 <!-- /tx-unit -->
-<!-- tx-unit:4ec066b8a738eb6fbfa934c95fbcaf610213785c6965b4af4df952403ba50314 -->
-Una durezza moderata può rendere l'asportazione di materiale più facile rispetto a un acciaio da polveri molto resistente all'usura, ma non garantisce un'affilatura facile. Contano anche struttura dei carburi e comportamento della bava. DIN 1.4116 può formare una bava persistente e risultare meno netto su una pietra ad acqua rispetto al più duro ma relativamente fine Blue Steel No. 2.
+<!-- tx-unit:56580fcd42496d72211486a562f8e7ac218067852cd314584c6ed3ca9268b39a -->
+Con una pietra comune, in genere asporti metallo dal DIN 1.4116 più velocemente che da un acciaio da polveri molto resistente all’usura. Durante l’affilatura, lungo il filo può formarsi una sottile linguetta di metallo ripiegata di lato. È la **bava**.
 <!-- /tx-unit -->
-<!-- tx-unit:91f31eacd1594caf6d200412851da1598d62325baed0255faba5be44dbd5af00 -->
-Una descrizione migliore è **tollerante nell'uso e generalmente manutenibile con abrasivi comuni, ma non automaticamente l'acciaio più facile da portare all'apice e sbavare**. In genere necessita di manutenzione prima degli acciai più duri e ad alta tenuta, ma offre un margine maggiore contro scheggiature e uso improprio.
+<!-- tx-unit:7cabf24f1f2294f1c1240cca8cc6b263068c911914af72140bd43e8ad4dd9ad7 -->
+Sul DIN 1.4116 eliminare la bava può richiedere più tempo che formare il filo. Sull’Acciaio Blu n. 2, pur essendo più duro, la bava può staccarsi più facilmente con una pietra ad acqua adatta.
 <!-- /tx-unit -->
-<!-- tx-unit:1ca8213fb60e61e690b09fedae9a498ee9694abb45ac7dd48075ddb7d5d6ba8d -->
-La durezza da sola è quindi un indicatore poco affidabile del comportamento in affilatura.
+<!-- tx-unit:fdd20f6f393009bfbab42e00df950cd5df4e836715e92cc48034757c23bdcfe6 -->
+Nell’uso quotidiano un filo in DIN 1.4116 sopporta in genere piccoli errori meglio di un filo molto duro e sottile. Per stimare il tempo di affilatura considera sia il tempo che impieghi a formare il filo sia quello necessario a eliminare la bava.
 <!-- /tx-unit -->
 <!-- tx-unit:7de09c18802c5a513982f4aadfeef4e7306d6044d10b7d9babbdb7fd41ce881b -->
 ## Le costruzioni stratificate non sono “livelli di affilatura” separati
@@ -264,14 +273,51 @@ In una lama con nucleo e rivestimento, l’acciaio centrale arriva fino al filo.
 <!-- tx-unit:aec4fe06bcb30d2eb0504d17a152d66fd4846dcb37886550856ea6e71d573dee -->
 Le costruzioni in damasco integrale sono differenti perché materiali alternati possono continuare attraverso il filo e influenzarne l'usura. [Usura differenziale nelle lame in damasco integrale](../03-blade-construction/self-sharpening-full-damascus.md) spiega quando può svilupparsi l'usura differenziale e perché deve essere verificata sul materiale stratificato finito. Non significa che la normale affilatura diventi superflua.
 <!-- /tx-unit -->
-<!-- tx-unit:9971d6d069a0f6314140211e4b3315ba4a01860633057134985efbdda47d4e4a -->
-## Comprendere la gamma di acciai Xinzuo
+<!-- tx-unit:cd1d44427d5694769c10866ac64c9b69054f841f4cbc5fa7255a3789a0976f81 -->
+## Tre Bunka, tre acciai diversi
 <!-- /tx-unit -->
-<!-- tx-unit:b08b85bebde5e7a3a45d1d46e8bc3a0ca59c1e6fdd975c5ef089cd03c60e4a28 -->
-Xinzuo usa ZDP-189, SRS13, M390 e 14Cr14MoVNb per ottenere una lunga tenuta del filo, con equilibri diversi tra durezza, quantità di carburi e tenacità. L’Acciaio Blu n. 2 permette di ottenere un filo fine, risponde bene alle pietre ad acqua e richiede particolare attenzione per evitare la ruggine. Il VG10 è un riferimento esterno utile per confrontare il comportamento quotidiano di 10Cr15CoMoV, 12Cr18MoV e AUS-10. Sandvik 14C28N, 440C e DIN 1.4116 offrono altre possibilità a chi cerca una manutenzione semplice.
+<!-- tx-unit:eb1ce9db8ded97285df058ec6f6878427f01a8722d850abecb50a6861a7ec4b6 -->
+<div class="kb-comparison">
+<p>Hai scelto un Bunka perché vuoi usare la punta per incidere la buccia di uno scalogno e la parte più alta della lama per affettarlo. Quale dei tre fa per te? Dipende anche da come ti prendi cura del filo.</p>
+<figure><img src="../../assets/images/approved/comparisons/PM8B-QF.webp" alt="PM8B-QF · Acciaio Blu n. 2" /><figcaption><strong>PM8B-QF · Acciaio Blu n. 2</strong> Sulle pietre ad acqua puoi ottenere un filo molto fine. Se fai una pausa dopo aver tagliato un limone, lava e asciuga subito la lama. Il filo può arrugginire rapidamente.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-QF.webp" alt="X08E-QF · 12Cr18MoV" /><figcaption><strong>X08E-QF · 12Cr18MoV</strong> Se passi spesso da un ingrediente all’altro, il filo resiste meglio ai residui acidi rispetto a quello in Acciaio Blu n. 2. Lava e asciuga comunque subito il coltello.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X09-QF.webp" alt="X09-QF · ZDP-189" /><figcaption><strong>X09-QF · ZDP-189</strong> Se affetti a lungo, il filo resiste molto bene all’usura. Evita di torcere la lama nel cibo e prevedi più tempo per riaffilarla. Anche questo acciaio può arrugginire.</figcaption></figure>
+<p class="kb-note">I tre Bunka hanno lunghezze e geometrie diverse. Le foto non sono in scala.</p>
+</div>
 <!-- /tx-unit -->
-<!-- tx-unit:bf1f59bb9ba22195c035a571a2ef511b504677320e64539912884835fd7880c8 -->
-Non scegliere un acciaio soltanto perché occupa il primo posto in una tabella di confronto. Scegli l'acciaio Xinzuo il cui equilibrio fra tenuta del filo, tenacità, resistenza alla corrosione, esigenze di manutenzione e risposta all'affilatura si adatta meglio al lavoro e all'utilizzatore.
+<!-- tx-unit:32a42c0508a7cf00c556f68152c287c6be1d253f098cc7872e5f662d453049d6 -->
+## Un solo acciaio, tre modi di tagliare
+<!-- /tx-unit -->
+<!-- tx-unit:9c8b6da31b6b7fecf3da5dec9797ae8aafc42c33a2f456dd7d891af19dae38b6 -->
+<div class="kb-comparison">
+<p>Questi tre coltelli della serie X08E hanno il nucleo in 12Cr18MoV. Immagina di dover affettare un porro. Osserva la curva del filo e pensa al movimento che fai sul tagliere.</p>
+<figure><img src="../../assets/images/approved/comparisons/X08E-CS.webp" alt="X08E-CS · Coltello da chef" /><figcaption><strong>X08E-CS · Coltello da chef</strong> Spingi la lama in avanti e verso il basso. La parte curva del filo entra nel porro progressivamente e la lama lunga ti permette di affettare anche ingredienti più grandi.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-RS.webp" alt="X08E-RS · Santoku" /><figcaption><strong>X08E-RS · Santoku</strong> La lama compatta lascia spazio alle nocche. Il tratto quasi diritto vicino al manico si presta a tagli brevi in spinta.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-XC.webp" alt="X08E-XC · Nakiri" /><figcaption><strong>X08E-XC · Nakiri</strong> Il filo quasi rettilineo appoggia sul tagliere per un lungo tratto. Con un taglio quasi verticale separi le rondelle senza lasciare le fibre unite alla base.</figcaption></figure>
+<p class="kb-note">La forma guida il movimento. L’acciaio del filo contribuisce a determinare quanto spesso dovrai intervenire sulla pietra.</p>
+</div>
+<!-- /tx-unit -->
+<!-- tx-unit:2708544d1aa7b4af553c44b9cd14df6c62aba55c3f1b1f06932d9ecb4a3a74e2 -->
+## Quale acciaio scegliere per il tuo modo di cucinare?
+<!-- /tx-unit -->
+<!-- tx-unit:98ebbd9129ca433497f6c6e4a9bb4cfda44af1064ee6dc97859eb4eef00df577 -->
+Quando hai trovato un coltello comodo da impugnare e una forma adatta agli alimenti che tagli, pensa a quanto spesso vuoi affilarlo e a come te ne prendi cura tra un taglio e l’altro. Nella tabella trovi anche il VG10 come riferimento esterno. Prima di scegliere, verifica la scheda del singolo modello.
+<!-- /tx-unit -->
+<!-- tx-unit:3784c5d7180d088d531c7530f89746013decd1a1c4d718ccf8667056cb2fd6a2 -->
+| Acciaio | Perché sceglierlo? | A cosa fare attenzione |
+|---|---|---|
+| DIN 1.4116 | Filo robusto per chi usa spesso il coltello | Ravviva il filo con regolarità. Anche questo acciaio può arrugginire se rimane bagnato. |
+| 440C | Buona resistenza all’usura a un prezzo accessibile | A 56–58 HRC un filo sottile richiede ritocchi più frequenti rispetto a molti acciai da polveri più duri. |
+| Sandvik 14C28N | Si affila facilmente a casa e resiste bene alla corrosione | In genere dovrai riaffilarlo prima di un M390. |
+| 10Cr15CoMoV | Filo sottile che dura e si ripristina facilmente | Elimina subito sale e succhi acidi dal filo esposto. |
+| 12Cr18MoV | Versatile, più resistente alla corrosione dell’Acciaio Blu n. 2 | Lava e asciuga subito la lama anche se ha un rivestimento decorativo. |
+| AUS-10 | Buona tenuta del filo e affilatura alla portata di chi usa la pietra a casa | Il filo in genere si consuma prima di quello di un acciaio molto resistente all’usura come l’M390. |
+| Acciaio Blu n. 2 | Filo molto fine che si ripristina rapidamente sulle pietre ad acqua | Può arrugginire in fretta. Lava e asciuga la lama anche se fai una pausa durante la preparazione. |
+| 14Cr14MoVNb | Filo stabile e duraturo per chi affetta a lungo | Per affilarlo metti in conto più tempo rispetto ad acciai meno resistenti all’usura. |
+| SRS13 | Filo fine che resta affilato anche dopo molti tagli | Per ripristinare il filo servono un abrasivo adatto e un po’ di tempo. |
+| Böhler M390 | Elevatissima resistenza all’usura e buona resistenza alla corrosione | L’affilatura è impegnativa. Gli abrasivi diamantati possono farti risparmiare tempo. |
+| ZDP-189 | Tenuta del filo eccezionale per chi affetta con movimenti controllati | Evita le torsioni. Lava e asciuga subito. L’affilatura richiede tempo. |
+| VG10 (riferimento) | Termine di confronto giapponese per tenuta del filo, resistenza alla corrosione e affilatura | Prestazioni simili non bastano a identificare un acciaio come VG10 di Takefu. |
 <!-- /tx-unit -->
 <!-- tx-unit:83533285cefddd2c1084c78ddfa02194013334fdd55be1924b2eb5d24aef6a26 -->
 *Nota sulle fonti: nomi degli acciai Xinzuo, intervalli di durezza pubblicati, impiego nelle serie e posizionamento specifico dell'azienda si basano sulle informazioni di prodotto Xinzuo e sulle attuali informazioni interne di sviluppo prodotto. Le specifiche del singolo modello hanno la precedenza. Le descrizioni delle proprietà di M390 sono state verificate rispetto ai dati tecnici Böhler M390 MICROCLEAN e alle prove indipendenti di tenacità degli acciai per coltelli di Larrin Thomas. Origine e impiego previsto di AUS-10 sono stati verificati rispetto alle informazioni di Aichi Steel sugli acciai per coltelleria. Composizione di VG10 e proprietà dichiarate dal produttore sono state verificate rispetto ai dati VG10 pubblicati da Takefu Special Steel. L'affermazione sull'attuale indisponibilità del VG10 autentico Takefu in Cina per la produzione di coltelli riflette le attuali informazioni di approvvigionamento Xinzuo. Le affermazioni sullo sviluppo di leghe proprietarie Xinzuo, sullo sviluppo del 14Cr14MoVNb con partner industriali e accademici nel campo della metallurgia, sull'introduzione indicativa del 12Cr18MoV intorno al 2024 e sul suo posizionamento interno, nonché sui test di corrosione Xinzuo del 10Cr15CoMoV, si basano sulle attuali informazioni interne di sviluppo prodotto Xinzuo.*

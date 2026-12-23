@@ -38,6 +38,7 @@ def ids(course: dict[str, Any]) -> dict[str, list[str]]:
         "concepts": [],
         "questions": [],
         "mini_tests": [],
+        "lesson_photos": [],
     }
     for level in course.get("levels", []):
         result["levels"].append(level["id"])
@@ -48,6 +49,9 @@ def ids(course: dict[str, Any]) -> dict[str, list[str]]:
             for lesson in module.get("lessons", []):
                 result["lessons"].append(lesson["id"])
                 result["concepts"].append(lesson["concept_id"])
+                result["lesson_photos"].extend(
+                    f"{lesson['id']}/{photo['id']}" for photo in lesson["content"].get("photos", [])
+                )
                 result["questions"].append(lesson["question"]["id"])
                 result["questions"].extend(q["id"] for q in lesson.get("recovery_questions", []))
             mini = module.get("mini_test")
@@ -122,6 +126,15 @@ def validate_course(course: dict[str, Any], locale: str) -> None:
                 seen["concept"].add(concept_id)
                 validate_sources([lesson["source_path"]], f"{locale}:{lesson_id}")
                 require(isinstance(lesson.get("critical"), bool), f"{locale}:{lesson_id}: critical must be boolean")
+                photos = lesson["content"].get("photos", [])
+                require(isinstance(photos, list), f"{locale}:{lesson_id}: expected a list of photographs")
+                for photo in photos:
+                    name = photo.get("id", "")
+                    require(name and Path(name).name == name, f"{locale}:{lesson_id}: invalid photo id")
+                    require(photo.get("caption", "").strip(), f"{locale}:{lesson_id}: missing image caption")
+                    image = ACADEMY / "catalog-images" / f"{name}.webp"
+                    require(image.is_file() and image.read_bytes()[8:12] == b"WEBP",
+                            f"{locale}:{lesson_id}: missing or invalid photograph {name}")
 
                 question = lesson.get("question", {})
                 validate_question(question, f"{locale}:{lesson_id}:learning")

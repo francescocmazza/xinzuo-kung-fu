@@ -161,6 +161,12 @@ EXTRACT_JS = """
     }
   });
 
+  if (window.location.pathname.includes('/02-steels-and-metallurgy/xinzuo-blade-steels/')) {
+    clone.querySelectorAll('table').forEach(table => {
+      if (table.tHead?.rows[0]?.cells.length === 3) table.classList.add('kb-steel-guide');
+    });
+  }
+
   const h1 = clone.querySelector('h1');
   return { title: h1 ? h1.textContent.trim() : '', html: clone.innerHTML };
 }
@@ -333,21 +339,23 @@ def render_cover_html(cfg: dict[str, Any], metadata: PublicationMetadata, hero_s
     """
 
 
-def render_toc_nodes(nodes: list[dict]) -> str:
+def render_toc_nodes(nodes: list[dict], groups: dict[str, str]) -> str:
     items = []
     for node in nodes:
         if node.get("leaf"):
             label = html.escape(node.get("title") or node["label"])
             items.append(f'<li><a href="#{node["id"]}">{label}</a></li>')
         else:
-            label = html.escape(node["label"])
-            children = render_toc_nodes(node["children"])
+            label = html.escape(groups.get(node["label"], node["label"]))
+            children = render_toc_nodes(node["children"], groups)
             items.append(f'<li><span class="kb-toc__group">{label}</span><ul>{children}</ul></li>')
     return "".join(items)
 
 
-def render_toc_html(tree: list[dict]) -> str:
-    return f'<section class="kb-toc"><h2>Contents</h2><ul>{render_toc_nodes(tree)}</ul></section>'
+def render_toc_html(tree: list[dict], cfg: dict) -> str:
+    title = html.escape(cfg.get("toc_title", "Contents"))
+    entries = render_toc_nodes(tree, cfg.get("nav_groups", {}))
+    return f'<section class="kb-toc"><h2>{title}</h2><ul>{entries}</ul></section>'
 
 
 def render_chapter_html(node: dict) -> str:
@@ -430,7 +438,7 @@ def assemble_rest_document(
     direction = cfg.get("direction", "ltr")
     lang = cfg.get("mkdocs_language", "en")
     body_class = "kb-placeholders-hidden" if hide_placeholders else ""
-    toc = render_toc_html(tree)
+    toc = render_toc_html(tree, cfg)
     chapters = "".join(render_chapter_html(node) for node in flat)
     edition = render_edition_html(cfg, metadata)
     return _wrap_document(

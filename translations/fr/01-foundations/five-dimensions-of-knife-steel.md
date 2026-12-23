@@ -1,5 +1,5 @@
 ---
-source_hash: 5885b778dcd6b76fc2555794052983bd557331be3580c75520cb39202a3f07ff
+source_hash: 370005337b7b029a22221a3ee7379b9c7159e0351ef71445a3b9e107b7fb0d4b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -38,8 +38,8 @@ Un sommet plus dur résiste généralement mieux au retournement du fil et à la
 <!-- tx-unit:3d7a99ba55e5c53922bdaf655074620c1cfd12cf2b74899ced13ca00f71be49a -->
 L’acier peut également contenir des **carbures, de minuscules cristaux durs formés lorsque le carbone se combine au fer ou à certains éléments d’alliage**. Le type, la quantité, la taille et la répartition de ces carbures peuvent modifier fortement la résistance à l’usure. Les carbures riches en vanadium ou en niobium, par exemple, sont beaucoup plus durs que la matrice d’acier qui les entoure.
 <!-- /tx-unit -->
-<!-- tx-unit:0c045de46c9c32822c5edbdb3b3ddec7621fdb96b4ff77ff59c09102c336f7c9 -->
-La **matrice** est la partie continue de l’acier qui entoure ces particules. Sa propre dureté compte également. Deux aciers ayant la même valeur HRC peuvent donc réagir différemment parce que leurs matrices et leurs populations de carbures diffèrent.
+<!-- tx-unit:3e8af85d6322fe391ecbe06478b09d3142d93c45f4c630e8dfca798fcaafefd2 -->
+La **matrice** est la partie continue de l’acier qui entoure les carbures. Sa dureté compte aussi. À valeur HRC égale, deux aciers peuvent s’user à des vitesses différentes selon les propriétés de leur matrice ainsi que la quantité, la taille et la répartition des carbures.
 <!-- /tx-unit -->
 <!-- tx-unit:e39e57a730e23b6af1b97af0168226d4e441b0606edd1ded150db5cd2be3148a -->
 La règle pratique est simple : **ne classez pas des aciers différents sur la seule base du HRC**. Évaluez la dureté avec le traitement thermique, la structure interne, l’angle du fil, l’épaisseur derrière le tranchant et l’usage prévu.
@@ -47,30 +47,30 @@ La règle pratique est simple : **ne classez pas des aciers différents sur la s
 <!-- tx-unit:35d092d7d83f10a8b566be41c0048ec573c222b3b0f510a284625dc17f4f9f50 -->
 Une dureté supérieure peut aussi réduire la tolérance aux mauvais traitements. Un fil très dur et très fin peut rester extrêmement stable dans une coupe correcte, tout en supportant mal la torsion, l’effet de levier ou les chocs. La dureté est la plus utile lorsque la ténacité de l’acier et la géométrie de la lame correspondent à la tâche.
 <!-- /tx-unit -->
-<!-- tx-unit:f95810241526de1ac6def244b4cd970e895a8c89136c589868a1ca3ae4d1e012 -->
-## 2. Facilité d’affûtage : plus que « tendre signifie facile »
+<!-- tx-unit:5772b4827756539e3a835085c04b8f2491820f814ee8f0f6c4c8ba7465b12abe -->
+## 2. Qu’est-ce qui rend un couteau facile à affûter ?
 <!-- /tx-unit -->
-<!-- tx-unit:1e89d767aca2f2fba68fdbf7bf88c187ccfd1ef0776540bc2bdfadd7bf5e43b8 -->
-La réponse à l’affûtage décrit la facilité et la régularité avec lesquelles un abrasif restaure le sommet du fil. La dureté n’explique qu’une partie de ce comportement.
+<!-- tx-unit:ba20ae4503ed3951adb7483204b15c4cc20976f8e78e00ba0d7ed83525b56469 -->
+Quand vous affûtez un couteau, la pierre enlève de l’acier sur les flancs du tranchant jusqu’à ce qu’ils se rejoignent en une ligne très fine. Le temps nécessaire pour reformer le fil compte, tout comme la facilité à reconnaître le moment où il est formé.
 <!-- /tx-unit -->
-<!-- tx-unit:fd399990ba23ed546f17b46c2d419e5f4b1a9c5bd06de68eb64c04bdd622ce7f -->
-Une matrice plus dure résiste davantage à l’abrasion, mais les carbures peuvent jouer un rôle encore plus important. Une forte proportion de carbures très durs ralentit l’enlèvement de matière et peut nécessiter des abrasifs céramiques ou diamantés efficaces. Le comportement de la bavure compte aussi. Un acier peut former une petite bavure nette qui se détache facilement ; un autre peut produire un fil métallique persistant et difficile à éliminer.
+<!-- tx-unit:a440948caef6e80ee9b97e245a91702058a484275ccca1ce1e15b7a9be65ca6e -->
+Une matrice dure résiste à l’abrasion. Une forte proportion de carbures très durs peut encore ralentir le travail de la pierre. Un abrasif céramique ou diamanté adapté peut alors être utile. Pendant l’affûtage, une fine languette d’acier peut se rabattre de l’autre côté du fil. Cette **bavure** s’appelle aussi le morfil. Selon l’acier, il se détache facilement ou se replie d’un côté puis de l’autre et demande plus de travail.
 <!-- /tx-unit -->
-<!-- tx-unit:7facf0dde5bb11f111f0dac9d648dae9a741c53ea1ec1fd2259ce6ab27812d35 -->
-Le raccourci **« un acier plus tendre est plus facile à affûter » n’est pas fiable**. Un acier relativement tendre peut tolérer les erreurs à l’usage mais donner peu de retour sur une pierre à eau. Un acier riche en carbone ayant reçu un traitement thermique adapté peut afficher une dureté en HRC bien plus élevée tout en s’abrasant rapidement. On sent alors nettement le travail de la pierre et le morfil se retire facilement.
+<!-- tx-unit:ee5e5f0dd81d1c006befaeb1d70e1105e5924ea5c1ccaa6402fa8cc396a253c6 -->
+**Un acier plus tendre peut demander plus de temps à affûter qu’un acier plus dur.** Même si la pierre enlève vite le métal, il peut être difficile de sentir à quel moment le fil se forme ou d’éliminer les dernières traces de morfil.
 <!-- /tx-unit -->
-<!-- tx-unit:b21e097b07be3a61c41cc7ddba60df2d5a42a7289da9d0c8c4358e7cb786ccaa -->
-Le DIN 1.4116 illustre cette différence. On l’utilise souvent dans des couteaux de cuisine à dureté modérée, ce qui les rend tolérants au quotidien. Cela ne rend pas cet acier intrinsèquement facile à affûter. Selon le traitement thermique, la géométrie et l’abrasif, il peut produire une bavure tenace et donner sur la pierre des sensations moins franches qu’un acier au carbone fin et simple. **Le Blue Steel No. 2 (Aogami #2), malgré sa dureté généralement beaucoup plus élevée, peut très bien répondre à des pierres à eau adaptées.**
+<!-- tx-unit:3f792a8aace936d7397b616d988c1a8b0a36c5c3de557047d539bcaf8f965099 -->
+Prenons l’acier allemand DIN 1.4116. À la dureté modérée souvent retenue en coutellerie de cuisine, le fil supporte bien les petites erreurs de coupe. Selon le traitement thermique, la géométrie du fil et l’abrasif utilisé, il peut toutefois se former un morfil tenace. Le **Blue Steel No. 2 (Aogami #2)** est généralement bien plus dur. Avec une pierre à eau adaptée, vous pourrez parfois former un fil fin et éliminer le morfil plus rapidement sur cet acier.
 <!-- /tx-unit -->
-<!-- tx-unit:933ba0ba1bcee621e21e47f09e524b49bf3c098cf491732b5bfbf06d6c29a266 -->
-Il faut distinguer deux notions :
+<!-- tx-unit:c41a02376f272a5b269388de8c610d8d0313101a5bfebd1161811c93fd9f934b -->
+Posez-vous deux questions distinctes.
 <!-- /tx-unit -->
-<!-- tx-unit:5a1747b5e9cd08d2538d9f9dbad58cdbf09326f8592203b5fa2bca68694eac5b -->
-- **tolérance à l’usage** : la capacité du fil à supporter des déformations ou des erreurs ordinaires ;
-- **réponse à l’affûtage** : la facilité avec laquelle l’acier s’abrase, atteint le sommet du fil et perd sa bavure.
+<!-- tx-unit:d1785b8aaca130984ad1deae00f441e2168a93813a2084a7fb5da8abd332a3f2 -->
+- **Pendant la coupe**, le fil résiste-t-il bien aux petites erreurs de geste ?
+- **Pendant l’affûtage**, est-il facile d’enlever de l’acier, de former le fil et d’éliminer le morfil ?
 <!-- /tx-unit -->
-<!-- tx-unit:41c2c394bf4a427228c05e63d05077dd0f3a7900efe97fa206394152989ba8ac -->
-Ces propriétés interagissent, sans être identiques.
+<!-- tx-unit:9f4c7a008e9aa773b818b29f23316b7b0076ecfb1c4fbec070d5316e91d9f86f -->
+Un même acier peut donner d’excellents résultats sur la planche et demander de la patience sur la pierre.
 <!-- /tx-unit -->
 <!-- tx-unit:7572e22fa331b1f25f0d4953484101c87490ea735dd0d5b50c2329e44e2f6b20 -->
 ## 3. Résistance à la corrosion : le sens d’« inoxydable »
@@ -142,8 +142,8 @@ Ces compromis expliquent l’existence de différents aciers et traitements ther
 <!-- tx-unit:b00e1d6f8d6f04b091a267d2b9fb3360b2410bb6627b7b748dfe3a131397dcee -->
 Xinzuo utilise les cinq dimensions comme autant de directions de conception, plutôt que de chercher à imposer un seul acier à tous les couteaux. La largeur de la gamme est volontaire : **des aciers différents sont sélectionnés ou développés parce que les utilisateurs et les tâches réclament des équilibres différents**.
 <!-- /tx-unit -->
-<!-- tx-unit:c8e573a8765a08750bc4373c497c30f2b2c5df6fb4d742d0c76e33ea1e597c40 -->
-Le chapitre [Les aciers de lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) illustre ces choix. Le ZDP-189 offre une dureté et une résistance à l’usure élevées. Le SRS13, le M390 et le 14Cr14MoVNb exclusif de Xinzuo illustrent différents équilibres possibles parmi les aciers issus de la métallurgie des poudres. Le 10Cr15CoMoV allie tenue du fil et bonne résistance à la corrosion. Le Blue Steel No. 2 réagit bien à l’affûtage mais peut rouiller rapidement. L’acier allemand 1.4116 est relativement facile à affûter à dureté modérée.
+<!-- tx-unit:e39ffcbd71a9addf48c8794f0ce2fe01798740a4de3193f36c0cbf33d87133e3 -->
+Le chapitre [Les aciers de lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) illustre ces choix. Le ZDP-189 offre une dureté et une résistance à l’usure élevées. Le SRS13, le M390 et le 14Cr14MoVNb exclusif de Xinzuo illustrent différents équilibres possibles parmi les aciers issus de la métallurgie des poudres. Le 10Cr15CoMoV allie tenue du fil et bonne résistance à la corrosion. Le Blue Steel No. 2 réagit bien à l’affûtage mais peut rouiller rapidement. À dureté modérée, l’acier allemand DIN 1.4116 supporte bien les petites erreurs de coupe, mais l’élimination du morfil peut prendre du temps.
 <!-- /tx-unit -->
 <!-- tx-unit:6410f7ac6b27b4743faa75767850e970d10b4ff0abec72dce46dead33d2bc164 -->
 Cette stratégie de matériaux s’accompagne d’un contrôle des procédés. Certaines gammes utilisent **le traitement thermique sous vide et le traitement cryogénique profond** afin d’exploiter davantage les propriétés des aciers exigeants, tandis que l’émouture et l’affûtage maîtrisés préservent le résultat jusqu’à la fabrication finale. Xinzuo agit donc sur les deux aspects : choisir ou développer l’alliage, puis contrôler sa transformation en un fil fini.

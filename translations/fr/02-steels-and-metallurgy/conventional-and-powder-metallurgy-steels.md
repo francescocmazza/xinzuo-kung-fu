@@ -1,5 +1,5 @@
 ---
-source_hash: 9e517cf1c8eb54c03fbcc47e7c908907ba5a41e73e7e57d77738229c8c21208a
+source_hash: b9a494deabebfb78cb2a03227d8f548de7c430a5551460c691d5bc57e6c28402
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -71,8 +71,8 @@ Au lieu de laisser toute la masse se solidifier en un seul gros lingot, un gaz i
 <!-- tx-unit:6af81fbc3c4c9fb505176cfdb67c80bb8be5b1de43960589e92002396b475cd9 -->
 La solidification rapide laisse aux éléments d’alliage beaucoup moins de temps et de distance pour se séparer, et aux carbures beaucoup moins d’occasions de grossir. Chaque particule commence donc par un volume de solidification minuscule présentant **une structure interne très fine et très homogène**.
 <!-- /tx-unit -->
-<!-- tx-unit:ba639690fc9110b5eed18d26eccd883cbececb599fba0614a7c8bb1d3fe11e36 -->
-C’est l’un des avantages fondamentaux de la métallurgie des poudres. Avant même de se demander si l’alliage convient à tel ou tel couteau, le procédé part d’une échelle structurale extraordinairement fine et contrôlée, comparée à la solidification d’un gros lingot conventionnel. La ségrégation chimique est fortement réduite, les carbures peuvent être répartis beaucoup plus régulièrement et les fortes variations locales sont plus faciles à éviter.
+<!-- tx-unit:1c321d7faafdd6a4cb350ba38b15f3b6f6765d3cc36fccd349602c3703b6f60e -->
+C’est un avantage majeur de la métallurgie des poudres. Par rapport à la solidification du même alliage dans un gros lingot, ce procédé réduit les écarts de composition d’une zone à l’autre de l’acier, phénomène appelé ségrégation chimique. Les carbures peuvent rester plus fins et se répartir plus uniformément.
 <!-- /tx-unit -->
 <!-- tx-unit:50def2e89d8378ba28582eddfcf49c8f1cfde008657e939d6a446e56f19dc38d -->
 La poudre est ensuite enfermée et consolidée sous une température et une pression très élevées, généralement par **compression isostatique à chaud, ou HIP**. *Isostatique* signifie que la pression agit dans toutes les directions. Les particules se lient pour former un bloc d’acier massif et entièrement dense, qui peut ensuite être forgé et laminé en produits sidérurgiques classiques.

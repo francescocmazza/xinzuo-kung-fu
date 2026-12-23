@@ -16,6 +16,15 @@ The text-free `images/approved/iron-carbon-interstitial-matrix.webp` is an AI-as
 
 The text-free `diagrams/m4-heat-treatment-language-neutral.svg` is an original project diagram created for the metallurgy chapter. It intentionally contains no language-specific labels: the starting condition, austenitizing, generic quench/cooling stage, tempering microstructures and simplified temperature history are explained by ordinary document text so every language edition can translate the caption without altering the artwork. The cooling symbol is intentionally generic and does not specify a water, oil, gas or plate quench.
 
+## Photographs for the knife comparisons and care chapter
+
+The six profile photographs in `images/approved/comparisons/` come from the Xinzuo catalogue. Each filename is the product code. The images were rotated and the white margins adjusted. The cutting edges, tips and handles are intact. The catalogue terms below apply.
+
+- `care-patina.webp` · [Opinel-patina.JPG](https://commons.wikimedia.org/wiki/File:Opinel-patina.JPG) · Gerolsteiner91 · Public domain
+- `care-rust.webp` · [Never forget to wash and dry a High carbon steel knife.jpg](https://commons.wikimedia.org/wiki/File:Never_forget_to_wash_and_dry_a_High_carbon_steel_knife.jpg) · Pierpao · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+The second photograph was rotated. Both photographs were converted to WebP.
+
 ## Xinzuo catalog and product images
 
 The following approved images in `assets/images/approved/` are cropped or adapted from the 2025 Xinzuo product catalog, approved Xinzuo promotional material or product imagery supplied by the repository owner for this book:

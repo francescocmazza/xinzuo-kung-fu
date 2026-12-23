@@ -1,5 +1,5 @@
 ---
-source_hash: d11629a85e930df588dccec01d20e141a97efe870050c2dae9742bac11fcf821
+source_hash: 85c800ac1aa2c17c8899093e9a6aafc743f8595a0fba8add3af056d9df35094b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -14,8 +14,8 @@ De vijf eigenschappen van staal vormen nu een kader om echte materialen te verge
 <!-- tx-unit:195c93785189b98a4a5475251ef44bf6b7430d6dc8d37949159286a229724ef1 -->
 Een goed keukenmes kies je niet simpelweg op de hoogste HRC-waarde of de duurste legeringsnaam. Staal dat de snede uitzonderlijk lang scherp houdt, kan veeleisender zijn bij het slijpen en minder vergevingsgezind bij verkeerd gebruik. Ander staal kan gemakkelijker te verzorgen en zeer corrosiebestendig zijn, maar vaker een slijpbeurt nodig hebben.
 <!-- /tx-unit -->
-<!-- tx-unit:c779bcb1ed8cdbbbc1ce75fd84fe2f876658bd061f69ad766c6802e4d4c7fd25 -->
-In dit deel gebruiken we technische gegevens en productinformatie van Xinzuo om die werkelijke compromissen te begrijpen.
+<!-- tx-unit:f2c4bf6a2bce8b43164c8020b63ae6cebf085547c8e5d9487ce25b301773d605 -->
+Stel je bij het vergelijken van staalsoorten twee messen voor met ongeveer dezelfde lemmetdikte en slijphoek. Elk staal kreeg een passende warmtebehandeling. Ook bij dezelfde staalsoort beïnvloeden de dikte, de hoek en de warmtebehandeling hoe het mes snijdt en hoelang het scherp blijft.
 <!-- /tx-unit -->
 <!-- tx-unit:6d3e4bc3d93d1d01fa3b9353447bb1754b0e08c3b88dbf99b8966f280c1d49c4 -->
 De hardheden hieronder zijn gepubliceerde bereiken voor de betrokken productseries; **de specificaties van het afzonderlijke model gaan altijd voor**. Dezelfde staalsoort kan afhankelijk van het mes tot een andere hardheid worden behandeld.
@@ -42,6 +42,9 @@ De hardheden hieronder zijn gepubliceerde bereiken voor de betrokken productseri
 <!-- tx-unit:984f1c4da032fbc0aec9802e23fde91e0ef342a11e4bc381ac7a5766bff6c23e -->
 Maak bij het vergelijken van deze staalsoorten onderscheid tussen twee eigenschappen. **Slijtvastheid** beïnvloedt hoe snel de snede tijdens het snijden slijt. **Corrosiebestendigheid** beïnvloedt hoe gemakkelijk het staal reageert op vocht, zout en voedingszuren. Een mes dat lang scherp blijft, kan toch roesten. Was ook messen van roestvast staal zoals Duits DIN 1.4116 en Sandvik 14C28N met de hand en droog ze meteen af. Twee messen met een vergelijkbare hardheid kunnen bovendien heel anders aanvoelen op een slijpsteen.
 <!-- /tx-unit -->
+<!-- tx-unit:f8b4a32eb128b5e05c362f91e7bc77c16643fc0e2cf0b346887b5ab3d2a69e36 -->
+**Roest elke koolstofrijke staalsoort snel?** Blue Steel No. 2, 10Cr15CoMoV en M390 bevatten alle drie veel koolstof. Na het snijden van een citroen kunnen op de blootliggende snede van Blue Steel No. 2 al veel eerder vlekken ontstaan. De andere twee zijn doorgaans beter bestand tegen corrosie. De samenstelling van de legering en de warmtebehandeling bepalen hoeveel chroom beschikbaar blijft om een dun beschermlaagje te vormen.
+<!-- /tx-unit -->
 <!-- tx-unit:b22eb75eee26d7ba0f804152a17cc79adca2e18e8cb35b6f4ca159218408e2dd -->
 ## Hoogwaardige staalsoorten met lange standtijd
 <!-- /tx-unit -->
@@ -51,9 +54,14 @@ Maak bij het vergelijken van deze staalsoorten onderscheid tussen twee eigenscha
 <!-- tx-unit:d98a0734d7dd61bb2b51dc56f03931cbb6a1e34f199daaaeb1955b11d851c635 -->
 ZDP-189 is een van de hardste staalsoorten in het assortiment. Bij 65-67 HRC is de snede sterk bestand tegen vervorming en kan ze zeer lang scherp blijven. Dat komt door de combinatie van hardheid en slijtvastheid. Het HRC-getal vertelt maar een deel van het verhaal.
 <!-- /tx-unit -->
-<!-- tx-unit:f3d198522ee077816cff452faa2c09d7f8bf6febb23951b5767650b1500f4cd6 -->
-Die prestaties vragen wel compromissen. Een zeer harde, fijne snede is niet bedoeld voor verdraaien, zijdelingse slagen of contact met botten en harde oppervlakken. Het hoge carbidegehalte kan het slijpen vertragen; krachtige slijpmiddelen zijn daarom nuttig. Wie ZDP-189 kiest, moet ook bereid zijn een precisiesnede zorgvuldig te gebruiken.
-Een hoog chroomgehalte betekent niet dat het staal volledig immuun is voor corrosie: een deel van het chroom kan in carbiden zitten. Was en droog het lemmet altijd zorgvuldig.
+<!-- tx-unit:cb5921fe853bdce51ee6f7a50168345a5af953b5300020b19253e25e926d4370 -->
+Door de hoge hardheid en de vele harde carbiden kost slijpen tijd. Onder zijdelingse druk kunnen er stukjes uit een dunne snede breken. Snijd met vloeiende bewegingen. Trek een vastgelopen lemmet langs de snijlijn terug. Vermijd draaien, wrikken en contact met botten.
+<!-- /tx-unit -->
+<!-- tx-unit:e8c3a846c0d2bd065b6d2f7f7c19582be43f1cb9b769dc70805a601d435ac489 -->
+**Waarom kan ZDP-189 zelfs met 20% chroom roesten?** Volgens de specificatie bevat dit staal naar gewicht ongeveer 3% koolstof en 20% chroom. Een groot deel van het chroom bindt zich aan koolstof en vormt harde deeltjes, de carbiden. Die vertragen de slijtage van de snede. Het gebonden chroom is dan niet beschikbaar om de beschermlaag te vormen.
+<!-- /tx-unit -->
+<!-- tx-unit:e85231e881eda6719b875ec2fe1c79650d010bff98992cd757cb7d6e0ddb958b -->
+In het door hem onderzochte monster ZDP-189 mat metallurg Larrin Thomas **8,6% opgelost chroom** in de matrix, het metaal rond de carbiden. Dat cijfer geldt voor dit monster. De hoeveelheid opgelost chroom kan variëren met de warmtebehandeling. Was na het snijden van zout of zuur voedsel het lemmet met de hand en droog het meteen af, ook de snede.
 <!-- /tx-unit -->
 <!-- tx-unit:2c8b4a2e198f5ce2b3357b2b96a64750580b3a9fc30f6b1ca944234ecc5209c3 -->
 ### SRS13: evenwichtige hoogpresterende poedermetallurgie
@@ -70,12 +78,11 @@ SRS13 past bij koks die een fijne snede willen die lang scherp blijft bij een la
 <!-- tx-unit:fd4a07606cca22d7dd019c7a247a2e51406750ea0b8f0e663799bfe1a3f94863 -->
 Böhler produceert M390 in Oostenrijk met behulp van poedermetallurgie. Dit staal combineert **een zeer hoge slijtvastheid met een sterke corrosiebestendigheid**. Wie lang achter elkaar plakken snijdt, merkt hoe langzaam de snede slijt. Was en droog het mes na gebruik meteen. Ook staal dat goed bestand is tegen corrosie kan roesten als er zout en vocht op het oppervlak achterblijven.
 <!-- /tx-unit -->
-<!-- tx-unit:b8a70c07e77eff0fa70a5573b1623b8ab8cdee860f1ed8cc91deee9f841f6fe9 -->
-Het chroomgehalte en de legeringscarbiden geven onder normale omstandigheden een zeer stabiel werkende snede. Die harde carbiden maken het slijpen ook moeilijker. Een diamantsteen of slijpmiddel dat geschikt is voor zeer slijtvast staal kan efficiënter zijn dan een gewone steen.
+<!-- tx-unit:6d2d3856cbdbcc561d177bc206e86e553ab2f368a958244b17b716771b7ce7ed -->
+Böhler beoordeelt zowel de taaiheid als de **vervormbaarheid** van M390 als goed. Vervormbaarheid geeft aan hoeveel het materiaal kan vervormen voordat het breekt. Bij onafhankelijke slagproeven op messenstaal bleek optimaal behandeld M390 minder taai dan veel andere staalsoorten. Een dunne M390-snede is geschikt om plakken te snijden, maar als je het lemmet in hard voedsel draait, kunnen er stukjes uit de snede breken.
 <!-- /tx-unit -->
-<!-- tx-unit:e5e419e5368760efa2369a33858de1a3aae16948398a40699109082d5ae5198d -->
-Maak onderscheid tussen standtijd en taaiheid. Onafhankelijke testen laten zien dat M390 beide niet tegelijkertijd maximaliseert: de zeer slijtvaste samenstelling kan minder vergevingsgezind zijn bij krachten die uitbrekingen veroorzaken dan eenvoudiger ontworpen staalsoorten.
-M390 past dus waar standtijd en corrosiebestendigheid belangrijk zijn en het mes de juiste geometrie en gebruiksomstandigheden heeft.
+<!-- tx-unit:eac1e27ae869f6fa8c98a835f6fa376c24aef4d2c815b03849439116fb51ec7c -->
+Gewone slijpstenen slijpen de harde carbiden in M390 maar langzaam weg. Met harde keramiek, diamant of **kubisch boornitride (CBN)** kun je tijd besparen. CBN is een zeer hard synthetisch slijpmiddel.
 <!-- /tx-unit -->
 <!-- tx-unit:191a690b91c929bea89812b1b7f1496b0bc5e787a86072effe8c7db188eaed20 -->
 ### 14Cr14MoVNb: eigen metallurgische ontwikkeling van Xinzuo
@@ -95,8 +102,8 @@ Voor Xinzuo illustreert 14Cr14MoVNb vooral een bijzondere mogelijkheid: bijdrage
 <!-- tx-unit:f5c129df36a32f470f85cba607c04b2b9d986d778ba18e1ad4ee1fc7f7eb66ad -->
 ## Reactief koolstofstaal en veelzijdige staalsoorten voor keukenmessen
 <!-- /tx-unit -->
-<!-- tx-unit:208a0681070be918d7251fd4b41c61fbe1745dda77cbdfb4edc1013f2aa8ccee -->
-### Blue Steel No. 2: hardheid met een uitstekende slijprespons
+<!-- tx-unit:ff4c237f2028afe48e120e6509c911d1c0cce232c307262760d26c42680bb20e -->
+### Blue Steel No. 2 krijgt snel een fijne snede op een watersteen
 <!-- /tx-unit -->
 <!-- tx-unit:3635bdaab0f68e093482fc61c5644dbbcb72ce1aaa8b1f96acf50c7a0100e05e -->
 Blue Steel No. 2, ook Aogami #2 genoemd, is koolstofrijk staal met toegevoegd wolfraam. Xinzuo vermeldt een hardheid van 62-64 HRC. Het staal kan een zeer fijne snede vormen en het wolfraam draagt bij aan de slijtvastheid. Omdat het weinig chroom bevat, kan de blootliggende snede snel roesten, zelfs als de zijkanten van het lemmet bekleed zijn.
@@ -104,8 +111,8 @@ Blue Steel No. 2, ook Aogami #2 genoemd, is koolstofrijk staal met toegevoegd wo
 <!-- tx-unit:6f39dc715e601f9b4060f494b7f553205f7dfbd9b36ec292372f1bc5cc33ad9e -->
 Ondanks de hardheid reageert Blue #2 snel op geschikte waterstenen. Veel ervaren slijpers vinden het gemakkelijker de snede van Blue #2 te herstellen en te ontbramen dan die van staalsoorten met een lagere HRC-waarde maar een hogere weerstand tegen schurende slijtage.
 <!-- /tx-unit -->
-<!-- tx-unit:a9fa7e9c41ec640c9dbe09567c631b3cea1cdf946505aceac2f0a7d84b5426f1 -->
-Was na het snijden van een citroen meteen het hele lemmet met de hand en droog ook de snede af. Citroensap op het staal kan al vlekken veroorzaken voordat je klaar bent met koken. Bij gebruik kan een gelijkmatige grijze, blauwe of donkere **patina** ontstaan. Oranje vlekjes kunnen op actieve roest wijzen en verdienen aandacht.
+<!-- tx-unit:ed25706a827c122e01574ddcdeec4d08d1b41f3a644877dd43a5a566991c9548 -->
+Was na het snijden van een citroen meteen het hele lemmet met de hand en droog ook de snede af. Citroensap kan al vlekken maken voordat je klaar bent met koken. Bij gebruik kan een gelijkmatige grijze, blauwe of donkere **patina** ontstaan. Oranje vlekjes kunnen op actieve roest wijzen. Gebruik het mes dan even niet, was en droog het lemmet en vraag de verkoper om advies als de vlekjes blijven.
 <!-- /tx-unit -->
 <!-- tx-unit:051f023d857a2965a850c31bf1af1a3ea5c258b30419c61ea77854aaa46e4464 -->
 ### 10Cr15CoMoV: een gevestigde keuze in het Xinzuo-assortiment
@@ -119,8 +126,8 @@ Xinzuo gebruikt conventioneel geproduceerd 10Cr15CoMoV voor dunne sneden, ook in
 <!-- tx-unit:8b7a183f5a899576594c44d816ad8606366dc32099d52cc56f2d32049ccd52f4 -->
 Bij interne vergelijkende proeven van Xinzuo vertoonde 10Cr15CoMoV een goede corrosiebestendigheid. Dat geeft de kok enige speelruimte tijdens het bereiden van voedsel. Zout, vocht en zure resten kunnen de blootliggende snede toch aantasten. Was het lemmet na gebruik met de hand en droog het af.
 <!-- /tx-unit -->
-<!-- tx-unit:2b562f6b839240caa06f532768444ac433e521706f9b8d2c00184a2ebaf54e30 -->
-Dit staal past bij een kok die een nauwkeurig, dagelijks bruikbaar mes zoekt zonder de eisen van een extreem specialistisch materiaal.
+<!-- tx-unit:25b06429fd4c067b463260f39db403af1bef59facb52858043f44147622610c0 -->
+Gebruik je voor de meeste dagelijkse klussen hetzelfde mes en slijp je het zelf? Dan is 10Cr15CoMoV door die combinatie een praktische keuze.
 <!-- /tx-unit -->
 <!-- tx-unit:584ba08dcb7310c94a3838525ce4583a7cb5cf1646c29af53a03289a1b1e81fb -->
 ### 12Cr18MoV: de nieuwere legering voor dagelijks gebruik
@@ -239,20 +246,20 @@ De carbiden zijn doorgaans grover dan die van nieuwere poederstaalsoorten. Bij d
 <!-- tx-unit:13e21c2a2978a0338ec441992a909eff2e2c405131f76a5920286dbe9fbcd720 -->
 Zie het als een bewezen functionele keuze, niet als een materiaal dat maximale waarden nastreeft. Het geeft een deel van de uiterste standtijd van een fijne snede op in ruil voor bereikbaar gebruik en betaalbaarheid.
 <!-- /tx-unit -->
-<!-- tx-unit:e8f0a807f8995bb6df8f88633c06ae9c26e8a5ccf711b4b6fbf730b3b196da56 -->
-### DIN 1.4116: waarom het vergevingsgezind is
+<!-- tx-unit:4c41c6cde1511fbdf16a37d461194f1a5fcfc555afc4e54df5c470078deefb19 -->
+### DIN 1.4116 in het dagelijks gebruik
 <!-- /tx-unit -->
 <!-- tx-unit:dca7e8af504c633076f17db9ac77946c2f297f4b0c57cef254132895a7055755 -->
 Xinzuo vermeldt voor Duits DIN 1.4116 roestvast staal een hardheid van 56-58 HRC in series zoals B13S en B35. Het combineert **corrosiebestendigheid en taaiheid**. Het past bij wie vaak kookt en een robuuste snede belangrijker vindt dan een zo lang mogelijke tijd tussen slijpbeurten. Zelfs dit staal kan roesten als het nat blijft, vooral in contact met zout. Was het lemmet bijvoorbeeld na het fileren van een vis met de hand en droog het meteen af.
 <!-- /tx-unit -->
-<!-- tx-unit:0bf1a3a91e5ae3cce2577a64bc9e31c1a2fdf3e89d7dc90433b626739752f13a -->
-Door de gematigde hardheid kan materiaal gemakkelijker worden verwijderd dan uit extreem slijtvast poederstaal, maar dat garandeert geen gemakkelijk slijpen. Ook carbidestructuur en braamgedrag zijn belangrijk. DIN 1.4116 kan hardnekkige bramen vormen en op een watersteen minder direct aanvoelen dan het hardere Blue Steel No. 2 met relatief fijne structuur.
+<!-- tx-unit:55746b8e7285f7677a345dc3a65400e662df5d4d8fe9d270cb9b4a0575435990 -->
+Met een gewone slijpsteen haal je bij DIN 1.4116 meestal sneller metaal weg dan bij zeer slijtvast poederstaal. Tijdens het slijpen kan langs de snede een dun randje metaal naar één kant ombuigen. Dat is de **braam**.
 <!-- /tx-unit -->
-<!-- tx-unit:0c0c1bf04feda9b36989d9f09b5bebdecd667b78510be107936a6d155fb71a1c -->
-De beste omschrijving is: **vergevingsgezind in gebruik en meestal te onderhouden met normale slijpmiddelen, maar niet automatisch het eenvoudigst om tot de uiterste snijkant te slijpen en volledig te ontbramen**. Het moet doorgaans vaker worden geslepen dan staal met zeer hoge hardheid en standtijd, maar biedt meer speelruimte tegen uitbrekingen en onjuist gebruik.
+<!-- tx-unit:4a779adc9500e589e4d304987aa27c3d2ea11c9c474a2fe41639d5af38243cee -->
+Bij DIN 1.4116 kan het verwijderen van de braam meer tijd kosten dan het vormen van de snede. Bij het hardere Blue Steel No. 2 kan de braam op een geschikte watersteen juist makkelijker loskomen.
 <!-- /tx-unit -->
-<!-- tx-unit:b8df46e967d06101459df1760885c8fa30e89aedf989dd8b7f3aa592bab9c9b8 -->
-Hardheid alleen is dus geen betrouwbare voorspeller van slijpbaarheid.
+<!-- tx-unit:ddbaecce33dde2a8877fc59b9b8900bcb217fe76b87cc9cba63c00ccaf09f750 -->
+DIN 1.4116 verdraagt kleine fouten bij het snijden doorgaans beter dan een zeer harde, dunne snede. Houd bij het inschatten van de slijptijd rekening met zowel het vormen van de snede als het verwijderen van de braam.
 <!-- /tx-unit -->
 <!-- tx-unit:e7c7660b1c075079ffee8f77a4687b7b9a9934a559e8d71c0134a001f30490dc -->
 ## Gelaagde constructies zijn geen ‘scherpteniveaus’
@@ -266,14 +273,51 @@ Bij een bekleed lemmet loopt het kernstaal door tot aan de snede. Het aantal lag
 <!-- tx-unit:f5a7bea42c5535545a815a80ef4a711707e2552e80d320dbdca65802424ac158 -->
 Volledig damast is anders omdat de afwisselende materialen doorlopen tot in de snede en de slijtage daar kunnen beïnvloeden. [Verschillende slijtage in volledig damaststalen lemmeten](../03-blade-construction/self-sharpening-full-damascus.md) legt uit onder welke omstandigheden dat gebeurt en waarom het op de afgewerkte gelaagde constructie moet worden gecontroleerd. Het maakt normaal slijpen niet overbodig.
 <!-- /tx-unit -->
-<!-- tx-unit:32fe76106d78f5b45b3889559d9430d3d3ebd8c1d67bad275d22d179762db1dd -->
-## Het Xinzuo-staalassortiment begrijpen
+<!-- tx-unit:b4ccfc4360740b51f92c70fdeebac7f059e46488b6084bbf1e1e692665531d03 -->
+## Drie bunka’s, drie staalsoorten
 <!-- /tx-unit -->
-<!-- tx-unit:eeb5d13fe309e71548689b7819c8a1d86d8ee808138cade02e394e6097934791 -->
-Xinzuo gebruikt ZDP-189, SRS13, M390 en 14Cr14MoVNb voor een lange standtijd, met verschillende combinaties van hardheid, carbidegehalte en taaiheid. Blue Steel No. 2 krijgt een fijne snede, reageert goed op waterstenen en vraagt extra onderhoud om roest te voorkomen. VG10 is een nuttig extern referentiepunt bij het vergelijken van de dagelijkse prestaties van 10Cr15CoMoV, 12Cr18MoV en AUS-10. Sandvik 14C28N, 440C en DIN 1.4116 bieden andere mogelijkheden voor wie eenvoudig onderhoud belangrijk vindt.
+<!-- tx-unit:40cf7797f3e63dd1ba0c380f601295329f9cf3cef9262c40935bd3224ea88baf -->
+<div class="kb-comparison">
+<p>Je kiest een bunka om met de punt de schil van een sjalotje in te snijden en met het hoge deel van het lemmet het sjalotje in plakjes te snijden. Welke van de drie past bij je? Denk ook aan het onderhoud.</p>
+<figure><img src="../../assets/images/approved/comparisons/PM8B-QF.webp" alt="PM8B-QF · Blauw staal nr. 2" /><figcaption><strong>PM8B-QF · Blauw staal nr. 2</strong> Op waterstenen kun je een heel fijne snede maken. Neem je even pauze na het snijden van een citroen? Was en droog het lemmet meteen. De snede kan snel roesten.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-QF.webp" alt="X08E-QF · 12Cr18MoV" /><figcaption><strong>X08E-QF · 12Cr18MoV</strong> Wissel je vaak van ingrediënt? Deze snede is beter bestand tegen zure resten dan die van blauw staal nr. 2. Was en droog het mes toch meteen.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X09-QF.webp" alt="X09-QF · ZDP-189" /><figcaption><strong>X09-QF · ZDP-189</strong> De snede slijt langzaam, ook als je lang achter elkaar snijdt. Draai het lemmet niet in het voedsel en trek meer tijd uit voor het slijpen. Ook dit staal kan roesten.</figcaption></figure>
+<p class="kb-note">Deze bunka’s verschillen in lengte en lemmetgeometrie. De foto’s zijn niet op schaal.</p>
+</div>
 <!-- /tx-unit -->
-<!-- tx-unit:557ad6fe734f5e85570e318b56e2e8ba54853f631eb715689bc135bc5b67f05d -->
-Kies een staalsoort niet alleen omdat zij bovenaan een tabel staat. Kies het Xinzuo-staal waarvan standtijd, taaiheid, corrosiebestendigheid, onderhoudsbehoefte en slijpbaarheid het beste aansluiten op de taak en de gebruiker.
+<!-- tx-unit:989fb6a4d401e7366266acf9c7706e4d3af8b6b036af1ea5b439d8b8ca72c941 -->
+## Eén staalsoort, drie snijbewegingen
+<!-- /tx-unit -->
+<!-- tx-unit:5f6badd9c4e650a7991f863fc880385eed2a4bde27436a0d8fa4f903fa8958ba -->
+<div class="kb-comparison">
+<p>Deze drie X08E-messen hebben een kern van 12Cr18MoV. Stel dat je een prei in ringen snijdt. Volg de kromming van elke snede en bedenk hoe je je hand over de plank beweegt.</p>
+<figure><img src="../../assets/images/approved/comparisons/X08E-CS.webp" alt="X08E-CS · Koksmes" /><figcaption><strong>X08E-CS · Koksmes</strong> Duw het mes naar voren en omlaag. De gebogen snede gaat geleidelijk door de prei. Het lange lemmet is ook handig voor grotere ingrediënten.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-RS.webp" alt="X08E-RS · Santoku" /><figcaption><strong>X08E-RS · Santoku</strong> Het compacte lemmet laat ruimte voor je knokkels. Het vrij rechte stuk bij de handgreep is geschikt voor korte duwende snijbewegingen.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-XC.webp" alt="X08E-XC · Nakiri" /><figcaption><strong>X08E-XC · Nakiri</strong> Een groot deel van de vrijwel rechte snede raakt de plank. Met een bijna verticale beweging snijd je de ringen helemaal los zonder dat er onderaan vezels aan elkaar blijven zitten.</figcaption></figure>
+<p class="kb-note">De vorm stuurt de beweging. Het staal van de snede bepaalt mede hoe vaak je het mes moet slijpen.</p>
+</div>
+<!-- /tx-unit -->
+<!-- tx-unit:ab09fd2d9af1ea508cc2ff9787b1973062752c77b6fba5b671d21f2546ab9b76 -->
+## Welk staal past bij jouw manier van koken?
+<!-- /tx-unit -->
+<!-- tx-unit:3154218f35f319d53509b57e1904c463816e7f9b55f01292721a8810f72a70f7 -->
+Heb je een mes gevonden dat prettig in de hand ligt en waarvan de vorm past bij wat je snijdt? Bedenk dan hoe vaak je wilt slijpen en hoe je het mes tussen het snijden door verzorgt. VG10 staat in de tabel als externe referentie. Controleer voor je kiest de gegevens van het specifieke model.
+<!-- /tx-unit -->
+<!-- tx-unit:be87583dbfa43442ebb8292a1fde76b46f42dbedd66c9c3153b6277807d6cf15 -->
+| Staalsoort | Waarom deze kiezen? | Waar let je op? |
+|---|---|---|
+| DIN 1.4116 | Een stevige snede voor veelvuldig gebruik | Werk de snede geregeld bij. Ook dit staal kan roesten als het nat blijft. |
+| 440C | Goede slijtvastheid voor een toegankelijke prijs | Bij 56–58 HRC moet je een fijne snede vaker bijwerken dan bij veel hardere poederstaalsoorten. |
+| Sandvik 14C28N | Thuis goed te slijpen en goed bestand tegen corrosie | Meestal moet je het eerder slijpen dan M390. |
+| 10Cr15CoMoV | Een fijne snede die lang scherp blijft en makkelijk bij te werken is | Spoel zout en zure sappen meteen van de blootliggende snede. |
+| 12Cr18MoV | Veelzijdig en beter bestand tegen corrosie dan Blue #2 | Was en droog ook een lemmet met decoratieve buitenlagen meteen. |
+| AUS-10 | Blijft goed scherp en is thuis goed te slijpen | De snede slijt gewoonlijk sneller dan die van zeer slijtvast staal zoals M390. |
+| Blue Steel No. 2 | Een zeer fijne snede die je op een watersteen snel weer scherp krijgt | Kan snel roesten. Was en droog het lemmet ook als je tijdens het koken even pauzeert. |
+| 14Cr14MoVNb | Een stabiele snede die bij veel snijwerk lang scherp blijft | Reken op meer slijptijd dan bij minder slijtvaste staalsoorten. |
+| SRS13 | Een fijne snede die ook na veel snijwerk scherp blijft | Neem de tijd en gebruik een geschikt slijpmiddel om een botte snede te herstellen. |
+| Böhler M390 | Zeer slijtvast en goed bestand tegen corrosie | Slijpen kost moeite. Een diamantslijpsteen kan tijd besparen. |
+| ZDP-189 | Blijft uitzonderlijk lang scherp bij gecontroleerd snijden | Vermijd wrikken. Was en droog meteen. Slijpen kost tijd. |
+| VG10 (referentie) | Japanse maatstaf voor scherptebehoud, corrosiebestendigheid en slijpbaarheid | Vergelijkbare prestaties bewijzen niet dat een mes van VG10 van Takefu is gemaakt. |
 <!-- /tx-unit -->
 <!-- tx-unit:d3ae077bec603adb28fb929a3c496ccd640cd36a8e87639381d01f3ff26c63d2 -->
 *Bronvermelding: de staalnamen, hardheidsbereiken, toepassingen per serie en Xinzuo-positionering zijn gebaseerd op de productinformatie en actuele ontwikkelingsgegevens van het bedrijf. De specificaties van het afzonderlijke model gaan voor. De eigenschappen van M390 zijn vergeleken met de technische informatie van Böhler M390 MICROCLEAN en onafhankelijke taaiheidstesten van Larrin Thomas. Herkomst en toepassing van AUS-10 zijn getoetst aan gegevens van Aichi Steel. Samenstelling en fabrikant van VG10 zijn gecontroleerd aan de hand van informatie van Takefu Special Steel. De huidige onbeschikbaarheid van origineel VG10 van Takefu voor messenproductie in China weerspiegelt de inkoopinformatie van Xinzuo. Claims over eigen Xinzuo-legeringen, de ontwikkeling van 14Cr14MoVNb met industriële en academische partners, de introductie van 12Cr18MoV rond 2024 en zijn interne positionering, evenals corrosietesten op 10Cr15CoMoV, berusten op de actuele interne productontwikkelingsgegevens van Xinzuo.*

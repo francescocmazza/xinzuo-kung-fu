@@ -1,5 +1,5 @@
 ---
-source_hash: bfab6c5ee4315d6b76cdea22a3f9c9e0b4483dc242e9b847ba7a663e8095588b
+source_hash: 0a32db017011cb9e7a7992ebaf52696c57f50caa6b152f5faa18f5a9108d8fd2
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Twee messen van nominaal dezelfde staalsoort kunnen daarom heel verschillend zij
 <!-- tx-unit:4231f91c0091000f4d2744a80ce3f45f4bd156ce81177df0f9cf1901ae9d1e78 -->
 Houd drie beginselen in gedachten: geen legeringselement werkt alleen; meer is niet automatisch beter; en de samenstelling schept mogelijkheden die door warmtebehandeling en lemmetgeometrie moeten worden omgezet in nuttige prestaties.
 <!-- /tx-unit -->
-<!-- tx-unit:05b3df6a6b96070284b4024d853397ffa2ffd9ab3798a23d810f772617fc8b54 -->
-Het assortiment van Xinzuo maakt die wisselwerking concreet. Het bevat chroomrijke staalsoorten, 10Cr15CoMoV met kobalt, 14Cr14MoVNb met niobium, 14C28N met stikstof, Blue Steel No. 2 met wolfraam en poederstaalsoorten zoals SRS13, M390 en ZDP-189. Elk is een andere metallurgische samenstelling voor een andere balans van eigenschappen.
+<!-- tx-unit:be7daadde9828d62d135f6fff22dc36e7ad94156967863f8336df25c44f3b914 -->
+Kijk eens naar de staalsoorten van Xinzuo. Naast chroomrijke staalsoorten vind je er 10Cr15CoMoV met kobalt, 14Cr14MoVNb met niobium, 14C28N met stikstof en Blue Steel No. 2 (Aogami #2) met wolfraam. Ook poederstaalsoorten als SRS13, M390 en ZDP-189 maken deel uit van het assortiment. Elke combinatie van elementen geeft het staal een andere balans van eigenschappen.
 <!-- /tx-unit -->
 <!-- tx-unit:c56f29ef7385acdb099e7dec3125e305aeb135365671f9157361edf40cde65dc -->
 ## Hoe elk element staal beïnvloedt
@@ -138,11 +138,11 @@ Vanadium is in messenstaal vooral belangrijk voor de beheersing van de interne s
 <!-- tx-unit:ae44b91f7840ff2a55f7c66399b7dd23e043a7fcfe57d628a1b9be945c22a48a -->
 ## Wolfraam: duurzame carbiden en stabiliteit bij hoge temperatuur
 <!-- /tx-unit -->
-<!-- tx-unit:ae14c49fdbc84b8746d5b097efe15dce8de71da59b5f6c5c42e63f6b92ea1ec5 -->
-Wolfraam vormt harde carbiden en verhoogt de slijtvastheid. Het komt vaak voor in gereedschapsstaal en traditionele Japanse blauwpapierstaalsoorten, waar het bijdraagt aan een harde, duurzame snijstructuur.
+<!-- tx-unit:95061169079a6bed2447f6ae2ecbf7477f1eb38eae16713e1e4e33a23061fe12 -->
+Wolfraam helpt harde carbiden te vormen die de slijtvastheid vergroten. Het komt voor in veel soorten gereedschapsstaal en in de traditionele Japanse Aogami-staalsoorten, waaronder Blue Steel No. 2.
 <!-- /tx-unit -->
-<!-- tx-unit:46df2988ca351236112a3fab3c6e2ebf84ebe8c770a076fa0f1a5e924cefc2f8 -->
-In een keukenmes kan wolfraam helpen een agressieve snede lang te behouden. Dezelfde slijtvastheid verzet zich ook tegen de slijpsteen, zodat slijpen langer duurt of betere slijpmiddelen vereist. Een zeer hoge hardheid in combinatie met dunne geometrie vraagt een zorgvuldige techniek.
+<!-- tx-unit:29227b5d58d1e5de3b00670fce527d7efb4272b0b6ada3a68277ec4338133931 -->
+Hoeveel werk het slijpen kost, hangt onder meer af van het type, de grootte en de hoeveelheid carbiden. Blue Steel No. 2 kan bijvoorbeeld een fijne snede behouden en zich toch vlot laten slijpen op een geschikte watersteen. Een dunne, zeer harde snede vraagt om een zorgvuldige snijtechniek.
 <!-- /tx-unit -->
 <!-- tx-unit:d012db1d2abd8667fca90aacb83d82cdec929e7d0189adb621e9399a09107718 -->
 Wolfraam is maar één onderdeel van de legering, geen garantie van superioriteit.

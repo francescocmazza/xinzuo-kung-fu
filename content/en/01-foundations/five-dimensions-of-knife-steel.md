@@ -29,28 +29,28 @@ A harder apex generally resists rolling and plastic deformation better. Hardness
 
 Steel can also contain **carbides: microscopic hard crystals formed when carbon combines with iron or certain alloying elements**. Carbide type, amount, size and distribution can change wear resistance greatly. Vanadium- or niobium-rich carbides, for example, are much harder than the surrounding steel matrix.
 
-The **matrix** is the continuous part of the steel that surrounds these particles. Its own hardness matters too. Two steels at the same HRC can therefore behave differently because their matrices and carbide populations are different.
+The **matrix** is the continuous part of the steel that surrounds the carbides. Its hardness matters too. Two steels with the same HRC rating can wear at different rates because the matrix, the amount of carbide present and the size and distribution of the carbides can all differ.
 
 The practical rule is simple: **do not rank unrelated steels by HRC alone**. Evaluate hardness together with heat treatment, microstructure, edge angle, thickness behind the edge and intended use.
 
 Higher hardness can also reduce tolerance for misuse. A very hard, thin edge may remain extremely stable in correct cutting yet tolerate twisting, levering or impact poorly. Hardness works best when the steel's toughness and blade geometry suit the intended task.
 
-## 2. Sharpening response: more than “soft equals easy”
+## 2. What makes a knife easy to sharpen?
 
-Sharpening response describes how readily and predictably an abrasive can restore the apex. Hardness is only part of the picture.
+When you sharpen a knife, the stone removes steel from the sides of the edge until they meet in a fine line. How quickly you can restore this line and how easily you can tell when it is ready both matter.
 
-A harder matrix resists abrasion more strongly, but carbides can matter even more. Large volumes of very hard carbides slow material removal and may need efficient ceramic or diamond abrasives. Burr behaviour matters too. One steel may form a small, crisp burr that releases cleanly; another may form a persistent wire edge that takes more work to remove.
+A hard matrix resists abrasion. A high proportion of very hard carbides can slow the stone down even more. A suitable ceramic or diamond abrasive can help. As you sharpen, a thin lip of steel called a **burr** may fold over to the opposite side of the edge. On some steels it comes away readily. On others it bends back and forth and takes longer to remove.
 
-The shortcut **“softer steel is easier to sharpen” is unreliable**. A moderately soft steel may be forgiving in use yet give little feedback on a water stone. A well heat-treated high-carbon steel can have a much higher HRC rating and still abrade quickly, give clear feedback and deburr cleanly.
+**A softer steel can take longer to sharpen than a harder one.** A stone may remove steel quickly, yet you may find it difficult to feel when the edge has formed or to remove the last trace of burr.
 
-DIN 1.4116 shows the difference well. Kitchen knives often use it at moderate hardness, which can make them forgiving in everyday use. That does not make the steel inherently easy to sharpen. Depending on heat treatment, geometry and abrasive, it can develop a tenacious burr and feel less clean on the stone than a fine, simple carbon steel. **Blue Steel No. 2 (Aogami #2) can respond very readily to suitable water stones even though it is commonly used at much higher hardness.**
+Take German DIN 1.4116. At the moderate hardness often used for kitchen knives, its edge can withstand small mistakes during cutting. Yet it can form a stubborn burr, depending on the heat treatment, edge geometry and abrasive. **Blue Steel No. 2 (Aogami #2)** is usually much harder. With the right water stone, you may find it quicker to form a fine edge on this steel and remove the burr.
 
-Keep two ideas separate:
+Ask yourself two separate questions.
 
-- **forgiving use**: how readily the edge tolerates deformation or ordinary mistakes;
-- **sharpening response**: how efficiently the steel abrades, reaches the apex and deburrs.
+- **During cutting**, how well does the edge stand up to small mistakes?
+- **During sharpening**, how easily can you remove steel, form a fine edge and remove the burr?
 
-They affect each other, but they are not the same property.
+The same steel can perform well on the cutting board yet take patience on the stone.
 
 ## 3. Corrosion resistance: what “stainless” means
 
@@ -100,7 +100,7 @@ These trade-offs are why different steels and heat treatments exist.
 
 Xinzuo uses the five dimensions as different design directions rather than trying to make one steel serve every knife. The breadth of the range is deliberate: **different steels are selected or developed because different users and cutting tasks need different balances**.
 
-The chapter on [Xinzuo Blade Steels](../02-steels-and-metallurgy/xinzuo-blade-steels.md) shows how these choices play out. ZDP-189 offers high hardness and wear resistance. SRS13, M390 and Xinzuo’s proprietary 14Cr14MoVNb illustrate different ways of balancing properties in powder steels. The 10Cr15CoMoV grade combines edge retention with good corrosion resistance. Blue Steel No. 2 responds well to sharpening but can rust quickly. German 1.4116 is relatively easy to sharpen at moderate hardness.
+The chapter on [Xinzuo Blade Steels](../02-steels-and-metallurgy/xinzuo-blade-steels.md) shows how these choices play out. ZDP-189 offers high hardness and wear resistance. SRS13, M390 and Xinzuo’s proprietary 14Cr14MoVNb illustrate different ways of balancing properties in powder steels. The 10Cr15CoMoV grade combines edge retention with good corrosion resistance. Blue Steel No. 2 responds well to sharpening but can rust quickly. At moderate hardness, German DIN 1.4116 can withstand small cutting mistakes, though removing the burr may take time.
 
 The material strategy is matched by process control. Selected series use **vacuum heat treatment and deep-freeze processing** to obtain more of the performance available from demanding steels, while controlled grinding and sharpening preserve that result through final production. Xinzuo therefore works on both sides of the equation: choosing or developing the alloy balance and then controlling how that material becomes a finished edge.
 

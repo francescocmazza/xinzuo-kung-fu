@@ -1,5 +1,5 @@
 ---
-source_hash: f9509184403c1ec71f019a413ea97cecd1c1dc9a08487122c870e7302efa7abf
+source_hash: 974a197b88d89c41564880e8e5b38e83e05fac6994478d5e766eec2c53246b6e
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -31,6 +31,19 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- /tx-unit -->
 <!-- tx-unit:42ac96acb8bc7cd1cb87fda9069628fd806603632a1dc28f4c5d8fc2d7707c98 -->
 无文字的 `diagrams/m4-heat-treatment-language-neutral.svg` 是为冶金章节制作的项目原创图表。它有意不包含任何特定语言标签：起始状态、奥氏体化、一般淬火/冷却阶段、回火后的显微组织以及简化温度历史，均由普通正文说明，因此每种语言版本都可以翻译图注，而无需修改图像本身。冷却符号刻意保持通用，不指定水淬、油淬、气淬或板淬。
+<!-- /tx-unit -->
+<!-- tx-unit:0fa0eaa32b339256466bfa88d7a97ba592c026a694d056404b6ff5e5424d5076 -->
+## 对比与保养章节的照片
+<!-- /tx-unit -->
+<!-- tx-unit:bc0f1167623201514ab8ba9c77122d2354707b5303c1f87c4a01511e3b14ec55 -->
+`images/approved/comparisons/`中的六张刀具侧面照片来自 Xinzuo 产品目录，文件名即产品型号。照片已旋转并调整白边，保留了完整的刀刃、刀尖和刀柄。适用下列产品目录图片使用条款。
+<!-- /tx-unit -->
+<!-- tx-unit:f6cd1c89c8f8b578a4752593390ac013ce3517ea521f369ab3ef22db08e2f093 -->
+- `care-patina.webp` · [Opinel-patina.JPG](https://commons.wikimedia.org/wiki/File:Opinel-patina.JPG) · Gerolsteiner91 · 公有领域
+- `care-rust.webp` · [Never forget to wash and dry a High carbon steel knife.jpg](https://commons.wikimedia.org/wiki/File:Never_forget_to_wash_and_dry_a_High_carbon_steel_knife.jpg) · Pierpao · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+<!-- /tx-unit -->
+<!-- tx-unit:7f8abe9db6ecb55c1456e6b56acfefa5fe4ac7e3fde46eddbfbbb9e151777852 -->
+第二张照片经过旋转。两张照片均已转换为 WebP 格式。
 <!-- /tx-unit -->
 <!-- tx-unit:d7107d18a419a24d2a8edb3f46e40003216734398e811bc602f38ec30311d6e5 -->
 ## Xinzuo 目录与产品图像

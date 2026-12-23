@@ -1,5 +1,5 @@
 ---
-source_hash: 07addc350e797537fe60adafedc3798f199bd56b48039fb109ebfed9adada466
+source_hash: 52850e105e8f9b4460eaf1ba846a60b9f5bb9b242a82a4884bfe1edf7698ba52
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -31,6 +31,19 @@ L’image sans texte `images/approved/iron-carbon-interstitial-matrix.webp` est 
 <!-- /tx-unit -->
 <!-- tx-unit:bca0ac0ed6eb3307f9642a986b612e15b72f7fc631e5fdf87a1fe1078e1f1f6b -->
 Le schéma sans texte `diagrams/m4-heat-treatment-language-neutral.svg` est une création originale pour le chapitre de métallurgie. Il ne contient volontairement aucune étiquette propre à une langue : l’état initial, l’austénitisation, le refroidissement ou la trempe générique, les structures de revenu et l’historique simplifié des températures sont décrits dans le texte du document, de sorte que chaque édition puisse traduire la légende sans modifier l’illustration. Le symbole de refroidissement reste générique : il ne prescrit ni trempe à l’eau, ni à l’huile, ni au gaz, ni entre plaques.
+<!-- /tx-unit -->
+<!-- tx-unit:48160e1a2d1dbe31536f872c30dcc2922e872c74a4243dd16c77cf7a1d8776fa -->
+## Photographies des couteaux et de leur entretien
+<!-- /tx-unit -->
+<!-- tx-unit:61b00071461dafa75c04fcf3d2dfadcc6d59fd0b40dc44a22aca3c2786279b6e -->
+Les six photos de profil du dossier `images/approved/comparisons/` proviennent du catalogue Xinzuo. Chaque fichier porte la référence du modèle. Après rotation et ajustement des marges blanches, le fil, la pointe et le manche restent entièrement visibles. Les conditions du catalogue ci-dessous s’appliquent.
+<!-- /tx-unit -->
+<!-- tx-unit:036082b3a20cb4e2ecacbaba4a6ff83ff8dbdccb8fe2d1ecb3249c8c3288631c -->
+- `care-patina.webp` · [Opinel-patina.JPG](https://commons.wikimedia.org/wiki/File:Opinel-patina.JPG) · Gerolsteiner91 · Domaine public
+- `care-rust.webp` · [Never forget to wash and dry a High carbon steel knife.jpg](https://commons.wikimedia.org/wiki/File:Never_forget_to_wash_and_dry_a_High_carbon_steel_knife.jpg) · Pierpao · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+<!-- /tx-unit -->
+<!-- tx-unit:fd7982c9a4b843fa5020267dfc23d8f1cf777eb025ca9b722fde2815f3bc7cc4 -->
+La seconde photographie a été tournée. Les deux photos ont été converties au format WebP.
 <!-- /tx-unit -->
 <!-- tx-unit:696088306bdc009f9a8539b0accd856e97a3be48a7eee28d81d3d0117261929b -->
 ## Images du catalogue et des produits Xinzuo

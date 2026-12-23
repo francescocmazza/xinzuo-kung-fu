@@ -1,5 +1,5 @@
 ---
-source_hash: 26ba3165e1785e4ecabb8de5e90c2c7802dace1ec97205eaa9852652c4777050
+source_hash: 5aff9978f27117aa7d02698cc6308a569e85576a05dce1ced7b27802268a3a73
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -71,8 +71,8 @@ Invece di lasciare solidificare l'intera massa come un unico grande lingotto, un
 <!-- tx-unit:59db25e4aa9af97a98b7a1def6127970e384073022266fe3757907d5100b08c2 -->
 Poiché le goccioline solidificano rapidamente, gli elementi di lega hanno molto meno tempo e spazio per separarsi e i carburi hanno molte meno possibilità di crescere. Ogni minuscola particella nasce quindi da un volume di solidificazione estremamente ridotto con una **struttura interna molto fine e altamente uniforme**.
 <!-- /tx-unit -->
-<!-- tx-unit:7f92986546ca5c64e321113a59807253a41151e0957224a6f027866b3c7d7fcc -->
-Questo è uno dei vantaggi fondamentali della metallurgia delle polveri. Ancora prima di chiedersi se la lega sia più o meno adatta a un determinato coltello, il processo parte da una scala strutturale straordinariamente fine e controllata rispetto alla solidificazione convenzionale di un grande lingotto. La segregazione chimica viene fortemente ridotta, le popolazioni di carburi possono essere distribuite in modo molto più uniforme e le grandi variazioni locali diventano molto più facili da contenere.
+<!-- tx-unit:d52bbc443f057e6eb8f1a7efe46fa0217672ff3e37a8cf0c7c20573f91c2d2c3 -->
+È uno dei principali vantaggi della metallurgia delle polveri. Rispetto alla stessa lega lasciata solidificare in un grande lingotto, si riducono le differenze di composizione tra una zona e l’altra dell’acciaio, un fenomeno chiamato segregazione chimica. I carburi possono rimanere più piccoli e distribuirsi in modo più uniforme.
 <!-- /tx-unit -->
 <!-- tx-unit:5bf92e055a7ed542df6f2b25ddda6268e6985b26f747de97091e1c9844f5cbb0 -->
 La polvere viene quindi sigillata e consolidata a temperatura e pressione molto elevate, comunemente mediante **pressatura isostatica a caldo, o HIP**. *Isostatica* significa che la pressione viene applicata da tutte le direzioni. Le particelle di polvere si saldano formando un blocco di acciaio pienamente denso, che può poi essere forgiato e laminato in normali semilavorati di acciaio.

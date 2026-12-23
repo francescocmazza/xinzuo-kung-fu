@@ -23,3 +23,40 @@ html:lang(zh) .md-content__inner .admonition > p:not(.admonition-title),
 html:lang(zh) .md-content__inner li > p {
   text-justify: inter-character;
 }
+
+/* Product and surface comparisons use photographs with the original proportions. */
+.md-typeset .kb-comparison {
+  margin: 1em auto 2em;
+  max-width: 46rem;
+}
+.md-typeset .kb-comparison figure {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 1rem 0;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+.md-typeset .kb-comparison img {
+  display: block;
+  width: 95%;
+  max-width: 28rem;
+  height: auto;
+  margin: 0 auto;
+}
+.md-typeset .kb-comparison figcaption {
+  max-width: 30rem;
+  margin: .55rem auto 0;
+  font-style: normal;
+  text-align: start;
+}
+.md-typeset .kb-comparison figcaption strong {
+  display: block;
+  font-size: 1.05em;
+  margin-bottom: .15rem;
+}
+.md-typeset .kb-comparison figcaption span,
+.md-typeset .kb-comparison .kb-note {
+  display: block;
+  font-size: .9em;
+  color: var(--md-default-fg-color--light);
+}

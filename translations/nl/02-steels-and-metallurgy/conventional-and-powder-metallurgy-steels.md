@@ -1,5 +1,5 @@
 ---
-source_hash: 0cd82506f15190304ebf7fa57be9229dbf44114aee0ecafb0871178df99390c2
+source_hash: 7e75fc3ab314fa3939d7dd8cdca2804febbac10d88dfde639dc63c3feee1a952
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -71,8 +71,8 @@ In plaats van de volledige smelt als één groot blok te laten stollen, breekt i
 <!-- tx-unit:435242d4998a34aeb9bee82b8ea5607aa0f335e4e87c615f471482d3eb36a637 -->
 Doordat de druppeltjes snel stollen, hebben legeringselementen veel minder tijd en ruimte om zich te scheiden en hebben carbiden veel minder gelegenheid om te groeien. Elk klein deeltje ontstaat dus uit een uiterst klein stollingsvolume met een **zeer fijne en bijzonder gelijkmatige interne structuur**.
 <!-- /tx-unit -->
-<!-- tx-unit:7951f02f696a4fdbaa62afe697cd410cd8444656de763370202d5ff5ed1df14c -->
-Dat is een van de belangrijkste voordelen van poedermetallurgie. Nog voordat we nagaan of de legering zelf geschikt is voor een bepaald mes, begint het proces op een structurele schaal die uitzonderlijk fijn en beheersbaar is vergeleken met het stollen van een groot conventioneel staalblok. Chemische segregatie wordt sterk teruggedrongen, carbiden kunnen veel gelijkmatiger worden verdeeld en grote plaatselijke afwijkingen zijn gemakkelijker te voorkomen.
+<!-- tx-unit:cef4eedf77289329a0fdcc9557780b449283f9cc2e54f8622c3e7c2131bdc670 -->
+Dit is een belangrijk voordeel van poedermetallurgie. Vergeleken met het stollen van dezelfde legering in één groot blok ontstaan er minder plaatselijke verschillen in samenstelling. Dit verschijnsel heet chemische segregatie. De carbiden kunnen kleiner blijven en zich gelijkmatiger over het staal verdelen.
 <!-- /tx-unit -->
 <!-- tx-unit:4c36bb80620ba9f05ec6f246b2db34efa571cf3c1c126030dffa1ff98e9faf98 -->
 Het poeder wordt daarna afgesloten en onder zeer hoge temperatuur en druk samengeperst, meestal door **heet isostatisch persen, afgekort HIP**. *Isostatisch* betekent dat de druk van alle kanten wordt uitgeoefend. De poederdeeltjes verbinden zich tot een volledig dicht blok staal, dat vervolgens tot normaal staalmateriaal kan worden gesmeed en gewalst.

@@ -396,22 +396,22 @@
           "source_paths": [
             "01-foundations/five-dimensions-of-knife-steel.md"
           ],
-          "summary": "Understand steel as a set of interacting performance dimensions rather than a prestige number.",
+          "summary": "Learn what keeps a blade sharp, what protects its surface and why even stainless steel can rust.",
           "lessons": [
             {
               "id": "b-steel-performance-01",
               "concept_id": "steel-performance.five-dimensions.base",
-              "title": "Know the five performance dimensions",
+              "title": "What matters when you compare knife steels?",
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "To choose a knife steel, think about how you cut, how you care for the knife and who will sharpen it.",
+                "lead": "Think about the foods you cut and how you look after your knife.",
                 "points": [
-                  "Hardness resists indentation and supports a thin edge under load.",
-                  "Toughness resists cracking and fracture under impact or lateral stress.",
-                  "Edge retention describes how long a knife cuts well. Corrosion resistance affects how readily it rusts. Ease of sharpening tells you how much work it takes to restore the edge."
+                  "Hardness helps the edge resist bending. Toughness helps it resist cracks and chips.",
+                  "Edge retention describes how long a knife keeps cutting well. A steel that wears slowly may take more time to sharpen.",
+                  "Corrosion resistance tells you how well the steel stands up to moisture, salt and acids in food. Even stainless steel can rust."
                 ],
-                "takeaway": "A steel can resist wear well and still need close attention after slicing a lemon."
+                "takeaway": "A knife can stay sharp for a long time and still develop stains after cutting a lemon."
               },
               "question": {
                 "id": "b-steel-performance-01-q",
@@ -491,21 +491,21 @@
             {
               "id": "b-steel-performance-02",
               "concept_id": "steel-performance.hardness-toughness.base",
-              "title": "Separate hardness from toughness",
+              "title": "Why can a hard edge still chip?",
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "Hardness and toughness answer different failure questions.",
+                "lead": "Look closely at an edge that has stopped cutting well.",
                 "points": [
-                  "A hard edge can resist deformation but may tolerate less abuse if other factors are unfavorable.",
-                  "A tough steel can resist fracture without necessarily holding a fine edge longest.",
-                  "Geometry and heat treatment strongly influence how these properties appear in use."
+                  "If the edge has bent to one side, the steel has changed shape. Hardness helps it resist that change.",
+                  "If tiny pieces have broken off, the edge has chipped. Toughness helps the steel resist this type of damage.",
+                  "A thin edge has less metal behind it to support it. Twisting the blade in food increases the risk of damage."
                 ],
-                "takeaway": "Hard is not the same as tough."
+                "takeaway": "The hardness number on the box cannot tell you how well the knife will withstand a sideways load."
               },
               "question": {
                 "id": "b-steel-performance-02-q",
-                "prompt": "Which property most directly resists cracking and fracture?",
+                "prompt": "Which property helps an edge resist cracks and chips?",
                 "options": [
                   {
                     "id": "a",
@@ -517,15 +517,15 @@
                   },
                   {
                     "id": "c",
-                    "text": "Wear resistance"
+                    "text": "Corrosion resistance"
                   },
                   {
                     "id": "d",
-                    "text": "Corrosion resistance"
+                    "text": "Wear resistance"
                   }
                 ],
                 "correct": "b",
-                "explanation": "Toughness is the property most directly associated with resisting fracture under impact or lateral stress."
+                "explanation": "A chip forms when a piece of the edge breaks away. Toughness helps the steel resist fracture."
               },
               "recovery_questions": [
                 {
@@ -702,27 +702,27 @@
               },
               {
                 "id": "b-steel-performance-mini-2",
-                "prompt": "Which property most directly resists cracking and fracture?",
+                "prompt": "The edge of a hard knife has chipped. What else affects the risk of chipping?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Hardness"
+                    "text": "The amount of chromium alone"
                   },
                   {
                     "id": "b",
-                    "text": "Wear resistance"
+                    "text": "Resistance to acidic foods"
                   },
                   {
                     "id": "c",
-                    "text": "Corrosion resistance"
+                    "text": "The number of outer layers"
                   },
                   {
                     "id": "d",
-                    "text": "Toughness"
+                    "text": "Toughness and edge thickness"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Toughness is the property most directly associated with resisting fracture under impact or lateral stress.",
+                "explanation": "A thin edge has little material behind it. The steel’s toughness also affects how easily a piece can break off.",
                 "concept_id": "steel-performance.hardness-toughness.base",
                 "critical": false
               },
@@ -770,17 +770,17 @@
             {
               "id": "b-metallurgy-01",
               "concept_id": "metallurgy.alloying.base",
-              "title": "Know what alloying elements change",
+              "title": "Why can two high-carbon steels react differently to lemon juice?",
               "critical": false,
               "source_path": "02-steels-and-metallurgy/alloying-elements.md",
               "content": {
-                "lead": "Alloying elements modify hardenability, carbide formation, corrosion resistance and other behaviors.",
+                "lead": "The carbon content alone tells you very little about how quickly a steel might rust.",
                 "points": [
-                  "Carbon is central to hardness and carbide formation.",
-                  "Chromium available in the steel helps form a thin surface film that slows corrosion. Some chromium can also combine with carbon to form carbides.",
-                  "Vanadium, molybdenum and tungsten can contribute to carbide behavior and high-temperature performance."
+                  "Carbon helps steel harden during heat treatment. It can also combine with metals to form hard particles called carbides.",
+                  "Chromium dissolved in the steel helps form a thin protective film. Chromium tied up in carbides cannot contribute to that film.",
+                  "Blue #2 contains little chromium and can rust quickly. Other high-carbon steels such as 10Cr15CoMoV and M390 generally resist corrosion better."
                 ],
-                "takeaway": "Composition sets possibilities; it does not finish the steel."
+                "takeaway": "After cutting a lemon, wash and dry the blade immediately, whichever steel you use."
               },
               "question": {
                 "id": "b-metallurgy-01-q",
@@ -833,27 +833,27 @@
                 },
                 {
                   "id": "b-metallurgy-01-r2",
-                  "prompt": "Which element can help resist corrosion by forming a surface film and also form carbides within the steel?",
+                  "prompt": "Blue #2 and M390 both have a high carbon content. Why can they rust at different rates?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Tungsten"
+                      "text": "Similar carbon levels guarantee the same protection"
                     },
                     {
                       "id": "b",
-                      "text": "Vanadium"
+                      "text": "The harder edge always resists rust better"
                     },
                     {
                       "id": "c",
-                      "text": "Carbon"
+                      "text": "Greater wear resistance prevents any rust"
                     },
                     {
                       "id": "d",
-                      "text": "Chromium"
+                      "text": "Different amounts of chromium protect the surface"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Chromium available in the steel matrix helps protect the surface. Chromium bound in carbides does not serve the same purpose."
+                  "explanation": "The protective film depends partly on how much chromium remains dissolved in the steel. Blue #2 contains very little chromium."
                 }
               ]
             },
@@ -1045,27 +1045,27 @@
             "questions": [
               {
                 "id": "b-metallurgy-mini-1",
-                "prompt": "Which element is particularly important to the film that slows corrosion in Sandvik 14C28N steel?",
+                "prompt": "Which statement about high-carbon steels such as Blue #2 and 10Cr15CoMoV is accurate?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Vanadium"
+                    "text": "They always rust equally quickly"
                   },
                   {
                     "id": "b",
-                    "text": "Carbon"
+                    "text": "They need the same sharpening time"
                   },
                   {
                     "id": "c",
-                    "text": "Chromium"
+                    "text": "Their corrosion resistance can differ"
                   },
                   {
                     "id": "d",
-                    "text": "Tungsten"
+                    "text": "They all have the same hardness"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Chromium helps form a protective surface film. Even a corrosion-resistant steel can rust. Wash and dry the blade straight away.",
+                "explanation": "Their other ingredients and heat treatment also matter. Blue #2 can rust much faster than 10Cr15CoMoV. Hand wash and dry both straight away.",
                 "concept_id": "metallurgy.alloying.base",
                 "critical": false
               },
@@ -1865,22 +1865,36 @@
             "05-knife-types/overview.md",
             "05-knife-types/weight-and-balance.md"
           ],
-          "summary": "Begin with handle style, natural grip and a physical weight-and-balance trial; only then ask about foods, blade shape and steel.",
+          "summary": "Try the handle and grip, compare weight and balance, then match the blade shape to the food and cutting motion.",
           "lessons": [
             {
               "id": "b-knife-types-01",
               "concept_id": "knife-types.general-purpose.base",
-              "title": "Recognize general-purpose families",
+              "title": "One steel, three different blade shapes",
               "critical": false,
               "source_path": "05-knife-types/overview.md",
               "content": {
-                "lead": "Chef's knife, gyuto, santoku and thin Chinese cleavers can all cover broad kitchen work with different emphasis.",
+                "lead": "Start with the handle the customer prefers. Watch their natural grip and let them compare weight and balance. Then ask what they cut and how they move the knife. These photographs are not to scale.",
                 "points": [
-                  "Longer chef and gyuto profiles offer reach and versatility.",
-                  "Santoku gives a compact all-round format with useful blade height.",
-                  "A thin Chinese cleaver is not automatically a heavy bone cleaver."
+                  "The X08E-CS chef’s knife has a long, curved edge suitable for long slices and rocking cuts. A gyuto also offers reach, often with a flatter profile.",
+                  "The X08E-RS Santoku is more compact. Its tall blade and relatively straight edge suit short push cuts on vegetables.",
+                  "The X08E-XC Nakiri has a broad, nearly straight edge. It makes even contact with the board when cutting vegetables straight down. A thin Chinese slicer also has a broad blade and is unsuited to chopping bones."
                 ],
-                "takeaway": "Start with the customer's handle preference, observe the grip, then compare weight and balance before asking about foods."
+                "takeaway": "All three X08E knives use 12Cr18MoV at the edge. The blade shape changes how you cut. Once you know the shape you need, compare steels and choose the final model.",
+                "photos": [
+                  {
+                    "id": "v0700",
+                    "caption": "Chef’s knife X08E-CS · 12Cr18MoV"
+                  },
+                  {
+                    "id": "v0711",
+                    "caption": "Santoku X08E-RS · 12Cr18MoV"
+                  },
+                  {
+                    "id": "v0715",
+                    "caption": "Nakiri X08E-XC · 12Cr18MoV"
+                  }
+                ]
               },
               "question": {
                 "id": "b-knife-types-01-q",
@@ -1909,51 +1923,51 @@
               "recovery_questions": [
                 {
                   "id": "b-knife-types-01-r1",
-                  "prompt": "Why is 'general-purpose' not the same as 'best for every task'?",
+                  "prompt": "The X08E chef’s knife, Santoku and Nakiri all have a 12Cr18MoV edge. What makes the chef’s knife easier to rock?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "General-purpose knives cannot be sharpened finely"
+                      "text": "The chromium content of its steel"
                     },
                     {
                       "id": "b",
-                      "text": "Specialist shapes can solve specific cutting jobs better"
+                      "text": "The curve of its cutting edge"
                     },
                     {
                       "id": "c",
-                      "text": "General-purpose knives are always shorter"
+                      "text": "The hardness of the outer layers"
                     },
                     {
                       "id": "d",
-                      "text": "Specialist knives use different metals by definition"
+                      "text": "The number of layers in the blade"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "General-purpose designs cover a wide range of work, while specialist geometry can be better for a narrow task."
+                  "explanation": "The curved section rolls along the board. A flatter Nakiri edge suits a straight downward cut."
                 },
                 {
                   "id": "b-knife-types-01-r2",
-                  "prompt": "A user mainly push-cuts vegetables on a board. What should influence the knife choice?",
+                  "prompt": "Which X08E shape gives broad, even contact with the board during a straight downward cut through vegetables?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Maximum nominal hardness alone"
+                      "text": "A chef’s knife with a pronounced curve"
                     },
                     {
                       "id": "b",
-                      "text": "Highest layer count"
+                      "text": "A small paring knife with a curved tip"
                     },
                     {
                       "id": "c",
-                      "text": "Blade profile, useful length and comfort in that movement"
+                      "text": "A Nakiri with a nearly straight edge"
                     },
                     {
                       "id": "d",
-                      "text": "Country of manufacture alone"
+                      "text": "A bread knife with deep serrations"
                     }
                   ],
                   "correct": "c",
-                  "explanation": "Knife selection should connect the shape and handling to the movement the user repeats most often."
+                  "explanation": "A Nakiri has a wide blade and a long, flat section of edge. The steel grade alone cannot tell you how much of the edge meets the board."
                 }
               ]
             },
@@ -2145,27 +2159,27 @@
             "questions": [
               {
                 "id": "b-knife-types-mini-1",
-                "prompt": "What should begin a customer's in-store knife consultation?",
+                "prompt": "A chef’s knife, a Santoku and a Nakiri in the X08E series all use 12Cr18MoV. Which feature most directly affects the cutting motion?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "The customer's budget"
+                    "text": "The carbon content of the steel"
                   },
                   {
                     "id": "b",
-                    "text": "Preferred steel hardness"
+                    "text": "The number of visible layers"
                   },
                   {
                     "id": "c",
-                    "text": "Typical foods to cut"
+                    "text": "The grade of steel in the core"
                   },
                   {
                     "id": "d",
-                    "text": "Their preferred handle style"
+                    "text": "The shape of the cutting edge"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Begin by asking about handle style and grip; test weight and balance before discussing foods and blade shape.",
+                "explanation": "The chef’s knife has a curve for rocking. The Santoku suits short push cuts. The flatter Nakiri edge favours straight downward cuts.",
                 "concept_id": "knife-types.general-purpose.base",
                 "critical": false
               },
@@ -2618,52 +2632,52 @@
               },
               "question": {
                 "id": "b-care-01-q",
-                "prompt": "Which surface should be avoided for routine fine-edge cutting?",
+                "prompt": "Which board is too hard for everyday cutting with a fine edge?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Suitable wood"
+                    "text": "A wooden board for kitchen use"
                   },
                   {
                     "id": "b",
-                    "text": "Resilient synthetic"
+                    "text": "A food-safe plastic cutting board"
                   },
                   {
                     "id": "c",
-                    "text": "Purpose-made plastic"
+                    "text": "A resilient synthetic cutting board"
                   },
                   {
                     "id": "d",
-                    "text": "Glass"
+                    "text": "A glass board"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Judge a board by what it does to the edge and the work environment."
+                "explanation": "Glass can damage a fine edge. Xinzuo recommends a suitable wooden cutting board as a first choice at home."
               },
               "recovery_questions": [
                 {
                   "id": "b-care-01-r1",
-                  "prompt": "Review: Which surface should be avoided for routine fine-edge cutting?",
+                  "prompt": "Which board would you replace to protect a fine edge even if the surface looks clean and new?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Purpose-made plastic"
+                      "text": "A suitable wooden board"
                     },
                     {
                       "id": "b",
-                      "text": "Glass"
+                      "text": "A glass cutting board"
                     },
                     {
                       "id": "c",
-                      "text": "Suitable wood"
+                      "text": "A kitchen-grade plastic board"
                     },
                     {
                       "id": "d",
-                      "text": "Resilient synthetic"
+                      "text": "A resilient synthetic board"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Judge a board by what it does to the edge and the work environment."
+                  "explanation": "The issue is the hardness of the glass itself. Repeated contact can damage the edge."
                 },
                 {
                   "id": "b-care-01-r2",
@@ -2792,7 +2806,7 @@
                 "points": [
                   "Choose a block, guard, sheath, knife roll or magnetic strip that protects the edge. Put the blade away only when clean and dry.",
                   "Do not leave an edge loose among metal utensils.",
-                  "Inspect for dulling, rolls, chips, corrosion and handle changes before deciding what maintenance is needed."
+                  "Check for chips, a bent edge, a loose handle or rust. If you see orange spots, stop using the knife. Hand wash and dry it. If the spots persist or you are unsure, ask the seller for advice before using it again."
                 ],
                 "takeaway": "Protect, inspect, then maintain only what needs attention."
               },
@@ -2823,27 +2837,27 @@
               "recovery_questions": [
                 {
                   "id": "b-care-03-r1",
-                  "prompt": "Review: Which storage condition is inappropriate?",
+                  "prompt": "You notice small orange spots on the edge before preparing dinner. What should you do first?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "A clean, dry blade guard that fits"
+                      "text": "Cover the spots with oil and start cutting"
                     },
                     {
                       "id": "b",
-                      "text": "A clean, dry knife block"
+                      "text": "Use a rough scouring pad before inspecting the marks"
                     },
                     {
                       "id": "c",
-                      "text": "A dry, fitted wooden sheath"
+                      "text": "Put the knife away wet so the marks soften"
                     },
                     {
                       "id": "d",
-                      "text": "An unguarded blade loose among cutlery"
+                      "text": "Stop using the knife, hand wash and dry it"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Protect, inspect, then maintain only what needs attention."
+                  "explanation": "The spots could be rust. If they remain or you are unsure, send a clear photo to the seller or manufacturer before using the knife again."
                 },
                 {
                   "id": "b-care-03-r2",
@@ -2905,27 +2919,27 @@
               },
               {
                 "id": "b-care-mini-2",
-                "prompt": "You’ve just sliced a lemon with a German 1.4116 stainless steel knife. How do you clean the blade?",
+                "prompt": "You have just sliced a lemon with a PM8B-QF Bunka. What protects the Blue #2 cutting edge during a break?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Hand wash, rinse and dry it straight away"
+                    "text": "Hand wash, rinse and dry the whole blade now"
                   },
                   {
                     "id": "b",
-                    "text": "Leave it to soak until the end of dinner"
+                    "text": "Leave the knife on the board until dinner is over"
                   },
                   {
                     "id": "c",
-                    "text": "Put it away after wiping off the juice with a cloth"
+                    "text": "Wipe the sides and let the edge air dry"
                   },
                   {
                     "id": "d",
-                    "text": "Run it through a short dishwasher cycle"
+                    "text": "Leave the knife in water until you finish cooking"
                   }
                 ],
                 "correct": "a",
-                "explanation": "“Stainless” means the steel resists corrosion well, but it can still rust. Hand wash to remove the juice, then rinse and dry straight away.",
+                "explanation": "The outer layers leave the edge exposed. Lemon juice can stain Blue #2 quickly. Even stainless steel such as German 1.4116 can rust, so wash and dry either blade immediately.",
                 "concept_id": "care.wash-dry.base",
                 "critical": true
               },
@@ -3717,9 +3731,10 @@
           "title": "Steel Performance Foundations",
           "status": "active",
           "source_paths": [
-            "01-foundations/five-dimensions-of-knife-steel.md"
+            "01-foundations/five-dimensions-of-knife-steel.md",
+            "02-steels-and-metallurgy/xinzuo-blade-steels.md"
           ],
-          "summary": "Understand steel as a set of interacting performance dimensions rather than a prestige number.",
+          "summary": "Compare three Bunka knives and choose a steel that fits how you cut, clean and sharpen.",
           "lessons": [
             {
               "id": "i-steel-performance-integrated",
@@ -3910,94 +3925,112 @@
             {
               "id": "i-steel-performance-maintenance",
               "concept_id": "steel-performance.maintenance-profile.intermediate",
-              "title": "Match retention and sharpenability to maintenance",
+              "title": "Three Bunka knives, three ways to care for the edge",
               "critical": false,
-              "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
+              "source_path": "02-steels-and-metallurgy/xinzuo-blade-steels.md",
               "content": {
-                "lead": "The useful steel profile depends partly on how often the owner is willing and able to maintain the edge.",
+                "lead": "Bunka describes the blade profile. Check which steel forms the cutting edge to understand how the knife responds to sharpening and moisture. These photographs are not to scale.",
                 "points": [
-                  "High wear resistance can extend abrasive edge life but can also require more sharpening effort.",
-                  "A frequent sharpener may value easy restoration more than maximum retention.",
-                  "If you often cut citrus or salty food, consider corrosion resistance. Even a highly resistant blade needs hand washing and drying straight away."
+                  "PM8B-QF uses Blue #2. It takes a fine edge on a suitable water stone. Lemon juice can stain the exposed edge while you prepare the rest of the meal.",
+                  "X08E-QF uses 12Cr18MoV. It generally resists corrosion better than Blue #2 and takes less effort to sharpen than ZDP-189.",
+                  "X09-QF uses ZDP-189. Its high wear resistance helps the edge last through long slicing sessions. Sharpening can take longer and moisture can still cause rust."
                 ],
-                "takeaway": "Choose the property balance for the owner's real maintenance habits."
+                "takeaway": "These knives also differ in length and geometry. Try each one in your hand. Hand wash and dry it immediately after use.",
+                "photos": [
+                  {
+                    "id": "v0454",
+                    "caption": "Bunka PM8B-QF · Blue #2"
+                  },
+                  {
+                    "id": "v0709",
+                    "caption": "Bunka X08E-QF · 12Cr18MoV"
+                  },
+                  {
+                    "id": "v0718",
+                    "caption": "Bunka X09-QF · ZDP-189"
+                  }
+                ],
+                "reference": {
+                  "anchor": "choosing-a-steel-for-the-way-you-cook",
+                  "label": "Compare steels in the practical guide"
+                }
               },
               "question": {
                 "id": "i-steel-performance-maintenance-q",
-                "prompt": "A user rarely sharpens and wants low maintenance. Which balance deserves priority?",
+                "prompt": "A cook likes the Bunka profile and wants a less reactive edge than Blue #2 without the sharpening effort of ZDP-189. Which choice fits?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Maximum hardness at any cost"
+                    "text": "PM8B-QF with a Blue #2 edge"
                   },
                   {
                     "id": "b",
-                    "text": "Lowest toughness available"
+                    "text": "X09-QF with a ZDP-189 edge"
                   },
                   {
                     "id": "c",
-                    "text": "Fast patina formation"
+                    "text": "Any Bunka with 49 layers"
                   },
                   {
                     "id": "d",
-                    "text": "Corrosion resistance with useful edge retention"
+                    "text": "X08E-QF with a 12Cr18MoV edge"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Good edge retention means less frequent sharpening. Corrosion resistance lowers the risk of rust. The blade still needs washing and drying straight away.",
+                "explanation": "The 12Cr18MoV edge usually needs less sharpening effort than ZDP-189 and tolerates acidic residue better than Blue #2. Always clean and dry it promptly.",
                 "concept_id": "steel-performance.maintenance-profile.intermediate",
                 "critical": false
               },
               "recovery_questions": [
                 {
                   "id": "i-steel-performance-maintenance-r1",
-                  "prompt": "A cook sharpens frequently and values quick restoration. Which property matters more?",
+                  "prompt": "You enjoy sharpening on water stones and choose the PM8B-QF with Blue #2. What habit matters when you cut citrus?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Ease of sharpening"
+                      "text": "Wash and dry the exposed edge immediately"
                     },
                     {
                       "id": "b",
-                      "text": "Maximum layer count"
+                      "text": "Leave the knife on a damp towel"
                     },
                     {
                       "id": "c",
-                      "text": "Maximum handle density"
+                      "text": "Dry only the sides of the blade"
                     },
                     {
                       "id": "d",
-                      "text": "Maximum spine thickness"
+                      "text": "Wait until the end of the meal"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Choose the property balance for the owner's real maintenance habits.",
+                  "explanation": "Blue #2 takes a fine edge, but the cladding leaves that edge exposed to juice. Hand wash, rinse and dry the entire blade before pausing.",
                   "concept_id": "steel-performance.maintenance-profile.intermediate",
                   "critical": false
                 },
                 {
                   "id": "i-steel-performance-maintenance-r2",
-                  "prompt": "Very high wear resistance often changes which maintenance factor?",
+                  "prompt": "Why might an X09-QF take longer to sharpen than an X08E-QF with a similar edge geometry?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Handle moisture response"
+                      "text": "A Bunka always requires more strokes"
                     },
                     {
                       "id": "b",
-                      "text": "Abrasive effort during sharpening"
+                      "text": "ZDP-189 resists abrasive wear strongly"
                     },
                     {
                       "id": "c",
-                      "text": "Blade balance point"
+                      "text": "More layers make sharpening harder"
                     },
                     {
                       "id": "d",
-                      "text": "Food-release geometry"
+                      "text": "A longer blade always has harder steel"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Choose the property balance for the owner's real maintenance habits.",
+                  "explanation": "Sharpening removes steel by abrasion. The wear resistance that helps ZDP-189 keep its edge can also slow this process.",
                   "concept_id": "steel-performance.maintenance-profile.intermediate",
                   "critical": false
                 }
@@ -4063,27 +4096,27 @@
               },
               {
                 "id": "i-steel-performance-mini-3",
-                "prompt": "A user often leaves the knife damp after service. Which steel property becomes more important?",
+                "prompt": "Two Bunka knives have different core steels. What tells you which exposed edge is more likely to stain after slicing citrus?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Pattern contrast"
+                    "text": "The number of layers on each blade"
                   },
                   {
                     "id": "b",
-                    "text": "Tang length"
+                    "text": "The length of the pointed tip"
                   },
                   {
                     "id": "c",
-                    "text": "Corrosion resistance"
+                    "text": "The corrosion resistance of each core"
                   },
                   {
                     "id": "d",
-                    "text": "Blade height alone"
+                    "text": "The hardness of the outer layers"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Choose the property balance for the owner's real maintenance habits.",
+                "explanation": "Bunka describes the profile. A Blue #2 edge can stain sooner than a 12Cr18MoV edge. Wash and dry both immediately.",
                 "concept_id": "steel-performance.maintenance-profile.intermediate",
                 "critical": false
               }
@@ -4195,17 +4228,17 @@
             {
               "id": "i-metallurgy-carbides",
               "concept_id": "metallurgy.alloying-carbides.intermediate",
-              "title": "Read alloying through carbide behavior",
+              "title": "Where does the chromium go?",
               "critical": false,
               "source_path": "02-steels-and-metallurgy/alloying-elements.md",
               "content": {
-                "lead": "Alloying elements matter because they change phases, carbide populations, corrosion behavior and processing response.",
+                "lead": "Part of the chromium in a steel may combine with carbon to form hard particles called carbides.",
                 "points": [
-                  "Chromium dissolved in the matrix, the metal surrounding the carbides, helps form a protective film. Total chromium content alone cannot predict corrosion resistance.",
-                  "Vanadium, tungsten, molybdenum and niobium can participate in hard carbide formation.",
-                  "More carbide-forming alloy is not automatically better if carbide scale conflicts with the intended edge."
+                  "Chromium dissolved in the matrix, the metal around the carbides, helps form a protective film on the blade.",
+                  "Chromium tied up in carbides cannot help form that film. This is one reason the chromium percentage on a data sheet cannot predict corrosion resistance on its own.",
+                  "Vanadium, tungsten, molybdenum and niobium can also form hard carbides. Their size, hardness and distribution affect how easily a stone removes metal and how well a fine edge holds up."
                 ],
-                "takeaway": "Interpret alloying by the microstructure it can create, not by ingredient count."
+                "takeaway": "Consider the steel’s composition and heat treatment together. They affect how much chromium remains dissolved and what carbides form."
               },
               "question": {
                 "id": "i-metallurgy-carbides-q",
@@ -4236,27 +4269,27 @@
               "recovery_questions": [
                 {
                   "id": "i-metallurgy-carbides-r1",
-                  "prompt": "Which element in solid solution in the matrix is particularly important for the surface film that slows corrosion?",
+                  "prompt": "Two steels have the same total chromium content. Why might one stain sooner than the other?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Tungsten"
+                      "text": "Every chromium atom protects both blades equally"
                     },
                     {
                       "id": "b",
-                      "text": "Chromium"
+                      "text": "More chromium may be tied up in carbides"
                     },
                     {
                       "id": "c",
-                      "text": "Vanadium"
+                      "text": "Abrasion resistance sets the rate of corrosion"
                     },
                     {
                       "id": "d",
-                      "text": "Niobium"
+                      "text": "Harder steels always have less protective film"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Chromium available in the matrix matters. Some can be bound in carbides. Even when a protective film forms, salt and moisture can encourage corrosion.",
+                  "explanation": "The proportion of chromium dissolved in the matrix may differ. This is the chromium that helps form the protective film.",
                   "concept_id": "metallurgy.alloying-carbides.intermediate",
                   "critical": false
                 },
@@ -4582,9 +4615,19 @@
                 "points": [
                   "The dedicated core reaches the cutting edge and dominates most edge behavior.",
                   "When the outer layers are stainless steel, they resist corrosion well but can still rust. The exposed edge needs care appropriate to the core steel.",
-                  "Layer count describes construction and pattern scale, not a universal performance score."
+                  "Both of these Bunka knives have 49 layers. The PM8B-QF edge is Blue #2 and the X09-QF edge is ZDP-189. Layer count tells you little about how the exposed edge responds to moisture or sharpening."
                 ],
-                "takeaway": "Ask which material reaches the edge before attributing cutting behavior to the pattern."
+                "takeaway": "Ask which material reaches the edge before attributing cutting behavior to the pattern.",
+                "photos": [
+                  {
+                    "id": "v0454",
+                    "caption": "Bunka PM8B-QF · Blue #2"
+                  },
+                  {
+                    "id": "v0718",
+                    "caption": "Bunka X09-QF · ZDP-189"
+                  }
+                ]
               },
               "question": {
                 "id": "i-damascus-core-q",
@@ -4641,27 +4684,27 @@
                 },
                 {
                   "id": "i-damascus-core-r2",
-                  "prompt": "Why is a high layer count not proof of a better edge?",
+                  "prompt": "The PM8B-QF and X09-QF Bunka knives both have 49 layers. What must you check to compare corrosion at their edges?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Core and geometry still dominate"
+                      "text": "The steel exposed at each edge"
                     },
                     {
                       "id": "b",
-                      "text": "More layers always reduce hardness"
+                      "text": "The size of the visible pattern"
                     },
                     {
                       "id": "c",
-                      "text": "Layer count sets the edge angle"
+                      "text": "The width of each blade face"
                     },
                     {
                       "id": "d",
-                      "text": "Layers eliminate heat treatment"
+                      "text": "The total number of outer layers"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Ask which material reaches the edge before attributing cutting behavior to the pattern.",
+                  "explanation": "The PM8B-QF has a Blue #2 edge, the X09-QF a ZDP-189 edge. Both can rust. The layer count tells you little about how the core reacts to moisture.",
                   "concept_id": "damascus.core-cladding.intermediate",
                   "critical": false
                 }
@@ -5236,46 +5279,46 @@
             "05-knife-types/overview.md",
             "05-knife-types/weight-and-balance.md"
           ],
-          "summary": "Begin with handle style, natural grip and a physical weight-and-balance trial; only then ask about foods, blade shape and steel.",
+          "summary": "Guide a customer from their preferred handle to a specific knife. Consider steel once the grip, balance and blade shape suit them.",
           "lessons": [
             {
               "id": "i-knife-types-integrated",
               "concept_id": "knife-types.integrated.intermediate",
-              "title": "Guide the ergonomic-first consultation",
+              "title": "From a comfortable grip to the right knife",
               "critical": false,
               "source_path": "05-knife-types/weight-and-balance.md",
               "content": {
-                "lead": "Consultation starts with octagonal or Western handle preference, identifies the normal grip, and compares weight and balance before asking about foods.",
+                "lead": "Ask whether the customer prefers an octagonal Asian handle or a classic Western handle. Watch whether they use a full handle grip, an intermediate grip or a pinch grip.",
                 "points": [
-                  "Two knives can both fit the task but feel very different because of balance point and handle geometry.",
-                  "A specialist shape should be recommended only when its mechanical role matches the user's work.",
-                  "Steel and appearance should differentiate options after function and fit are already acceptable."
+                  "Offer a lighter and a heavier knife. Then compare a slightly blade-forward knife with one balanced closer to the hand. Let the customer use their natural grip.",
+                  "Ask about foods and movements. Dense vegetables, soft vegetables, meat and fish can call for different profiles. A Deba is designed for specific fish preparation tasks.",
+                  "Once the shape and feel suit the customer, ask who sharpens the knife and how they clean it. Compare steels and explain the choice of model."
                 ],
-                "takeaway": "Handle → grip → weight and balance → foods → steel → model."
+                "takeaway": "Handle → natural grip → weight and balance → food and blade profile → steel → model."
               },
               "question": {
                 "id": "i-knife-types-integrated-q",
-                "prompt": "Two knives both perform the required task well. What should guide the next comparison?",
+                "prompt": "The customer has chosen a handle and shown you their natural grip. What do you do next?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Grip, reach, balance and ergonomic fit"
+                    "text": "Let them compare weight and balance"
                   },
                   {
                     "id": "b",
-                    "text": "Highest HRC alone"
+                    "text": "Select a blade profile for their vegetables"
                   },
                   {
                     "id": "c",
-                    "text": "Longest blade alone"
+                    "text": "Compare the edge steels on two models"
                   },
                   {
                     "id": "d",
-                    "text": "Most complex construction alone"
+                    "text": "Choose a model from its specifications"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Once function is solved, ergonomics and the user's actual movement become the useful differentiators."
+                "explanation": "First try lighter and heavier knives, then compare how the weight is distributed. Next ask about foods and movement, choose a profile and compare steels."
               },
               "recovery_questions": [
                 {
@@ -5435,7 +5478,7 @@
                 "points": [
                   "A pinch grip changes the effective lever arm compared with holding farther back.",
                   "Long repetitive work can make small balance differences more important.",
-                  "Once function is solved, ergonomic fit can separate otherwise suitable knives."
+                  "Check weight and balance in the customer’s usual grip before choosing the blade profile. Repeat the intended motion to confirm the fit."
                 ],
                 "takeaway": "Compare knives in the user's real grip and repeated movement."
               },
@@ -5528,27 +5571,27 @@
             "questions": [
               {
                 "id": "i-knife-types-mini-1",
-                "prompt": "When is a specialist knife shape the better recommendation?",
+                "prompt": "The customer has tried the handles and compared grip, weight and balance. What guides the next choice of blade shape?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "When geometry and movement fit the task"
+                    "text": "Foods and the movements they repeat"
                   },
                   {
                     "id": "b",
-                    "text": "Whenever it costs more than a general-purpose knife"
+                    "text": "The steel with the highest hardness"
                   },
                   {
                     "id": "c",
-                    "text": "Whenever it uses a harder steel"
+                    "text": "The number of layers in the cladding"
                   },
                   {
                     "id": "d",
-                    "text": "Whenever its profile looks more traditional"
+                    "text": "How often they plan to sharpen"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Specialization should solve a real mechanical need rather than act as a prestige label.",
+                "explanation": "A shape should suit the food and motion. After the trial, use care and sharpening habits to choose the steel and recommend a model.",
                 "concept_id": "knife-types.integrated.intermediate",
                 "critical": false
               },
@@ -6099,31 +6142,37 @@
                   "Natural handle materials can respond more strongly to wet-dry cycling than stabilized composites.",
                   "Dishwashers combine heat, chemistry and movement in ways that are poor for fine knives."
                 ],
-                "takeaway": "Match maintenance speed and method to the materials actually present."
+                "takeaway": "Keep the knife out of the dishwasher. Hand wash and dry the whole blade, including the exposed edge, even during a break after cutting acidic or salty foods.",
+                "photos": [
+                  {
+                    "id": "v0454",
+                    "caption": "Bunka PM8B-QF · Blue #2"
+                  }
+                ]
               },
               "question": {
                 "id": "i-care-material-q",
-                "prompt": "Your Bunka has a Blue #2 core and clad sides. What do you do after slicing citrus?",
+                "prompt": "You cut a lemon with a clad PM8B-QF Bunka and pause to prepare another ingredient. What do you do?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Clean only the sides with visible juice"
+                    "text": "Wipe the sides and leave the edge wet"
                   },
                   {
                     "id": "b",
-                    "text": "Soak the blade to loosen the residue"
+                    "text": "Wait until the end of the meal to rinse"
                   },
                   {
                     "id": "c",
-                    "text": "Hand wash, rinse and dry the whole blade promptly"
+                    "text": "Hand wash and dry the entire blade now"
                   },
                   {
                     "id": "d",
-                    "text": "Wait until after the meal if the edge has a patina"
+                    "text": "Soak the knife to dilute the lemon juice"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Cladding leaves the cutting steel exposed at the edge. Even with a patina, Blue #2 can rust quickly if moisture or juice stays on it.",
+                "explanation": "The cladding leaves Blue #2 exposed at the cutting edge. Acidic residue can stain it while you finish preparing the meal.",
                 "concept_id": "care.material-response.intermediate",
                 "critical": true
               },
@@ -7138,7 +7187,7 @@
           "source_paths": [
             "01-foundations/five-dimensions-of-knife-steel.md"
           ],
-          "summary": "Understand steel as a set of interacting performance dimensions rather than a prestige number.",
+          "summary": "Examine a dull edge for wear, bending or chips before recommending a different steel.",
           "lessons": [
             {
               "id": "a-steel-performance-integrated",
@@ -7519,7 +7568,7 @@
             "02-steels-and-metallurgy/conventional-and-powder-metallurgy-steels.md",
             "02-steels-and-metallurgy/xinzuo-blade-steels.md"
           ],
-          "summary": "Connect composition, microstructure, steelmaking route and heat treatment to practical behavior.",
+          "summary": "Use ZDP-189 to see how measurements of chromium in the steel explain its behaviour in the kitchen.",
           "lessons": [
             {
               "id": "a-metallurgy-integrated",
@@ -7528,13 +7577,13 @@
               "critical": false,
               "source_path": "02-steels-and-metallurgy/heat-treatment-and-carbides.md",
               "content": {
-                "lead": "Advanced metallurgy interprets edge behavior through carbide population, grain condition, retained austenite and geometry.",
+                "lead": "If a fine edge chips, check its geometry, the size and distribution of carbides, the steel grain size and how much austenite remains after hardening.",
                 "points": [
                   "Coarse carbides can limit very fine edge stability even when wear resistance is high.",
                   "Excess retained austenite or poor tempering can change stability independently of nominal composition.",
                   "A defensible comparison states what is known, what is inferred and what still requires measurement."
                 ],
-                "takeaway": "Use microstructural evidence before prestige claims."
+                "takeaway": "Separate what you can see at the edge from what you would need to measure in the steel."
               },
               "question": {
                 "id": "a-metallurgy-integrated-q",
@@ -7710,68 +7759,68 @@
             {
               "id": "a-metallurgy-evidence",
               "concept_id": "metallurgy.evidence-boundaries.advanced",
-              "title": "Separate measurement from metallurgical inference",
+              "title": "How can ZDP-189 rust with about 20% chromium?",
               "critical": false,
               "source_path": "02-steels-and-metallurgy/xinzuo-blade-steels.md",
               "content": {
-                "lead": "Technical credibility improves when measured facts, plausible mechanisms and unverified assumptions are clearly separated.",
+                "lead": "ZDP-189 contains about 3% carbon and 20% chromium by mass. The total composition tells only part of the story.",
                 "points": [
-                  "Composition and HRC are measurements, but they do not reveal every microstructural detail.",
-                  "Carbide-size or toughness claims may require microscopy, testing or controlled comparison.",
-                  "Brand or steel reputation is contextual evidence, not a substitute for measurement."
+                  "Some of the chromium combines with carbon to form hard carbides. They help the edge resist wear. The chromium in those particles is unavailable to form the protective surface film.",
+                  "Metallurgist Larrin Thomas measured 8.6% chromium in solution in the sample he tested. This was a measurement on that sample, not a specification for every ZDP-189 blade.",
+                  "Heat treatment affects how much chromium remains dissolved. To compare corrosion resistance, test comparable blades under the same conditions. To compare carbide size, examine their microstructure."
                 ],
-                "takeaway": "State what is known, what is inferred and what still needs testing."
+                "takeaway": "A ZDP-189 blade can keep its edge for a long time and still rust. Hand wash and dry it straight away."
               },
               "question": {
                 "id": "a-metallurgy-evidence-q",
-                "prompt": "You know composition and HRC but have no microscopy. What can you claim confidently?",
+                "prompt": "ZDP-189 contains about 20% total chromium. One sample measured 8.6% chromium in solution. How can both figures be valid?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Exact carbide size"
+                    "text": "The smaller number measures the carbon content"
                   },
                   {
                     "id": "b",
-                    "text": "Measured chemistry and hardness"
+                    "text": "Some chromium is bound in carbides"
                   },
                   {
                     "id": "c",
-                    "text": "Exact toughness"
+                    "text": "All chromium dissolves during every heat treatment"
                   },
                   {
                     "id": "d",
-                    "text": "Exact retained austenite"
+                    "text": "The two numbers describe different hardness scales"
                   }
                 ],
                 "correct": "b",
-                "explanation": "State what is known, what is inferred and what still needs testing.",
+                "explanation": "The first number includes chromium in carbides. The second refers to chromium dissolved in the matrix of the tested sample. It cannot be assumed for every blade.",
                 "concept_id": "metallurgy.evidence-boundaries.advanced",
                 "critical": false
               },
               "recovery_questions": [
                 {
                   "id": "a-metallurgy-evidence-r1",
-                  "prompt": "A steel has a strong reputation for toughness. How should that be used?",
+                  "prompt": "Can you quote 8.6% chromium in solution as the specification for every ZDP-189 blade?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "As proof of this blade's toughness"
+                      "text": "Yes. All blades undergo identical heat treatment"
                     },
                     {
                       "id": "b",
-                      "text": "As proof of perfect heat treatment"
+                      "text": "Yes. It is the total chromium content"
                     },
                     {
                       "id": "c",
-                      "text": "Context, not direct measurement"
+                      "text": "No. It was measured on one sample"
                     },
                     {
                       "id": "d",
-                      "text": "As proof of ideal geometry"
+                      "text": "No. It measures the percentage of carbides"
                     }
                   ],
                   "correct": "c",
-                  "explanation": "State what is known, what is inferred and what still needs testing.",
+                  "explanation": "Treatment affects the distribution of chromium. You would need measurements on the blade or batch in question to quote a specific value.",
                   "concept_id": "metallurgy.evidence-boundaries.advanced",
                   "critical": false
                 },
@@ -7863,27 +7912,27 @@
               },
               {
                 "id": "a-metallurgy-mini-3",
-                "prompt": "What is the advanced response to incomplete evidence?",
+                "prompt": "Two blades have similar hardness. One has more total chromium. What would best establish which resists corrosion better?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Separate fact from inference"
+                    "text": "Compare both under identical exposure conditions"
                   },
                   {
                     "id": "b",
-                    "text": "Fill gaps with prestige claims"
+                    "text": "Rank the blades by total chromium content"
                   },
                   {
                     "id": "c",
-                    "text": "Assume the best process"
+                    "text": "Compare edge retention on the same board"
                   },
                   {
                     "id": "d",
-                    "text": "Avoid stating uncertainty"
+                    "text": "Compare the number of layers in each blade"
                   }
                 ],
                 "correct": "a",
-                "explanation": "State what is known, what is inferred and what still needs testing.",
+                "explanation": "A controlled comparison keeps the surface finish, exposure time and test environment consistent. Hardness and total chromium alone leave too much unknown.",
                 "concept_id": "metallurgy.evidence-boundaries.advanced",
                 "critical": false
               }
@@ -8655,7 +8704,7 @@
             "05-knife-types/overview.md",
             "05-knife-types/weight-and-balance.md"
           ],
-          "summary": "Begin with handle style, natural grip and a physical weight-and-balance trial; only then ask about foods, blade shape and steel.",
+          "summary": "Recommend a knife that feels comfortable throughout prep, suits the job and fits the cook’s care routine.",
           "lessons": [
             {
               "id": "a-knife-types-integrated",
@@ -8860,27 +8909,27 @@
               },
               "question": {
                 "id": "a-knife-types-tradeoff-q",
-                "prompt": "A comfortable knife is poorly suited to the user's main task. What should prevail?",
+                "prompt": "The customer likes a knife’s handle but its shape does not suit their daily task. How can you keep the benefit of the first trial?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Comfort alone"
+                    "text": "Keep the same profile and raise the hardness"
                   },
                   {
                     "id": "b",
-                    "text": "Pattern preference"
+                    "text": "Compare prices before testing any other shapes"
                   },
                   {
                     "id": "c",
-                    "text": "Highest price"
+                    "text": "Recommend the first knife for its handle alone"
                   },
                   {
                     "id": "d",
-                    "text": "Task suitability"
+                    "text": "Try a suitable profile with a similar handle"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Explain the trade-off instead of declaring a universal best knife.",
+                "explanation": "Start with a comfortable grip, then match the profile to the work. Look for an option that meets both needs.",
                 "concept_id": "knife-types.recommendation-tradeoff.advanced",
                 "critical": false
               },
@@ -8947,27 +8996,27 @@
             "questions": [
               {
                 "id": "a-knife-types-mini-1",
-                "prompt": "A specialist knife feels comfortable but its geometry does not suit the user's recurring task. Which factor should prevail?",
+                "prompt": "The customer likes the grip and balance of a knife but its blade is too short for long slices. What would you try next?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Task suitability before ergonomic preference"
+                    "text": "A longer profile with a similar grip"
                   },
                   {
                     "id": "b",
-                    "text": "Comfort alone, even if the shape works against the task"
+                    "text": "The same short profile with a harder steel"
                   },
                   {
                     "id": "c",
-                    "text": "Tradition associated with the knife type"
+                    "text": "A shorter edge with more blade weight"
                   },
                   {
                     "id": "d",
-                    "text": "Maximum blade length"
+                    "text": "The same length with a thicker spine"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Ergonomics matters after the tool is mechanically appropriate for the work it must perform.",
+                "explanation": "Keep the features that felt comfortable and change the profile to suit the motion. Compare steels once both fit and reach work.",
                 "concept_id": "knife-types.integrated.advanced",
                 "critical": false
               },
@@ -9413,7 +9462,7 @@
             "09-maintenance/cutting-boards.md",
             "09-maintenance/routine-care.md"
           ],
-          "summary": "Protect the edge and materials through suitable surfaces, cleaning, drying, storage and inspection.",
+          "summary": "Distinguish a possible patina from signs of rust and learn when to stop using the knife and ask for help.",
           "lessons": [
             {
               "id": "a-care-integrated",
@@ -9508,17 +9557,27 @@
             {
               "id": "a-care-corrosion",
               "concept_id": "care.corrosion-forensics.advanced",
-              "title": "Where did the spots appear on the blade?",
+              "title": "Patina or rust? What to check on a blade",
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "Check the colour and location of marks and ask when they appeared. These clues can help you narrow down the cause.",
+                "lead": "These two photographs show different knives and illustrate two surface changes. Colour alone cannot establish the cause of a mark on your knife.",
                 "points": [
-                  "If spots appear only under the blade guard, check that the inside is clean and dry.",
-                  "Carbon steel can develop an even grey patina after contact with acidic foods. Orange spots may indicate rust. A patina does not rule out rust.",
-                  "For knives of the same steel, compare foods cut, time before washing, drying habits and the condition of the sheath."
+                  "A fairly even grey, blue or dark film on exposed carbon steel such as Blue #2 can be a natural patina. Orange or reddish spots can indicate active rust, even on a blade with a patina.",
+                  "Stop using the knife if you suspect rust. Hand wash and dry it thoroughly. If spots remain or you are unsure, send the seller or manufacturer a clear photo before using the knife again or trying cleaners or abrasives.",
+                  "Note where the marks appeared and how long juice, salt or moisture stayed on the blade. If only the area inside a guard is affected, check the guard for trapped moisture."
                 ],
-                "takeaway": "Before attributing the marks to the steel, check what stayed in contact with the blade and for how long."
+                "takeaway": "Wash and dry the blade immediately, including the exposed edge. Dry the inside of the guard before putting the knife away.",
+                "photos": [
+                  {
+                    "id": "care-patina",
+                    "caption": "Patina on a well-used Opinel · gerolsteiner91, public domain"
+                  },
+                  {
+                    "id": "care-rust",
+                    "caption": "Rust on a C75 steel blade · Pierpao, CC0"
+                  }
+                ]
               },
               "question": {
                 "id": "a-care-corrosion-q",
@@ -9595,7 +9654,7 @@
                     }
                   ],
                   "correct": "a",
-                  "explanation": "A grey patina can develop with use. If you see orange spots, stop using the knife and have the blade checked. A patina doesn’t prevent rust.",
+                  "explanation": "An even grey film can be a patina. Orange spots may indicate rust. Stop using the knife, hand wash and dry it and, if in doubt, send a clear photo to the seller before using it again.",
                   "concept_id": "care.corrosion-forensics.advanced",
                   "critical": true
                 }
@@ -9731,27 +9790,27 @@
               },
               {
                 "id": "a-care-mini-2",
-                "prompt": "Why is it useful to record where rust appears on a blade?",
+                "prompt": "Orange spots remain on a Blue #2 edge after hand washing and drying. What should you do?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "It reveals the total chromium content"
+                    "text": "Polish the whole blade with a coarse pad"
                   },
                   {
                     "id": "b",
-                    "text": "It helps identify what stayed in contact with the blade"
+                    "text": "Pause use and send the seller a photo"
                   },
                   {
                     "id": "c",
-                    "text": "It identifies exactly which heat treatment was used"
+                    "text": "Keep cutting until the spots become darker"
                   },
                   {
                     "id": "d",
-                    "text": "It tells you how long until the next sharpening"
+                    "text": "Use a household rust remover on the edge"
                   }
                 ],
                 "correct": "b",
-                "explanation": "Rust under a sheath suggests moisture trapped in that area. Check this clue against how the knife was used and stored.",
+                "explanation": "The spots could be active rust. Ask the seller or manufacturer for advice before using the knife again. Avoid abrasive pads or generic rust removers.",
                 "concept_id": "care.corrosion-forensics.advanced",
                 "critical": true
               },

@@ -435,6 +435,42 @@ h3 { margin: 0; font-size: 27px; }
   line-height: 1.45;
 }
 
+.lesson-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: 16px;
+}
+
+.lesson-photos figure { margin: 0; min-width: 0; }
+.lesson-photos img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.lesson-photos figcaption {
+  padding-top: 6px;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+  text-align: center;
+}
+.lesson-photos--single { max-width: 260px; margin-inline: auto; }
+.lesson-photos--surface { grid-template-columns: 1fr; }
+.lesson-photos--surface img { aspect-ratio: auto; }
+.lesson-photos--surface figcaption { font-size: 13px; font-weight: 500; }
+@media (max-width: 620px) {
+  .lesson-photos--product { grid-template-columns: 1fr; }
+  .lesson-photos--product figure {
+    display: grid;
+    grid-template-columns: minmax(0, 42%) 1fr;
+    align-items: center;
+    gap: 12px;
+  }
+  .lesson-photos--product figcaption { text-align: left; padding-top: 0; }
+}
+
 .learning-points {
   margin: 22px 0;
   padding-left: 20px;

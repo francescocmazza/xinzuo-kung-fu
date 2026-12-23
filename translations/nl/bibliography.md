@@ -1,5 +1,5 @@
 ---
-source_hash: 6d6bcd11e2eb1bae26409bb449fadd16e9f9c3739aed4ab9be06c1145be2946c
+source_hash: 58faf540128ed7f53a05f08eccdc1e3ff21f04caa21f2c44da2bd0b826cfe0ff
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -66,12 +66,14 @@ Alle bibliografische, technische en historische bronnen die in dit boek worden a
 <!-- bibliography-source: 02-steels-and-metallurgy/xinzuo-blade-steels.md -->
 ## De lemmetstaalsoorten van Xinzuo
 <!-- /tx-unit -->
-<!-- tx-unit:340d33f6863cc96aa1affdb9a8670c26ef3f875d50acbf29a59e832518c8a032 -->
+<!-- tx-unit:90992b0bef2b9bfefab800f740bbbe083109a467ea93f9051fa1c06269d0e081 -->
 - Xinzuo-productcatalogus 2025 en actuele specificaties van afzonderlijke series
 - [Knife Steel Nerds, Carbide Types in Knife Steels](https://knifesteelnerds.com/2019/07/15/carbide-types-in-knife-steels/)
 - [Knife Steel Nerds, Cryogenic Processing of Steel Part 1](https://knifesteelnerds.com/2018/12/03/cryogenic-part1/)
 - [Knife Steel Nerds, M390 vs 20CV vs 204P](https://knifesteelnerds.com/2020/03/30/m390-vs-20cv-vs-204p-3rd-generation-powder-metallurgy-technology/)
 - [William Lox, "Bintie: The Wootz Steel in Ancient China," *Indian Journal of History of Science* 44.3 (2009)](https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol44_3_2_WLox.pdf)
+- [ZDP189 — Premium Knife Blade Steel (Hitachi Metals)](https://knifesteelnerds.com/wp-content/uploads/2019/12/ZDP189_eng.pdf)
+- [Larrin Thomas, Corrosion Resistance vs Hardness in Knife Steels, Knife Steel Nerds (2025)](https://knifesteelnerds.com/2025/07/14/corrosion-resistance-vs-hardness-in-knife-steels/)
 <!-- /bibliography-source -->
 <!-- /tx-unit -->
 <!-- tx-unit:3af21023f4c01b53a6ee1d14ad488f01dd521f26716b29714b6555e462f8bb33 -->

@@ -396,22 +396,22 @@
           "source_paths": [
             "01-foundations/five-dimensions-of-knife-steel.md"
           ],
-          "summary": "Comprendi l'acciaio come insieme di dimensioni prestazionali interagenti, non come un numero di prestigio.",
+          "summary": "Scopri cosa mantiene affilata la lama, cosa ne protegge la superficie e perché anche l’acciaio inossidabile può arrugginire.",
           "lessons": [
             {
               "id": "b-steel-performance-01",
               "concept_id": "steel-performance.five-dimensions.base",
-              "title": "Conosci le cinque dimensioni prestazionali",
+              "title": "Cosa conta quando confronti due acciai?",
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "Per scegliere l’acciaio di un coltello, pensa a come lo usi, a come lo lavi e a chi lo affilerà.",
+                "lead": "Pensa agli alimenti che tagli e a come ti prendi cura del coltello.",
                 "points": [
-                  "La durezza resiste alla deformazione e sostiene un filo sottile sotto carico.",
-                  "La tenacità resiste a cricche e fratture sotto impatto o sollecitazione laterale.",
-                  "La tenuta del filo indica quanto a lungo taglia bene. La resistenza alla corrosione riguarda la tendenza ad arrugginire. La facilità di affilatura indica quanto lavoro serve per rifare il filo."
+                  "La durezza aiuta il filo a resistere alla deformazione. La tenacità riduce il rischio che si formino crepe o che si stacchino schegge.",
+                  "La tenuta del filo indica quanto a lungo il coltello taglia bene. Un acciaio che si consuma lentamente può richiedere più tempo per essere riaffilato.",
+                  "La resistenza alla corrosione indica quanto bene l’acciaio sopporta umidità, sale e acidi degli alimenti. Anche l’acciaio inossidabile può arrugginire."
                 ],
-                "takeaway": "Un acciaio può resistere bene all’usura e richiedere molta attenzione dopo aver tagliato un limone."
+                "takeaway": "Una lama può restare affilata a lungo e macchiarsi dopo aver tagliato un limone."
               },
               "question": {
                 "id": "b-steel-performance-01-q",
@@ -491,21 +491,21 @@
             {
               "id": "b-steel-performance-02",
               "concept_id": "steel-performance.hardness-toughness.base",
-              "title": "Distingui durezza e tenacità",
+              "title": "Perché anche un filo duro può scheggiarsi?",
               "critical": false,
               "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
               "content": {
-                "lead": "Durezza e tenacità rispondono a diversi tipi di cedimento.",
+                "lead": "Osserva il filo di un coltello che ha smesso di tagliare bene.",
                 "points": [
-                  "Un filo duro può resistere alla deformazione ma tollerare meno abusi se altri fattori sono sfavorevoli.",
-                  "Un acciaio tenace può resistere alla frattura senza per forza mantenere più a lungo un filo fine.",
-                  "Geometria e trattamento termico influenzano fortemente come queste proprietà emergono nell'uso."
+                  "Se il filo si è piegato di lato, l’acciaio si è deformato. La durezza lo aiuta a resistere a questa deformazione.",
+                  "Se si sono staccati piccoli frammenti, il filo si è scheggiato. La tenacità aiuta l’acciaio a resistere a questo tipo di danno.",
+                  "Un filo molto sottile ha meno metallo a sostenerlo. Torcere la lama dentro un alimento aumenta il rischio di danni."
                 ],
-                "takeaway": "Duro non significa tenace."
+                "takeaway": "La sola durezza dichiarata sulla confezione non basta a prevedere come il filo resisterà a una spinta laterale."
               },
               "question": {
                 "id": "b-steel-performance-02-q",
-                "prompt": "Quale proprietà resiste più direttamente a criccatura e frattura?",
+                "prompt": "Quale proprietà aiuta il filo a resistere a crepe e scheggiature?",
                 "options": [
                   {
                     "id": "a",
@@ -517,15 +517,15 @@
                   },
                   {
                     "id": "c",
-                    "text": "Resistenza all'usura"
+                    "text": "Resistenza alla corrosione"
                   },
                   {
                     "id": "d",
-                    "text": "Resistenza alla corrosione"
+                    "text": "Resistenza all’usura"
                   }
                 ],
                 "correct": "b",
-                "explanation": "La tenacità è la proprietà più direttamente associata alla resistenza alla frattura sotto urti o carichi laterali."
+                "explanation": "Una scheggiatura si forma quando un frammento di metallo si stacca dal filo. La tenacità aiuta l’acciaio a resistere alla frattura."
               },
               "recovery_questions": [
                 {
@@ -702,27 +702,27 @@
               },
               {
                 "id": "b-steel-performance-mini-2",
-                "prompt": "Quale proprietà resiste più direttamente a criccatura e frattura?",
+                "prompt": "Un coltello molto duro si è scheggiato. Cos’altro influisce sul rischio di scheggiature?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Durezza"
+                    "text": "La sola percentuale di cromo"
                   },
                   {
                     "id": "b",
-                    "text": "Resistenza all'usura"
+                    "text": "La resistenza agli alimenti acidi"
                   },
                   {
                     "id": "c",
-                    "text": "Resistenza alla corrosione"
+                    "text": "Il numero degli strati esterni"
                   },
                   {
                     "id": "d",
-                    "text": "Tenacità"
+                    "text": "Tenacità e spessore del filo"
                   }
                 ],
                 "correct": "d",
-                "explanation": "La tenacità è la proprietà più direttamente associata alla resistenza alla frattura sotto urti o carichi laterali.",
+                "explanation": "Un filo sottile ha poco metallo a sostenerlo. Anche la tenacità dell’acciaio influisce sulla facilità con cui può staccarsi un frammento.",
                 "concept_id": "steel-performance.hardness-toughness.base",
                 "critical": false
               },
@@ -770,17 +770,17 @@
             {
               "id": "b-metallurgy-01",
               "concept_id": "metallurgy.alloying.base",
-              "title": "Conosci che cosa cambiano gli elementi di lega",
+              "title": "Perché il succo di limone può macchiare più in fretta un acciaio rispetto a un altro?",
               "critical": false,
               "source_path": "02-steels-and-metallurgy/alloying-elements.md",
               "content": {
-                "lead": "Gli elementi di lega modificano temprabilità, formazione di carburi, resistenza alla corrosione e altri comportamenti.",
+                "lead": "La sola quantità di carbonio dice poco sulla rapidità con cui un acciaio può arrugginire.",
                 "points": [
-                  "Il carbonio è centrale per durezza e formazione dei carburi.",
-                  "Il cromo disponibile nell’acciaio aiuta a formare una sottile pellicola superficiale che rallenta la corrosione. Una parte del cromo può anche legarsi al carbonio e formare carburi.",
-                  "Vanadio, molibdeno e tungsteno possono contribuire al comportamento dei carburi e alle prestazioni ad alta temperatura."
+                  "Il carbonio aiuta l’acciaio a indurirsi durante il trattamento termico. Può anche combinarsi con alcuni metalli e formare particelle dure chiamate carburi.",
+                  "Il cromo disciolto nell’acciaio contribuisce a formare una sottile pellicola protettiva. Quello legato nei carburi non è disponibile per formarla.",
+                  "L’Acciaio Blu n. 2 contiene poco cromo e può arrugginire rapidamente. Altri acciai ad alto tenore di carbonio, come il 10Cr15CoMoV e l’M390, in genere resistono meglio alla corrosione."
                 ],
-                "takeaway": "La composizione crea possibilità; non completa da sola l'acciaio."
+                "takeaway": "Dopo aver tagliato un limone, lava e asciuga subito la lama, qualunque sia l’acciaio."
               },
               "question": {
                 "id": "b-metallurgy-01-q",
@@ -833,27 +833,27 @@
                 },
                 {
                   "id": "b-metallurgy-01-r2",
-                  "prompt": "Quale elemento può sia contribuire alla resistenza alla corrosione formando una pellicola superficiale sia formare carburi nell’acciaio?",
+                  "prompt": "L’Acciaio Blu n. 2 e l’M390 hanno entrambi molto carbonio. Perché possono arrugginire a velocità diverse?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Tungsteno"
+                      "text": "Il carbonio offre sempre la stessa protezione"
                     },
                     {
                       "id": "b",
-                      "text": "Vanadio"
+                      "text": "Il filo più duro resiste sempre meglio alla ruggine"
                     },
                     {
                       "id": "c",
-                      "text": "Carbonio"
+                      "text": "La resistenza all’usura impedisce qualsiasi forma di ruggine"
                     },
                     {
                       "id": "d",
-                      "text": "Cromo"
+                      "text": "Cambia il cromo disponibile per proteggere la superficie"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Il cromo disponibile nella matrice contribuisce alla protezione superficiale. Quello legato nei carburi non svolge la stessa funzione."
+                  "explanation": "La pellicola protettiva dipende anche dalla quantità di cromo disciolto nell’acciaio. L’Acciaio Blu n. 2 contiene pochissimo cromo."
                 }
               ]
             },
@@ -1045,27 +1045,27 @@
             "questions": [
               {
                 "id": "b-metallurgy-mini-1",
-                "prompt": "Quale elemento contribuisce in particolare alla pellicola che rallenta la corrosione dell’acciaio Sandvik 14C28N?",
+                "prompt": "Che cosa puoi dire di due acciai ad alto tenore di carbonio come l’Acciaio Blu n. 2 e il 10Cr15CoMoV?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Vanadio"
+                    "text": "Arrugginiscono sempre alla stessa velocità"
                   },
                   {
                     "id": "b",
-                    "text": "Carbonio"
+                    "text": "Richiedono lo stesso tempo di affilatura"
                   },
                   {
                     "id": "c",
-                    "text": "Cromo"
+                    "text": "Possono resistere diversamente alla corrosione"
                   },
                   {
                     "id": "d",
-                    "text": "Tungsteno"
+                    "text": "Hanno sempre la stessa durezza"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Il cromo aiuta a formare una pellicola superficiale protettiva. Anche un acciaio resistente alla corrosione può arrugginire. Lava e asciuga subito la lama.",
+                "explanation": "Contano anche gli altri elementi della lega e il trattamento termico. L’Acciaio Blu n. 2 può arrugginire molto prima del 10Cr15CoMoV. Lava a mano e asciuga subito entrambi.",
                 "concept_id": "metallurgy.alloying.base",
                 "critical": false
               },
@@ -1865,22 +1865,36 @@
             "05-knife-types/overview.md",
             "05-knife-types/weight-and-balance.md"
           ],
-          "summary": "Inizia da manico e presa naturale e fai provare peso e bilanciamento; solo dopo chiedi degli alimenti, scegli la lama e spiega l'acciaio.",
+          "summary": "Prova il manico e la presa, confronta peso e bilanciamento, poi scegli la forma della lama in base agli alimenti e ai gesti che fai.",
           "lessons": [
             {
               "id": "b-knife-types-01",
               "concept_id": "knife-types.general-purpose.base",
-              "title": "Riconosci le famiglie multiuso",
+              "title": "Un solo acciaio, tre forme diverse",
               "critical": false,
               "source_path": "05-knife-types/overview.md",
               "content": {
-                "lead": "Coltello da chef, gyuto, santoku e mannaie cinesi sottili possono coprire ampio lavoro di cucina con enfasi differenti.",
+                "lead": "Parti dal manico preferito dal cliente. Osserva la sua presa naturale e fagli provare peso e bilanciamento. Poi chiedi quali alimenti taglia e come muove il coltello. Le foto non sono in scala.",
                 "points": [
-                  "Profili più lunghi come chef e gyuto offrono portata e versatilità.",
-                  "Il santoku offre un formato multiuso compatto con buona altezza di lama.",
-                  "Una mannaia cinese sottile non è automaticamente una mannaia pesante da osso."
+                  "Il coltello da chef X08E-CS ha un filo lungo e curvo, adatto alle fette lunghe e al taglio a dondolo. Anche il gyuto offre una buona lunghezza, spesso con un profilo più piatto.",
+                  "Il Santoku X08E-RS è più compatto. La lama alta e il filo piuttosto diritto si prestano a brevi tagli in spinta sulle verdure.",
+                  "Il Nakiri X08E-XC ha una lama larga e un filo quasi diritto. Quando tagli le verdure in verticale, il filo appoggia in modo uniforme sul tagliere. Anche la mannaia cinese sottile ha una lama larga, ma non è adatta a spaccare ossa."
                 ],
-                "takeaway": "Parti dal manico preferito e dalla presa, poi fai confrontare peso e bilanciamento prima di chiedere degli alimenti."
+                "takeaway": "Questi tre X08E hanno il filo in 12Cr18MoV. La forma della lama cambia il gesto di taglio. Una volta scelta la forma, confronta gli acciai e proponi il modello.",
+                "photos": [
+                  {
+                    "id": "v0700",
+                    "caption": "Chef X08E-CS · 12Cr18MoV"
+                  },
+                  {
+                    "id": "v0711",
+                    "caption": "Santoku X08E-RS · 12Cr18MoV"
+                  },
+                  {
+                    "id": "v0715",
+                    "caption": "Nakiri X08E-XC · 12Cr18MoV"
+                  }
+                ]
               },
               "question": {
                 "id": "b-knife-types-01-q",
@@ -1909,51 +1923,51 @@
               "recovery_questions": [
                 {
                   "id": "b-knife-types-01-r1",
-                  "prompt": "Perché «multiuso» non significa «migliore per ogni lavoro»?",
+                  "prompt": "Lo Chef, il Santoku e il Nakiri X08E hanno il filo in 12Cr18MoV. Cosa facilita il taglio a dondolo con lo Chef?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "I coltelli multiuso non possono essere affilati finemente"
+                      "text": "La percentuale di cromo dell’acciaio"
                     },
                     {
                       "id": "b",
-                      "text": "Le forme specialistiche possono risolvere meglio lavori di taglio specifici"
+                      "text": "La curvatura del filo"
                     },
                     {
                       "id": "c",
-                      "text": "I coltelli multiuso sono sempre più corti"
+                      "text": "La durezza degli strati esterni"
                     },
                     {
                       "id": "d",
-                      "text": "I coltelli specialistici usano per definizione metalli diversi"
+                      "text": "Il numero degli strati della lama"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "I progetti multiuso coprono molti lavori, mentre una geometria specialistica può essere migliore per un compito ristretto."
+                  "explanation": "La parte curva permette al filo di oscillare sul tagliere. Il filo più piatto del Nakiri si presta al taglio verticale."
                 },
                 {
                   "id": "b-knife-types-01-r2",
-                  "prompt": "Un utilizzatore taglia soprattutto le verdure in spinta sul tagliere. Che cosa dovrebbe influenzare la scelta del coltello?",
+                  "prompt": "Quale profilo X08E permette di appoggiare una lunga parte del filo sul tagliere quando tagli le verdure in verticale?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Solo la massima durezza nominale"
+                      "text": "Uno Chef con una curva pronunciata"
                     },
                     {
                       "id": "b",
-                      "text": "Numero massimo di strati"
+                      "text": "Uno spelucchino piccolo con punta ricurva"
                     },
                     {
                       "id": "c",
-                      "text": "Profilo della lama, lunghezza utile e comodità in quel movimento"
+                      "text": "Un Nakiri con filo quasi diritto"
                     },
                     {
                       "id": "d",
-                      "text": "Solo il paese di produzione"
+                      "text": "Un coltello da pane con denti profondi"
                     }
                   ],
                   "correct": "c",
-                  "explanation": "La scelta del coltello deve collegare forma e maneggevolezza al movimento che l'utilizzatore ripete più spesso."
+                  "explanation": "Il Nakiri ha una lama larga e un lungo tratto di filo piatto. La sigla dell’acciaio non indica quanta parte del filo appoggia sul tagliere."
                 }
               ]
             },
@@ -2145,27 +2159,27 @@
             "questions": [
               {
                 "id": "b-knife-types-mini-1",
-                "prompt": "Da che cosa inizia la consulenza in negozio per scegliere un coltello?",
+                "prompt": "Lo Chef, il Santoku e il Nakiri della serie X08E hanno il filo in 12Cr18MoV. Quale caratteristica influisce più direttamente sul gesto di taglio?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Il budget del cliente"
+                    "text": "Il contenuto di carbonio dell’acciaio"
                   },
                   {
                     "id": "b",
-                    "text": "La durezza preferita dell'acciaio"
+                    "text": "Il numero di strati visibili"
                   },
                   {
                     "id": "c",
-                    "text": "Gli alimenti tagliati più spesso"
+                    "text": "La lega usata nel nucleo"
                   },
                   {
                     "id": "d",
-                    "text": "Il tipo di manico che il cliente preferisce"
+                    "text": "Il profilo del filo"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Si parte dal manico e dalla presa, si provano peso e bilanciamento, poi si discutono alimenti e forma della lama.",
+                "explanation": "La curva dello Chef facilita il dondolio. Il Santoku si presta a brevi tagli in spinta. Il filo più piatto del Nakiri è adatto al taglio verticale.",
                 "concept_id": "knife-types.general-purpose.base",
                 "critical": false
               },
@@ -2618,52 +2632,52 @@
               },
               "question": {
                 "id": "b-care-01-q",
-                "prompt": "Quale superficie va evitata per il taglio quotidiano con filo fine?",
+                "prompt": "Quale tagliere è troppo duro per il contatto quotidiano con un filo sottile?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Legno adatto"
+                    "text": "Un tagliere di legno adatto alla cucina"
                   },
                   {
                     "id": "b",
-                    "text": "Sintetico resiliente"
+                    "text": "Un tagliere di plastica per alimenti"
                   },
                   {
                     "id": "c",
-                    "text": "Plastica specifica"
+                    "text": "Un tagliere sintetico leggermente cedevole"
                   },
                   {
                     "id": "d",
-                    "text": "Vetro"
+                    "text": "Un tagliere di vetro"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Valuta il tagliere per ciò che fa al filo e all'ambiente di lavoro."
+                "explanation": "Il vetro può danneggiare un filo sottile. Per la cucina di casa Xinzuo consiglia come prima scelta un tagliere in legno adatto."
               },
               "recovery_questions": [
                 {
                   "id": "b-care-01-r1",
-                  "prompt": "Verifica: Quale superficie va evitata per il taglio quotidiano con filo fine?",
+                  "prompt": "Quale tagliere sostituiresti per proteggere il filo anche se la superficie è pulita e nuova?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Plastica specifica"
+                      "text": "Un tagliere in legno adatto"
                     },
                     {
                       "id": "b",
-                      "text": "Vetro"
+                      "text": "Un tagliere in vetro"
                     },
                     {
                       "id": "c",
-                      "text": "Legno adatto"
+                      "text": "Un tagliere di plastica per alimenti"
                     },
                     {
                       "id": "d",
-                      "text": "Sintetico resiliente"
+                      "text": "Un tagliere sintetico leggermente cedevole"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Valuta il tagliere per ciò che fa al filo e all'ambiente di lavoro."
+                  "explanation": "Il problema è la durezza del vetro. Il contatto ripetuto può danneggiare il filo."
                 },
                 {
                   "id": "b-care-01-r2",
@@ -2792,7 +2806,7 @@
                 "points": [
                   "Scegli un ceppo, un coprilama, un fodero, un rotolo portacoltelli o una barra magnetica che protegga il filo. Riponi la lama solo quando è pulita e asciutta.",
                   "Non lasciare il filo libero tra utensili metallici.",
-                  "Controlla perdita di affilatura, ripiegamenti, scheggiature, corrosione e cambiamenti del manico prima di decidere la manutenzione."
+                  "Verifica se il filo è scheggiato o piegato, se il manico è allentato e se c’è ruggine. Se noti punti arancioni, sospendi l’uso. Lava a mano e asciuga il coltello. Se le macchie persistono o hai dubbi, chiedi un parere al rivenditore prima di riutilizzarlo."
                 ],
                 "takeaway": "Proteggi, ispeziona, poi intervieni solo dove serve."
               },
@@ -2823,27 +2837,27 @@
               "recovery_questions": [
                 {
                   "id": "b-care-03-r1",
-                  "prompt": "Verifica: Quale condizione di conservazione è inappropriata?",
+                  "prompt": "Prima di preparare la cena noti piccoli punti arancioni sul filo. Cosa fai per prima cosa?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Coprilama asciutto della misura giusta"
+                      "text": "Copro i punti con olio e inizio a tagliare"
                     },
                     {
                       "id": "b",
-                      "text": "Ceppo portacoltelli pulito e asciutto"
+                      "text": "Passo una paglietta ruvida prima di esaminare le macchie"
                     },
                     {
                       "id": "c",
-                      "text": "Fodero di legno asciutto e adatto alla lama"
+                      "text": "Ripongo la lama bagnata per ammorbidire le macchie"
                     },
                     {
                       "id": "d",
-                      "text": "Lama scoperta tra le posate nel cassetto"
+                      "text": "Sospendo l’uso, lavo a mano e asciugo il coltello"
                     }
                   ],
                   "correct": "d",
-                  "explanation": "Proteggi, ispeziona, poi intervieni solo dove serve."
+                  "explanation": "I punti potrebbero essere ruggine. Se rimangono o hai dubbi, invia una foto nitida al rivenditore o al produttore prima di usare di nuovo il coltello."
                 },
                 {
                   "id": "b-care-03-r2",
@@ -2905,27 +2919,27 @@
               },
               {
                 "id": "b-care-mini-2",
-                "prompt": "Hai appena affettato un limone con un coltello in acciaio inossidabile tedesco 1.4116. Come pulisci la lama?",
+                "prompt": "Hai appena affettato un limone con il Bunka PM8B-QF e fai una pausa. Come proteggi il filo in Acciaio Blu n. 2?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "La lavi a mano, la risciacqui e la asciughi subito"
+                    "text": "Lavo a mano, risciacquo e asciugo subito tutta la lama"
                   },
                   {
                     "id": "b",
-                    "text": "La lasci a bagno fino alla fine della cena"
+                    "text": "Lascio il coltello sul tagliere fino alla fine della cena"
                   },
                   {
                     "id": "c",
-                    "text": "La riponi dopo aver tolto il succo con un panno"
+                    "text": "Asciugo i lati e lascio che il filo asciughi all’aria"
                   },
                   {
                     "id": "d",
-                    "text": "La metti in lavastoviglie con un programma breve"
+                    "text": "Lascio il coltello in acqua finché non ho finito di cucinare"
                   }
                 ],
                 "correct": "a",
-                "explanation": "“Inossidabile” indica una buona resistenza alla corrosione, ma anche questo acciaio può arrugginire. Lava a mano per eliminare il succo, poi risciacqua e asciuga subito.",
+                "explanation": "Gli strati esterni lasciano scoperto il filo. Il succo di limone può macchiare rapidamente l’Acciaio Blu n. 2. Anche l’acciaio inossidabile tedesco 1.4116 può arrugginire. In entrambi i casi lava e asciuga subito la lama.",
                 "concept_id": "care.wash-dry.base",
                 "critical": true
               },
@@ -3717,9 +3731,10 @@
           "title": "Fondamenti di prestazione dell'acciaio",
           "status": "active",
           "source_paths": [
-            "01-foundations/five-dimensions-of-knife-steel.md"
+            "01-foundations/five-dimensions-of-knife-steel.md",
+            "02-steels-and-metallurgy/xinzuo-blade-steels.md"
           ],
-          "summary": "Comprendi l'acciaio come insieme di dimensioni prestazionali interagenti, non come un numero di prestigio.",
+          "summary": "Confronta tre Bunka e scegli l’acciaio in base a come tagli, lavi e affili il coltello.",
           "lessons": [
             {
               "id": "i-steel-performance-integrated",
@@ -3910,94 +3925,112 @@
             {
               "id": "i-steel-performance-maintenance",
               "concept_id": "steel-performance.maintenance-profile.intermediate",
-              "title": "Adatta tenuta del filo e affilabilità alla manutenzione",
+              "title": "Tre Bunka, tre acciai diversi",
               "critical": false,
-              "source_path": "01-foundations/five-dimensions-of-knife-steel.md",
+              "source_path": "02-steels-and-metallurgy/xinzuo-blade-steels.md",
               "content": {
-                "lead": "Il profilo di acciaio utile dipende anche da quanto spesso il proprietario vuole e sa mantenere il filo.",
+                "lead": "Bunka indica la forma della lama. Per capire come il coltello reagisce all’umidità e quanto lavoro richiede sulla pietra, guarda quale acciaio forma il filo. Le foto non sono in scala.",
                 "points": [
-                  "Un'elevata resistenza all'usura può estendere la durata del filo ma richiedere più lavoro in affilatura.",
-                  "Chi affila spesso può dare più valore a un ripristino facile che alla massima tenuta.",
-                  "Se tagli spesso agrumi o alimenti salati, valuta la resistenza alla corrosione. Anche la lama più resistente va lavata a mano e asciugata subito."
+                  "Il PM8B-QF ha il filo in Acciaio Blu n. 2. Su una pietra ad acqua adatta puoi ottenere un filo molto fine. Il succo di limone può macchiarlo già mentre prepari il resto del pasto.",
+                  "Lo X08E-QF ha il filo in 12Cr18MoV. In genere resiste alla corrosione meglio dell’Acciaio Blu n. 2 e richiede meno lavoro di affilatura dello ZDP-189.",
+                  "Lo X09-QF ha il filo in ZDP-189. L’elevata resistenza all’usura aiuta a mantenere il filo anche quando affetti a lungo. L’affilatura può richiedere più tempo e l’umidità può comunque causare ruggine."
                 ],
-                "takeaway": "Scegli l'equilibrio di proprietà in funzione delle reali abitudini di manutenzione."
+                "takeaway": "Questi coltelli differiscono anche per lunghezza e geometria. Provali in mano. Qualunque sia la scelta, lava il coltello a mano e asciugalo subito dopo l’uso.",
+                "photos": [
+                  {
+                    "id": "v0454",
+                    "caption": "Bunka PM8B-QF · Acciaio Blu n. 2"
+                  },
+                  {
+                    "id": "v0709",
+                    "caption": "Bunka X08E-QF · 12Cr18MoV"
+                  },
+                  {
+                    "id": "v0718",
+                    "caption": "Bunka X09-QF · ZDP-189"
+                  }
+                ],
+                "reference": {
+                  "anchor": "quale-acciaio-scegliere-per-il-tuo-modo-di-cucinare",
+                  "label": "Apri la tabella di confronto tra gli acciai"
+                }
               },
               "question": {
                 "id": "i-steel-performance-maintenance-q",
-                "prompt": "Un utilizzatore affila raramente e vuole poca manutenzione. Quale equilibrio merita priorità?",
+                "prompt": "Ti piace la forma del Bunka. Vuoi un filo meno sensibile all’umidità dell’Acciaio Blu n. 2 e più facile da affilare dello ZDP-189. Quale scegli?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Massima durezza a ogni costo"
+                    "text": "PM8B-QF con filo in Acciaio Blu n. 2"
                   },
                   {
                     "id": "b",
-                    "text": "Minima tenacità disponibile"
+                    "text": "X09-QF con filo in ZDP-189"
                   },
                   {
                     "id": "c",
-                    "text": "Formazione rapida della patina"
+                    "text": "Un qualsiasi Bunka a 49 strati"
                   },
                   {
                     "id": "d",
-                    "text": "Resistenza alla corrosione con buona tenuta del filo"
+                    "text": "X08E-QF con filo in 12Cr18MoV"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Un filo che si mantiene bene richiede meno interventi di affilatura. La resistenza alla corrosione riduce il rischio di ruggine, senza eliminare la necessità di lavare e asciugare subito la lama.",
+                "explanation": "Il 12Cr18MoV in genere richiede meno lavoro dello ZDP-189 sulla pietra e tollera meglio i residui acidi rispetto all’Acciaio Blu n. 2. Lavalo e asciugalo subito.",
                 "concept_id": "steel-performance.maintenance-profile.intermediate",
                 "critical": false
               },
               "recovery_questions": [
                 {
                   "id": "i-steel-performance-maintenance-r1",
-                  "prompt": "Un cuoco affila spesso e apprezza un ripristino rapido. Quale proprietà acquista più valore?",
+                  "prompt": "Ti piace affilare sulle pietre ad acqua e scegli il PM8B-QF in Acciaio Blu n. 2. Cosa conta quando tagli agrumi?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Facilità di affilatura"
+                      "text": "Lavare e asciugare subito anche il filo"
                     },
                     {
                       "id": "b",
-                      "text": "Massimo numero di strati"
+                      "text": "Lasciare il coltello su un panno umido"
                     },
                     {
                       "id": "c",
-                      "text": "Massima densità del manico"
+                      "text": "Asciugare soltanto i lati della lama"
                     },
                     {
                       "id": "d",
-                      "text": "Massimo spessore del dorso"
+                      "text": "Aspettare che il pasto sia finito"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Scegli l'equilibrio di proprietà in funzione delle reali abitudini di manutenzione.",
+                  "explanation": "L’Acciaio Blu n. 2 permette di ottenere un filo fine. Il rivestimento lascia però il filo esposto al succo. Prima di fare una pausa, lava a mano, risciacqua e asciuga tutta la lama.",
                   "concept_id": "steel-performance.maintenance-profile.intermediate",
                   "critical": false
                 },
                 {
                   "id": "i-steel-performance-maintenance-r2",
-                  "prompt": "Un'elevatissima resistenza all'usura cambia spesso quale aspetto della manutenzione?",
+                  "prompt": "Perché lo X09-QF può richiedere più tempo sulla pietra dello X08E-QF, a parità di geometria del filo?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "La risposta del manico all'umidità"
+                      "text": "Un Bunka richiede sempre più passate"
                     },
                     {
                       "id": "b",
-                      "text": "Lo sforzo abrasivo durante l'affilatura"
+                      "text": "Lo ZDP-189 resiste molto all’usura abrasiva"
                     },
                     {
                       "id": "c",
-                      "text": "Il punto di bilanciamento della lama"
+                      "text": "Più strati rendono più difficile l’affilatura"
                     },
                     {
                       "id": "d",
-                      "text": "La geometria di distacco del cibo"
+                      "text": "Una lama più lunga è sempre più dura"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Scegli l'equilibrio di proprietà in funzione delle reali abitudini di manutenzione.",
+                  "explanation": "La pietra asporta metallo per abrasione. La resistenza all’usura che aiuta lo ZDP-189 a mantenere il filo può rallentare questa operazione.",
                   "concept_id": "steel-performance.maintenance-profile.intermediate",
                   "critical": false
                 }
@@ -4063,27 +4096,27 @@
               },
               {
                 "id": "i-steel-performance-mini-3",
-                "prompt": "Un utilizzatore lascia spesso il coltello umido dopo il servizio. Quale proprietà diventa più importante?",
+                "prompt": "Due Bunka hanno acciai diversi nel nucleo. Cosa ti aiuta a capire quale filo può macchiarsi prima dopo aver tagliato agrumi?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Contrasto del motivo"
+                    "text": "Il numero di strati di ciascuna lama"
                   },
                   {
                     "id": "b",
-                    "text": "Lunghezza del codolo"
+                    "text": "La lunghezza della punta dei due coltelli"
                   },
                   {
                     "id": "c",
-                    "text": "Resistenza alla corrosione"
+                    "text": "La resistenza alla corrosione di ciascun nucleo"
                   },
                   {
                     "id": "d",
-                    "text": "Solo altezza della lama"
+                    "text": "La durezza degli strati esterni della lama"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Scegli l'equilibrio di proprietà in funzione delle reali abitudini di manutenzione.",
+                "explanation": "Bunka indica la forma. Un filo in Acciaio Blu n. 2 può macchiarsi prima di uno in 12Cr18MoV. Lava e asciuga subito entrambi.",
                 "concept_id": "steel-performance.maintenance-profile.intermediate",
                 "critical": false
               }
@@ -4195,17 +4228,17 @@
             {
               "id": "i-metallurgy-carbides",
               "concept_id": "metallurgy.alloying-carbides.intermediate",
-              "title": "Interpreta gli elementi di lega attraverso i carburi",
+              "title": "Dove finisce il cromo contenuto nell’acciaio?",
               "critical": false,
               "source_path": "02-steels-and-metallurgy/alloying-elements.md",
               "content": {
-                "lead": "Gli elementi di lega contano perché modificano fasi, popolazioni di carburi, comportamento alla corrosione e risposta ai processi.",
+                "lead": "Una parte del cromo può combinarsi con il carbonio e formare particelle dure chiamate carburi.",
                 "points": [
-                  "Il cromo disciolto nella matrice, cioè nella parte metallica che circonda i carburi, favorisce la formazione di una pellicola protettiva. La percentuale totale di cromo da sola non basta a prevedere la resistenza alla corrosione.",
-                  "Vanadio, tungsteno, molibdeno e niobio possono partecipare alla formazione di carburi duri.",
-                  "Più elementi formatori di carburi non significano automaticamente prestazioni migliori se la scala dei carburi contrasta con il filo desiderato."
+                  "Il cromo disciolto nella matrice, cioè nel metallo che circonda i carburi, contribuisce a formare una pellicola protettiva sulla lama.",
+                  "Quello legato nei carburi non è disponibile per formare la pellicola. Ecco perché la sola percentuale di cromo nella scheda tecnica non basta a prevedere la resistenza alla corrosione.",
+                  "Anche vanadio, tungsteno, molibdeno e niobio possono formare carburi duri. Le dimensioni, la durezza e la distribuzione dei carburi influiscono sul lavoro della pietra e sulla stabilità di un filo sottile."
                 ],
-                "takeaway": "Interpreta gli elementi di lega attraverso la microstruttura che possono creare, non contando gli ingredienti."
+                "takeaway": "Considera insieme composizione e trattamento termico. Da entrambi dipende quanto cromo rimane disciolto e quali carburi si formano."
               },
               "question": {
                 "id": "i-metallurgy-carbides-q",
@@ -4236,27 +4269,27 @@
               "recovery_questions": [
                 {
                   "id": "i-metallurgy-carbides-r1",
-                  "prompt": "Quale elemento disciolto nella matrice è particolarmente importante per la pellicola superficiale che rallenta la corrosione?",
+                  "prompt": "Due acciai hanno la stessa quantità totale di cromo. Perché uno può macchiarsi prima dell’altro?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Tungsteno"
+                      "text": "Tutto il cromo protegge le due lame allo stesso modo"
                     },
                     {
                       "id": "b",
-                      "text": "Cromo"
+                      "text": "Più cromo può essere legato nei carburi"
                     },
                     {
                       "id": "c",
-                      "text": "Vanadio"
+                      "text": "La sola resistenza all’usura determina la velocità di corrosione"
                     },
                     {
                       "id": "d",
-                      "text": "Niobio"
+                      "text": "Gli acciai più duri hanno sempre meno pellicola protettiva"
                     }
                   ],
                   "correct": "b",
-                  "explanation": "Conta il cromo disponibile nella matrice. Una parte può essere legata nei carburi. Anche quando si forma la pellicola protettiva, sale e umidità possono favorire la corrosione.",
+                  "explanation": "Può cambiare la quantità di cromo disciolto nella matrice. È questo il cromo che aiuta a formare la pellicola protettiva.",
                   "concept_id": "metallurgy.alloying-carbides.intermediate",
                   "critical": false
                 },
@@ -4582,9 +4615,19 @@
                 "points": [
                   "Il nucleo dedicato arriva al filo e domina gran parte del comportamento di taglio.",
                   "Se gli strati esterni sono in acciaio inossidabile, resistono bene alla corrosione ma possono comunque arrugginire. Il filo resta esposto e richiede le attenzioni adatte all’acciaio del nucleo.",
-                  "Il numero degli strati descrive costruzione e scala del motivo, non un punteggio universale di prestazione."
+                  "Questi due Bunka hanno 49 strati. Il PM8B-QF ha il filo in Acciaio Blu n. 2 e lo X09-QF in ZDP-189. Il numero degli strati dice poco su come il filo esposto reagisce all’umidità e all’affilatura."
                 ],
-                "takeaway": "Chiedi quale materiale arriva al filo prima di attribuire il comportamento di taglio al motivo."
+                "takeaway": "Chiedi quale materiale arriva al filo prima di attribuire il comportamento di taglio al motivo.",
+                "photos": [
+                  {
+                    "id": "v0454",
+                    "caption": "Bunka PM8B-QF · Acciaio Blu n. 2"
+                  },
+                  {
+                    "id": "v0718",
+                    "caption": "Bunka X09-QF · ZDP-189"
+                  }
+                ]
               },
               "question": {
                 "id": "i-damascus-core-q",
@@ -4641,27 +4684,27 @@
                 },
                 {
                   "id": "i-damascus-core-r2",
-                  "prompt": "Perché un alto numero di strati non prova un filo migliore?",
+                  "prompt": "Il Bunka PM8B-QF e il Bunka X09-QF hanno entrambi 49 strati. Cosa controlli per confrontare la resistenza alla corrosione dei fili?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Nucleo e geometria restano decisivi"
+                      "text": "L’acciaio esposto sul filo di ciascuno"
                     },
                     {
                       "id": "b",
-                      "text": "Più strati riducono sempre la durezza"
+                      "text": "Le dimensioni del disegno visibile sui lati"
                     },
                     {
                       "id": "c",
-                      "text": "Il numero degli strati determina l'angolo del filo"
+                      "text": "La larghezza delle facce delle due lame"
                     },
                     {
                       "id": "d",
-                      "text": "Gli strati eliminano il trattamento termico"
+                      "text": "Il numero degli strati esterni presenti"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Chiedi quale materiale arriva al filo prima di attribuire il comportamento di taglio al motivo.",
+                  "explanation": "Il PM8B-QF ha il filo in Acciaio Blu n. 2, lo X09-QF in ZDP-189. Entrambi possono arrugginire. Il numero degli strati dice poco su come il nucleo reagisce all’umidità.",
                   "concept_id": "damascus.core-cladding.intermediate",
                   "critical": false
                 }
@@ -5236,46 +5279,46 @@
             "05-knife-types/overview.md",
             "05-knife-types/weight-and-balance.md"
           ],
-          "summary": "Inizia da manico e presa naturale e fai provare peso e bilanciamento; solo dopo chiedi degli alimenti, scegli la lama e spiega l'acciaio.",
+          "summary": "Guida il cliente dalla scelta del manico a quella del modello. Confronta gli acciai dopo aver verificato presa, bilanciamento e forma della lama.",
           "lessons": [
             {
               "id": "i-knife-types-integrated",
               "concept_id": "knife-types.integrated.intermediate",
-              "title": "Guida la consulenza a partire dall'ergonomia",
+              "title": "Da una presa comoda al coltello adatto",
               "critical": false,
               "source_path": "05-knife-types/weight-and-balance.md",
               "content": {
-                "lead": "La consulenza parte dal manico ottagonale o classico, verifica la presa e fa confrontare peso e bilanciamento prima di chiedere degli alimenti.",
+                "lead": "Chiedi se il cliente preferisce un manico asiatico ottagonale o un classico manico occidentale. Osserva se usa una presa sul manico, intermedia o a pinza.",
                 "points": [
-                  "Due coltelli possono adattarsi allo stesso compito ma risultare molto diversi per punto di equilibrio e geometria del manico.",
-                  "Una forma specialistica va consigliata solo quando il suo ruolo meccanico coincide con il lavoro dell'utente.",
-                  "Acciaio ed estetica dovrebbero differenziare le opzioni dopo che funzione ed ergonomia sono già adeguate."
+                  "Fagli provare un coltello più leggero e uno più pesante. Poi confronta un bilanciamento leggermente verso la lama con uno più centrale. Lasciagli usare la presa abituale.",
+                  "Chiedi quali alimenti taglia e con quali movimenti. Verdure dure o tenere, carne e pesce possono richiedere forme diverse. Un Deba, per esempio, è pensato per specifiche lavorazioni del pesce.",
+                  "Quando la forma e la presa sono adatte, chiedi chi affila il coltello e come viene pulito. Confronta gli acciai e motiva la scelta del modello."
                 ],
-                "takeaway": "Manico → presa → peso e bilanciamento → alimenti → acciaio → modello."
+                "takeaway": "Manico → presa naturale → peso e bilanciamento → alimenti e forma della lama → acciaio → modello."
               },
               "question": {
                 "id": "i-knife-types-integrated-q",
-                "prompt": "Due coltelli svolgono bene lo stesso lavoro richiesto. Che cosa dovrebbe guidare il confronto successivo?",
+                "prompt": "Il cliente ha scelto il manico e ti ha mostrato la presa abituale. Come prosegui?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Impugnatura, portata, bilanciamento ed ergonomia"
+                    "text": "Gli fai confrontare peso e bilanciamento"
                   },
                   {
                     "id": "b",
-                    "text": "Solo l'HRC più alto"
+                    "text": "Scegli una forma per tagliare le verdure"
                   },
                   {
                     "id": "c",
-                    "text": "Solo la lama più lunga"
+                    "text": "Confronti gli acciai di due modelli"
                   },
                   {
                     "id": "d",
-                    "text": "Solo la costruzione più complessa"
+                    "text": "Scegli il modello dalla scheda tecnica"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Una volta risolta la funzione, ergonomia e movimento reale dell'utilizzatore diventano i fattori utili per distinguere le opzioni."
+                "explanation": "Fai provare coltelli più leggeri e più pesanti, poi confronta come è distribuito il peso. Passa quindi agli alimenti e ai gesti di taglio, alla forma e infine all’acciaio."
               },
               "recovery_questions": [
                 {
@@ -5435,7 +5478,7 @@
                 "points": [
                   "Una presa a pinza cambia il braccio di leva rispetto a una presa più arretrata.",
                   "Il lavoro ripetitivo prolungato può rendere più importanti piccole differenze di bilanciamento.",
-                  "Una volta risolta la funzione, l'adattamento ergonomico può distinguere coltelli altrimenti adatti."
+                  "Fai provare peso e bilanciamento con la presa abituale prima di scegliere la forma della lama. Ripeti il movimento previsto per verificare la comodità."
                 ],
                 "takeaway": "Confronta i coltelli nella presa reale dell'utilizzatore e nel movimento ripetuto."
               },
@@ -5528,27 +5571,27 @@
             "questions": [
               {
                 "id": "i-knife-types-mini-1",
-                "prompt": "Quando una forma specialistica è la raccomandazione migliore?",
+                "prompt": "Il cliente ha provato i manici e confrontato presa, peso e bilanciamento. Che cosa ti guida ora nella scelta della forma della lama?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Quando geometria e movimento si adattano al lavoro"
+                    "text": "Gli alimenti e i movimenti abituali"
                   },
                   {
                     "id": "b",
-                    "text": "Ogni volta che costa più di un coltello multiuso"
+                    "text": "La lega con la durezza maggiore"
                   },
                   {
                     "id": "c",
-                    "text": "Ogni volta che usa un acciaio più duro"
+                    "text": "Il numero di strati del rivestimento"
                   },
                   {
                     "id": "d",
-                    "text": "Ogni volta che il profilo appare più tradizionale"
+                    "text": "La frequenza con cui affilerà il coltello"
                   }
                 ],
                 "correct": "a",
-                "explanation": "La specializzazione deve risolvere un'esigenza meccanica reale, non funzionare come etichetta di prestigio.",
+                "explanation": "La forma va scelta in funzione degli alimenti e dei gesti di taglio. Poi passa alle abitudini di manutenzione e affilatura per scegliere l’acciaio e proporre un modello.",
                 "concept_id": "knife-types.integrated.intermediate",
                 "critical": false
               },
@@ -6099,31 +6142,37 @@
                   "I materiali naturali del manico possono rispondere ai cicli bagnato-asciutto più dei compositi stabilizzati.",
                   "La lavastoviglie combina calore, chimica e movimento in modo sfavorevole per coltelli fini."
                 ],
-                "takeaway": "Adatta velocità e metodo di manutenzione ai materiali realmente presenti."
+                "takeaway": "Evita la lavastoviglie. Lava a mano e asciuga tutta la lama, filo compreso, anche quando fai una pausa dopo aver tagliato alimenti acidi o salati.",
+                "photos": [
+                  {
+                    "id": "v0454",
+                    "caption": "Bunka PM8B-QF · Acciaio Blu n. 2"
+                  }
+                ]
               },
               "question": {
                 "id": "i-care-material-q",
-                "prompt": "Il tuo Bunka ha il nucleo in Acciaio Blu n. 2 e i lati rivestiti. Dopo aver affettato un agrume, cosa fai?",
+                "prompt": "Hai tagliato un limone con il Bunka PM8B-QF e fai una pausa per preparare un altro ingrediente. Che cosa fai?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Pulisci solo i lati, dove si vede il succo"
+                    "text": "Asciugo i lati e lascio bagnato il filo"
                   },
                   {
                     "id": "b",
-                    "text": "Lasci la lama in ammollo per sciogliere i residui"
+                    "text": "Aspetto la fine del pasto per sciacquare la lama"
                   },
                   {
                     "id": "c",
-                    "text": "Lavi a mano, risciacqui e asciughi subito tutta la lama"
+                    "text": "Lavo a mano e asciugo subito tutta la lama"
                   },
                   {
                     "id": "d",
-                    "text": "Aspetti la fine del pasto se il filo ha già una patina"
+                    "text": "Lascio il coltello in ammollo per diluire il succo"
                   }
                 ],
                 "correct": "c",
-                "explanation": "Il rivestimento lascia esposto l’acciaio che forma il filo. Anche con una patina, l’Acciaio Blu n. 2 può arrugginire rapidamente se resta umido o sporco di succo.",
+                "explanation": "Il rivestimento lascia scoperto l’Acciaio Blu n. 2 sul filo. Il succo acido può macchiarlo già mentre finisci di preparare il pasto.",
                 "concept_id": "care.material-response.intermediate",
                 "critical": true
               },
@@ -7138,7 +7187,7 @@
           "source_paths": [
             "01-foundations/five-dimensions-of-knife-steel.md"
           ],
-          "summary": "Comprendi l'acciaio come insieme di dimensioni prestazionali interagenti, non come un numero di prestigio.",
+          "summary": "Controlla se il filo si è consumato, piegato o scheggiato prima di proporre un altro acciaio.",
           "lessons": [
             {
               "id": "a-steel-performance-integrated",
@@ -7519,7 +7568,7 @@
             "02-steels-and-metallurgy/conventional-and-powder-metallurgy-steels.md",
             "02-steels-and-metallurgy/xinzuo-blade-steels.md"
           ],
-          "summary": "Collega composizione, microstruttura, processo siderurgico e trattamento termico al comportamento pratico.",
+          "summary": "Scopri con lo ZDP-189 perché è importante sapere quanto cromo può contribuire a proteggere la lama.",
           "lessons": [
             {
               "id": "a-metallurgy-integrated",
@@ -7528,13 +7577,13 @@
               "critical": false,
               "source_path": "02-steels-and-metallurgy/heat-treatment-and-carbides.md",
               "content": {
-                "lead": "La metallurgia avanzata interpreta il comportamento del filo attraverso popolazione dei carburi, stato del grano, austenite residua e geometria.",
+                "lead": "Se un filo sottile si scheggia, valuta la sua geometria, la quantità e la distribuzione dei carburi, le dimensioni del grano e quanta austenite rimane dopo la tempra.",
                 "points": [
                   "Carburi grossolani possono limitare la stabilità di fili molto fini anche con elevata resistenza all'usura.",
                   "Eccessiva austenite residua o rinvenimento inadeguato possono cambiare la stabilità indipendentemente dalla composizione nominale.",
                   "Un confronto difendibile distingue ciò che è noto, ciò che è inferito e ciò che richiede ancora misurazione."
                 ],
-                "takeaway": "Usa evidenze microstrutturali prima di affermazioni di prestigio."
+                "takeaway": "Distingui ciò che puoi osservare sul filo da ciò che richiede misure sull’acciaio."
               },
               "question": {
                 "id": "a-metallurgy-integrated-q",
@@ -7710,68 +7759,68 @@
             {
               "id": "a-metallurgy-evidence",
               "concept_id": "metallurgy.evidence-boundaries.advanced",
-              "title": "Separa misura e inferenza metallurgica",
+              "title": "Come può arrugginire lo ZDP-189 se contiene circa il 20% di cromo?",
               "critical": false,
               "source_path": "02-steels-and-metallurgy/xinzuo-blade-steels.md",
               "content": {
-                "lead": "La credibilità tecnica aumenta quando fatti misurati, meccanismi plausibili e ipotesi non verificate sono chiaramente separati.",
+                "lead": "Lo ZDP-189 contiene circa il 3% di carbonio e il 20% di cromo in massa. Per capire come reagisce all’umidità, occorre sapere dove si trova quel cromo.",
                 "points": [
-                  "Composizione e HRC sono misure, ma non rivelano ogni dettaglio microstrutturale.",
-                  "Affermazioni su dimensione dei carburi o tenacità possono richiedere microscopia, prove o confronti controllati.",
-                  "La reputazione di un marchio o di un acciaio è contesto, non sostituto della misura."
+                  "Una parte del cromo si lega al carbonio e forma carburi duri. Queste particelle aiutano il filo a resistere all’usura. Il cromo che contengono non è disponibile per formare la pellicola protettiva superficiale.",
+                  "Nel campione che ha esaminato, il metallurgista Larrin Thomas ha misurato l’8,6% di cromo in soluzione. Il dato vale per quel campione. Su altre lame in ZDP-189 il valore può cambiare.",
+                  "Il trattamento termico influisce sulla quantità di cromo che resta disciolto. Per confrontare la resistenza alla corrosione, prova lame comparabili nelle stesse condizioni. Per confrontare le dimensioni dei carburi, osserva la microstruttura."
                 ],
-                "takeaway": "Dichiara ciò che è noto, ciò che è inferito e ciò che richiede ancora verifica."
+                "takeaway": "Una lama in ZDP-189 può mantenere il filo a lungo e comunque arrugginire. Lavala a mano e asciugala subito."
               },
               "question": {
                 "id": "a-metallurgy-evidence-q",
-                "prompt": "Conosci composizione e HRC ma non hai microscopia. Che cosa puoi affermare con sicurezza?",
+                "prompt": "Lo ZDP-189 contiene circa il 20% di cromo totale. In un campione è stato misurato l’8,6% di cromo in soluzione. Come si spiegano entrambi i dati?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Dimensione esatta dei carburi"
+                    "text": "Il dato minore indica la quantità di carbonio"
                   },
                   {
                     "id": "b",
-                    "text": "Chimica e durezza misurate"
+                    "text": "Parte del cromo è legata nei carburi"
                   },
                   {
                     "id": "c",
-                    "text": "Tenacità esatta"
+                    "text": "Tutto il cromo si scioglie a ogni trattamento termico"
                   },
                   {
                     "id": "d",
-                    "text": "Austenite residua esatta"
+                    "text": "Le due percentuali indicano scale di durezza diverse"
                   }
                 ],
                 "correct": "b",
-                "explanation": "Dichiara ciò che è noto, ciò che è inferito e ciò che richiede ancora verifica.",
+                "explanation": "Il primo dato comprende anche il cromo nei carburi. Il secondo riguarda il cromo disciolto nella matrice di quello specifico campione.",
                 "concept_id": "metallurgy.evidence-boundaries.advanced",
                 "critical": false
               },
               "recovery_questions": [
                 {
                   "id": "a-metallurgy-evidence-r1",
-                  "prompt": "Un acciaio ha una forte reputazione di tenacità. Come va usata questa informazione?",
+                  "prompt": "Puoi indicare l’8,6% di cromo in soluzione come valore garantito per tutte le lame in ZDP-189?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Come prova della tenacità di questa lama"
+                      "text": "Sì, ogni lama riceve lo stesso trattamento termico"
                     },
                     {
                       "id": "b",
-                      "text": "Come prova di trattamento termico perfetto"
+                      "text": "Sì, indica il tenore totale di cromo"
                     },
                     {
                       "id": "c",
-                      "text": "Contesto, non misura diretta"
+                      "text": "No, è una misura su un campione"
                     },
                     {
                       "id": "d",
-                      "text": "Come prova di geometria ideale"
+                      "text": "No, è la percentuale di carburi presenti"
                     }
                   ],
                   "correct": "c",
-                  "explanation": "Dichiara ciò che è noto, ciò che è inferito e ciò che richiede ancora verifica.",
+                  "explanation": "Il trattamento termico influisce sulla distribuzione del cromo. Per indicare un valore preciso servirebbero dati sulla lama o sul lotto in esame.",
                   "concept_id": "metallurgy.evidence-boundaries.advanced",
                   "critical": false
                 },
@@ -7863,27 +7912,27 @@
               },
               {
                 "id": "a-metallurgy-mini-3",
-                "prompt": "Qual è la risposta avanzata a prove incomplete?",
+                "prompt": "Due lame hanno durezza simile. Una contiene più cromo totale. Come verifichi quale resiste meglio alla corrosione?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Separare fatto e inferenza"
+                    "text": "Confronti entrambe nelle stesse condizioni di esposizione"
                   },
                   {
                     "id": "b",
-                    "text": "Riempire i vuoti con affermazioni di prestigio"
+                    "text": "Ordini le lame per quantità totale di cromo"
                   },
                   {
                     "id": "c",
-                    "text": "Presumere il processo migliore"
+                    "text": "Misuri la durata del filo sullo stesso tagliere"
                   },
                   {
                     "id": "d",
-                    "text": "Evitare di dichiarare l'incertezza"
+                    "text": "Confronti il numero di strati delle due lame"
                   }
                 ],
                 "correct": "a",
-                "explanation": "Dichiara ciò che è noto, ciò che è inferito e ciò che richiede ancora verifica.",
+                "explanation": "Per un confronto attendibile mantieni uguali finitura, tempo e ambiente di esposizione. La durezza e il cromo totale da soli non bastano.",
                 "concept_id": "metallurgy.evidence-boundaries.advanced",
                 "critical": false
               }
@@ -8655,7 +8704,7 @@
             "05-knife-types/overview.md",
             "05-knife-types/weight-and-balance.md"
           ],
-          "summary": "Inizia da manico e presa naturale e fai provare peso e bilanciamento; solo dopo chiedi degli alimenti, scegli la lama e spiega l'acciaio.",
+          "summary": "Consiglia un coltello adatto al lavoro, comodo anche nelle preparazioni lunghe e compatibile con le abitudini di manutenzione.",
           "lessons": [
             {
               "id": "a-knife-types-integrated",
@@ -8860,27 +8909,27 @@
               },
               "question": {
                 "id": "a-knife-types-tradeoff-q",
-                "prompt": "Un coltello è comodo ma poco adatto al lavoro principale dell'utilizzatore. Che cosa deve prevalere?",
+                "prompt": "Al cliente piace il manico, ma il profilo della lama non è adatto al lavoro quotidiano. Come sfrutti la prova già fatta?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Solo comodità"
+                    "text": "Mantieni il profilo e aumenti la durezza"
                   },
                   {
                     "id": "b",
-                    "text": "Preferenza per il motivo"
+                    "text": "Confronti i prezzi prima di provare altre forme"
                   },
                   {
                     "id": "c",
-                    "text": "Prezzo più alto"
+                    "text": "Consigli il primo coltello solo per il manico"
                   },
                   {
                     "id": "d",
-                    "text": "Idoneità al lavoro"
+                    "text": "Provi un profilo adatto con manico simile"
                   }
                 ],
                 "correct": "d",
-                "explanation": "Spiega il compromesso invece di dichiarare un coltello universalmente migliore.",
+                "explanation": "Parti da una presa comoda, poi adatta il profilo al lavoro. Cerca un modello che soddisfi entrambe le esigenze.",
                 "concept_id": "knife-types.recommendation-tradeoff.advanced",
                 "critical": false
               },
@@ -8947,27 +8996,27 @@
             "questions": [
               {
                 "id": "a-knife-types-mini-1",
-                "prompt": "Un coltello specialistico è comodo ma la sua geometria non è adatta al lavoro ricorrente dell'utilizzatore. Quale fattore deve prevalere?",
+                "prompt": "Il cliente trova comodi presa e bilanciamento, ma la lama è troppo corta per affettare in una passata. Cosa gli fai provare?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Idoneità al lavoro prima della preferenza ergonomica"
+                    "text": "Una lama più lunga con presa simile"
                   },
                   {
                     "id": "b",
-                    "text": "La sola comodità, anche se la forma lavora contro il compito"
+                    "text": "La stessa forma corta con acciaio più duro"
                   },
                   {
                     "id": "c",
-                    "text": "La tradizione associata al tipo di coltello"
+                    "text": "Una lama più corta con più peso in punta"
                   },
                   {
                     "id": "d",
-                    "text": "La massima lunghezza della lama"
+                    "text": "La stessa lunghezza con un dorso più spesso"
                   }
                 ],
                 "correct": "a",
-                "explanation": "L'ergonomia conta dopo che l'utensile è meccanicamente adatto al lavoro che deve svolgere.",
+                "explanation": "Mantieni la presa che trova comoda e adatta il profilo al movimento. Quando comodità e lunghezza sono adeguate, confronta gli acciai.",
                 "concept_id": "knife-types.integrated.advanced",
                 "critical": false
               },
@@ -9413,7 +9462,7 @@
             "09-maintenance/cutting-boards.md",
             "09-maintenance/routine-care.md"
           ],
-          "summary": "Proteggi filo e materiali con superfici adatte, lavaggio, asciugatura, conservazione e ispezione.",
+          "summary": "Impara a riconoscere una possibile patina e i segnali di ruggine e a capire quando sospendere l’uso e chiedere un parere.",
           "lessons": [
             {
               "id": "a-care-integrated",
@@ -9508,17 +9557,27 @@
             {
               "id": "a-care-corrosion",
               "concept_id": "care.corrosion-forensics.advanced",
-              "title": "Dove sono comparse le macchie sulla lama?",
+              "title": "Patina o ruggine? Cosa osservare sulla lama",
               "critical": true,
               "source_path": "09-maintenance/routine-care.md",
               "content": {
-                "lead": "Osserva il colore e la posizione delle macchie e chiedi quando sono comparse. Sono indizi che ti aiutano a risalire alla causa.",
+                "lead": "Le foto mostrano due coltelli diversi e due esempi di alterazione della superficie. Il colore da solo non basta a identificare una macchia sul tuo coltello.",
                 "points": [
-                  "Se le macchie compaiono solo sotto il coprilama, controlla che sia pulito e asciutto anche all’interno.",
-                  "Su un acciaio al carbonio può formarsi una patina grigia uniforme dopo il contatto con alimenti acidi. Punti arancioni possono indicare ruggine. La patina non esclude questa possibilità.",
-                  "A parità di acciaio, confronta i cibi tagliati, il tempo prima del lavaggio, l’asciugatura e le condizioni del fodero."
+                  "Sull’acciaio al carbonio esposto, come l’Acciaio Blu n. 2, può formarsi una patina abbastanza uniforme, grigia, blu o scura. I punti arancioni o rossastri possono indicare ruggine attiva anche se c’è già una patina.",
+                  "Se sospetti che sia ruggine, sospendi l’uso. Lava a mano e asciuga bene la lama. Se i punti rimangono o hai dubbi, invia una foto nitida al rivenditore o al produttore prima di riutilizzare il coltello o provare prodotti antiruggine o abrasivi.",
+                  "Osserva dove sono comparse le macchie e per quanto tempo succo, sale o umidità sono rimasti sulla lama. Se le macchie compaiono solo sotto il coprilama, verifica se all’interno è rimasta umidità."
                 ],
-                "takeaway": "Prima di attribuire le macchie all’acciaio, controlla cosa è rimasto a contatto con la lama e per quanto tempo."
+                "takeaway": "Lava e asciuga subito tutta la lama, filo compreso. Asciuga anche l’interno del coprilama prima di riporre il coltello.",
+                "photos": [
+                  {
+                    "id": "care-patina",
+                    "caption": "Patina su un Opinel usato a lungo · gerolsteiner91, pubblico dominio"
+                  },
+                  {
+                    "id": "care-rust",
+                    "caption": "Ruggine su una lama in acciaio C75 · Pierpao, CC0"
+                  }
+                ]
               },
               "question": {
                 "id": "a-care-corrosion-q",
@@ -9595,7 +9654,7 @@
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Una patina grigia può svilupparsi con l’uso. Se noti punti arancioni, sospendi l’uso e fai controllare la lama. Una patina non impedisce all’acciaio di arrugginire.",
+                  "explanation": "Lo strato grigio uniforme può essere una patina. I punti arancioni potrebbero essere ruggine. Sospendi l’uso, lava il coltello a mano e asciugalo. Se hai dubbi, invia una foto al rivenditore prima di riutilizzarlo.",
                   "concept_id": "care.corrosion-forensics.advanced",
                   "critical": true
                 }
@@ -9731,27 +9790,27 @@
               },
               {
                 "id": "a-care-mini-2",
-                "prompt": "Perché è utile annotare in quali punti della lama compare la ruggine?",
+                "prompt": "Sul filo in Acciaio Blu n. 2 restano punti arancioni anche dopo averlo lavato a mano e asciugato. Cosa fai?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Permette di ricavare il contenuto totale di cromo"
+                    "text": "Strofino tutta la lama con una paglietta ruvida"
                   },
                   {
                     "id": "b",
-                    "text": "Aiuta a individuare cosa è rimasto a contatto con la lama"
+                    "text": "Sospendo l’uso e invio una foto al rivenditore"
                   },
                   {
                     "id": "c",
-                    "text": "Permette di riconoscere con precisione il trattamento termico"
+                    "text": "Continuo a tagliare finché i punti diventano scuri"
                   },
                   {
                     "id": "d",
-                    "text": "Permette di stabilire quanto tempo manca alla prossima affilatura"
+                    "text": "Applico sul filo un antiruggine generico per metalli"
                   }
                 ],
                 "correct": "b",
-                "explanation": "Una zona arrugginita in corrispondenza del fodero suggerisce umidità trattenuta in quel punto. La posizione è un indizio da verificare insieme al modo in cui è stato usato e riposto il coltello.",
+                "explanation": "Potrebbe essere ruggine attiva. Prima di usare di nuovo il coltello chiedi un parere al rivenditore o al produttore. Evita pagliette e antiruggine generici.",
                 "concept_id": "care.corrosion-forensics.advanced",
                 "critical": true
               },
@@ -10171,10 +10230,10 @@
     "source_locale": "en",
     "engine": "chatgpt-differential-v1",
     "prompt_revision": "2026-10-02-academy-full-depth-v4",
-    "source_blob_sha": "e8fe2ce3b5a02e413c0bb564446fe1b4d0887155",
+    "source_blob_sha": "188f7692b2c8874f73aab9530dfa92696e25e8f8",
     "reviewed_at": "2026-12-23",
     "guidance": "localization/locales.yml#it",
-    "note": "English and Italian corrosion terminology, care advice, quizzes and answer explanations reviewed together. IDs, answer keys and scoring retained.",
-    "reviewed_translatable_strings": 2519
+    "note": "Bilingual revision 75. Practical steel and geometry comparisons, consultation order, corrosion, care, photos and formative assessments reviewed together. IDs, critical flags, answer keys and scoring retained.",
+    "reviewed_translatable_strings": 2532
   }
 }

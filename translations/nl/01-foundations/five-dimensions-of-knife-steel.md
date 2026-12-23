@@ -1,5 +1,5 @@
 ---
-source_hash: 18737dd72eb041ccfa78b7c8515c3dcf42f719b27f9b13b8105d179f994d9196
+source_hash: 163d408ae073d5149832228e3588325f755c772ec13a86e52a3871a48bc73adf
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -38,8 +38,8 @@ Een hardere uiterste snijkant is meestal beter bestand tegen omrollen en plastis
 <!-- tx-unit:41dcac7c564c455d08128d6852ce3a48acf05d3bb4824f210ad80924af5aece0 -->
 Staal kan daarnaast **carbiden bevatten: microscopisch kleine harde kristallen die ontstaan wanneer koolstof zich bindt aan ijzer of bepaalde legeringselementen**. Het soort, de hoeveelheid, de grootte en de verdeling van die carbiden kunnen de slijtvastheid sterk beïnvloeden. Vanadium- of niobiumrijke carbiden zijn bijvoorbeeld veel harder dan de staalmatrix eromheen.
 <!-- /tx-unit -->
-<!-- tx-unit:8d81b56a8351761d10be4aed766abaa4c7c53bb0aaf201e0195a70e26d580e4b -->
-De **matrix** is het doorlopende deel van het staal dat deze deeltjes omgeeft. Ook de hardheid ervan is belangrijk. Twee staalsoorten met dezelfde HRC-waarde kunnen daardoor verschillend presteren doordat hun matrices en carbidenpopulaties anders zijn.
+<!-- tx-unit:28594dc7d7c17bfec6cf7060ce4762be025898f0d235cdb84860e5423679be47 -->
+De **matrix** is het doorlopende deel van het staal dat de carbiden omringt. Ook de hardheid van de matrix telt mee. Twee staalsoorten met dezelfde HRC-waarde kunnen in een verschillend tempo slijten. Dat hangt onder meer af van de eigenschappen van de matrix en van de hoeveelheid, grootte en verdeling van de carbiden.
 <!-- /tx-unit -->
 <!-- tx-unit:18c60fb374a7a769e1900951fb190457c3b7d2253b5a71ec40292020b6eb1c97 -->
 De praktische regel is eenvoudig: **rangschik verschillende staalsoorten niet uitsluitend op HRC**. Beoordeel hardheid samen met warmtebehandeling, interne structuur, slijphoek, dikte achter de snede en beoogd gebruik.
@@ -47,30 +47,30 @@ De praktische regel is eenvoudig: **rangschik verschillende staalsoorten niet ui
 <!-- tx-unit:693def58d21dfd49c4b51f5ce3bfa1ee048bd1c8acc7cc2f34d67468b9b46659 -->
 Een hogere hardheid kan ook de tolerantie voor verkeerd gebruik verminderen. Een zeer harde, dunne snede kan bij correct snijden bijzonder stabiel blijven, maar minder goed tegen wrikken, draaien of stoten kunnen. Hardheid werkt het best wanneer de taaiheid van het staal en de geometrie van het lemmet bij de taak passen.
 <!-- /tx-unit -->
-<!-- tx-unit:c26c017ff77cf20423e3e518855afbe7298e623eac5e51f2127de0a617e37e6a -->
-## 2. Slijpbaarheid: meer dan ‘zacht is gemakkelijk’
+<!-- tx-unit:30caae9fb79ce102933573794aba5a32c05d18615f8cb957e47aa762f314f306 -->
+## 2. Wat maakt een mes makkelijk te slijpen?
 <!-- /tx-unit -->
-<!-- tx-unit:d3a61984277a173e2aec65bdf1b83e2d0618af1c021f15d1e8afa9c67aa0a3dd -->
-Slijpbaarheid beschrijft hoe gemakkelijk en voorspelbaar een slijpmiddel de uiterste snijkant kan herstellen. Hardheid verklaart slechts een deel van dit gedrag.
+<!-- tx-unit:d594f36016e0bc7c1d637274ef62ef8689ce60d78e415fb62de327de5d112ec4 -->
+Bij het slijpen neemt de steen staal weg van de zijkanten van de snede tot ze in een heel dun lijntje samenkomen. Het gaat erom hoe snel je die lijn kunt herstellen en hoe goed je kunt merken wanneer dat gelukt is.
 <!-- /tx-unit -->
-<!-- tx-unit:f668a978fbb1d2701b05890aad2bf3907fee419525692eb66a9acf021fd0da2b -->
-Een hardere matrix verzet zich sterker tegen slijtage door het slijpmiddel, maar carbiden kunnen nog meer invloed hebben. Grote hoeveelheden zeer harde carbiden vertragen de materiaalafname en kunnen efficiënte keramische of diamanten slijpmiddelen vereisen. Ook het gedrag van de braam speelt een rol. Het ene staal vormt een kleine, duidelijke braam die zich gemakkelijk laat verwijderen; het andere vormt een hardnekkig draadbraampje dat extra werk vraagt.
+<!-- tx-unit:4a6769324fac77dcd8f40860b41e80477c1699d5ca87e41360d84b430e960304 -->
+Een harde matrix is bestand tegen slijtage. Bij een hoog gehalte aan zeer harde carbiden kan de steen nog langzamer staal wegnemen. Een geschikte keramische slijpsteen of diamantsteen kan dan helpen. Tijdens het slijpen kan een dun randje staal naar de andere kant van de snede ombuigen. Dat heet een **braam**. Bij sommige staalsoorten laat die makkelijk los. Bij andere buigt hij steeds heen en weer en kost het meer tijd om hem te verwijderen.
 <!-- /tx-unit -->
-<!-- tx-unit:14687f1cbd9362eab0e2fe416197d39938437a44d6a0731d6c9fa8ddf637237d -->
-De vuistregel **‘zachter staal is gemakkelijker te slijpen’ is onbetrouwbaar**. Een wat zachtere staalsoort kan in het gebruik veel verdragen, maar op een watersteen weinig feedback geven. Goed warmtebehandeld koolstofrijk staal kan een veel hogere HRC-waarde hebben en zich toch snel laten slijpen, duidelijke feedback geven en gemakkelijk laten ontbramen.
+<!-- tx-unit:c8ad573b1fd8e1780d92b74bbd007c1ccb17f3e8eed2d9aa031b9def32698134 -->
+**Het slijpen van zachter staal kan langer duren dan dat van harder staal.** Zelfs als de steen snel materiaal wegneemt, kan het lastig zijn om te voelen wanneer de snede gevormd is of om het laatste restje braam te verwijderen.
 <!-- /tx-unit -->
-<!-- tx-unit:3e2b8dee8bf83a7e72b48b98c8c4a8209d07adc3c0cc44a01f4d1a345c380407 -->
-DIN 1.4116 maakt het verschil duidelijk. Keukenmessen gebruiken dit staal vaak bij een gematigde hardheid, waardoor ze bij dagelijks gebruik vergevingsgezind kunnen zijn. Dat betekent niet dat het staal van nature gemakkelijk te slijpen is. Afhankelijk van warmtebehandeling, geometrie en slijpmiddel kan het een hardnekkige braam vormen en minder zuiver aanvoelen dan fijn, eenvoudig koolstofstaal. **Blue Steel No. 2 (Aogami #2) kan uitstekend reageren op geschikte waterstenen, ook al wordt het doorgaans bij een veel hogere hardheid gebruikt.**
+<!-- tx-unit:bc73fc7bd1df09ffe8588e37f801600da28259fd29d981d817d481d484626ce3 -->
+Neem het Duitse DIN 1.4116. Bij de gematigde hardheid die voor keukenmessen gebruikelijk is, kan de snede goed tegen kleine foutjes bij het snijden. Toch kan er een hardnekkige braam ontstaan, afhankelijk van de warmtebehandeling, de vorm van de snede en het slijpmiddel. **Blue Steel No. 2 (Aogami #2)** is meestal veel harder. Met de juiste watersteen kun je juist bij dit staal soms sneller een fijne snede vormen en de braam verwijderen.
 <!-- /tx-unit -->
-<!-- tx-unit:22059d29079a03d826d5eb51ce18e1704b1d6b797951d3657f8ac4fcd7e27db5 -->
-Houd twee begrippen uit elkaar:
+<!-- tx-unit:af08f1efc5d5cb7bc4f430db1385208b22e2aedba929b4fa8ec22607fc0a83c2 -->
+Stel jezelf twee aparte vragen.
 <!-- /tx-unit -->
-<!-- tx-unit:8e98d4aa80c1fa85ef5e29d53362897ebbb8e29fc28f16e6a986e518012d1283 -->
-- **vergevingsgezind gebruik**: in hoeverre de snede vervorming en gewone fouten verdraagt;
-- **slijpbaarheid**: hoe efficiënt het staal wordt afgeslepen, de uiterste snijkant wordt bereikt en de braam wordt verwijderd.
+<!-- tx-unit:c59dd08985c5e78bf07837f79fe21bfc36f67da36b2b501fec823ff38048bd37 -->
+- **Tijdens het snijden** – hoe goed kan de snede tegen kleine foutjes?
+- **Tijdens het slijpen** – hoe makkelijk neem je staal weg, vorm je een fijne snede en verwijder je de braam?
 <!-- /tx-unit -->
-<!-- tx-unit:4f8297b064b6e1af94663d2e5fa9d69c673b7c8acca6941592e537e7a0ecd5f4 -->
-Ze beïnvloeden elkaar, maar zijn niet hetzelfde.
+<!-- tx-unit:360ee20d0b807e2384dc98c01410770d0261710db288ec6212c30384f51adeed -->
+Een staalsoort die op de snijplank goed bevalt, kan op de slijpsteen toch geduld vragen.
 <!-- /tx-unit -->
 <!-- tx-unit:0fb0f33e34738d369d92baccecc7f92a421998c080a34ca34364e489eb3de029 -->
 ## 3. Corrosiebestendigheid: wat ‘roestvast’ betekent
@@ -142,8 +142,8 @@ Deze compromissen verklaren waarom er verschillende staalsoorten en warmtebehand
 <!-- tx-unit:8d3c5e3ab28d90efed4ccb1d467744848d637ee540b47a2a2b0434d847c6925d -->
 Xinzuo gebruikt de vijf eigenschappen als verschillende ontwerprichtingen in plaats van één staalsoort voor alle messen te gebruiken. De breedte van het assortiment is bewust gekozen: **verschillende staalsoorten worden geselecteerd of ontwikkeld omdat gebruikers en snijtaken om verschillende afwegingen vragen**.
 <!-- /tx-unit -->
-<!-- tx-unit:cad4c6aa30d467a7f743cb88fa3a48478f538128f35534faf9429e8b66ca37a9 -->
-Het hoofdstuk [Xinzuo-lemmetstaal](../02-steels-and-metallurgy/xinzuo-blade-steels.md) laat zien hoe deze keuzes in de praktijk uitpakken. ZDP-189 biedt een hoge hardheid en slijtvastheid. SRS13, M390 en Xinzuo’s eigen 14Cr14MoVNb laten zien hoe je de eigenschappen van poederstaal op verschillende manieren kunt combineren. De staalsoort 10Cr15CoMoV combineert een lange standtijd met een goede corrosiebestendigheid. Blue Steel No. 2 laat zich goed slijpen, maar kan snel roesten. Duits 1.4116 is bij een gematigde hardheid relatief gemakkelijk te slijpen.
+<!-- tx-unit:56cf43500c6655e8d6a14b95fbb99fc3a9339d773fa209194935220cba6e252b -->
+Het hoofdstuk [Xinzuo-lemmetstaal](../02-steels-and-metallurgy/xinzuo-blade-steels.md) laat zien hoe deze keuzes in de praktijk uitpakken. ZDP-189 biedt een hoge hardheid en slijtvastheid. SRS13, M390 en Xinzuo’s eigen 14Cr14MoVNb laten zien hoe je de eigenschappen van poederstaal op verschillende manieren kunt combineren. De staalsoort 10Cr15CoMoV combineert een lange standtijd met een goede corrosiebestendigheid. Blue Steel No. 2 laat zich goed slijpen, maar kan snel roesten. Bij een gematigde hardheid kan het Duitse DIN 1.4116 goed tegen kleine snijfoutjes, al kan het verwijderen van de braam tijd kosten.
 <!-- /tx-unit -->
 <!-- tx-unit:7ecdd33b641a8fd6181f0513a96d33bb5aecf7348d939f3888dc54d15d962167 -->
 De materiaalstrategie gaat samen met procesbeheersing. Bepaalde series gebruiken **vacuümwarmtebehandeling en diepvriesbehandeling** om meer van de mogelijkheden van veeleisende staalsoorten te benutten, terwijl gecontroleerd slijpen en afwerken dat resultaat tijdens de eindproductie behouden. Xinzuo werkt dus aan beide kanten van het vraagstuk: de legering kiezen of ontwikkelen en vervolgens beheersen hoe het materiaal een afgewerkte snede wordt.

@@ -1,5 +1,5 @@
 ---
-source_hash: 53df92bdef878bb3edad239b8c6d7cad2d71a6f89cdc54d7f507b59f4da4b587
+source_hash: a80afb13144a4d52207f20864382579a7670062dd5b1b6a76fd0bcff1aaa3925
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -56,8 +56,8 @@ La comparaison est simplifiée, mais elle explique pourquoi la même composition
 <!-- tx-unit:e13f6e2e761a9f39f131f0f525e8ac3bde31caf505ebab2ea0500c05d1b6cc7f -->
 **Les carbures sont des composés cristallins durs formés lorsque le carbone se lie au fer ou à certains éléments d’alliage.** Ils résultent naturellement de la chimie de l’acier lors de sa solidification et des chauffages et refroidissements ultérieurs. Ce ne sont pas des grains étrangers ajoutés au métal.
 <!-- /tx-unit -->
-<!-- tx-unit:7d637e0ce2c5f0ba8b794d6778e19165e56a57869707daf4f1b1d07ac91942b7 -->
-Certains carbures se forment pendant l’élaboration sidérurgique. D’autres restent non dissous lorsque la lame est chauffée pour être trempée. D’autres encore apparaissent plus tard sous forme de cristaux nouveaux, souvent bien plus petits, pendant le refroidissement ou le revenu. Le traitement thermique peut donc dissoudre, préserver ou créer diverses populations de carbures.
+<!-- tx-unit:a19a075e5dcd03ba1823bd16501b171f5a4296be40498da30754a5b0421ad02b -->
+Certains carbures se forment pendant la fabrication de l’acier. Quand on chauffe la lame avant la trempe, une partie se dissout et le reste demeure intact. De nouveaux cristaux, souvent bien plus petits, peuvent apparaître pendant le refroidissement ou le revenu. Le traitement thermique influe donc sur la quantité, la taille et la répartition des carbures dans la lame.
 <!-- /tx-unit -->
 <!-- tx-unit:1fa3560ba0b8a13198033bdd30259fce93618366a57cafd0989d2c000d0b9f6f -->
 Les carbures sont importants parce qu’ils sont généralement beaucoup plus durs que la matrice. Ils peuvent améliorer la résistance à l’usure abrasive, mais influencent aussi la ténacité et l’affûtage. Davantage de carbures n’est pas automatiquement mieux. **Leur nature, dureté, taille, quantité et répartition comptent toutes.**
@@ -92,8 +92,8 @@ Pendant **l’austénitisation**, l’acier est porté dans une plage de tempér
 <!-- tx-unit:743ca5e65cba524d740289faa93d57a4d428d6f57ef49d87d35af7ca6d9abc52 -->
 Pendant le chauffage, certains carbures existants se dissolvent. Le carbone et les éléments d’alliage qu’ils contiennent rejoignent l’austénite. D’autres carbures restent des particules solides.
 <!-- /tx-unit -->
-<!-- tx-unit:8bcccf9e75d2ec203f9062c6b2584ede8ad09418cde599fe2e44cae325d062a4 -->
-Il ne s’agit pas de dissoudre tous les carbures. Le spécialiste recherche la quantité adéquate de carbone et d’éléments d’alliage dans l’austénite tout en préservant une population utile de carbures et une structure à grains fins.
+<!-- tx-unit:d1498a5a4589912f26082f7a5f132cc97519bf861ad40742fbe9b236a66c42e9 -->
+On cherche à dissoudre assez de carbone et d’éléments d’alliage dans l’austénite tout en gardant un grain fin et une partie des carbures durs qui aident le fil à résister à l’usure.
 <!-- /tx-unit -->
 <!-- tx-unit:7174e1f18d3cfebf28046894d959542c67152fe1083e0e7222995a1249ff6294 -->
 Une température ou une durée insuffisante peuvent laisser trop peu de carbone ou d’éléments d’alliage dissous et limiter la dureté finale. Un chauffage excessif peut dissoudre des carbures qu’il faudrait préserver, grossir les grains d’austénite et introduire tant de carbone et d’éléments d’alliage en solution qu’un excès d’austénite résiduelle devient difficile à maîtriser.
@@ -267,14 +267,14 @@ Voilà pourquoi deux aciers au même HRC peuvent procurer des sensations très d
 <!-- tx-unit:c3013a521b8ffe89a48e2b567bfa2168013bcda1e12c38e00f9318d084a25b4d -->
 Les carbures sont durs, mais relativement fragiles. Ils interrompent la matrice continue et créent des interfaces où les contraintes peuvent se concentrer.
 <!-- /tx-unit -->
-<!-- tx-unit:c7f54a70a922ac77ff598d8fc72941c1147d50149591dd6e27fcfa07bbb3b9d5 -->
-Une petite population bien répartie peut améliorer utilement l’usure sans trop nuire à la ténacité. Des carbures très gros ou un volume très élevé peuvent favoriser les fissures, particulièrement dans un fil fin.
+<!-- tx-unit:2b25ea430b95dd3ca8a64b3e4c246e0b45ff2f7379afb1fd72ddb8fa040129b5 -->
+Des carbures fins, en quantité modérée et bien répartis, peuvent améliorer la résistance à l’usure sans réduire sensiblement la ténacité. Si les carbures sont très gros ou occupent une trop grande part du volume de l’acier, les fissures se forment plus facilement, surtout le long d’un fil mince.
 <!-- /tx-unit -->
 <!-- tx-unit:1833a4f1d7721af6182e7c000ee473c7617361fe8a4d98ecae06b9b6c53a29c1 -->
 C’est l’une des raisons pour lesquelles la métallurgie des poudres est intéressante pour les aciers fortement alliés : elle peut produire des carbures plus petits et mieux répartis que la solidification conventionnelle en lingot pour une même composition. Elle ne supprime pas entièrement le compromis. Un acier des poudres avec énormément de carbures peut rester moins tenace qu’un acier qui en contient peu.
 <!-- /tx-unit -->
-<!-- tx-unit:ca71785be37c32b067578a7ecb67aa29c75df241718fdbbd0b94e4bfd16bde63 -->
-## Pourquoi le traitement thermique modifie la population de carbures
+<!-- tx-unit:a24ecd7d23e0e8b94fca937bd3c3cf8836329bf054678e5fe842496195134a3d -->
+## Comment le traitement thermique modifie la taille et la répartition des carbures
 <!-- /tx-unit -->
 <!-- tx-unit:60c09ef2a90e56c440f90624f133ba870316bdf1fb90530fe40fb3cca9229736 -->
 La structure en carbures d’un couteau fini n’est pas celle qui existait avant la trempe.
@@ -295,6 +295,6 @@ Cette redistribution modifie plusieurs propriétés simultanément :
 <!-- tx-unit:923ae78d19161c60634a4fb1b434121259c0cbbfe0364b79902df0546db4e2fd -->
 La séquence essentielle est :
 <!-- /tx-unit -->
-<!-- tx-unit:8bff85b512ad8e8894991c1746b4bac0204b9e232c0fcdc4f6f439863fa9d4da -->
-> **La composition détermine ce qui peut se former. Le traitement thermique crée la matrice et les carbures finaux. La géométrie et l’affûtage décident comment cette structure travaille au tranchant.**
+<!-- tx-unit:140fe877d27f1eed5a19c524fe43f9594f01af8bab1d27d38bbe9b4f0e1bf265 -->
+> **La composition de l’acier détermine quels carbures peuvent se former. Le traitement thermique modifie la matrice et influe sur la quantité, la taille et la répartition des carbures. La géométrie de la lame et l’affûtage influencent la façon dont le fil coupe.**
 <!-- /tx-unit -->

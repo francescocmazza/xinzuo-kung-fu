@@ -42,7 +42,7 @@ This comparison is simplified, but it explains why the same chemical composition
 
 **Carbides are hard crystalline compounds made when carbon bonds with iron or certain alloying elements.** They form naturally from the chemistry of the steel during solidification and later heating and cooling. They are not foreign grit added to the metal.
 
-Some carbides form while the steel is being produced. Some remain undissolved when the blade is heated for hardening. Others form later as new, often much smaller crystals during cooling or tempering. Heat treatment can therefore dissolve, preserve or create different carbide populations.
+Some carbides form during steel production. When the steel is heated for hardening, some dissolve and others remain intact. New crystals, often much smaller, can form during cooling or tempering. Heat treatment therefore affects how many carbides the blade contains, their size and where they form.
 
 Carbides matter because they are usually much harder than the surrounding matrix. They can improve resistance to abrasive wear, but they also affect toughness and sharpening. More carbide is not automatically better. **Type, hardness, size, amount and distribution all matter.**
 
@@ -67,7 +67,7 @@ During **austenitizing**, the steel is heated into a temperature range where aus
 
 As the steel heats, some existing carbides dissolve. Their carbon and alloying elements enter the austenite. Other carbides remain as solid particles.
 
-The goal is not to dissolve every carbide. The heat treater wants the right amount of carbon and alloying elements in the austenite while preserving a useful carbide population and a fine grain structure.
+The aim is to dissolve enough carbon and alloying elements in the austenite while retaining some hard carbides for wear resistance and keeping the grains fine.
 
 Too little temperature or time can leave too little carbon or alloy in solution and limit the final hardness. Too much can dissolve unwanted carbide, grow the austenite grains and leave so much carbon and alloy in solution that excessive retained austenite becomes harder to control.
 
@@ -187,11 +187,11 @@ This is why two steels at the same HRC can feel very different on a sharpening s
 
 Carbides are hard but relatively brittle. They interrupt the continuous matrix and create boundaries where stress can concentrate.
 
-A small, well-distributed carbide population can give useful wear resistance with limited damage to toughness. Very large carbides or a very high carbide volume can make cracking easier, especially in a thin edge.
+A moderate amount of fine, evenly distributed carbides can improve wear resistance with little loss of toughness. If the carbides are very large or occupy too much of the steel’s volume, cracks can form more easily, especially along a thin edge.
 
 This is one reason powder metallurgy is valuable for many highly alloyed steels: it can produce smaller and more evenly distributed carbides than conventional ingot processing of the same composition. It does not remove the trade-off completely. A powder steel with a very high carbide fraction can still be less tough than a lower-carbide steel.
 
-## Why heat treatment changes the carbide population
+## How heat treatment changes the size and distribution of carbides
 
 The carbide structure of a finished knife is not identical to the one that existed before hardening.
 
@@ -207,4 +207,4 @@ This redistribution changes several properties at the same time:
 
 The important sequence is:
 
-> **Composition defines what can form. Heat treatment creates the final matrix and carbide population. Geometry and sharpening determine how that microstructure works at the cutting edge.**
+> **The composition of the steel determines which carbides can form. Heat treatment shapes the matrix and affects the amount, size and distribution of carbides. Blade geometry and sharpening influence how the resulting edge cuts.**

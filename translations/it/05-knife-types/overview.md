@@ -1,5 +1,5 @@
 ---
-source_hash: 6eaab9bb4af77bb5473961cb717885d8d16dc22cb601f39d0f9202bfe99e1b39
+source_hash: 18ab19b059a1092604a66761efdb99a068587d102ab776c7bd8921995c88297d
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -91,14 +91,14 @@ Il principale limite è la compattezza: un filo corto richiede più passate su u
   <figure><img src="../../assets/images/approved/knife-shapes/bunka.jpg" alt="Complete Xinzuo bunka"><figcaption>Un esempio di bunka Xinzuo con la caratteristica K-tip angolare.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
-<!-- tx-unit:cc7840340075f41a3bdbbe94970cde68d72a9208a36dde3752b1df6b7491e410 -->
-Il bunka condivide con il santoku altezza compatta e versatilità sul tagliere, ma termina con una **K-tip** angolare. La caratteristica importante non è semplicemente il naso appuntito: la K-tip colloca un punto di lavoro fine in basso e vicino alla linea di taglio, dove è facile vederlo e controllarlo.
+<!-- tx-unit:8423151501aa7945322d03d9011a382b19a2ccbed6865eff5332742b1fd067ee -->
+Come il santoku, il bunka ha una lama alta, comoda per lavorare sul tagliere. Osserva come il dorso scende bruscamente verso il filo. È così che si forma la caratteristica **punta a K** del bunka. La punta è sottile e vicina al piano di taglio, perciò puoi vedere con precisione dove entra nell’alimento.
 <!-- /tx-unit -->
 <!-- tx-unit:2be334d35f95348c2b326d12d163445d33266e25fc752e718e07b56f892ef4ef -->
 Questa configurazione combina **la superficie di lavoro e lo spazio per le nocche di una lama relativamente grande con una precisione anteriore vicina a quella di un utility**. La punta può incidere la pelle, entrare in una piccola giunzione, rifinire zone delicate, eseguire incisioni poco profonde e realizzare fini correzioni di direzione senza rinunciare alla lama larga necessaria al normale lavoro sul tagliere.
 <!-- /tx-unit -->
-<!-- tx-unit:af71da667672d58e94fc47208b4e1b654efe190062427477828f8d91e723dfb4 -->
-La forma è particolarmente adatta a **verdure e pesce**, comprese preparazioni fini di verdure, rifiniture, porzionatura e lavori di dettaglio. Gestisce bene anche molti lavori su carne disossata. La sottile K-tip tollera torsioni, leve e urti duri meno del naso più pieno di un santoku; è il prezzo della maggiore precisione.
+<!-- tx-unit:3cacdda7af82c05406733f33c5e651d0c3c0e02d61584f9c90fbe875ab7d50b1 -->
+Il bunka è particolarmente adatto a **verdure e pesce**. Provalo per affettare finemente uno scalogno o rifilare un filetto. È utile anche per la carne disossata. La punta sottile sopporta meno gli urti e le torsioni rispetto a quella più larga del santoku. Evita di usarla come leva. Dal profilo riconosci un bunka. Per capire quanto facilmente possa arrugginire il filo, però, devi sapere di quale acciaio è fatto. Nel capitolo [Acciai per lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) trovi tre bunka con nuclei diversi a confronto.
 <!-- /tx-unit -->
 <!-- tx-unit:e9b31f6d16a1208051f85b8771fae6c1d25f72cf67434564aedf7837f83a7573 -->
 ## Coltelli da verdure e generalisti cinesi
@@ -441,14 +441,14 @@ Usa l'intera lunghezza seghettata con passate brevi e controllate e mantieni la 
 <!-- tx-unit:e0939d18c0ffa5e77c1c62a121cda4a82a451fe65de56fc51fab56d6d3f26398 -->
 Per la maggior parte delle cucine, il primo coltello serio dovrebbe essere un coltello da chef, un gyuto, un santoku o una mannaia cinese la cui lunghezza e il cui movimento risultino naturali. Un coltello da pane e un piccolo utility o spelucchino coprono poi i lavori che la lama principale gestisce male. Lunghi coltelli da arrosto, da filetto, strumenti per il sezionamento del pesce e da impatto diventano utili quando questi compiti ricorrono abbastanza spesso da giustificare una geometria dedicata.
 <!-- /tx-unit -->
-<!-- tx-unit:5a9d0fe324b051e16e0695955554b337a6b4e60e56c2e06a407e9b3e2a55892f -->
-Per il personale di vendita, torna alle stesse domande: **Quali alimenti taglierà più spesso il cliente? In quali quantità? Sul tagliere o in mano? Il lavoro richiede ampio contatto, una lunga passata, flessibilità controllata, una punta precisa, continui cambi di angolo intorno all'osso o una massa sostenuta per l'impatto?** Quando il lavoro è chiaro, di solito è chiara anche la famiglia di forme corretta.
+<!-- tx-unit:1f43e1efc7e36ccc697cef80b1cdd90db3e011e11b51741993044d3011da07ae -->
+In negozio, **parti dal manico**. Chiedi al cliente se preferisce quello ottagonale asiatico o quello classico occidentale. Osserva dove appoggia spontaneamente le dita. Con la sua presa abituale, fagli confrontare un coltello più pesante e uno più leggero. Poi fagli provare un coltello con il peso spostato verso la lama e uno con il punto di equilibrio più vicino alla mano.
 <!-- /tx-unit -->
-<!-- tx-unit:44bb6c3ae6d495a4f1e98189d2abc6b524d7e7fe39ba3cf052c74259e43da628 -->
-Confronta poi l'adattamento ergonomico nella presa abituale del cliente. Il capitolo successivo spiega perché presa sul manico, presa intermedia e presa a pinza possono far percepire diversamente lo stesso coltello e perché Xinzuo offre differenti strategie di bilanciamento invece di un'unica configurazione universale.
+<!-- tx-unit:e4186fd317e8691a818fe59da210e9ae5211f714adc379a0ae7af2951217ad29 -->
+**Che cosa tagli più spesso e in quali quantità?** Chiedi al cliente se lavora sul tagliere o tiene l’alimento in mano. Scegli la forma in base al movimento. Un lungo tratto di filo piatto è utile per tritare le verdure sul tagliere. Una lama lunga permette di affettare un arrosto in una sola passata. Una lama stretta cambia direzione con facilità intorno a un’articolazione. Valuta anche se serve una lama flessibile, una punta sottile o un coltello pesante progettato per i colpi.
 <!-- /tx-unit -->
-<!-- tx-unit:cabc3c32a1bfa95374b348eda27a46167990a91b2302fd0b193731d9ce02f8fd -->
-Scegli prima il profilo e poi l'adattamento ergonomico. Acciaio, trattamento termico, costruzione, materiale del manico, aspetto e prezzo completano quindi la scelta fra i modelli che già si adattano sia al compito sia all'utilizzatore.
+<!-- tx-unit:94c0ab870962bdb4dbfbb4ece58bbdd997a43dacd484dad67beb8d7638571eb7 -->
+Individuata la forma, **confronta gli acciai**. Quanto conta per il cliente che il filo duri a lungo? Quanto tempo può dedicare all’affilatura e alla cura della lama? A questo punto consiglia il modello, tenendo conto anche del trattamento termico, della costruzione, del materiale del manico, dell’aspetto e del prezzo. Il prossimo capitolo spiega perché lo stesso coltello può sembrare diverso in mano quando si cambia presa.
 <!-- /tx-unit -->
 <!-- tx-unit:6b223784fb6fd9ca793b742b29d1f201d993026b761a076b155304a9786dfee1 -->
 Le fotografie in questo capitolo mostrano versioni Xinzuo reali delle forme discusse. Stabiliscono il profilo visibile, non ogni proprietà del coltello. Durezza, molatura, lateralità d'uso, trattamento termico, bilanciamento e capacità di lavorare l'osso devono comunque essere verificati sul modello esatto e compresi attraverso i principi dei capitoli successivi.

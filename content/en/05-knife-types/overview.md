@@ -68,11 +68,11 @@ Its main limitation is compactness: a short edge needs more strokes across a lar
   <figure><img src="../../assets/images/approved/knife-shapes/bunka.jpg" alt="Complete Xinzuo bunka"><figcaption>A Xinzuo bunka example with its characteristic angular K-tip.</figcaption></figure>
 </div>
 
-The bunka shares the santoku's compact height and board-friendly versatility but ends in an angular **K-tip**. The important feature is not simply a pointed nose: the K-tip places a fine working point low and close to the cutting line, where it is easy to see and control.
+Like the santoku, the bunka has a tall blade that works well on a board. See how the spine slopes sharply down to meet the cutting edge? This gives the bunka its distinctive **K-tip**. The fine point sits low, close to the cutting line, where you can see exactly where it enters the food.
 
 This combines **the working surface and knuckle clearance of a relatively large blade with front-end precision close to that of a utility knife**. The tip can score skin, enter a small seam, trim delicate areas, make shallow incisions and perform fine directional corrections without sacrificing the broad blade needed for normal board work.
 
-The form is especially well suited to **vegetables and fish**, including fine vegetable preparation, trimming, portioning and detail work. It also handles many boneless-meat tasks. The fine K-tip tolerates twisting, levering and hard impact less well than the fuller nose of a santoku; that is the price of added precision.
+The bunka is particularly useful for **vegetables and fish**. Try it for finely slicing a shallot or trimming a fillet. It also works well on boneless meat. The fine tip is more vulnerable to twisting, levering and impact than the fuller tip of a santoku. You can recognise a bunka by its profile, but how quickly its edge might rust depends on the steel exposed there. [Xinzuo Blade Steels](../02-steels-and-metallurgy/xinzuo-blade-steels.md) compares three bunka knives with different cores.
 
 ## Vegetable and Chinese all-purpose knives
 
@@ -317,10 +317,10 @@ Use the full serrated length with short, controlled strokes and keep the blade a
 
 For most kitchens, the first serious knife should be a chef's knife, gyuto, santoku or Chinese cleaver whose length and movement feel natural. A bread knife and a small utility or paring knife then cover jobs the main blade handles poorly. Long carving, filleting, fish-butchery and impact tools become worthwhile when those tasks occur often enough to justify dedicated geometry.
 
-For sales staff, return to the same questions: **What foods will the customer cut most often? In what quantities? On a board or in the hand? Does the work need broad contact, a long draw, controlled flexibility, a precise point, constant angle changes around bone, or supported mass for impact?** Once the work is clear, the right family of shapes is usually clear too.
+In the shop, **start with the handle**. Ask which feels better, an octagonal Asian handle or a classic Western one. Notice where the customer naturally places their fingers. With that grip, have them compare heavier and lighter knives. Then let them try a knife that carries more weight towards the blade and one that balances closer to their hand.
 
-Then compare ergonomic fit in the customer's normal grip. The next chapter explains why handle grip, intermediate grip and pinch grip can make the same knife feel different, and why Xinzuo offers different balance strategies rather than one universal setup.
+**What do you cut most often, and how much at a time?** Ask whether the customer works on a board or holds the food in their hand. Match the profile to the movement. A broad, flat edge suits chopping vegetables on a board. A long blade helps slice a roast in one stroke. A narrow blade changes direction easily around a joint. Check whether the task calls for controlled flex, a fine point or a heavier blade designed for impact.
 
-Choose the profile first and ergonomic fit second. Steel, heat treatment, construction, handle material, appearance and price then complete the choice among models that already suit both task and user.
+Once you know which shapes suit the customer, **compare steels**. How long do they want the edge to stay sharp? How much time can they spend sharpening the knife and caring for the blade? Then recommend a specific model, taking account of heat treatment, construction, handle material, appearance and price. The next chapter explains why a change of grip can make the very same knife feel different in the hand.
 
 The photographs in this chapter show real Xinzuo versions of the forms discussed. They establish the visible profile, not every property of the knife. Hardness, grind, handedness, heat treatment, balance and bone capability must still be checked on the exact model and understood through the principles in the following chapters.

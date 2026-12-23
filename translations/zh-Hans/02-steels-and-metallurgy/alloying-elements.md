@@ -1,5 +1,5 @@
 ---
-source_hash: 5f7cafce86ecf9bfca7c208c6d752b5c46eb9d6bd0616c5736ae3122c2a10f16
+source_hash: 755660e5295ed4c387fd86402337ab06568ec107c4c0c1d19d967db438021ca2
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- tx-unit:e3d5996d6f845b16ad433a9d9c0a390fb1bb81f7ae94777e2ce1d1b3538dc6b7 -->
 请始终记住三个原则：没有任何合金元素单独发挥作用；更多并不自动等于更好；成分创造可能性，而热处理与刀身几何必须把这些可能性转化为真正有用的性能。
 <!-- /tx-unit -->
-<!-- tx-unit:bb80ceffc64b2c440f4238345f71cb8170b0e605b307a1976641188625a8fd51 -->
-在 Xinzuo 使用的钢材中可以看到这些元素如何相互作用。例如，产品中有富铬钢、含钴的 10Cr15CoMoV、含铌的 14Cr14MoVNb、含氮的 14C28N、含钨的青纸二号钢（Blue Steel No. 2），以及 SRS13、M390 和 ZDP-189 等粉末冶金钢。不同的成分设计对应不同的性能取舍。
+<!-- tx-unit:e5849eee6e568a83773d08c18ef493ae5c106ad20544525f93c12f1849d457ab -->
+以 Xinzuo 选用的钢材为例。除了富铬钢，还有含钴的 10Cr15CoMoV、含铌的 14Cr14MoVNb、含氮的 14C28N 和含钨的青纸二号钢（Aogami #2）。产品中还使用了 SRS13、M390 和 ZDP-189 等粉末钢。不同的元素组合使钢材在各项性能上各有侧重。
 <!-- /tx-unit -->
 <!-- tx-unit:39c4fd2ac8732267c9cf751c44b43167aa5e8465b35edf4f7a0e925b60089764 -->
 ## 每种元素如何影响钢材
@@ -138,11 +138,11 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- tx-unit:ed608085114a62044dce5444440e3e89fe4d0b826e58890b14097d22ae434389 -->
 ## 钨：耐久碳化物与高温稳定性
 <!-- /tx-unit -->
-<!-- tx-unit:5b43ed5b1eb05550dfa51ee089c21b3b3ee4f8f6f959e96a15b94ee0451b3f91 -->
-钨会形成硬质碳化物并提高耐磨性。它常见于工具钢和传统日本青纸钢中，帮助形成坚硬、耐久的切削结构。
+<!-- tx-unit:83f4f7bacbb9d4132092ee2a9feaae78b3f63622fc9fdd1525f66ac8a709418f -->
+钨有助于形成硬质碳化物，提高耐磨性。许多工具钢和传统日本青纸钢都含有钨，青纸二号钢就是一个例子。
 <!-- /tx-unit -->
-<!-- tx-unit:f1ca45566e46bb4179285d1c73a4ac78f225be3b37fa0d6e512cae303e908d53 -->
-在厨房刀中，钨可以帮助刃口长时间保持有攻击性的切削能力。同样的耐磨性也会抵抗磨刀石，因此磨刃可能更慢，或者需要效率更高的磨料。当非常高的硬度与很薄的几何结合时，对使用技术也会提出更高要求。
+<!-- tx-unit:8b9589597b6874b36db5b0969af0382b24c28ead55ab2a5012a49c2fa9ac7360 -->
+磨刀需要多少时间，还要看碳化物的类型、大小和含量。例如，青纸二号钢既能保持细薄的刃口，用合适的水磨石也能较快磨利。使用又薄又硬的刃口时，切割动作要稳。
 <!-- /tx-unit -->
 <!-- tx-unit:41199bd5ce20c3499a21e5d30b7a3a05cb145a904059a9ea465f9f343d9bac3d -->
 钨只是合金的一部分，并不是性能优越的保证。

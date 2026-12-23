@@ -1,5 +1,5 @@
 ---
-source_hash: dc3703463ce87e20ce78463fba69367a28e488a7c0713a5e6818d50645718a7c
+source_hash: 2bd7f8e86f4c7e478aadc5eae6780515783e04b4bf01d0ba0fed6703f03c05dd
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Goed dagelijks onderhoud vertraagt corrosie en mechanische schade en zorgt ervoo
 <!-- tx-unit:a8fb29101a091a1363df8333c96de5a3c264d43226f5517bc46c57778f5a8781 -->
 ## Na elk gebruik: wassen, afspoelen en drogen
 <!-- /tx-unit -->
-<!-- tx-unit:1e7005f4a66fbf8b10718aae62951bbcc149e5eb9331e1048ef306a5be4d0e81 -->
-Was een goed keukenmes kort na gebruik met de hand. Lauw water, een mild afwasmiddel en een niet-schurende spons zijn voldoende voor normale voedselresten.
+<!-- tx-unit:1569a4d1bfc9592ee492ace52ebb8e141b82ffe786c8ec706f0d9c46f01fe6e3 -->
+**Was het mes direct na gebruik met de hand.** Met lauw water, een mild afwasmiddel en een niet-schurende spons verwijder je de meeste etensresten.
 <!-- /tx-unit -->
 <!-- tx-unit:82a1c6f247ac28cbb7fe2118daf204f4f0bbfb2518c8e65d2600767a72b1c1ba -->
 Laat het mes niet in de gootsteen weken. Dat vergroot niet alleen het risico op corrosie: een scherp lemmet dat onder troebel water verborgen ligt, is gevaarlijk voor iedereen die in de bak grijpt.
@@ -38,8 +38,8 @@ Droog het lemmet onmiddellijk met een schone doek. Beweeg van de rug in de richt
 <!-- tx-unit:ec2887c903946ba3534ae6ab6a3981b6c736591f41196187707d7f79928ff73c -->
 Een vaatwasser combineert agressief reinigingsmiddel, langdurig vocht, hitte en het risico dat het lemmet tegen bestek of een rek stoot. Herhaalde hete en natte programma's kunnen ook natuurlijk hout en bepaalde composieten of lijmverbindingen beschadigen.
 <!-- /tx-unit -->
-<!-- tx-unit:7b5fa00579fc9397c749a8a5ed920abb47b7bc199eadda140f46d2d70832a0d0 -->
-Met de hand afwassen is de veiligste algemene regel voor kwaliteitskeukenmessen, zelfs als het staal zelf zeer corrosiebestendig is.
+<!-- tx-unit:14b374896c9ed77a1a5c30c085202cb038c70bccae04c1c7d71450878faf7353 -->
+**Doe je keukenmessen nooit in de vaatwasser**, ook niet als ze goed bestand zijn tegen corrosie. Was ze een voor een met de hand en droog ze meteen af.
 <!-- /tx-unit -->
 <!-- tx-unit:b9d2f1520a900f2c1b3b9e4502429c04dbaa6449e116a34a2663e61d683fb5b4 -->
 ## Ook roestvast staal heeft onderhoud nodig
@@ -47,20 +47,30 @@ Met de hand afwassen is de veiligste algemene regel voor kwaliteitskeukenmessen,
 <!-- tx-unit:39f7eac147f59675e23193ae95e9d7dd6ca958ce441eb58679e9d59e395273c6 -->
 **Ook roestvast staal kan roesten.** Een lemmet van Duits 1.4116 is beter bestand tegen corrosie dan reactief koolstofstaal zoals Blue Steel No. 2. Zout, zure resten en langdurig contact met vocht kunnen toch vlekken of kleine putjes achterlaten. Was beide messen na het fileren van vis of het snijden van een citroen met de hand en droog ze meteen af. Vergeet de snede en de overgang van lemmet naar handgreep niet.
 <!-- /tx-unit -->
-<!-- tx-unit:182f0ffd516b595d546dc08c1c3ab713c2fb1a16c5be41d2c444ccb4f9b1320a -->
-Zie een kleine vlek als teken dat meer aandacht nodig is, niet als bewijs van ondeugdelijk staal. Maak het lemmet schoon en droog, bepaal of zout, zuur of langdurig vocht de oorzaak was en voorkom dat het opnieuw gebeurt.
+<!-- tx-unit:9cbda4669713d8069dc6586e943a84eb3922874f38e574c030fa0c45b2058bb8 -->
+Een klein vlekje zegt op zichzelf weinig over de kwaliteit van het staal. Zat er nog citroensap of zout op het lemmet? Heb je het mes opgeborgen toen het nog vochtig was? Als je de oorzaak kent, kun je nieuwe vlekken helpen voorkomen.
 <!-- /tx-unit -->
-<!-- tx-unit:038a8c9b93ae8b94670d5878dc116dac86261083c65ffb69827e4575b91f71eb -->
-## Koolstofstaal, patina en roest
+<!-- tx-unit:6b1f25a0967a4701fe155c7139a7b048f85bf67bd86ffcff0aaf0d2a53a4ec42 -->
+## Patina en mogelijke roest herkennen
 <!-- /tx-unit -->
-<!-- tx-unit:d9991cda9a6c312ca4042bd32b57ecf4ac14aeb97c6b1af78866e6995ed4fcec -->
-Reactief koolstofstaal moet sneller worden schoongemaakt en gedroogd. Normaal gebruik kan een grijze, blauwe of donkere **patina** veroorzaken: een stabiele oppervlaktereactie die bij reactief staal ontstaat. Patina is iets anders dan schadelijke oranje roest.
+<!-- tx-unit:4e835b032edae5f335f99a3001267b6fb934262bc15e99962c17e7f638fc5089 -->
+Gebruik je een mes met een kern van Blue Steel No. 2? Kijk dan eens naar het smalle strookje staal langs de snede. Hier ligt het kernstaal bloot, ook als de zijkanten van het lemmet bekleed zijn. Na verloop van tijd kan deze strook egaal grijs, blauwachtig of donkerder worden. Vaak is dat een natuurlijke **patinalaag**.
 <!-- /tx-unit -->
-<!-- tx-unit:2fdfc47dd20dba9f8276eb77b8e5522735a61e17490f44fe3441cac00866a9cf -->
-Verwijder actieve roodachtige of oranje corrosie voordat die diepere putjes vormt. Begin met de minst agressieve methode die bij de afwerking past. Een milde niet-schurende metaalreiniger of een heel fijn roestverwijderingsmiddel is op gepolijste of gedessineerde lemmeten doorgaans veiliger dan grof schuurwerk.
+<!-- tx-unit:1a1cab504bde31336ceb13325e11ec8fc012898dac43b355673fe57b5416a0d7 -->
+**Oranje of roodachtige plekjes kunnen wijzen op actieve roestvorming.** Gebruik het mes voorlopig niet meer. Was het met de hand en droog het grondig af. Blijven de plekjes zitten of twijfel je aan de oorzaak? Stuur een duidelijke foto naar de winkel of de fabrikant en vraag om advies voordat je het mes weer gebruikt.
 <!-- /tx-unit -->
-<!-- tx-unit:205b57b2a297e964df494e26fe9c5b6197881bf016680252f3ba832dd5a09a22 -->
-Diepe putcorrosie, beschadigde afwerkingen en twijfel over de juiste behandeling van een waardevol lemmet kun je beter professioneel laten behandelen dan thuis agressief wegpolijsten.
+<!-- tx-unit:29a62d0a608b2c9d28ec10b9b423f690ddf1109509ff1a8c9641c9d4778e0652 -->
+Ga niet zelf aan de slag met chemicaliën of schuurmiddelen. Die kunnen de glans of het patroon van het lemmet beschadigen. Zie je diepe putjes of een beschadigde afwerking? Laat het lemmet dan door een vakman beoordelen.
+<!-- /tx-unit -->
+<!-- tx-unit:d56465c5ee72988d8bbfb23ec7a8042ab6d46c533e4651dbc83c3998ae5ec155 -->
+### Patina en roest in beeld
+<!-- /tx-unit -->
+<!-- tx-unit:6c277ef682f411063693aa5624ad3b2328a541100beab083d6afe5fa3bac4b1b -->
+<div class="kb-comparison kb-care">
+<figure><img src="../../assets/images/approved/comparisons/care-patina.webp" alt="Grijs patina op een Opinel nr. 6 na jarenlang gebruik." /><figcaption>Grijs patina op een Opinel nr. 6 na jarenlang gebruik. <span>Gerolsteiner91 · Publiek domein</span></figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/care-rust.webp" alt="Roest op een lemmet van C75-staal. De vlekken zijn al donker en duidelijk zichtbaar." /><figcaption>Roest op een lemmet van C75-staal. De vlekken zijn al donker en duidelijk zichtbaar. <span>Pierpao · CC0</span></figcaption></figure>
+<p>Je ziet hier twee verschillende messen. Kijk hoe de vlekken over het oppervlak verdeeld zijn. De kleur alleen vertelt je te weinig over de oorzaak.</p>
+</div>
 <!-- /tx-unit -->
 <!-- tx-unit:91d44ed0486b56d90f182d339fd9eb5f4b2cba277dc0928f66bf47784bc09bd6 -->
 ## De snijplank maakt deel uit van het snedeonderhoud
@@ -186,15 +196,15 @@ Een mes dat wordt gebruikt, krijgt fijne krasjes, patina, slijtage aan het handv
 <!-- tx-unit:9e9317d922d558a3a1a4bfda4802e8b6e57834cb1f1942971fb7dbdc4595aad7 -->
 De dagelijkse routine is kort:
 <!-- /tx-unit -->
-<!-- tx-unit:2ea604dcd8422711f4e545c4eecde390f502fc4fc6da0f6c4c79cc3dfd9fcc27 -->
-1. gebruik het juiste mes en een geschikte snijplank;
-2. wrik, draai of schraap niet met de snede;
-3. was het mes kort na gebruik met de hand;
-4. spoel zout en zuren weg;
-5. droog lemmet en handvat volledig;
-6. berg de snede beschermd en droog op;
-7. controleer regelmatig;
-8. slijp wanneer de snede echt moet worden hersteld.
+<!-- tx-unit:cbcd69795b7c80b22e617e6470adf68cbd525eb9a239678287eee9d74898461d -->
+1. Kies het juiste mes en een geschikte snijplank.
+2. Draai of wrik niet met het lemmet en schraap niet met de snede over de plank.
+3. Was het mes met de hand zodra je klaar bent met snijden. Doe dit bij Blue Steel No. 2 ook als je tijdens het koken even pauzeert.
+4. Spoel zout, zure resten en afwasmiddel goed weg.
+5. Droog het handvat en het hele lemmet meteen af, ook de snede.
+6. Berg het droge mes op met de snede beschermd.
+7. Controleer het mes geregeld.
+8. Slijp het mes als de snede aan herstel toe is.
 <!-- /tx-unit -->
 <!-- tx-unit:45aa5ed00af22e89e07ea6b49a21198200a7aa6d645488586a764a30d66a6e6d -->
 Deze gewoonten kosten weinig tijd en kunnen veel werk besparen bij de volgende slijpbeurt.

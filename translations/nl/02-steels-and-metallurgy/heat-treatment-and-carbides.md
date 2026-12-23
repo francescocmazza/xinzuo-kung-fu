@@ -1,5 +1,5 @@
 ---
-source_hash: b3918f7aca5edfb44b118854c56b838dfbc5083825a4ead942f6747b88144d4c
+source_hash: a603a070630d53227acf840d168b6d924badbaae8e60e605b9cde258271ce563
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -56,8 +56,8 @@ De vergelijking is vereenvoudigd, maar laat zien waarom dezelfde chemische samen
 <!-- tx-unit:61475c15f6cf0b7d2d7831654a6b505f8bfc04387b2723f8aa1c763decbef06f -->
 **Carbiden zijn harde kristallijne verbindingen die ontstaan wanneer koolstof zich bindt aan ijzer of bepaalde legeringselementen.** Ze ontstaan op natuurlijke wijze uit de samenstelling van het staal tijdens stolling en latere verhitting en afkoeling. Het zijn geen vreemde schuurkorrels die aan het metaal worden toegevoegd.
 <!-- /tx-unit -->
-<!-- tx-unit:45372cee43ce8268921cacde66e77a9170484a803388ca39a4bc092202d9f7c9 -->
-Sommige carbiden ontstaan tijdens de staalproductie. Andere blijven onopgelost wanneer het lemmet voor het harden wordt verhit. Weer andere vormen zich later als nieuwe, vaak veel kleinere kristallen tijdens afkoelen of ontlaten. Warmtebehandeling kan dus verschillende carbidepopulaties oplossen, behouden of creëren.
+<!-- tx-unit:ceb906ac352dba18dcfe249ec43b8e8d0577ffd9027433b301153bff081121c9 -->
+Sommige carbiden ontstaan tijdens de staalproductie. Bij het verhitten van het lemmet vóór het harden lost een deel op en blijft de rest intact. Tijdens het afkoelen of ontlaten kunnen nieuwe kristallen ontstaan, vaak veel kleiner. De warmtebehandeling beïnvloedt dus de hoeveelheid, grootte en verdeling van de carbiden in het lemmet.
 <!-- /tx-unit -->
 <!-- tx-unit:129371ade326e04df7b21b0333c602ca37cef72f8ad46acbabc03d43ed29fe4d -->
 Carbiden zijn van belang omdat ze meestal veel harder zijn dan de matrix eromheen. Ze kunnen de weerstand tegen schurende slijtage verbeteren, maar beïnvloeden ook taaiheid en slijpen. Meer carbiden is niet automatisch beter. **Soort, hardheid, grootte, hoeveelheid en verdeling tellen allemaal mee.**
@@ -92,8 +92,8 @@ Tijdens **austenitiseren** wordt het staal verhit tot een temperatuurbereik waar
 <!-- tx-unit:6a875a270a9fd83b6019030111b8a372d3b614a891ef8055992005edbfbede61 -->
 Bij verhitting lossen sommige bestaande carbiden op. Hun koolstof en legeringselementen gaan dan over in het austeniet. Andere carbiden blijven als vaste deeltjes bestaan.
 <!-- /tx-unit -->
-<!-- tx-unit:cf1298a2af579193608e9da4e538eb2964274eb29fb8d4004d468f2b378245e3 -->
-Het is niet de bedoeling elk carbide op te lossen. De specialist wil de juiste hoeveelheid koolstof en legeringselementen in het austeniet krijgen en tegelijk een bruikbare carbidepopulatie en fijne korrelstructuur behouden.
+<!-- tx-unit:9356b8141794cb1352ca2c606c09b0dcd934fdd9d4ce33a37e2c8d70f877b9e2 -->
+Het doel is voldoende koolstof en legeringselementen in het austeniet op te lossen, de korrels fijn te houden en een deel van de harde carbiden te behouden die de snede slijtvast maken.
 <!-- /tx-unit -->
 <!-- tx-unit:6fdd83501de9420f572cc05c81a8facaab09b4e4822c5825d7d63ff5f6b53fa6 -->
 Te weinig temperatuur of tijd kan betekenen dat onvoldoende koolstof of legeringselementen oplossen, waardoor de uiteindelijke hardheid beperkt blijft. Te veel hitte kan juist ongewenst veel carbiden oplossen, de austenietkorrels laten groeien en zoveel koolstof en legeringselementen in oplossing brengen dat te veel restausteniet moeilijk te beheersen wordt.
@@ -267,14 +267,14 @@ Daarom kunnen twee staalsoorten met dezelfde HRC heel verschillend op een slijps
 <!-- tx-unit:03865322111c62e2f931c2d18b765e1d9a4a67bbb2caf1a6d5ff9be9c87df35a -->
 Carbiden zijn hard maar relatief bros. Ze doorbreken de doorlopende matrix en vormen grenzen waar spanning kan samenkomen.
 <!-- /tx-unit -->
-<!-- tx-unit:927967154c94744e11019516aa8f8af17ec99d92620d9f4ed3111de994eafb11 -->
-Een kleine, goed verdeelde carbidepopulatie kan nuttige slijtvastheid geven met beperkte schade aan de taaiheid. Zeer grote carbiden of een heel hoog carbidegehalte kunnen scheuren gemakkelijker laten ontstaan, vooral in een dunne snede.
+<!-- tx-unit:d5fa0f8685a6746a0d5b216c51c2a9724227d14756d6284a701799e00282c9d5 -->
+Een matige hoeveelheid fijne, gelijkmatig verdeelde carbiden kan de slijtvastheid verbeteren zonder veel verlies aan taaiheid. Bij heel grote carbiden of als ze een te groot deel van het staalvolume innemen, ontstaan makkelijker scheurtjes, vooral langs een dunne snede.
 <!-- /tx-unit -->
 <!-- tx-unit:453dc952bcccb59a3bf9e5ede0096d5627da181dc6985881b4c31d41ef95ae02 -->
 Dat is een reden waarom poedermetallurgie bij veel hooggelegeerde staalsoorten waardevol is: ze kan kleinere, gelijkmatiger verdeelde carbiden maken dan conventionele blokproductie van dezelfde samenstelling. Ze neemt het compromis niet helemaal weg. Een poederstaal met een zeer hoog carbidegehalte kan nog altijd minder taai zijn dan een staal met minder carbiden.
 <!-- /tx-unit -->
-<!-- tx-unit:ab80bd95f1529470d989e8ae6d21fdcc5858651f8f9ad95a0faa8817250cd4b2 -->
-## Waarom warmtebehandeling de carbidepopulatie verandert
+<!-- tx-unit:d44c28b8089552b5d758605e6c3e1a4e102593bce08108aa850293992d1cc81b -->
+## Hoe de warmtebehandeling de grootte en verdeling van carbiden beïnvloedt
 <!-- /tx-unit -->
 <!-- tx-unit:73ac38e6471e617bad812bdcde34a3cec42276552790f0e3fdc95449416fef3f -->
 De carbidestructuur van een afgewerkt mes is niet identiek aan die vóór het harden.
@@ -295,6 +295,6 @@ Die herverdeling beïnvloedt tegelijk verschillende eigenschappen:
 <!-- tx-unit:8dc6d1c070851e7e5075ee1ef875c95f957b46c92f5d5aa56ac910b237e9ae48 -->
 De belangrijkste volgorde is:
 <!-- /tx-unit -->
-<!-- tx-unit:1ea942de5260a680938d62d51d9952150aa8ef4dc22c850149eb2ccab01e9d97 -->
-> **Samenstelling bepaalt wat kan ontstaan. Warmtebehandeling vormt de uiteindelijke matrix en carbidepopulatie. Geometrie en slijpen bepalen hoe die interne structuur aan de snede werkt.**
+<!-- tx-unit:b7ca7d966b481db9e72e9e802358f8e551ac018344d1b55113f12788dea2cc4f -->
+> **De samenstelling van het staal bepaalt welke carbiden kunnen ontstaan. De warmtebehandeling verandert de matrix en beïnvloedt de hoeveelheid, grootte en verdeling van de carbiden. De vorm van het lemmet en de manier van slijpen beïnvloeden hoe de snede uiteindelijk snijdt.**
 <!-- /tx-unit -->

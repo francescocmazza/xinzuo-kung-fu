@@ -790,8 +790,22 @@
     renderModuleComplete();
   }
 
+  function lessonPhotos(photos = []) {
+    if (!photos.length) return "";
+    const surface = photos[0].id.startsWith("care-");
+    const layout = surface ? "surface" : photos.length === 1 ? "single" : "product";
+    return `<div class="lesson-photos lesson-photos--${layout}">${photos.map(({ id, caption }) =>
+      `<figure>
+        <img src="data/catalog-images/${encodeURIComponent(id)}.webp" alt="" decoding="async">
+        <figcaption>${escapeHtml(caption)}</figcaption>
+      </figure>`
+    ).join("")}</div>`;
+  }
+
   function renderLesson(lesson) {
     updateModulePosition();
+    const source = lesson.content.reference;
+    const href = sourceHref(lesson.source_path) + (source ? "#" + encodeURIComponent(source.anchor) : "");
     el.learningSurface.innerHTML = `
       <div class="lesson-kicker">
         <span>${escapeHtml(currentModule.title)}</span>
@@ -799,13 +813,14 @@
       </div>
       <h2>${escapeHtml(lesson.title)}</h2>
       <p class="lead">${escapeHtml(lesson.content.lead)}</p>
+      ${lessonPhotos(lesson.content.photos)}
       <ul class="learning-points">
         ${lesson.content.points.map(point => `<li>${escapeHtml(point)}</li>`).join("")}
       </ul>
       <div class="takeaway">${escapeHtml(lesson.content.takeaway)}</div>
       ${masteryHtml(lesson.concept_id)}
       <div class="source-row">
-        <a href="${sourceHref(lesson.source_path)}" target="_blank" rel="noopener">${escapeHtml(t("source"))}</a>
+        <a href="${escapeHtml(href)}" target="_blank" rel="noopener">${escapeHtml(source?.label || t("source"))}</a>
         <button id="lessonNext" class="button" type="button">${escapeHtml(t("toQuestion"))}</button>
       </div>
     `;
@@ -1006,11 +1021,11 @@
         score,
         criticalErrors
       });
-      renderMiniTestResult(test, progress.miniTests[test.id]);
+      renderMiniTestResult(test, progress.miniTests[test.id], answers);
     });
   }
 
-  function renderMiniTestResult(test, result) {
+  function renderMiniTestResult(test, result, answers) {
     updateModulePosition();
     const pct = Math.round(result.score * 100);
     el.learningSurface.innerHTML = `
@@ -1024,6 +1039,15 @@
         </div>
       </div>
       <p>${escapeHtml(t("miniIntro"))}</p>
+      ${test.questions.map(q => {
+        const ok = answers[q.id] === q.correct;
+        const answer = q.options.find(option => option.id === q.correct);
+        return `<div class="feedback ${ok ? "feedback--correct" : "feedback--wrong"}">
+          <strong>${escapeHtml(ok ? t("correct") : t("wrong"))} · ${escapeHtml(q.prompt)}</strong>
+          <div>${escapeHtml(answer.text)}</div>
+          <span>${escapeHtml(q.explanation)}</span>
+        </div>`;
+      }).join("")}
       <div class="learning-actions">
         <button id="afterMini" class="button" type="button">${escapeHtml(t("continue"))}</button>
       </div>

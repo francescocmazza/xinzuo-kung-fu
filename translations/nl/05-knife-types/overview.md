@@ -1,5 +1,5 @@
 ---
-source_hash: 2549ec4e054fa0f8255d18d4d56dddcf810f7fede744d8ebacbb0624a38b19e1
+source_hash: 10da2b2ad9ede39379410e62c591f3f42694d4e450c91b207ea0136c44e54e7e
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -91,14 +91,14 @@ De grootste beperking is het compacte formaat: een kortere snede vraagt meer bew
   <figure><img src="../../assets/images/approved/knife-shapes/bunka.jpg" alt="Complete Xinzuo bunka"><figcaption>A Xinzuo bunka example with its characteristic angular K-tip.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
-<!-- tx-unit:c1f6dfa1f964490174706ab0aa85c49418f61b55f58b2fba40d79bf995ed0a97 -->
-De bunka deelt met de santoku de compacte hoogte en veelzijdigheid op de snijplank, maar eindigt in een hoekige **K-punt**. Het gaat niet alleen om een scherpe neus. De K-punt brengt een fijne werkpunt laag en dicht bij de snijlijn, zodat die goed te zien en nauwkeurig te plaatsen is.
+<!-- tx-unit:5c6308de9f344c5ccc1e2ca646ae514b891a856f801c03bf0be63eb85afbef6c -->
+Net als de santoku heeft de bunka een hoog lemmet waarmee je prettig op een snijplank werkt. Kijk hoe de rug aan de voorkant schuin omlaag loopt naar de snede. Zo ontstaat de kenmerkende **K-punt** van de bunka. Die fijne punt ligt laag, dicht bij de snijlijn. Je kunt daardoor precies zien waar hij het voedsel raakt.
 <!-- /tx-unit -->
 <!-- tx-unit:e10dc9e9cf042224054e1471d64392e8c8491d741b7900491de6a4d62ebcd081 -->
 Daarmee combineert de bunka **het werkoppervlak en de knokkelruimte van een relatief groot lemmet met een precisie aan de voorzijde die dicht bij een universeel klein mes komt**. De punt kan schil insnijden, een kleine naad binnengaan, delicate delen bijsnijden, ondiepe inkepingen maken en kleine richtingscorrecties uitvoeren zonder het grote lemmetvlak voor normaal snijplankwerk te verliezen.
 <!-- /tx-unit -->
-<!-- tx-unit:a42e0849006ae2146df47b4973ed27b6121028532d30a891b947b9ba405d29d7 -->
-De vorm is vooral geschikt voor **groenten en vis**, waaronder nauwkeurig groentewerk, bijsnijden, portioneren en detailwerk. Veel toepassingen met vlees zonder bot gaan ook goed. De fijne K-punt verdraagt draaien, wrikken en hard contact minder goed dan de vollere santokupunt. Die beperking hoort bij de extra precisie.
+<!-- tx-unit:c9b53a3a02a027e729d96c65268bce4652c63a392cc69f844e7a16c6e5cbfb64 -->
+De bunka is bijzonder geschikt voor **groenten en vis**. Probeer er eens een sjalotje mee in dunne plakjes te snijden of een visfilet bij te werken. Ook voor vlees zonder bot is de bunka geschikt. De fijne punt is gevoeliger voor draaien, wrikken en stoten dan de bredere punt van de santoku. Aan de vorm herken je een bunka. Hoe snel de snede kan roesten, hangt af van het staal dat daar blootligt. In [De lemmetstaalsoorten van Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) vergelijken we drie bunka’s met verschillende soorten kernstaal.
 <!-- /tx-unit -->
 <!-- tx-unit:c2bc5a92b0ce3b483eb5575d1b5c1321cd3c33f760df5bcaca099e2ae3b838d8 -->
 ## Groentemessen en veelzijdige Chinese modellen
@@ -442,14 +442,14 @@ Gebruik de volledige gekartelde lengte met korte, beheerste bewegingen en houd h
 <!-- tx-unit:64fef5d6f011e73b061f7a5436ec94a89dbfeb68f4f3671aca28eec9662b4869 -->
 Voor de meeste keukens is het eerste serieuze mes een koksmes, gyuto, santoku of Chinees hakmes waarvan lengte en beweging natuurlijk aanvoelen. Een broodmes en een klein universeel mes of schilmesje vullen daarna de taken aan waar de grote snede minder geschikt voor is. Lange trancheermessen, fileermessen, visverwerkingsmessen en slagwerktuigen worden waardevol wanneer die werkzaamheden vaak genoeg terugkeren om een specifieke geometrie te rechtvaardigen.
 <!-- /tx-unit -->
-<!-- tx-unit:eea36def4b27495d1eb4e31772432d0844ce5a9438501639e2c8b719abfcddb5 -->
-Begin als verkoper opnieuw bij **voorkeur voor het handvat, natuurlijke greep en fysiek uitproberen van gewicht en balans**. Vraag daarna: **Welk voedsel snijdt de klant het vaakst? In welke hoeveelheden? Op de plank of in de hand? Vraagt het werk breed plankcontact, een lange trekbeweging, beheerste flexibiliteit, een nauwkeurige punt, voortdurend veranderende hoeken rond bot of een stevige massa voor slagen?** Als het werk duidelijk is, wordt meestal ook de juiste vormfamilie duidelijk.
+<!-- tx-unit:24afd8315656f7fc26419624e5c1ea5794ebd5474ac45fc8223452f8249fc928 -->
+Begin in de winkel **bij het handvat**. Vraag of de klant liever een achthoekig Aziatisch handvat of een klassiek westers handvat heeft. Kijk waar de klant de vingers vanzelf plaatst. Laat de klant met de eigen vertrouwde greep een zwaarder en een lichter mes vergelijken. Laat daarna het verschil voelen tussen een mes met meer gewicht naar voren en een mes met het balanspunt dichter bij de hand.
 <!-- /tx-unit -->
-<!-- tx-unit:156ee6712a99a8d90804b5a4a5b8cf1a3a35a01149224a6a8fbda49c4cf7657d -->
-Het volgende hoofdstuk gaat dieper in op ergonomie. Het verklaart waarom handvatgreep, tussengreep en pinch-grip hetzelfde mes anders kunnen laten aanvoelen en waarom Xinzuo verschillende balansstrategieën biedt in plaats van één universele indeling.
+<!-- tx-unit:2ca8d7d176cec9f9189a280419ec5222428925b8b0a2bcece12ca58b2a7e0f7b -->
+**Wat snijd je het vaakst en hoeveel tegelijk?** Vraag of de klant op een plank werkt of het voedsel in de hand houdt. Kies de vorm die bij de beweging past. Een lang, recht deel van de snede is handig om groenten op de plank te hakken. Met een lang lemmet snijd je in één haal een plak van een braadstuk. Een smal lemmet stuur je gemakkelijk om een gewricht heen. Ga ook na of er een buigzaam lemmet nodig is, een fijne punt of een zwaarder mes dat tegen klappen kan.
 <!-- /tx-unit -->
-<!-- tx-unit:4f51b10e1d55b4f84bfc6d74aaeb4a8289c9ec5a937daad0688df018b3bc1029 -->
-Pas wanneer **het mes zowel bij de hand als bij de taak past**, maken staalsoort, warmtebehandeling, constructie, handvatmateriaal, uiterlijk en prijs het kiezen van een definitief model compleet.
+<!-- tx-unit:06f06d4cf8ff4c2c7189c2bec2ea3cb9b6b29da22a5d0d86d8d0c1da7dfa4802 -->
+Als de vorm vaststaat, **vergelijk dan de staalsoorten**. Hoe belangrijk vindt de klant het dat de snede lang scherp blijft? Hoeveel tijd wil de klant besteden aan slijpen en onderhoud? Adviseer vervolgens een model en houd ook rekening met de warmtebehandeling, de constructie, het materiaal van het handvat, het uiterlijk en de prijs. Het volgende hoofdstuk legt uit waarom hetzelfde mes anders aanvoelt als je het anders vasthoudt.
 <!-- /tx-unit -->
 <!-- tx-unit:e9b4330f239c14488b1be1eee3e3b26019f9a2423aae64e71bac051a6f25264c -->
 De foto's in dit hoofdstuk tonen echte Xinzuo-uitvoeringen van de besproken vormen. Ze bevestigen het zichtbare profiel, niet iedere andere eigenschap. Hardheid, slijpgeometrie, handvoorkeur, warmtebehandeling, balans en geschiktheid voor bot moeten nog steeds bij het exacte model worden gecontroleerd.

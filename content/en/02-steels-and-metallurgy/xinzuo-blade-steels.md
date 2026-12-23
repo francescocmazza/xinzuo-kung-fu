@@ -14,7 +14,7 @@ Xinzuo uses many blade steels because different knives, users and tasks need dif
 
 No steel maximizes every desirable property. A fine slicer, general chef's knife and heavy chopper need different balances. The useful question is not which steel ranks highest, but which balance of properties best fits the intended work and user.
 
-To make the comparison meaningful, the descriptions below consider the steels **all else being equal**: with appropriate heat treatment and broadly comparable blade and edge geometry. Heat treatment and geometry matter for every steel, not only for selected grades. Those universal factors are explained elsewhere in this guide and are not repeated here as caveats under individual steels. This chapter focuses on the metallurgical character and practical trade-offs of the steels themselves.
+To compare steels, picture two knives with a similar blade thickness and edge angle, each heat-treated for its particular steel. Even with the same steel, changing those dimensions or the heat treatment can alter how a knife cuts and how long it stays sharp.
 
 Xinzuo's materials work begins before steel reaches the knife factory. Alongside established grades from specialist producers, the company develops proprietary alloy formulations with steelmakers, metallurgical specialists and academic research partners. Rather than limiting product development to selecting an existing commercial grade, this makes alloy design and steel-production targets part of the same development process as heat treatment, blade design and the performance sought in the finished knife. The proprietary 14Cr14MoVNb powder steel is the clearest example of this approach.
 
@@ -37,13 +37,19 @@ Xinzuo's materials work begins before steel reaches the knife factory. Alongside
 
 Consider two different questions when comparing these steels. **Wear resistance** affects how quickly the edge wears as you cut. **Corrosion resistance** affects how readily the steel reacts to moisture, salt and food acids. A blade that stays sharp for a long time can still rust. Even the German DIN 1.4116 and Sandvik 14C28N stainless steels need hand washing and prompt drying. Two blades of similar hardness may also feel very different on a sharpening stone.
 
+**Do all high-carbon steels rust easily?** Blue Steel No. 2, 10Cr15CoMoV and M390 are all high in carbon. After slicing a lemon, you may see spots much sooner on the exposed edge of Blue Steel No. 2. The other two generally resist corrosion better. The full alloy composition and heat treatment determine how much chromium remains available to form a protective surface film.
+
 ## Premium powder-metallurgy steels
 
 ### ZDP-189: maximum hardness and long edge life
 
 ZDP-189 is among the hardest steels in the range. At 65-67 HRC, it strongly resists edge deformation and can keep cutting for a very long time. Its performance comes from hardness and wear resistance together, not HRC alone.
 
-The same properties reduce its tolerance for misuse. High hardness and a large carbide population slow sharpening, while a very thin edge tolerates lateral loads poorly. ZDP-189 is for controlled cutting, not twisting through hard food, levering, striking bone or general abuse.
+Its high hardness and large amount of hard carbides slow sharpening. A thin edge can chip under sideways pressure. Use smooth slicing strokes. If the blade sticks, ease it back along the cut. Avoid twisting, prying or striking bones.
+
+**Why can ZDP-189 rust even with 20% chromium?** The nominal composition is about 3% carbon and 20% chromium by mass. Much of the chromium combines with carbon to form hard particles called carbides. They slow edge wear, but the chromium bound in them cannot help form the protective film.
+
+In the ZDP-189 sample he tested, metallurgist Larrin Thomas measured **8.6% chromium in solution** in the steel matrix, the metal surrounding the carbides. That figure describes his sample. Heat treatment can change the amount in solution. After cutting salty or acidic food, wash the blade by hand and dry it immediately, right to the edge.
 
 ### SRS13: premium performance without ZDP-189's extreme hardness
 
@@ -55,9 +61,9 @@ SRS13 suits cooks who want a fine edge that keeps cutting for a long time at a l
 
 Böhler produces M390 in Austria using powder metallurgy. It combines **very high wear resistance with strong corrosion resistance**. A cook who spends a long time slicing may appreciate how slowly the edge wears. After cutting, wash and dry the blade promptly. Even a steel with good corrosion resistance can rust if salt and moisture remain on its surface.
 
-Its toughness is more modest. Böhler describes both its toughness and **ductility—the ability to deform before breaking—as good**, while independent knife-scale impact testing places optimized M390 on the lower-toughness side of the knife-steel spectrum. This does not make M390 fragile in normal kitchen use; it means its strongest reasons for selection are wear resistance, corrosion resistance and retention rather than exceptional toughness.
+Böhler rates the steel’s toughness and **ductility** (how far it can deform before breaking) as good. In independent impact tests on knife steels, optimized M390 ranked below many other grades for toughness. For the cook, a thin M390 edge works well for slicing, but twisting the blade in hard food can chip it.
 
-Its carbide population also resists ordinary abrasives. Hard ceramic, diamond or **cubic boron nitride (CBN)** abrasives can make sharpening much more efficient. CBN is an extremely hard synthetic abrasive used for difficult-to-abrade steels.
+Ordinary sharpening stones work slowly on M390’s hard carbides. Hard ceramic, diamond or **cubic boron nitride (CBN)** abrasives can save time. CBN is an extremely hard synthetic abrasive.
 
 ### 14Cr14MoVNb: Xinzuo's proprietary powder-metallurgy steel
 
@@ -71,13 +77,13 @@ The result is a high-retention option aimed at a broader balance than a maximum-
 
 ## Reactive carbon steel and versatile kitchen knife steels
 
-### Blue Steel No. 2: high hardness, responsive sharpening
+### Blue Steel No. 2 takes a fine edge quickly on a water stone
 
 Blue Steel No. 2, also known as Aogami #2, is a high-carbon steel with added tungsten. Xinzuo specifies it at 62-64 HRC. It can take a very fine edge, and the tungsten contributes to wear resistance. It contains little chromium, so the exposed edge can rust quickly even when the sides of the blade are clad.
 
 Blue #2 can respond quickly to suitable water stones despite its hardness. Many experienced sharpeners find it easier to restore the edge and remove the burr on Blue #2 than on steels with lower HRC ratings but higher resistance to abrasion.
 
-If you slice a lemon, hand wash and dry the entire blade immediately, including the edge. Lemon juice left on the steel can cause marks before you finish preparing the meal. An even grey, blue or dark **patina** may develop with use. Orange spots can indicate active rust and need attention.
+After slicing a lemon, immediately hand wash and dry the entire blade, including the edge. Lemon juice can leave marks before you finish preparing the meal. An even grey, blue or dark **patina** may form with use. Orange spots may indicate active rust. Stop using the knife, wash and dry it, and ask the seller for advice if the spots remain.
 
 ### 10Cr15CoMoV: the long-standing Xinzuo all-round reference
 
@@ -87,7 +93,7 @@ Xinzuo uses conventionally produced 10Cr15CoMoV for thin kitchen edges, includin
 
 In Xinzuo's internal comparative tests, 10Cr15CoMoV showed good corrosion resistance. That gives the cook some margin during ordinary food preparation. Salt, moisture and acidic residues can still attack the exposed edge, so hand wash and dry the blade after use.
 
-The design target is balance rather than maximizing one isolated laboratory category: strong everyday performance without concentrating the steel around one extreme property.
+If you use one knife for most of your daily preparation and sharpen it yourself, this balance makes 10Cr15CoMoV a practical choice.
 
 ### 12Cr18MoV: the newer everyday-use formulation
 
@@ -169,15 +175,15 @@ Its carbides are generally coarser than those of newer powder steels. At Xinzuo'
 
 Think of it as an established practical steel rather than a steel selected for maximum performance. It trades some fine-edge retention and high-performance potential for accessibility and predictable service.
 
-### DIN 1.4116: where its forgiveness comes from
+### DIN 1.4116 and everyday use
 
 Xinzuo specifies German DIN 1.4116 stainless steel at 56-58 HRC in series such as B13S and B35. It combines **corrosion resistance and toughness**. It suits cooks who value a robust edge and frequent use more than the longest possible interval between sharpenings. Even this steel can rust when left wet, especially in the presence of salt. After filleting a fish, for example, hand wash the blade and dry it straight away.
 
-Moderate hardness can make material removal easier than on a very wear-resistant powder steel, but it does not guarantee easy sharpening. Carbide structure and burr behaviour also matter. DIN 1.4116 can form a persistent burr and may feel less clean on a water stone than the harder but comparatively fine Blue Steel No. 2.
+With an ordinary stone, you can usually remove metal from DIN 1.4116 faster than from a highly wear-resistant powder steel. As you sharpen, a thin lip of metal may fold over the edge. This is the **burr**.
 
-A better description is **forgiving in use and generally maintainable with ordinary abrasives, but not automatically the easiest steel to apex and deburr**. It usually needs maintenance sooner than harder high-retention steels but offers more margin against chipping and misuse.
+On DIN 1.4116, removing that burr can take longer than forming the edge. Even the harder Blue Steel No. 2 can be easier to deburr on a suitable water stone.
 
-Hardness alone is therefore an unreliable guide to sharpening behaviour.
+DIN 1.4116 generally withstands small mistakes in use better than a very hard, thin edge. When estimating sharpening time, consider both how quickly you can form the edge and how easily you can remove the burr.
 
 ## Layered constructions are not separate “sharpness levels”
 
@@ -187,10 +193,43 @@ In a clad blade, the core steel reaches the cutting edge. Layer count alone tell
 
 Full-Damascus constructions differ because alternating materials can continue through the edge and affect wear there. [Differential Wear in Full-Damascus Blades](../03-blade-construction/self-sharpening-full-damascus.md) explains when differential wear can develop and why it must be verified on the finished layered material. It does not mean normal sharpening becomes unnecessary.
 
-## Understanding the Xinzuo steel range
+## Three Bunka knives, three steels
 
-Xinzuo uses ZDP-189, SRS13, M390 and 14Cr14MoVNb for long edge life, with different balances of hardness, carbide content and toughness. Blue Steel No. 2 takes a fine edge, responds well to water stones and needs particular care to prevent rust. VG10 is a useful external benchmark when comparing the everyday performance of 10Cr15CoMoV, 12Cr18MoV and AUS-10. Sandvik 14C28N, 440C and DIN 1.4116 offer further choices for cooks who value straightforward maintenance.
+<div class="kb-comparison">
+<p>You chose a Bunka so you could score a shallot skin with the tip and slice the shallot with the taller part of the blade. Which of these three would suit you? Think about how you look after the edge.</p>
+<figure><img src="../../assets/images/approved/comparisons/PM8B-QF.webp" alt="PM8B-QF · Blue Steel No. 2" /><figcaption><strong>PM8B-QF · Blue Steel No. 2</strong> You can sharpen this steel to a very fine edge on water stones. Pausing after slicing a lemon? Wash and dry the blade immediately. The edge can rust quickly.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-QF.webp" alt="X08E-QF · 12Cr18MoV" /><figcaption><strong>X08E-QF · 12Cr18MoV</strong> If you often switch between ingredients, this edge resists acidic residue better than Blue Steel No. 2. Still wash and dry it straight away.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X09-QF.webp" alt="X09-QF · ZDP-189" /><figcaption><strong>X09-QF · ZDP-189</strong> The edge resists wear over long slicing sessions. Avoid twisting the blade in food and allow more time to resharpen it. This steel can rust too.</figcaption></figure>
+<p class="kb-note">Blade lengths and geometry vary among these Bunka knives. Photos are not to scale.</p>
+</div>
 
-Do not choose a steel only because it ranks highest in a comparison table. Choose the Xinzuo steel whose balance of edge retention, toughness, corrosion resistance, maintenance needs and sharpening response best fits the work and the user.
+## One steel, three cutting motions
+
+<div class="kb-comparison">
+<p>All three X08E knives have a 12Cr18MoV core. Imagine slicing a leek. Follow the curve of each edge and think about how you move your hand over the board.</p>
+<figure><img src="../../assets/images/approved/comparisons/X08E-CS.webp" alt="X08E-CS · Chef’s knife" /><figcaption><strong>X08E-CS · Chef’s knife</strong> Push forwards and down. The curved edge enters the leek progressively. The long blade also gives you room to slice larger ingredients.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-RS.webp" alt="X08E-RS · Santoku" /><figcaption><strong>X08E-RS · Santoku</strong> This compact blade leaves room for your knuckles. The relatively straight section near the handle suits short push cuts.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-XC.webp" alt="X08E-XC · Nakiri" /><figcaption><strong>X08E-XC · Nakiri</strong> A long section of the nearly straight edge meets the board. A near-vertical cut separates the rings cleanly without leaving fibres joined at the bottom.</figcaption></figure>
+<p class="kb-note">The shape guides the motion. The steel at the edge helps determine how often you need to sharpen it.</p>
+</div>
+
+## Choosing a steel for the way you cook
+
+Once you have found a comfortable grip and a blade shape that suits the foods you cut, consider how often you want to sharpen your knife and how you care for it between cuts. The table includes VG10 as an external reference. Check the specifications of the exact model before choosing.
+
+| Steel | Why choose it? | What to keep in mind |
+|---|---|---|
+| DIN 1.4116 | A robust edge for frequent use | Touch up the edge regularly. It can still rust if left wet. |
+| 440C | Good wear resistance at an accessible price | At 56–58 HRC a fine edge needs more frequent care than on many harder powder steels. |
+| Sandvik 14C28N | Easy to sharpen at home, with good corrosion resistance | Expect to sharpen sooner than with M390. |
+| 10Cr15CoMoV | A fine edge that lasts and is easy to restore | Remove salt and acidic juices from the exposed edge straight away. |
+| 12Cr18MoV | Versatile, with better corrosion resistance than Blue #2 | Wash and dry promptly even on blades with decorative cladding. |
+| AUS-10 | Good edge retention with manageable sharpening effort | The edge generally wears faster than on a highly wear-resistant steel such as M390. |
+| Blue Steel No. 2 | A very fine edge that responds quickly to water stones | It can rust quickly. Wash and dry even during a break in food preparation. |
+| 14Cr14MoVNb | A stable edge that holds up well to repeated slicing | Allow more time for sharpening than with less wear-resistant grades. |
+| SRS13 | A fine edge that stays sharp through long sessions | Use a suitable abrasive and allow time to restore a dull edge. |
+| Böhler M390 | Very high wear resistance and good corrosion resistance | Sharpening takes effort. Diamond abrasives can save time. |
+| ZDP-189 | Exceptionally long edge life for controlled slicing | Avoid twisting. Wash and dry immediately. Sharpening takes time. |
+| VG10 (benchmark) | A Japanese reference for edge retention, corrosion resistance and sharpening | Similar performance does not establish that a blade contains Takefu VG10. |
 
 *Source note: Xinzuo steel names, published hardness ranges, series use and company-specific positioning are based on Xinzuo product information and current internal product-development information. The specification of the individual model takes precedence. M390 property descriptions were cross-checked against Böhler M390 MICROCLEAN technical data and independent knife-steel toughness testing by Larrin Thomas. AUS-10 origin and intended blade use were cross-checked against Aichi Steel's cutlery-steel information. VG10 composition and manufacturer properties were cross-checked against Takefu Special Steel's published VG10 data. The statement about the current unavailability of genuine Takefu VG10 in China for knife production reflects current Xinzuo procurement information. Statements about Xinzuo's proprietary alloy development, the development of 14Cr14MoVNb with industrial and academic metallurgy partners, the approximate 2024 introduction and internal positioning of 12Cr18MoV, and Xinzuo's 10Cr15CoMoV corrosion testing are based on current Xinzuo internal product-development information.*

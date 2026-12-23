@@ -62,6 +62,8 @@ All bibliographic, technical and historical sources cited throughout the book ar
 - [Knife Steel Nerds, Cryogenic Processing of Steel Part 1](https://knifesteelnerds.com/2018/12/03/cryogenic-part1/)
 - [Knife Steel Nerds, M390 vs 20CV vs 204P](https://knifesteelnerds.com/2020/03/30/m390-vs-20cv-vs-204p-3rd-generation-powder-metallurgy-technology/)
 - [William Lox, "Bintie: The Wootz Steel in Ancient China," *Indian Journal of History of Science* 44.3 (2009)](https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol44_3_2_WLox.pdf)
+- [ZDP189 — Premium Knife Blade Steel (Hitachi Metals)](https://knifesteelnerds.com/wp-content/uploads/2019/12/ZDP189_eng.pdf)
+- [Larrin Thomas, Corrosion Resistance vs Hardness in Knife Steels, Knife Steel Nerds (2025)](https://knifesteelnerds.com/2025/07/14/corrosion-resistance-vs-hardness-in-knife-steels/)
 <!-- /bibliography-source -->
 
 <!-- bibliography-source: 02-steels-and-metallurgy/xinzuo-handle-materials.md -->

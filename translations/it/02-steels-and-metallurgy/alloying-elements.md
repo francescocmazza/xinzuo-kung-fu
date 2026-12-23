@@ -1,5 +1,5 @@
 ---
-source_hash: 5c0be1505dcaeb4b4383e8822528c3dcf28b5690ce8b2824123aa6630086bb05
+source_hash: acc93a9f36cd9e24b00feeaa1b9ba4e2fcf2acf7a21938f344f622612f1f61c1
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Due coltelli realizzati nominalmente con lo stesso acciaio possono quindi compor
 <!-- tx-unit:2d63730d2e528930ffb5144251f1d36a02145966de21becd769d8ce9a3b0ceb0 -->
 Tieni a mente tre principi: nessun elemento di lega agisce da solo; una quantità maggiore non è automaticamente migliore; e la composizione crea possibilità che il trattamento termico e la geometria della lama devono trasformare in prestazioni utili.
 <!-- /tx-unit -->
-<!-- tx-unit:4022d2e0b2b3555eb0fbccb1b64df7c96008b6e7076cba1ab1b9b790417f1c28 -->
-La gamma Xinzuo rende concrete queste interazioni. Comprende acciai ricchi di cromo, 10Cr15CoMoV contenente cobalto, 14Cr14MoVNb contenente niobio, 14C28N legato con azoto, Blue Steel No. 2 contenente tungsteno e acciai da metallurgia delle polveri come SRS13, M390 e ZDP-189. Ognuno rappresenta una diversa composizione metallurgica progettata per un diverso equilibrio di proprietà.
+<!-- tx-unit:3f88f639d087dfd7f8782455ae5abe31c18bf4b3b43e6e559c6e98b6863f4185 -->
+Osserva gli acciai usati da Xinzuo. Accanto alle leghe ricche di cromo trovi il 10Cr15CoMoV con cobalto, il 14Cr14MoVNb con niobio, il 14C28N con azoto e l’Acciaio Blu n. 2 (Aogami #2) con tungsteno. La gamma comprende anche acciai da metallurgia delle polveri come SRS13, M390 e ZDP-189. Ogni combinazione di elementi dà all’acciaio un diverso equilibrio di proprietà.
 <!-- /tx-unit -->
 <!-- tx-unit:b3a5f23d88ecbde1a49dfe99e55ed0a4f6d60b68d19fcf31926d08e6b04dc957 -->
 ## Come ogni elemento influenza l'acciaio
@@ -138,11 +138,11 @@ Negli acciai per coltelli, il vanadio conta soprattutto per il controllo microst
 <!-- tx-unit:5aa2de8a7b7755d218297fee00e07b4688ce9159f427f7bec4ccf99842b456ea -->
 ## Tungsteno: carburi durevoli e stabilità ad alta temperatura
 <!-- /tx-unit -->
-<!-- tx-unit:9537e35303c294fa87eb0746ec2abcae47218071dbf584f60cd1a3542cf5e465 -->
-Il tungsteno forma carburi duri e aumenta la resistenza all'usura. È comune negli acciai per utensili e nei tradizionali acciai giapponesi Blue Paper, nei quali contribuisce a una struttura di taglio dura e durevole.
+<!-- tx-unit:4c595b2fc956fa959be8e4f2bbec39b91b42a7f26458cbf552332162013d6be8 -->
+Il tungsteno contribuisce alla formazione di carburi duri che aumentano la resistenza all’usura. È presente in molti acciai per utensili e nei tradizionali acciai giapponesi della famiglia Aogami, tra cui l’Acciaio Blu n. 2.
 <!-- /tx-unit -->
-<!-- tx-unit:aea3111a296460a4feec6927b1cec0fc9442d478356792a087f8ef314ae19f51 -->
-In un coltello da cucina, il tungsteno può aiutare a mantenere a lungo un filo aggressivo. La stessa resistenza all'usura oppone resistenza anche alla pietra per affilatura, quindi l'affilatura può richiedere più tempo o abrasivi più efficienti. Una durezza molto elevata abbinata a una geometria sottile richiede una tecnica attenta.
+<!-- tx-unit:ea6a1ec3660b8ae9b5b3c71404722152b7d83305791bf977ffe64e46dd4d84f4 -->
+Il tempo necessario per affilare la lama dipende anche dal tipo, dalle dimensioni e dalla quantità dei carburi. L’Acciaio Blu n. 2, per esempio, può mantenere un filo sottile e al tempo stesso affilarsi rapidamente su una pietra ad acqua adatta. Un filo sottile e molto duro richiede una tecnica di taglio attenta.
 <!-- /tx-unit -->
 <!-- tx-unit:6981940aa4fa0435450ad79023e616ad9177fef13ffe3302fdc84510a32e47a6 -->
 Il tungsteno è una parte della lega, non una garanzia di superiorità.

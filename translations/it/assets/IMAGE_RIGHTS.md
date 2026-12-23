@@ -1,5 +1,5 @@
 ---
-source_hash: a9f18bcb439873c5961be32ab832fd4290604183415b8113a2086f96ebf6fdad
+source_hash: 30e89426d1097c5c0ce03a6e5a4e88a5b235e24269650283fa1aa47e77bf53cc
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -31,6 +31,19 @@ L'immagine priva di testo `images/approved/iron-carbon-interstitial-matrix.webp`
 <!-- /tx-unit -->
 <!-- tx-unit:7d0b3c86afa72008e295befee4c34278fbd15b76bc7ae4e9fc5509aff82a69b4 -->
 Il file privo di testo `diagrams/m4-heat-treatment-language-neutral.svg` è un diagramma originale del progetto creato per il capitolo sulla metallurgia. Non contiene intenzionalmente etichette specifiche di una lingua: condizione iniziale, austenitizzazione, fase generica di tempra/raffreddamento, microstrutture di rinvenimento e andamento semplificato della temperatura sono spiegati nel normale testo del documento, così che ogni edizione linguistica possa tradurne la didascalia senza modificare l'illustrazione. Il simbolo di raffreddamento è volutamente generico e non specifica una tempra in acqua, olio, gas o fra piastre.
+<!-- /tx-unit -->
+<!-- tx-unit:751b338ac0c9e9b20257e9bd47a95a5926291620fe0bfb6e46cdd7d8e12dce2a -->
+## Fotografie per i confronti e la manutenzione
+<!-- /tx-unit -->
+<!-- tx-unit:a80489c4c520ed02bab1ea2804a78d836a859468871a458be81e6146838031fa -->
+Le sei foto dei profili in `images/approved/comparisons/` provengono dal catalogo Xinzuo. Ogni file riporta il codice del modello. Le immagini sono state ruotate e i margini bianchi adattati lasciando visibili l’intero filo, la punta e il manico. Si applicano le condizioni del catalogo riportate sotto.
+<!-- /tx-unit -->
+<!-- tx-unit:ff52a5418c145e6cf6f03329cf7e8f4c220d3b25a85bd7b0c615edd1774ecc6a -->
+- `care-patina.webp` · [Opinel-patina.JPG](https://commons.wikimedia.org/wiki/File:Opinel-patina.JPG) · Gerolsteiner91 · Pubblico dominio
+- `care-rust.webp` · [Never forget to wash and dry a High carbon steel knife.jpg](https://commons.wikimedia.org/wiki/File:Never_forget_to_wash_and_dry_a_High_carbon_steel_knife.jpg) · Pierpao · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+<!-- /tx-unit -->
+<!-- tx-unit:16435636f6599903f5f446f272cd740d2cae56a702491bf7b831605e6b4f432f -->
+La seconda fotografia è stata ruotata. Entrambe sono state convertite in WebP.
 <!-- /tx-unit -->
 <!-- tx-unit:8fa30735b310e63b38bbe4b94bc531df02c4b0e5d4841962a8d41d8a93b0e6e4 -->
 ## Immagini di catalogo e di prodotto Xinzuo

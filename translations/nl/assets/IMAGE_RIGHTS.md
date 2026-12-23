@@ -1,5 +1,5 @@
 ---
-source_hash: a4a79eeff5d0e9eca8f9bd61bb90a3be0a3c85beb3c69a47165a2b94eb4e24e7
+source_hash: 42b4922d52a70671b4fdd459d06f4e37d8c6a11f4cefd8e35d025a8e7878b38d
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -31,6 +31,19 @@ De tekstloze afbeelding `images/approved/iron-carbon-interstitial-matrix.webp` i
 <!-- /tx-unit -->
 <!-- tx-unit:8655dff8c7b8476101e02a7cbfd21152e78a5126bec359be53f512633a883751 -->
 Het tekstloze bestand `diagrams/m4-heat-treatment-language-neutral.svg` is een oorspronkelijk projectdiagram voor het hoofdstuk over metallurgie. Het bevat bewust geen taalspecifieke labels. De uitgangstoestand, austenitisering, algemene afschrik-/koelfase, ontlaatstructuren en vereenvoudigde temperatuurgeschiedenis worden in gewone documenttekst uitgelegd, zodat elke taaleditie het onderschrift kan vertalen zonder de tekening aan te passen. Het koelsymbool is bewust algemeen en schrijft geen afschrikken met water, olie, gas of platen voor.
+<!-- /tx-unit -->
+<!-- tx-unit:78abb0b3956644921207ca887decffb827dd094c02deb60ae0e23e8fa2f0c0ba -->
+## Foto’s bij de vergelijkingen en het onderhoud
+<!-- /tx-unit -->
+<!-- tx-unit:75eca672f1d31b75b5351c4db2e138f50a90643f104b0034318263e5e4a83f8a -->
+De zes profielfoto’s in `images/approved/comparisons/` komen uit de Xinzuo-catalogus. De bestandsnaam geeft de modelcode aan. De foto’s zijn gedraaid en de witte randen aangepast. Snede, punt en handgreep zijn volledig zichtbaar. De onderstaande catalogusvoorwaarden gelden.
+<!-- /tx-unit -->
+<!-- tx-unit:18af17705946e170aa294ea1eea7a73f8b027ab539fb0e6441a627db1d16dff5 -->
+- `care-patina.webp` · [Opinel-patina.JPG](https://commons.wikimedia.org/wiki/File:Opinel-patina.JPG) · Gerolsteiner91 · Publiek domein
+- `care-rust.webp` · [Never forget to wash and dry a High carbon steel knife.jpg](https://commons.wikimedia.org/wiki/File:Never_forget_to_wash_and_dry_a_High_carbon_steel_knife.jpg) · Pierpao · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+<!-- /tx-unit -->
+<!-- tx-unit:122082a7fd5fc7afd7932f72c41394003e881a26290cee34215bc17ab6d5fec6 -->
+De tweede foto is gedraaid. Beide foto’s zijn omgezet naar WebP.
 <!-- /tx-unit -->
 <!-- tx-unit:7bf3e89c630ae3306f2ae40ff521b1408489b94e059421f7efe27d14d673c5bb -->
 ## Xinzuo-catalogus- en productafbeeldingen

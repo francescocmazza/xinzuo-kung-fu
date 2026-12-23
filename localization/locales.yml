@@ -18,6 +18,13 @@ locales:
     direction: ltr
     deploy: true
     mkdocs_language: it
+    toc_title: Indice
+    nav_groups:
+      Understand the Knife: Conoscere il coltello
+      Use the Knife: Usare il coltello
+      Understand the Material: Conoscere i materiali
+      Protect the Knife: Prendersi cura del coltello
+      Restore the Edge: Ripristinare il filo
     translation_guidance: >-
       Write polished native Italian editorial prose, not translated-sounding Italian.
       Prefer terminology actually used in Italian professional cooking, cutlery,
@@ -80,6 +87,13 @@ locales:
     direction: ltr
     deploy: true
     mkdocs_language: fr
+    toc_title: Sommaire
+    nav_groups:
+      Understand the Knife: Comprendre le couteau
+      Use the Knife: Utiliser le couteau
+      Understand the Material: Comprendre les matériaux
+      Protect the Knife: Entretenir le couteau
+      Restore the Edge: Restaurer le fil
     translation_guidance: >-
       Write elegant, idiomatic French for a general readership interested in
       kitchen knives, cooking, sharpening and metallurgy. Preserve distinctions
@@ -110,6 +124,13 @@ locales:
     direction: ltr
     deploy: true
     mkdocs_language: zh
+    toc_title: 目录
+    nav_groups:
+      Understand the Knife: 认识厨刀
+      Use the Knife: 使用厨刀
+      Understand the Material: 认识材料
+      Protect the Knife: 厨刀保养
+      Restore the Edge: 恢复刀刃的锋利度
     specialist_review_required: true
     translation_guidance: >-
       Write natural professional Simplified Chinese for readers of technical culinary
@@ -151,6 +172,13 @@ locales:
     direction: ltr
     deploy: true
     mkdocs_language: nl
+    toc_title: Inhoud
+    nav_groups:
+      Understand the Knife: Het mes leren kennen
+      Use the Knife: Het mes gebruiken
+      Understand the Material: De materialen begrijpen
+      Protect the Knife: Het mes onderhouden
+      Restore the Edge: De snede herstellen
     translation_guidance: >-
       Write polished, natural Dutch editorial prose for readers interested in
       professional cooking, kitchen knives, sharpening and metallurgy. Prefer

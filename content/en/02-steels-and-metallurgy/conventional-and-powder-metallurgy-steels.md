@@ -51,7 +51,7 @@ Instead of letting the whole melt freeze as one large ingot, high-pressure inert
 
 Because the droplets freeze quickly, alloying elements have much less time and distance to separate and carbides have much less opportunity to grow. Each tiny particle therefore begins from an extremely small solidification volume with a **very fine and highly uniform internal structure**.
 
-This is one of the fundamental advantages of powder metallurgy. Even before asking whether the alloy itself is more or less suitable for a particular knife, the process starts from a structural scale that is extraordinarily fine and controlled compared with conventional large-ingot solidification. Chemical segregation is greatly reduced, carbide populations can be distributed much more evenly and large local variations are much easier to suppress.
+This is a key advantage of powder metallurgy. Compared with solidifying the same alloy in a large ingot, this process reduces local differences in composition, known as chemical segregation. The carbides can stay smaller and spread more evenly throughout the steel.
 
 The powder is then sealed and consolidated under very high temperature and pressure, commonly by **hot isostatic pressing, or HIP**. *Isostatic* means pressure is applied from all directions. The powder particles bond into a fully dense solid block of steel, which can then be forged and rolled into normal steel stock.
 

@@ -1,7 +1,7 @@
 // Reviewed Academy certification banks for Base, Intermediate and Advanced.
 // Every final assessment covers 27 level-specific concepts. Correct answers stay server-side;
 // the Worker shuffles option order on delivery to avoid positional shortcuts.
-export const BASE_CERTIFICATION_VERSION = "base-final-2026-12-v4";
+export const BASE_CERTIFICATION_VERSION = "base-final-2026-12-v5";
 
 export const BASE_CERTIFICATION_BANK = [
   {
@@ -46,11 +46,11 @@ export const BASE_CERTIFICATION_BANK = [
   },
   {
     id:"cert-base-005", conceptId:"steel-performance.hardness-toughness.base", critical:false,
-    prompt:{en:"Which property most directly resists cracking and fracture?",it:"Quale proprietà resiste più direttamente a criccatura e frattura?"},
+    prompt:{en:"Which property helps a thin edge resist chipping?",it:"Quale proprietà aiuta un filo sottile a resistere alle scheggiature?"},
     options:[
       {id:"a",en:"Hardness",it:"Durezza"},
       {id:"b",en:"Toughness",it:"Tenacità"},
-      {id:"c",en:"Wear resistance",it:"Resistenza all'usura"},
+      {id:"c",en:"Abrasion resistance",it:"Resistenza all’usura"},
       {id:"d",en:"Corrosion resistance",it:"Resistenza alla corrosione"}
     ], correct:"b"
   },
@@ -66,12 +66,12 @@ export const BASE_CERTIFICATION_BANK = [
   },
   {
     id:"cert-base-007", conceptId:"metallurgy.alloying.base", critical:false,
-    prompt:{en:"In German 1.4116 steel, which element forms the protective oxide layer that slows corrosion?",it:"Nell’acciaio tedesco 1.4116, quale elemento forma lo strato di ossido protettivo che rallenta la corrosione?"},
+    prompt:{en:"Blue #2 and 10Cr15CoMoV are both high-carbon steels. What helps explain their different resistance to rust?",it:"L’Acciaio Blu n. 2 e il 10Cr15CoMoV hanno entrambi molto carbonio. Cosa contribuisce a spiegare la loro diversa resistenza alla ruggine?"},
     options:[
-      {id:"a",en:"Chromium",it:"Cromo"},
-      {id:"b",en:"Carbon",it:"Carbonio"},
-      {id:"c",en:"Vanadium",it:"Vanadio"},
-      {id:"d",en:"Manganese",it:"Manganese"}
+      {id:"a",en:"The amount of chromium available to protect the surface",it:"La quantità di cromo disponibile per proteggere la superficie"},
+      {id:"b",en:"The angle used to sharpen the cutting edge",it:"L’angolo con cui è stato affilato il filo della lama"},
+      {id:"c",en:"The number of outer layers covering the core",it:"Il numero degli strati esterni che rivestono il nucleo"},
+      {id:"d",en:"The length of the flat section of the blade",it:"La lunghezza del tratto diritto del filo"}
     ], correct:"a"
   },
   {
@@ -156,12 +156,12 @@ export const BASE_CERTIFICATION_BANK = [
   },
   {
     id:"cert-base-016", conceptId:"knife-types.general-purpose.base", critical:false,
-    prompt:{en:"What should begin an in-store knife-selection consultation?",it:"Da che cosa inizia la consulenza in negozio per scegliere un coltello?"},
+    prompt:{en:"The X08E chef’s knife, Santoku and Nakiri have the same steel at the edge. Why does the Nakiri suit straight downward cuts on vegetables?",it:"Lo Chef, il Santoku e il Nakiri X08E hanno lo stesso acciaio sul filo. Perché il Nakiri è adatto al taglio verticale delle verdure?"},
     options:[
-      {id:"a",en:"The customer's budget",it:"Il budget del cliente"},
-      {id:"b",en:"Preferred steel hardness",it:"La durezza preferita dell'acciaio"},
-      {id:"c",en:"Typical foods to cut",it:"Gli alimenti tagliati più spesso"},
-      {id:"d",en:"Their preferred handle style",it:"Il tipo di manico che il cliente preferisce"}
+      {id:"a",en:"Its core steel has a much higher carbon content",it:"Il nucleo contiene una quantità di carbonio molto più alta"},
+      {id:"b",en:"Its outer layers make the cutting edge harder",it:"Gli strati esterni rendono più duro il filo della lama"},
+      {id:"c",en:"Its steel is specially treated to resist acidic foods",it:"Il suo acciaio riceve un trattamento speciale per gli alimenti acidi"},
+      {id:"d",en:"Its nearly straight edge meets the board evenly",it:"Il filo quasi diritto appoggia uniformemente sul tagliere"}
     ], correct:"d"
   },
   {
@@ -276,8 +276,8 @@ export const BASE_CERTIFICATION_BANK = [
   }
 ];
 
-export const INTERMEDIATE_CERTIFICATION_VERSION = "intermediate-final-2026-12-v2";
-export const ADVANCED_CERTIFICATION_VERSION = "advanced-final-2026-12-v2";
+export const INTERMEDIATE_CERTIFICATION_VERSION = "intermediate-final-2026-12-v3";
+export const ADVANCED_CERTIFICATION_VERSION = "advanced-final-2026-12-v3";
 
 export const INTERMEDIATE_CERTIFICATION_BANK = [
   {
@@ -445,29 +445,29 @@ export const INTERMEDIATE_CERTIFICATION_BANK = [
     conceptId: "steel-performance.maintenance-profile.intermediate",
     critical: false,
     prompt: {
-      en: "Very high wear resistance often changes which maintenance factor?",
-      it: "Un'elevatissima resistenza all'usura cambia spesso quale aspetto della manutenzione?"
+      en: "A cook wants a Bunka with an edge less prone to staining than Blue #2 and easier to sharpen than ZDP-189. Which model fits?",
+      it: "Un cuoco cerca un Bunka con filo meno sensibile alle macchie dell’Acciaio Blu n. 2 e più facile da affilare dello ZDP-189. Quale modello proponi?"
     },
     options: [
       {
         id: "a",
-        en: "Handle moisture response",
-        it: "La risposta del manico all'umidità"
+        en: "PM8B-QF with a Blue #2 edge",
+        it: "PM8B-QF con filo in Acciaio Blu n. 2"
       },
       {
         id: "b",
-        en: "Abrasive effort during sharpening",
-        it: "Lo sforzo abrasivo durante l'affilatura"
+        en: "X08E-QF with a 12Cr18MoV edge",
+        it: "X08E-QF con filo in 12Cr18MoV"
       },
       {
         id: "c",
-        en: "Blade balance point",
-        it: "Il punto di bilanciamento della lama"
+        en: "X09-QF with a ZDP-189 edge",
+        it: "X09-QF con filo in ZDP-189"
       },
       {
         id: "d",
-        en: "Food-release geometry",
-        it: "La geometria di distacco del cibo"
+        en: "Any Bunka with a 49-layer blade",
+        it: "Un qualsiasi Bunka a 49 strati"
       }
     ],
     correct: "b"
@@ -605,29 +605,29 @@ export const INTERMEDIATE_CERTIFICATION_BANK = [
     conceptId: "damascus.core-cladding.intermediate",
     critical: false,
     prompt: {
-      en: "Why is a high layer count not proof of a better edge?",
-      it: "Perché un alto numero di strati non prova un filo migliore?"
+      en: "Two Bunka knives both have 49 layers. What would help you assess the risk of rust at the edge after cutting a lemon?",
+      it: "Due Bunka hanno 49 strati. Cosa ti aiuta a valutare il rischio di ruggine sul filo dopo il taglio di un limone?"
     },
     options: [
       {
         id: "a",
-        en: "Core and geometry still dominate",
-        it: "Nucleo e geometria restano decisivi"
+        en: "Identify the exposed core steel",
+        it: "Identificare l’acciaio esposto sul filo"
       },
       {
         id: "b",
-        en: "More layers always reduce hardness",
-        it: "Più strati riducono sempre la durezza"
+        en: "Count the lines along the blade face",
+        it: "Contare le linee visibili sui lati della lama"
       },
       {
         id: "c",
-        en: "Layer count sets the edge angle",
-        it: "Il numero degli strati determina l'angolo del filo"
+        en: "Compare the cladding patterns in detail",
+        it: "Confrontare i disegni dei due rivestimenti"
       },
       {
         id: "d",
-        en: "Layers eliminate heat treatment",
-        it: "Gli strati eliminano il trattamento termico"
+        en: "Measure the height of the blade",
+        it: "Misurare l’altezza delle due lame"
       }
     ],
     correct: "a"
@@ -765,29 +765,29 @@ export const INTERMEDIATE_CERTIFICATION_BANK = [
     conceptId: "knife-types.integrated.intermediate",
     critical: false,
     prompt: {
-      en: "Two cooks hold the same knife at different points on the handle. Why can their balance impressions differ?",
-      it: "Due cuochi impugnano lo stesso coltello in punti diversi del manico. Perché la percezione del bilanciamento può cambiare?"
+      en: "A customer has tried handles and compared grip, weight and balance. What comes before comparing steels and selecting a model?",
+      it: "Il cliente ha provato i manici e confrontato presa, peso e bilanciamento. Cosa fai prima di confrontare gli acciai e proporre un modello?"
     },
     options: [
       {
         id: "a",
-        en: "The steel composition changes during use",
-        it: "La composizione dell'acciaio cambia durante l'uso"
+        en: "Choose the model with the highest hardness rating",
+        it: "Cerco il modello con il valore di durezza più alto"
       },
       {
         id: "b",
-        en: "The blade mass changes with grip",
-        it: "La massa della lama cambia con l'impugnatura"
+        en: "Compare the layer counts on the blades",
+        it: "Confronto il numero di strati dei vari coltelli"
       },
       {
         id: "c",
-        en: "The nominal balance point physically moves",
-        it: "Il punto di bilanciamento nominale si sposta fisicamente"
+        en: "Select the steel with the longest edge life",
+        it: "Scelgo l’acciaio che mantiene il filo più a lungo"
       },
       {
         id: "d",
-        en: "Grip position changes perceived leverage",
-        it: "La presa cambia la leva percepita"
+        en: "Match the blade profile to food and motion",
+        it: "Scelgo la forma in base agli alimenti e ai gesti"
       }
     ],
     correct: "d"
@@ -989,29 +989,29 @@ export const INTERMEDIATE_CERTIFICATION_BANK = [
     conceptId: "care.material-response.intermediate",
     critical: true,
     prompt: {
-      en: "Why is a dishwasher inappropriate for a fine kitchen knife?",
-      it: "Perché la lavastoviglie non è adatta a un buon coltello da cucina?"
+      en: "You cut a lemon with a clad Blue #2 knife and pause to prepare another ingredient. What protects the exposed edge?",
+      it: "Tagli un limone con una lama rivestita con nucleo in Acciaio Blu n. 2. Fai una pausa per preparare altro. Come proteggi il filo esposto?"
     },
     options: [
       {
         id: "a",
-        en: "Heat, chemistry and movement risks",
-        it: "Rischi da calore, chimica e movimento"
+        en: "Hand wash and dry the blade immediately",
+        it: "Lavo a mano e asciugo subito la lama"
       },
       {
         id: "b",
-        en: "It always lowers HRC",
-        it: "Riduce sempre l'HRC"
+        en: "Leave the knife on a damp kitchen towel",
+        it: "Lascio la lama sopra un panno umido"
       },
       {
         id: "c",
-        en: "It always bends the tang",
-        it: "Piega sempre il codolo"
+        en: "Wait until dinner is over to wash it",
+        it: "Aspetto la fine del pasto per lavare il coltello"
       },
       {
         id: "d",
-        en: "It makes the edge single-bevel",
-        it: "Rende il filo monobisello"
+        en: "Wipe only the cladding and let the edge air dry",
+        it: "Asciugo il rivestimento e lascio asciugare il filo all’aria"
       }
     ],
     correct: "a"
@@ -1408,29 +1408,29 @@ export const ADVANCED_CERTIFICATION_BANK = [
     conceptId: "metallurgy.evidence-boundaries.advanced",
     critical: false,
     prompt: {
-      en: "What would best support a claim about carbide fineness?",
-      it: "Che cosa supporterebbe meglio un'affermazione sulla finezza dei carburi?"
+      en: "A sample of ZDP-189 with about 20% total chromium measured 8.6% chromium in solution. What can you conclude?",
+      it: "In un campione di ZDP-189 con circa il 20% di cromo totale è stato misurato l’8,6% di cromo in soluzione. Cosa puoi concludere?"
     },
     options: [
       {
         id: "a",
-        en: "A high retail price",
-        it: "Un prezzo di vendita elevato"
+        en: "All ZDP-189 blades have exactly 8.6% chromium in solution",
+        it: "Tutte le lame in ZDP-189 contengono l’8,6% di cromo in soluzione"
       },
       {
         id: "b",
-        en: "A polished surface",
-        it: "Una superficie lucidata"
+        en: "The sample contained 8.6% carbon instead of 3%",
+        it: "Il campione contiene l’8,6% di carbonio anziché il 3%"
       },
       {
         id: "c",
-        en: "A heavy handle",
-        it: "Un manico pesante"
+        en: "All of the nominal chromium was available for passivation",
+        it: "Tutto il cromo nominale era disponibile per la passivazione"
       },
       {
         id: "d",
-        en: "Direct microstructural evidence",
-        it: "Prove microstrutturali dirette"
+        en: "Some chromium was bound in carbides in that sample",
+        it: "In quel campione parte del cromo era legata nei carburi"
       }
     ],
     correct: "d"
@@ -1856,29 +1856,29 @@ export const ADVANCED_CERTIFICATION_BANK = [
     conceptId: "care.corrosion-forensics.advanced",
     critical: true,
     prompt: {
-      en: "A Blue #2 edge develops an even grey film after repeated contact with lemon juice. There are no orange spots or pits. What is the most likely explanation?",
-      it: "Dopo ripetuti contatti con succo di limone, sul filo in Acciaio Blu n. 2 compare uno strato grigio uniforme. Non si vedono punti arancioni né piccole cavità. Qual è la spiegazione più probabile?"
+      en: "An even grey film has formed on Blue #2. Orange spots remain after washing and drying. What would you recommend?",
+      it: "Sull’Acciaio Blu n. 2 si è formata una patina grigia uniforme. Dopo il lavaggio e l’asciugatura restano punti arancioni. Cosa consigli?"
     },
     options: [
       {
         id: "a",
-        en: "A patina formed on the exposed steel",
-        it: "Si è formata una patina sull’acciaio esposto"
+        en: "Pause use and send a clear photo to the seller",
+        it: "Sospendere l’uso e inviare una foto nitida al rivenditore"
       },
       {
         id: "b",
-        en: "The blade has developed deep localized pitting",
-        it: "Sulla lama si sono formate profonde cavità localizzate"
+        en: "Keep using the blade because the grey patina protects it",
+        it: "Continuare a usare la lama perché la patina grigia la protegge"
       },
       {
         id: "c",
-        en: "The acid has softened the entire blade",
-        it: "L’acido ha ridotto la durezza dell’intera lama"
+        en: "Polish the entire blade with a coarse scouring pad",
+        it: "Lucidare tutta la lama con una paglietta abrasiva grossolana"
       },
       {
         id: "d",
-        en: "Wear has exposed a new layer of cladding",
-        it: "L’usura ha esposto un nuovo strato del rivestimento"
+        en: "Apply a general metal cleaner before checking the finish",
+        it: "Applicare un detergente per metalli prima di controllare la finitura"
       }
     ],
     correct: "a"

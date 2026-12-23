@@ -1,5 +1,5 @@
 ---
-source_hash: 94dbe842b18aba802915457441d0913fd5c3a0a2b9b7967cccbd874e5a5a31c8
+source_hash: 8567444a1f33118207e2c0e45f50575616a02c201cec453543f0769638681196
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -38,8 +38,8 @@ Un apice del tagliente più duro resiste generalmente meglio al ripiegamento e a
 <!-- tx-unit:50f0caa77d76ea4aa24d8f8c5a0c281f585041feec106ebfb5c2e27700132b32 -->
 L'acciaio può inoltre contenere **carburi: microscopici cristalli duri che si formano quando il carbonio si combina con il ferro o con determinati elementi di lega**. Tipo, quantità, dimensioni e distribuzione dei carburi possono modificare enormemente la resistenza all'usura. I carburi ricchi di vanadio o niobio, per esempio, sono molto più duri della matrice d'acciaio circostante.
 <!-- /tx-unit -->
-<!-- tx-unit:df062b70ba5b8dce54adf4f13de232a1f4b7478126fd0b3e91ace3a455c0655c -->
-La **matrice** è la parte continua dell'acciaio che circonda queste particelle. Conta anche la sua durezza. Due acciai con lo stesso HRC possono quindi comportarsi diversamente perché possiedono matrici e popolazioni di carburi differenti.
+<!-- tx-unit:32fc5dd75d9aba4142f900a8b35ec826eca1835cce85221283bcbb475cb8c83b -->
+La **matrice** è la parte continua dell’acciaio che circonda i carburi. Anche la sua durezza conta. Due acciai con lo stesso valore HRC possono consumarsi a velocità diverse perché possono cambiare sia la matrice sia la quantità, le dimensioni e la distribuzione dei carburi.
 <!-- /tx-unit -->
 <!-- tx-unit:f25ff85a0658ed6e3a59acf083cb00c61b734065abb885d7f7360c6475cf4091 -->
 La regola pratica è semplice: **non classificare acciai diversi basandoti soltanto sull'HRC**. Valuta la durezza insieme a trattamento termico, microstruttura, angolo del tagliente, spessore dietro il tagliente e impiego previsto.
@@ -47,30 +47,30 @@ La regola pratica è semplice: **non classificare acciai diversi basandoti solta
 <!-- tx-unit:fa0e99b10825aba764afdea41f6bc8d0b7f2ce35d10ec3ca571e47b4101d3e28 -->
 Una durezza più elevata può anche ridurre la tolleranza agli abusi. Un tagliente molto duro e sottile può rimanere estremamente stabile nel taglio corretto ma tollerare male torsioni, leve o urti. La durezza dà il meglio quando tenacità dell'acciaio e geometria della lama sono adatte al lavoro previsto.
 <!-- /tx-unit -->
-<!-- tx-unit:e41c2f29ac26c6c8d1cf304bbde35e959e5382b8f72360f3ea8cbda29705eb56 -->
-## 2. Risposta all'affilatura: molto più di “morbido uguale facile”
+<!-- tx-unit:b28e73080afd6ef595f9063ca6d131baf5c39be5da4d78a6e4701735a0ff80a4 -->
+## 2. Da cosa dipende la facilità di affilatura?
 <!-- /tx-unit -->
-<!-- tx-unit:f3ef4d9051c159336f8f65871149b48501dbffc2651f3b6cad5c4aaedc25b8f0 -->
-La risposta all'affilatura descrive quanto facilmente e prevedibilmente un abrasivo riesce a ripristinare l'apice del tagliente. La durezza è soltanto una parte del quadro.
+<!-- tx-unit:4ab5119fd7000eab7e71297e9c5e126adaaf1679835f986a80e87181b5c975d5 -->
+Quando affili un coltello, la pietra asporta acciaio dai fianchi del filo fino a farli incontrare in una linea sottilissima. Conta sia il tempo che impieghi per formare il filo sia la facilità con cui capisci di averlo formato.
 <!-- /tx-unit -->
-<!-- tx-unit:15f2f1c438fca9b9a4a521558d173bd07f865059c0e3fcd9b583abddd5c95b49 -->
-Una matrice più dura resiste maggiormente all'abrasione, ma i carburi possono contare ancora di più. Elevati volumi di carburi molto duri rallentano l'asportazione di materiale e possono richiedere abrasivi ceramici o diamantati efficienti. Conta anche il comportamento della bava di affilatura. Un acciaio può formare una bava piccola e netta che si stacca con facilità; un altro può creare un tenace filo di bava che richiede più lavoro per essere eliminato.
+<!-- tx-unit:1d57936fd141a7e15b1757c1fdaa0b1790c4406fcfa36dc4da9279677115e782 -->
+Una matrice dura resiste all’abrasione. Se i carburi sono numerosi e molto duri, la pietra può impiegare ancora più tempo ad asportare acciaio. In questi casi può essere utile un abrasivo ceramico o diamantato adatto. Mentre affili, una sottilissima striscia di acciaio può piegarsi verso il lato opposto del filo. È la **bava**. Su alcuni acciai si stacca facilmente, su altri si piega da un lato all’altro e richiede più lavoro per essere eliminata.
 <!-- /tx-unit -->
-<!-- tx-unit:33f5005f9aa158e54b0ce0e3f92fb2098246a72f40a4a31a09548f7ae5770984 -->
-La regola **“un acciaio più morbido è più facile da affilare” ha molte eccezioni**. Un acciaio di durezza moderata può tollerare bene i piccoli errori durante il taglio, ma rendere difficile sentire come lavora la pietra ad acqua. Un acciaio ad alto tenore di carbonio ben trattato termicamente può avere una durezza HRC molto più elevata e tuttavia lasciarsi affilare facilmente, offrire un riscontro netto sulla pietra e permettere di rimuovere bene la bava.
+<!-- tx-unit:214edb832204e7a5920464b6c58872015438139b46f2d46716d83483e90e26bf -->
+**Affilare un acciaio più morbido può richiedere più tempo che affilarne uno più duro.** Anche se la pietra asporta rapidamente l’acciaio, puoi avere difficoltà a capire quando si è formato il filo o a eliminare l’ultimo residuo di bava.
 <!-- /tx-unit -->
-<!-- tx-unit:739e6a26692b621b8ee941f6d2f5e9ec198c22bf15f8fc24bfb97b5a390a1c0c -->
-Il DIN 1.4116 mostra bene questa differenza. Nei coltelli da cucina viene spesso utilizzato a durezza moderata, caratteristica che può renderlo tollerante nell'uso quotidiano. Ciò non significa che l'acciaio sia intrinsecamente facile da affilare. A seconda del trattamento termico, della geometria e dell'abrasivo, può sviluppare una bava di affilatura tenace e dare sulla pietra una sensazione meno pulita rispetto a un acciaio al carbonio semplice e fine. **Il Blue Steel No. 2 (Aogami #2) può rispondere con grande prontezza a pietre ad acqua adatte, pur essendo normalmente utilizzato a durezze molto più elevate.**
+<!-- tx-unit:4b21d1a8486b294e305d215ab5647d681a032408d845a25822a07cd18e235a57 -->
+Prendi l’acciaio tedesco DIN 1.4116. Alla durezza moderata che si usa spesso nei coltelli da cucina, il filo può sopportare bene piccoli errori durante il taglio. In base al trattamento termico, alla geometria del filo e all’abrasivo che usi, però, può formarsi una bava tenace. L’**Acciaio Blu n. 2 (Aogami #2)** è in genere molto più duro. Con la pietra ad acqua adatta, potresti impiegare meno tempo a formare un filo sottile ed eliminare la bava proprio su questo acciaio.
 <!-- /tx-unit -->
-<!-- tx-unit:0153198add6b016cf3299eed71a35e3f53566004c56c89062a6a03074b688ee1 -->
-Mantieni distinti due concetti:
+<!-- tx-unit:5e7d90bf68c16f6ae762e6a98a55df81a850d74a0a62d7209e1642a2484248c1 -->
+Poniti due domande distinte.
 <!-- /tx-unit -->
-<!-- tx-unit:74a50604bfa0d8deacbd4d9d0ad49c1a96ca3a302e3549a795eb1c82128c629f -->
-- **tolleranza nell'uso**: quanto facilmente il filo tollera deformazioni o errori ordinari;
-- **risposta all'affilatura**: con quanta efficienza l'acciaio si abrade, raggiunge l'apice del filo e consente la rimozione della bava.
+<!-- tx-unit:5f00c0b14e41fd25ec9848a36bb8745aa0d986255b4ffa0826e1f85fd3fe7cad -->
+- **Durante il taglio**, quanto bene sopporta il filo i piccoli errori?
+- **Durante l’affilatura**, quanto è facile asportare l’acciaio, formare il filo ed eliminare la bava?
 <!-- /tx-unit -->
-<!-- tx-unit:1511d7b6189f2f9847aacb80df18ce4ce4db69086290c029d19ce8db32be31de -->
-I due aspetti si influenzano, ma non sono la stessa proprietà.
+<!-- tx-unit:0541eb8b8649376a78a505655582048f334ee51e75c3fe6522a4da693049c4ee -->
+Lo stesso acciaio può darti molte soddisfazioni sul tagliere e richiedere pazienza sulla pietra.
 <!-- /tx-unit -->
 <!-- tx-unit:64e79441e0591f76560cf5e2f4d902f6d61aa859de207ff7bc5a127ab5f54b01 -->
 ## 3. Resistenza alla corrosione: che cosa significa “inossidabile”
@@ -142,8 +142,8 @@ Sono questi compromessi a spiegare l'esistenza di acciai e trattamenti termici d
 <!-- tx-unit:025bf80c9bc35023aaa8d94af3c5f4289bc36cae35b5db181639222a893dd3a7 -->
 Xinzuo utilizza le cinque dimensioni come differenti direzioni progettuali, invece di cercare di far svolgere a un solo acciaio ogni possibile compito. L'ampiezza della gamma è intenzionale: **acciai diversi vengono selezionati o sviluppati perché utilizzatori e lavori di taglio differenti richiedono equilibri differenti**.
 <!-- /tx-unit -->
-<!-- tx-unit:88c654b5e7634d96ded6078273d70485625adec1d1f1a7c18315780e3747934f -->
-Il capitolo [Acciai per lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) mostra come cambiano le priorità. Lo ZDP-189 offre durezza e resistenza all’usura elevate. SRS13, M390 e il 14Cr14MoVNb sviluppato per Xinzuo illustrano equilibri diversi tra le proprietà degli acciai da metallurgia delle polveri. Il 10Cr15CoMoV abbina la tenuta del filo a una buona resistenza alla corrosione. L’Acciaio Blu n. 2 risponde bene all’affilatura, ma può arrugginire rapidamente. Il tedesco 1.4116, di durezza moderata, si riaffila con relativa facilità.
+<!-- tx-unit:de06262ed817033892a97ff1558b8bc2ec403a56cc7933b42f9bf89e13ac4b82 -->
+Il capitolo [Acciai per lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) mostra come cambiano le priorità. Lo ZDP-189 offre durezza e resistenza all’usura elevate. SRS13, M390 e il 14Cr14MoVNb sviluppato per Xinzuo illustrano equilibri diversi tra le proprietà degli acciai da metallurgia delle polveri. Il 10Cr15CoMoV abbina la tenuta del filo a una buona resistenza alla corrosione. L’Acciaio Blu n. 2 risponde bene all’affilatura, ma può arrugginire rapidamente. Alla durezza moderata tipica di molti coltelli da cucina, l’acciaio tedesco DIN 1.4116 sopporta bene i piccoli errori di taglio, ma eliminare la bava può richiedere tempo.
 <!-- /tx-unit -->
 <!-- tx-unit:7464b7a07878a10d12132d6a6618f7f540202f96d2af34c88c630fefb55c83cf -->
 La strategia dei materiali è accompagnata dal controllo dei processi. Alcune serie selezionate utilizzano **trattamento termico sottovuoto e trattamento criogenico profondo** per ottenere una quota maggiore delle prestazioni disponibili negli acciai più esigenti, mentre molatura e affilatura controllate preservano questo risultato nelle fasi finali della produzione. Xinzuo lavora quindi su entrambi i lati dell'equazione: seleziona o sviluppa l'equilibrio della lega e controlla poi il modo in cui quel materiale diventa un filo finito.

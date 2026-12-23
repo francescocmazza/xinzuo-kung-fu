@@ -1,5 +1,5 @@
 ---
-source_hash: a75d9530ab1b0fb5b2d999e374f47cbba5e14ba78fd4a1842f6f5fe61a997456
+source_hash: 74cea75511ea03b32ad26b88e68b2447f81a8b7ea75008449042b13eda528ced
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -56,8 +56,8 @@ Il paragone è semplificato, ma aiuta a capire perché la stessa composizione ch
 <!-- tx-unit:95414efcc587e44d71be0a57ac62e88b8195990b07ce96048fb4f396b6be6616 -->
 **I carburi sono composti cristallini duri che si formano quando il carbonio si lega al ferro o a determinati elementi di lega.** Si formano naturalmente dalla chimica dell'acciaio durante la solidificazione e i successivi cicli di riscaldamento e raffreddamento. Non sono granelli estranei aggiunti al metallo.
 <!-- /tx-unit -->
-<!-- tx-unit:48b7b4dedc46db3728f88c5d09f08c874f4802386686cb4e17eef75eed2509fb -->
-Alcuni carburi si formano durante la produzione dell'acciaio. Alcuni rimangono indisciolti quando la lama viene riscaldata per l'indurimento. Altri si formano successivamente come nuovi cristalli, spesso molto più piccoli, durante il raffreddamento o il rinvenimento. Il trattamento termico può quindi dissolvere, conservare o creare diverse popolazioni di carburi.
+<!-- tx-unit:96c6e675e6aaacaaf9ca448ece800c5f7eeba14041d0bc78574ff86fa05c1639 -->
+Alcuni carburi si formano durante la produzione dell’acciaio. Quando si riscalda la lama per la tempra, alcuni si dissolvono e altri rimangono intatti. Durante il raffreddamento o il rinvenimento possono formarsi nuovi cristalli, spesso molto più piccoli. Il trattamento termico influisce quindi sulla quantità, sulle dimensioni e sulla distribuzione dei carburi nella lama.
 <!-- /tx-unit -->
 <!-- tx-unit:9f17ac9ff351ac08c155e0d493ff99b272db03cf188188315c875d3f99396f05 -->
 I carburi sono importanti perché sono normalmente molto più duri della matrice circostante. Possono aumentare la resistenza all'usura abrasiva, ma influenzano anche tenacità e affilatura. Una maggiore quantità di carburi non è automaticamente migliore. **Contano tipo, durezza, dimensione, quantità e distribuzione.**
@@ -92,8 +92,8 @@ Durante l'**austenitizzazione**, l'acciaio viene riscaldato in un intervallo di 
 <!-- tx-unit:6c23a4c14c99ab2d1468d1583eb12af27b6e0e1313d7d048c0c615fb21ca3aa3 -->
 Con il riscaldamento dell'acciaio, alcuni carburi esistenti si dissolvono. Il carbonio e gli elementi di lega che contengono entrano nell'austenite. Altri carburi rimangono come particelle solide.
 <!-- /tx-unit -->
-<!-- tx-unit:b18d445dd6a6c0023ee46c08b82478d3560f6d34e3c38ea2b8bcef10272896b5 -->
-L'obiettivo non è dissolvere ogni carburo. Il tecnico del trattamento termico vuole ottenere la quantità corretta di carbonio ed elementi di lega nell'austenite, conservando al tempo stesso una popolazione utile di carburi e una struttura a grano fine.
+<!-- tx-unit:6967d2a6cea6a1301fdb65e76641158b92152c94f621b82dee1ba0f3b5a128fe -->
+L’obiettivo è sciogliere nell’austenite una quantità adeguata di carbonio ed elementi di lega, mantenere fini i grani e conservare una parte dei carburi duri che aiutano il filo a resistere all’usura.
 <!-- /tx-unit -->
 <!-- tx-unit:b68b243f8bb72e652db4adb6ec6f42ca6f8251839fa216c5db94ebbc2d7560df -->
 Una temperatura o un tempo insufficienti possono lasciare troppo poco carbonio o elementi di lega in soluzione e limitare la durezza finale. Un eccesso può dissolvere carburi che sarebbe preferibile conservare, far crescere i grani di austenite e lasciare in soluzione così tanto carbonio ed elementi di lega da rendere più difficile controllare un'eccessiva austenite residua.
@@ -267,14 +267,14 @@ Per questo due acciai con lo stesso HRC possono dare sensazioni molto differenti
 <!-- tx-unit:79a27fb7f3f1bbfab0739c60b1ab2bf6f4634db03b7f497c7b48e54813d46569 -->
 I carburi sono duri ma relativamente fragili. Interrompono la matrice continua e creano confini nei quali le tensioni possono concentrarsi.
 <!-- /tx-unit -->
-<!-- tx-unit:72d9930734a9652e28037bf449e29110a8ef0b7a514f166d61dadaaa1af08388 -->
-Una popolazione ridotta e ben distribuita di carburi può fornire una utile resistenza all'usura con danni limitati alla tenacità. Carburi molto grandi o un volume molto elevato possono facilitare la formazione di cricche, soprattutto in un filo sottile.
+<!-- tx-unit:68e999bbd53ff5e9697828ab082eb823eeef1dd8def0150e5f51b07c131d8aa9 -->
+Una quantità moderata di carburi piccoli e ben distribuiti può migliorare la resistenza all’usura senza ridurre di molto la tenacità. Se i carburi sono molto grandi o occupano una parte eccessiva del volume dell’acciaio, si possono formare più facilmente piccole crepe, soprattutto lungo un filo sottile.
 <!-- /tx-unit -->
 <!-- tx-unit:61a50efe5d80d1a0ffce4d2dac3c479ceeb718301e02ec3fdbde5eb76336ab9b -->
 Questo è uno dei motivi per cui la metallurgia delle polveri è preziosa per molti acciai fortemente legati: può produrre carburi più piccoli e distribuiti più uniformemente rispetto alla lavorazione convenzionale da lingotto della stessa composizione. Non elimina completamente il compromesso. Un acciaio da polveri con una frazione molto elevata di carburi può comunque essere meno tenace di un acciaio con meno carburi.
 <!-- /tx-unit -->
-<!-- tx-unit:548136d9bd6e75daf5a47cd8c18ef517cba1e5cd07765f9d47afb9fb42e2470c -->
-## Perché il trattamento termico modifica la popolazione di carburi
+<!-- tx-unit:6ad8320df6b66e6ea178d1aa4369349844edf2c151fa9cb84d67130b1c86f5dc -->
+## Come il trattamento termico modifica le dimensioni e la distribuzione dei carburi
 <!-- /tx-unit -->
 <!-- tx-unit:cb3a52c6193c8ab99c597a88d8a667d8519ecfcff9ec540629cfb90b698f7922 -->
 La struttura dei carburi di un coltello finito non è identica a quella che esisteva prima dell'indurimento.
@@ -295,6 +295,6 @@ Questa ridistribuzione modifica contemporaneamente diverse proprietà:
 <!-- tx-unit:7dc94a999584359fd9f2f393041f372057541c2b68021ded4b4f67f2aedab0db -->
 La sequenza importante è:
 <!-- /tx-unit -->
-<!-- tx-unit:8c099affdd92d647f37dcea36f2a08e294567abf0783da18836ada43c3230662 -->
-> **La composizione definisce ciò che può formarsi. Il trattamento termico crea la matrice finale e la popolazione di carburi. Geometria e affilatura determinano come quella microstruttura lavora sul filo.**
+<!-- tx-unit:057eb8691e572d42e942e91688e76c0fd69aabcb9cdee79703446bf40b5fcf4f -->
+> **La composizione dell’acciaio determina quali carburi possono formarsi. Il trattamento termico modifica la matrice e influisce sulla quantità, sulle dimensioni e sulla distribuzione dei carburi. La geometria della lama e l’affilatura incidono sul modo in cui il filo taglia.**
 <!-- /tx-unit -->

@@ -25,7 +25,7 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 from PIL import Image, ImageFile
 
@@ -89,7 +89,7 @@ def check_file(md_path: Path, src: str, problems: list[str]) -> None:
     if parsed.scheme.startswith("data"):
         return  # inline data URIs (used by some generated SVGs) are out of scope here
 
-    resolved = (page_base_dir(md_path) / src).resolve()
+    resolved = (page_base_dir(md_path) / unquote(parsed.path)).resolve()
     if not resolved.exists():
         resolved = fallback_to_en_assets(md_path, resolved) or resolved
     if not resolved.exists():

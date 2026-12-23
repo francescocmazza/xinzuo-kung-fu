@@ -1,5 +1,5 @@
 ---
-source_hash: d855a78293e8dc7b200b2879522e44cfc327b2bf12448dd6f06564c26545e78e
+source_hash: b152b84bcb98e12b4d30a54d954a24fd85156f84be620a7561edce3b693369d7
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Una buona cura ordinaria rallenta la corrosione e i danni meccanici e riduce la 
 <!-- tx-unit:dd8d75ed9315336ae9357a6af42ac29cbdd85f726a040f2e58ad4a97da42e361 -->
 ## Dopo ogni utilizzo: lavare, risciacquare e asciugare
 <!-- /tx-unit -->
-<!-- tx-unit:810bc9d3b709df477bd7c378b6f8f0e86ca2524dacc5918cdedfd1c64520ab4d -->
-Lava a mano un coltello da cucina di qualità poco dopo l'uso. Per i normali residui alimentari sono sufficienti acqua tiepida, detergente delicato e una spugna non abrasiva.
+<!-- tx-unit:184ae06ab3a5ce1891f7181742c0f51945e28b6640f89d4e07ca69b14ae025ce -->
+**Lava il coltello a mano subito dopo l’uso.** In genere bastano acqua tiepida, un detersivo delicato per piatti e una spugna non abrasiva.
 <!-- /tx-unit -->
 <!-- tx-unit:44422cae01aa565868e7651b57c88738ee91403b1d6305dad9482cd62190d08b -->
 Non lasciare il coltello in ammollo nel lavello. Oltre ad aumentare il rischio di corrosione, una lama affilata nascosta sotto acqua torbida è pericolosa per chiunque infili una mano nella vasca.
@@ -38,8 +38,8 @@ Asciuga subito la lama con un panno pulito, muovendoti dal dorso verso il filo i
 <!-- tx-unit:6d767b1afba4fdf389c59c7ca2f34bcfa5845d5f8c34a200691956f30ad58890 -->
 Una lavastoviglie combina detergenti aggressivi, umidità prolungata, calore e il rischio che la lama urti posate o cestelli. Cicli caldi e umidi ripetuti possono inoltre danneggiare il legno naturale e alcuni assemblaggi in materiale composito o incollati.
 <!-- /tx-unit -->
-<!-- tx-unit:37a9abb062ef49a9cd7de9cf94d660e5b901336b1d0306ff8621031a3ef4abfc -->
-Il lavaggio a mano è la regola generale più sicura per i coltelli da cucina di qualità, anche quando l'acciaio possiede un'elevata resistenza alla corrosione.
+<!-- tx-unit:5c21aabb2203937d8c9531d0f69b7c6d7bbb8c691492ebfde896b91cec68e739 -->
+**Non lavare mai i coltelli da cucina in lavastoviglie**, neppure quelli che resistono bene alla corrosione. Lavali e asciugali a mano, uno alla volta.
 <!-- /tx-unit -->
 <!-- tx-unit:2e1bc675c744badcc79d9d9123e4a7d1e70842105ee26c98f41425dc7e663a0b -->
 ## Anche l'acciaio inossidabile richiede cura
@@ -47,20 +47,30 @@ Il lavaggio a mano è la regola generale più sicura per i coltelli da cucina di
 <!-- tx-unit:e0cc7b9a78e9ea2af4daec26bf28be14214dc3d9192d8bffddcb489732a6e3a0 -->
 **Anche l’acciaio inossidabile può arrugginire.** Una lama in acciaio tedesco 1.4116 resiste meglio alla corrosione di una in Acciaio Blu n. 2, un acciaio al carbonio reattivo. Sale, residui acidi e umidità prolungata possono comunque lasciare macchie o piccole cavità sulla superficie. Dopo aver sfilettato un pesce o tagliato un limone, qualunque dei due coltelli tu abbia usato, lavalo a mano e asciugalo subito, anche lungo il filo e nel punto in cui la lama incontra il manico.
 <!-- /tx-unit -->
-<!-- tx-unit:9edb883a06405bc409aa527c4bd6d1867789af9a8416a9575ae52e6d58973bc6 -->
-Considera una piccola macchia come il segnale che occorre maggiore cura, non come la prova di un acciaio difettoso. Pulisci e asciuga la lama, verifica se la causa è stata il sale, l'acido o un'esposizione prolungata all'umidità ed evita di ripetere la stessa situazione.
+<!-- tx-unit:1880c95a9045f42002d4ab8dd9316368a69f5b2393e9f02218c40a486d3ff30c -->
+Una piccola macchia da sola dice poco sulla qualità dell’acciaio. Era rimasto del succo di limone o del sale sulla lama? Hai riposto il coltello ancora umido? Capire come si è formata la macchia può aiutarti a evitare che il problema si ripeta.
 <!-- /tx-unit -->
-<!-- tx-unit:5af4cf92538ba047a494fa7e0ee89f676e9bdca20075fcabd88e1a9db4c01619 -->
-## Acciaio al carbonio, patina e ruggine
+<!-- tx-unit:9e426338e59738e5867f262f3f24dc6f5e1bb0d9ed3973fa872f4c2b72378645 -->
+## Come distinguere la patina dai possibili segni di ruggine
 <!-- /tx-unit -->
-<!-- tx-unit:101787ca408831752ecfe90b2bbbc874ede6f31816610b6e9dbfd6e285a6387c -->
-L'acciaio al carbonio reattivo richiede pulizia e asciugatura più rapide. L'uso normale può creare una **patina** grigia, blu o scura, cioè una reazione superficiale stabile che si sviluppa sull'acciaio reattivo. La patina è diversa dalla ruggine arancione distruttiva.
+<!-- tx-unit:c2c0c0f2e925649f0d909914ca81bdf921f85b5ce385047256b5529ac673d05e -->
+Se usi un coltello con il nucleo in Acciaio Blu n. 2, osserva la sottile fascia di acciaio lungo il filo. È qui che il nucleo rimane esposto, anche quando i lati della lama sono rivestiti. Con l’uso questa zona può assumere una colorazione uniforme grigia, bluastra o più scura. Spesso si tratta di una **patina** naturale.
 <!-- /tx-unit -->
-<!-- tx-unit:7aebc55948ae61db00b0cfa8840658d5308e5c6c79233bc4a70095edb8960b3f -->
-Rimuovi la corrosione rossastra o arancione attiva prima che si trasformi in una vaiolatura più profonda. Inizia dal metodo meno aggressivo compatibile con la finitura. Su lame lucidate o decorate, un detergente delicato e non abrasivo per metalli o un prodotto antiruggine molto fine è in genere più sicuro di una paglietta grossolana.
+<!-- tx-unit:bf918c30bd1f50c690989298b937cbf520835166dcef86fd3873215e775bdadd -->
+**I punti arancioni o rossastri possono indicare ruggine attiva.** Sospendi l’uso del coltello, lavalo a mano e asciugalo con cura. Se i punti rimangono o hai dubbi, manda una foto ben a fuoco al rivenditore o al produttore e chiedi consiglio prima di riutilizzare il coltello.
 <!-- /tx-unit -->
-<!-- tx-unit:22596f5648d8c05d8f4918d18f00b16d5deba8c5287a3081fe2a3c73c285ef0d -->
-Vaiolature profonde, finiture danneggiate o trattamenti incerti su una lama di valore sono gestiti meglio da un professionista che con una lucidatura domestica aggressiva.
+<!-- tx-unit:d4ad6c4e9c651b3806f2b929316e290f4ddfe88e4ba1182147d02b16a68a073b -->
+Evita di fare prove con prodotti chimici o abrasivi. Potresti rovinare la lucidatura o il disegno della lama. Se noti cavità profonde o danni alla finitura, fai esaminare la lama da un professionista.
+<!-- /tx-unit -->
+<!-- tx-unit:e9c221ec5d93b4d7c06416a085aac1b048a00da2f056d2d60c949d4cb3125070 -->
+### Patina e ruggine a confronto
+<!-- /tx-unit -->
+<!-- tx-unit:d035787fbdfc305810da0c05e93d94cb39a14b977b1db6aa4d4a740b52daaf92 -->
+<div class="kb-comparison kb-care">
+<figure><img src="../../assets/images/approved/comparisons/care-patina.webp" alt="Patina grigia su un Opinel n. 6 dopo anni di utilizzo." /><figcaption>Patina grigia su un Opinel n. 6 dopo anni di utilizzo. <span>Gerolsteiner91 · Pubblico dominio</span></figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/care-rust.webp" alt="Ruggine su una lama in acciaio C75. Qui le macchie sono già scure e ben visibili." /><figcaption>Ruggine su una lama in acciaio C75. Qui le macchie sono già scure e ben visibili. <span>Pierpao · CC0</span></figcaption></figure>
+<p>Le foto mostrano due coltelli diversi. Osserva come sono distribuite le macchie. Il colore da solo non basta per capirne la causa.</p>
+</div>
 <!-- /tx-unit -->
 <!-- tx-unit:cdc768e25b2024046a7d38afafa508867c4e191dde507525d5d644792834c485 -->
 ## Il tagliere fa parte della manutenzione del tagliente
@@ -186,15 +196,15 @@ Un coltello usato normalmente svilupperà piccoli graffi, patina, usura del mani
 <!-- tx-unit:bb3b456b5f3536f783db0b05aface6226d9095f6b052c03ce930f4501c5e9015 -->
 La routine quotidiana è breve:
 <!-- /tx-unit -->
-<!-- tx-unit:eb54178f751ec7e05f10ac662e76fa6dc7637dec083154e22909d0d7abf18666 -->
-1. usa il coltello giusto e un tagliere adatto;
-2. non torcere, fare leva o raschiare con il filo;
-3. lava a mano poco dopo l'uso;
-4. risciacqua sale e acidi;
-5. asciuga completamente lama e manico;
-6. conserva il filo protetto e asciutto;
-7. effettua controlli periodici;
-8. affila quando il filo necessita realmente di essere ripristinato.
+<!-- tx-unit:aed5c4d9e6cdadd6da9b8f0d331bdc2337a494e8e7ec4e1a8e5d237ad416988e -->
+1. Scegli il coltello giusto e un tagliere adatto.
+2. Evita di torcere la lama, di fare leva o di raschiare il tagliere con il filo.
+3. Lava a mano il coltello appena finisci di tagliare. Con l’Acciaio Blu n. 2 fallo anche se fai solo una pausa durante la preparazione.
+4. Risciacqua bene per eliminare sale, residui acidi e detersivo.
+5. Asciuga subito tutta la lama, filo compreso, e il manico.
+6. Riponi il coltello asciutto con il filo protetto.
+7. Controlla regolarmente le condizioni del coltello.
+8. Affila il coltello quando il filo ha bisogno di essere ripristinato.
 <!-- /tx-unit -->
 <!-- tx-unit:c638c271577e9552f811541f2f754e145d561f0a14e82358700afc3cafe90972 -->
 Queste abitudini richiedono poco tempo e possono risparmiare molto più lavoro alla successiva sessione di affilatura.

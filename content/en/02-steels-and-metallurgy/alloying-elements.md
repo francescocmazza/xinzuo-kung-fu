@@ -17,7 +17,7 @@ Two knives made from the same nominal steel can therefore behave very differentl
 
 Keep three principles in mind: no alloying element works alone; more is not automatically better; and composition creates possibilities that heat treatment and blade geometry must turn into useful performance.
 
-Xinzuo's range makes these interactions concrete. It includes chromium-rich steels, cobalt-bearing 10Cr15CoMoV, niobium-bearing 14Cr14MoVNb, nitrogen-alloyed 14C28N, tungsten-bearing Blue Steel No. 2 and powder-metallurgy steels such as SRS13, M390 and ZDP-189. Each is a different metallurgical composition designed for a different balance of properties.
+Look at the steels Xinzuo uses. Alongside chromium-rich grades, you’ll find cobalt in 10Cr15CoMoV, niobium in 14Cr14MoVNb, nitrogen in 14C28N and tungsten in Blue Steel No. 2 (Aogami #2). The range also includes powder steels such as SRS13, M390 and ZDP-189. Each combination of elements gives the steel a different balance of properties.
 
 ## How each element affects the steel
 
@@ -100,9 +100,9 @@ In knife steel, vanadium matters mainly for microstructural control and hard car
 
 ## Tungsten: durable carbides and high-temperature stability
 
-Tungsten forms hard carbides and increases wear resistance. It is common in tool steels and traditional Japanese blue-paper steels, where it supports a hard, durable cutting structure.
+Tungsten helps form hard carbides that increase wear resistance. It is found in many tool steels and in traditional Japanese Aogami steels, including Blue Steel No. 2.
 
-In a kitchen knife, tungsten can help maintain an aggressive edge for a long time. The same wear resistance also resists the sharpening stone, so sharpening may take longer or require more efficient abrasives. Very high hardness combined with thin geometry demands careful technique.
+How much work sharpening takes depends on the type, size and amount of carbides. Blue Steel No. 2, for example, can hold a fine edge and still sharpen readily on a suitable water stone. A thin, very hard edge calls for careful cutting technique.
 
 Tungsten is one part of the alloy, not a guarantee of superiority.
 

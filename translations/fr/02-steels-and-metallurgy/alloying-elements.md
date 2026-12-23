@@ -1,5 +1,5 @@
 ---
-source_hash: f8e509f01ff3076ccf33fbd2f85b7417f0eec57909611906856b2177c2d4901b
+source_hash: 7e25c7c864ab3a2a0ac2cb37ead3578b358f7c00061827b1353d64d6947ea4e6
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -20,8 +20,8 @@ Deux couteaux fabriqués dans un acier de même dénomination peuvent donc se co
 <!-- tx-unit:868d8fdf56eaf93678a8d3291c249d26e4a438f002d535a80f363b67345051c2 -->
 Gardez trois principes à l’esprit : aucun élément d’alliage n’agit isolément ; une quantité supérieure n’est pas automatiquement meilleure ; et la composition crée des possibilités que le traitement thermique et la géométrie doivent transformer en performances utiles.
 <!-- /tx-unit -->
-<!-- tx-unit:5b6494b7a26e7fe4b290f5e91f26fcee6bef35cb0c0978558621948232881a6f -->
-La gamme Xinzuo illustre ces interactions. Elle comprend des aciers riches en chrome, le 10Cr15CoMoV contenant du cobalt, le 14Cr14MoVNb contenant du niobium, le 14C28N allié à l’azote, le Blue Steel No. 2 contenant du tungstène et des aciers issus de la métallurgie des poudres comme le SRS13, le M390 et le ZDP-189. Chaque composition vise un équilibre différent entre les propriétés de l’acier.
+<!-- tx-unit:dee06fdc4bf88cc08229598c5d9668f590f52a8844de8bc7185dd6569a621bc3 -->
+Observez les aciers utilisés par Xinzuo. À côté des nuances riches en chrome, on trouve du cobalt dans le 10Cr15CoMoV, du niobium dans le 14Cr14MoVNb, de l’azote dans le 14C28N et du tungstène dans le Blue Steel No. 2 (Aogami #2). La gamme comprend aussi des aciers issus de la métallurgie des poudres comme le SRS13, le M390 et le ZDP-189. Chaque combinaison d’éléments confère à l’acier un équilibre différent de propriétés.
 <!-- /tx-unit -->
 <!-- tx-unit:e1d9e2ce064bb6aa4cbda3f9eefe964e6dddf11d0aa16cc955aa1416825b9d9d -->
 ## Effet de chaque élément sur l’acier
@@ -138,11 +138,11 @@ Dans l’acier de coutellerie, le vanadium sert surtout à contrôler la structu
 <!-- tx-unit:5c10286b33da70f7ac706d2bfaa6fa02505154aa4a21217f010d7780ecd3efb3 -->
 ## Tungstène : carbures durables et stabilité à haute température
 <!-- /tx-unit -->
-<!-- tx-unit:0dc28dd72c1ab10d7047d24aefcaa8b909c832184b0ddb1b41c51d0bfb2f7692 -->
-Le tungstène forme des carbures durs et augmente la résistance à l’usure. Il est fréquent dans les aciers à outils et les aciers japonais traditionnels de type papier bleu, où il participe à une structure de coupe dure et durable.
+<!-- tx-unit:6d073818a82b0a75a417451cede8db8c95b33e014a2db3385dc204bb2c24bd53 -->
+Le tungstène contribue à former des carbures durs qui améliorent la résistance à l’usure. On le trouve dans de nombreux aciers à outils et dans les aciers japonais traditionnels de la famille Aogami, dont le Blue Steel No. 2.
 <!-- /tx-unit -->
-<!-- tx-unit:8d3fc0441b7c6f1007c20855bb51b9b5f46fcf2f8053fd3e511842f1496b7050 -->
-Dans un couteau de cuisine, il peut préserver longtemps un fil mordant. Cette résistance à l’usure s’oppose également à la pierre à affûter : l’affûtage peut donc être plus long ou nécessiter des abrasifs plus performants. Une dureté très élevée associée à une géométrie fine demande un usage soigneux.
+<!-- tx-unit:38cecb396d7d8d79db660a5f5cbae36e253280bca09fa283f114591969f92160 -->
+Le temps d’affûtage dépend notamment du type, de la taille et de la quantité des carbures. Le Blue Steel No. 2, par exemple, peut garder un fil fin et s’affûter rapidement sur une pierre à eau adaptée. Un fil mince et très dur exige un geste précis à la coupe.
 <!-- /tx-unit -->
 <!-- tx-unit:859efe940d71e932500bd51ac49bc3044ef0b2d7cc7862d057fcf123270af5c5 -->
 Le tungstène n’est qu’un composant de l’alliage, pas une garantie de supériorité.

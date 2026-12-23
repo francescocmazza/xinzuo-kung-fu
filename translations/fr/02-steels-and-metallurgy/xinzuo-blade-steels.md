@@ -1,5 +1,5 @@
 ---
-source_hash: d301ae0e5eb2a3f821cc50c7bbb38990d1bcd29ea78708e359745709908e4420
+source_hash: b873bad4b70791b73ac5be6321aab973e9c9d125e92fed6e3c294332940fec27
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -14,8 +14,8 @@ Les cinq dimensions de l’acier nous donnent désormais un cadre pour comparer 
 <!-- tx-unit:37401ab9318ea572b90bad597c46eccf4f94ede16be7aec02615ddbd6683b84a -->
 Un bon couteau de cuisine ne se choisit pas simplement en recherchant le HRC maximal ou le nom d’alliage le plus coûteux.
 <!-- /tx-unit -->
-<!-- tx-unit:5f95a900c85bd35323d3fe10ade3b868d40dc317b8ffb4c5b05fafa1b87f6b0b -->
-Un acier à excellente tenue du fil peut être exigeant à affûter et moins tolérant à certains mauvais usages. Un autre peut être plus facile à entretenir et très résistant à la corrosion, mais nécessiter un affûtage plus fréquent.
+<!-- tx-unit:84b45b5fd60aa8d6ab76a64379e8086ec871a18af909868f46dc1349cc3f6eda -->
+Pour comparer les aciers, imaginez deux couteaux dont les lames ont une épaisseur voisine et le même angle de coupe. Chaque acier a reçu le traitement thermique qui lui convient. Même à acier identique, l’épaisseur, l’angle et le traitement thermique influent sur la coupe et la tenue du fil.
 <!-- /tx-unit -->
 <!-- tx-unit:af48ae56c58392107ef72039736ad0b80a39046fd38e6103334be0f13a003cc7 -->
 Cette partie utilise les données techniques et produits Xinzuo pour comprendre les compromis réels. Les duretés indiquées ci-dessous sont des plages publiées pour les gammes concernées ; **la fiche du modèle particulier fait toujours autorité**. Le même acier peut être utilisé à différentes duretés selon le couteau.
@@ -42,6 +42,9 @@ Cette partie utilise les données techniques et produits Xinzuo pour comprendre 
 <!-- tx-unit:f2666efa0a8c1e7543f980260aa5599af69b0817793359f433fa83f59a062f6f -->
 Pour comparer ces aciers, distinguez deux questions. La **résistance à l’usure** influe sur la vitesse à laquelle le fil s’use quand vous coupez. La **résistance à la corrosion** détermine dans quelle mesure l’acier réagit à l’humidité, au sel et aux acides des aliments. Une lame qui reste longtemps affûtée peut tout de même rouiller. Même les lames en acier inoxydable allemand DIN 1.4116 ou en Sandvik 14C28N doivent être lavées à la main et séchées immédiatement. Deux lames de dureté voisine peuvent aussi donner des sensations très différentes sur la pierre à affûter.
 <!-- /tx-unit -->
+<!-- tx-unit:ca8d8dede81c4c956fc9c3e8fa73c83c9b6d4a54ac4cb596ca8f25c79d2354f9 -->
+**Tous les aciers riches en carbone rouillent-ils facilement ?** Le Blue Steel No. 2, le 10Cr15CoMoV et le M390 sont tous riches en carbone. Après avoir coupé un citron, des taches peuvent apparaître bien plus tôt sur le fil exposé du Blue Steel No. 2. Les deux autres résistent généralement mieux à la corrosion. La composition de l’alliage et le traitement thermique déterminent la quantité de chrome disponible pour former un mince film protecteur en surface.
+<!-- /tx-unit -->
 <!-- tx-unit:2d78794b51cc3ff4beec8ebeabd50903bcccc50df04407c3a82844c56c3272a1 -->
 ## Les aciers haut de gamme à longue tenue du fil
 <!-- /tx-unit -->
@@ -51,9 +54,14 @@ Pour comparer ces aciers, distinguez deux questions. La **résistance à l’usu
 <!-- tx-unit:15096770d55eed11ef2e869fbcce50b0f3db6c45beda856a5fd66fee9c7721b0 -->
 Le ZDP-189 compte parmi les aciers les plus durs de la gamme. À 65–67 HRC, son fil résiste très bien à la déformation et peut couper efficacement pendant très longtemps. Cette performance repose à la fois sur sa dureté et sur sa résistance à l’usure. La valeur HRC seule ne suffit pas à l’expliquer.
 <!-- /tx-unit -->
-<!-- tx-unit:6bed902fc26101047f6db4e66f2bd944936031c67c04a86c5a960956ed9a7236 -->
-Mais cette performance exige des compromis. Un fil très dur et fin n’est pas destiné aux torsions, aux chocs latéraux ni au contact avec os et surfaces dures. La forte proportion de carbures peut ralentir l’affûtage et justifie des abrasifs très performants. Un utilisateur appréciant le ZDP-189 doit aussi accepter les soins qu’exige un tranchant de précision.
-La composition élevée en chrome ne signifie pas une résistance absolue à la corrosion : une partie du chrome peut être immobilisée dans les carbures. Il faut toujours laver et sécher correctement la lame.
+<!-- tx-unit:bd818975577fa53f3cd763678fd3c4cfa100c4ad71c6d3593652a2b05c4ff24f -->
+Sa dureté élevée et la grande quantité de carbures durs ralentissent l’affûtage. Une pression latérale peut ébrécher un fil fin. Tranchez d’un geste régulier. Si la lame se bloque, retirez-la dans l’axe de la coupe. Évitez les torsions, les mouvements de levier et les chocs contre les os.
+<!-- /tx-unit -->
+<!-- tx-unit:41606fce93246db938dede8520f9475787e1e421883f0e9f7f09f260d1df6688 -->
+**Pourquoi le ZDP-189 peut-il rouiller malgré ses 20 % de chrome ?** Sa composition nominale est d’environ 3 % de carbone et 20 % de chrome en masse. Une grande partie du chrome se lie au carbone pour former des particules dures, les carbures. Ces particules ralentissent l’usure du fil, mais le chrome qu’elles contiennent ne peut pas participer à la formation du film protecteur.
+<!-- /tx-unit -->
+<!-- tx-unit:bc9c5c4e7b43b4208742d2941a106399629f7a326b77d9ba2b9a46b2db00c58f -->
+Dans l’échantillon de ZDP-189 qu’il a étudié, le métallurgiste Larrin Thomas a mesuré **8,6 % de chrome en solution** dans la matrice, le métal qui entoure les carbures. Ce chiffre est propre à cet échantillon. Le traitement thermique peut modifier la quantité de chrome en solution. Après avoir coupé des aliments salés ou acides, lavez la lame à la main et séchez-la immédiatement, fil compris.
 <!-- /tx-unit -->
 <!-- tx-unit:666633967b619a66ecfae4f6632ddf00194905401d6e6f016bca03a9979cb6ab -->
 ### SRS13 : une voie équilibrée de la métallurgie des poudres
@@ -70,12 +78,11 @@ Le SRS13 convient aux cuisiniers qui recherchent un fil fin et durable à une du
 <!-- tx-unit:e0df8eaf60e0121a7e8005031cd4da1ebd90b0832f03e0a4d416254f20d205f4 -->
 Böhler produit le M390 en Autriche par métallurgie des poudres. Cet acier associe **une très grande résistance à l’usure et une forte résistance à la corrosion**. Un cuisinier qui passe beaucoup de temps à trancher appréciera la lenteur avec laquelle le fil s’use. Après la coupe, lavez et séchez la lame sans attendre. Même un acier qui résiste bien à la corrosion peut rouiller si du sel et de l’humidité persistent à sa surface.
 <!-- /tx-unit -->
-<!-- tx-unit:28b9a6aca2bfc284fc9b353cf80c37914cb451084209c81b6bcae0f902da10fc -->
-Sa teneur en chrome et ses carbures d’alliage permettent d’obtenir une excellente stabilité en usage normal. Les carbures durs contribuent aussi à la difficulté de l’affûtage. Un abrasif diamanté ou adapté aux aciers très résistants à l’usure peut travailler plus efficacement qu’une pierre ordinaire.
+<!-- tx-unit:044586aa5273cf78b5fed42e79d102d325827538ca8f8cd28f587d7ac65df817 -->
+Böhler juge bonnes sa ténacité et sa **ductilité**, c’est-à-dire sa capacité à se déformer avant de rompre. Lors d’essais de choc indépendants sur des aciers de coutellerie, le M390 traité de façon optimale s’est révélé moins tenace que de nombreuses autres nuances. Un fil fin en M390 convient au tranchage, mais une torsion dans un aliment dur risque de l’ébrécher.
 <!-- /tx-unit -->
-<!-- tx-unit:fc308162495815acb95b9f0d0fed89823652c9b092f2fe681773bc354591734b -->
-Il faut distinguer tenue du fil et ténacité. Des essais indépendants montrent que le M390 ne maximise pas simultanément les deux : sa composition très résistante à l’usure peut être moins tolérante face aux contraintes provoquant des ébréchures que des aciers de conception plus simple.
-M390 convient donc lorsque la tenue du fil et la corrosion sont prioritaires, avec une géométrie et un usage adaptés.
+<!-- tx-unit:5ce0c4c7d682cac69869ab8717a0c1e9b1229c4d023ec6e9036e06be1ecc4ac5 -->
+Les pierres ordinaires usent lentement les carbures durs du M390. Les abrasifs en céramique dure, au diamant ou au **nitrure de bore cubique (CBN)** permettent de gagner du temps. Le CBN est un abrasif synthétique extrêmement dur.
 <!-- /tx-unit -->
 <!-- tx-unit:65f3de9ec6c3703233e792b59f580d5157f1ad503cbd93f5e36eebedbb219abc -->
 ### 14Cr14MoVNb : le développement métallurgique propre à Xinzuo
@@ -95,8 +102,8 @@ Pour Xinzuo, le 14Cr14MoVNb illustre surtout une capacité : participer à la co
 <!-- tx-unit:7e404d2e1599123447d825251b7f8c13f1c4ee4a8d5e57c879ec32ddfc366021 -->
 ## Acier au carbone réactif et aciers polyvalents pour couteaux de cuisine
 <!-- /tx-unit -->
-<!-- tx-unit:b32a67a4b99063d408929d44a052558283cc386d8e1ee243c2946d287fbb905a -->
-### Blue Steel No. 2 : dureté et excellente réponse à l’affûtage
+<!-- tx-unit:4046363c360eadf58ff4a1d8cc817bd7b8f98e679fb20a66ff2c527f878dea3d -->
+### Blue Steel No. 2, un fil fin rapidement obtenu à la pierre à eau
 <!-- /tx-unit -->
 <!-- tx-unit:0ce35d3c8e70ca056a11e87783cc9b935ec196e68eca2e3e5ad202dec21a1778 -->
 Le Blue Steel No. 2, aussi appelé Aogami #2, est un acier riche en carbone avec ajout de tungstène. Xinzuo indique une dureté de 62–64 HRC. Cet acier peut prendre un fil très fin et le tungstène contribue à sa résistance à l’usure. Comme il contient peu de chrome, le fil exposé peut rouiller rapidement, même si les flancs de la lame sont recouverts de parements.
@@ -104,8 +111,8 @@ Le Blue Steel No. 2, aussi appelé Aogami #2, est un acier riche en carbone avec
 <!-- tx-unit:1e33beae91c4fcf3f3724665329d6d85bc0efd44296f9670163f102bcd06e911 -->
 Malgré sa dureté, le Blue #2 peut réagir rapidement sur une pierre à eau adaptée. Beaucoup d’affûteurs expérimentés trouvent plus facile de reformer le fil et d’éliminer le morfil sur le Blue #2 que sur des aciers dont la dureté en HRC est inférieure mais qui résistent davantage à l’abrasion.
 <!-- /tx-unit -->
-<!-- tx-unit:6298d7ef2d0db26d1a93408832bcef617cabc95baa8ae263f61517216e1ebf3f -->
-Après avoir coupé un citron, lavez immédiatement la lame à la main et séchez-la entièrement, y compris le fil. Le jus de citron resté sur l’acier peut laisser des traces avant même la fin de la préparation du repas. Une **patine** uniforme, grise, bleue ou sombre, peut se former à l’usage. Des taches orangées peuvent signaler une rouille active et méritent votre attention.
+<!-- tx-unit:e73982f760a2900127137f6b6cda2078d20f507b1824989e93c6f7862a72ffcc -->
+Après avoir coupé un citron, lavez immédiatement la lame à la main et séchez-la entièrement, fil compris. Le jus de citron peut laisser des traces avant même la fin de la préparation. Une **patine** uniforme, grise, bleue ou sombre, peut se former à l’usage. Des taches orangées peuvent signaler une rouille active. Cessez d’utiliser le couteau, lavez et séchez la lame. Si les taches persistent, demandez conseil au revendeur.
 <!-- /tx-unit -->
 <!-- tx-unit:85094c1eb501bf368837a691f812e569470711a95bb5bcb99f3ccccf36a4373d -->
 ### 10Cr15CoMoV : une voie mature dans l’offre Xinzuo
@@ -119,8 +126,8 @@ Xinzuo utilise le 10Cr15CoMoV, élaboré par voie conventionnelle, pour les fils
 <!-- tx-unit:77759e1414584f5c43b2a21f8862a9c1b2996fdbf479473d5d1f0adf433b0f26 -->
 Lors des essais comparatifs internes de Xinzuo, le 10Cr15CoMoV a montré une bonne résistance à la corrosion. Le cuisinier dispose ainsi d’une certaine marge de manœuvre pendant les préparations courantes. Le sel, l’humidité et les résidus acides peuvent tout de même attaquer le fil exposé. Après usage, lavez la lame à la main et séchez-la.
 <!-- /tx-unit -->
-<!-- tx-unit:6d021348c6c359a38f75379e5730dfdfa7c41b62d2c5d4abecafb0d851399f31 -->
-Un acier de cette catégorie convient au cuisinier qui souhaite un couteau précis, utilisable tous les jours, sans accepter les contraintes d’un matériau extrême.
+<!-- tx-unit:68ce836ec212cb64b7b2e9f8ed19c6edf73dcdb48e9aac6512740fa914669535 -->
+Si vous utilisez le même couteau pour l’essentiel des préparations quotidiennes et l’affûtez vous-même, cet équilibre fait du 10Cr15CoMoV un choix pratique.
 <!-- /tx-unit -->
 <!-- tx-unit:d71dac12b5787b37179fe977844e461299d06e6297c5341e78b834a463fcbbe3 -->
 ### 12Cr18MoV, une formulation plus récente pour le quotidien
@@ -239,20 +246,20 @@ Ses carbures sont généralement plus grossiers que ceux des aciers des poudres 
 <!-- tx-unit:dfbc6ae2f89b89ad710c650565714f281104028c0dcdcdeeb3f864400b9840e7 -->
 Pensez à un acier fonctionnel éprouvé plutôt qu’à un choix visant les performances maximales. Il échange une partie de la tenue d’un fil très fin contre une utilisation et un coût accessibles.
 <!-- /tx-unit -->
-<!-- tx-unit:16c419e2303ed51b21d08b44316ecbab25f550bd8293c1e5a671e7a687e5d982 -->
-### DIN 1.4116 : d’où vient sa tolérance
+<!-- tx-unit:1d899fb03c28d3d9038bd16d35cd357fc8adf1a4416f12ee36eb53128194475b -->
+### Le DIN 1.4116 au quotidien
 <!-- /tx-unit -->
 <!-- tx-unit:2770b77f4398c57cccdd8034f4247e2206fd5827bd7a551ee7398dc6553aaa98 -->
 Pour des séries comme la B13S et la B35, Xinzuo indique une dureté de 56–58 HRC pour l’acier inoxydable allemand DIN 1.4116. Il allie **résistance à la corrosion et ténacité**. Il convient aux cuisiniers qui privilégient un fil robuste pour un usage fréquent, même s’ils doivent l’affûter plus souvent. Cet acier peut lui aussi rouiller si on le laisse humide, surtout en présence de sel. Après avoir levé les filets d’un poisson, par exemple, lavez la lame à la main et séchez-la aussitôt.
 <!-- /tx-unit -->
-<!-- tx-unit:15080f11649fff2b52d368ae928e5dcc7bb6e0d2b23c7cecea7a07c265c0eba9 -->
-La dureté modérée peut permettre un enlèvement de matière plus facile que celui d’un acier des poudres très résistant à l’usure, sans garantir un affûtage facile. Structure des carbures et comportement de bavure comptent également. Le DIN 1.4116 peut former une bavure tenace et donner sur pierre à eau une sensation moins nette que le Blue Steel No. 2, pourtant plus dur mais à structure relativement fine.
+<!-- tx-unit:6321bf4f3a837def074777fcbbb42a017e0f2f42e02f9ca8a4816b0a6f72dd01 -->
+Avec une pierre ordinaire, vous enlevez en général du métal plus vite sur le DIN 1.4116 que sur un acier très résistant à l’usure issu de la métallurgie des poudres. À l’affûtage, une fine languette de métal peut se replier sur le côté du fil. C’est le **morfil**.
 <!-- /tx-unit -->
-<!-- tx-unit:861b1721c2b6f19f59864297e6e8a492efa3ffa3931632d0bebccf7ebdb8b293 -->
-La meilleure description est : **tolérant à l’utilisation et généralement entretenable avec des abrasifs ordinaires, mais pas automatiquement le plus facile à affûter jusqu’au sommet et à ébavurer**. Il demande en général un entretien plus fréquent qu’un acier très dur à forte tenue du fil, tout en offrant plus de marge contre les ébréchures et les mauvais usages.
+<!-- tx-unit:f0fa750880a09e697180e0fcf00719ba9c6da25e6bcd8029383a4e8e87caafa7 -->
+Sur le DIN 1.4116, retirer le morfil peut prendre plus de temps que former le fil. Sur une pierre à eau adaptée, le morfil du Blue Steel No. 2, pourtant plus dur, peut se détacher plus facilement.
 <!-- /tx-unit -->
-<!-- tx-unit:8755efd160782eab55242e96459ae5d534218fbf6db42ba64f937a1afca34a46 -->
-La dureté seule n’est donc pas un guide fiable pour la réponse à l’affûtage.
+<!-- tx-unit:6ca82a076cb4f36183ebd4e6755073edbebb9706873ed0a57490d017d768f87b -->
+Au quotidien, le DIN 1.4116 supporte généralement mieux les petites erreurs de geste qu’un fil très dur et très fin. Pour estimer le temps d’affûtage, tenez compte du temps nécessaire pour former le fil puis pour retirer le morfil.
 <!-- /tx-unit -->
 <!-- tx-unit:9055f22a8c7c1b792019e7ba1acf72559acd6343960c008cd757486bdae58136 -->
 ## Les constructions multicouches ne représentent pas des « niveaux de tranchant »
@@ -266,14 +273,51 @@ Dans une lame à parements, l’acier du noyau forme le fil. Le nombre de couche
 <!-- tx-unit:0c0f09fab3ec2cbffcb1328b0d66cfe605bca78423d0dba9f93837b27037c4c7 -->
 Le Damas intégral diffère parce que les matériaux alternés peuvent traverser le tranchant et influencer son usure. [Usure différentielle des lames entièrement en Damas](../03-blade-construction/self-sharpening-full-damascus.md) explique dans quelles conditions cette usure apparaît et pourquoi il faut la vérifier sur le matériau multicouche fini. Cela ne rend pas l’affûtage normal inutile.
 <!-- /tx-unit -->
-<!-- tx-unit:201dca9887cfdf00007132076669b25aaf7ce9ac0a6db5074d6744442146485a -->
-## Comprendre l’offre d’aciers Xinzuo
+<!-- tx-unit:f386d63ce16dd2a75e49550e440ee881eeddffcb235ad3537fce2b20dc6ddd7a -->
+## Trois Bunka, trois aciers
 <!-- /tx-unit -->
-<!-- tx-unit:b1e7eb5f321ebf46c44e3f9436cabfe7a066dc3244723b47ce8234f3d990ff91 -->
-Pour obtenir une longue tenue du fil, Xinzuo emploie le ZDP-189, le SRS13, le M390 et le 14Cr14MoVNb. Chacun présente un équilibre différent entre dureté, teneur en carbures et ténacité. Le Blue Steel No. 2 prend un fil fin, réagit bien aux pierres à eau et demande des soins particuliers pour éviter la rouille. Le VG10 constitue une référence externe utile pour comparer les performances quotidiennes du 10Cr15CoMoV, du 12Cr18MoV et de l’AUS-10. Le Sandvik 14C28N, le 440C et le DIN 1.4116 offrent d’autres choix aux cuisiniers qui privilégient la simplicité d’entretien.
+<!-- tx-unit:6f74682c4b769e309e61230d93c99321ba12182919d6a8863b79ac46209e4e74 -->
+<div class="kb-comparison">
+<p>Vous avez choisi un Bunka pour inciser la peau d’une échalote avec la pointe puis l’émincer avec la partie haute de la lame. Lequel des trois vous conviendra le mieux ? Pensez à vos habitudes d’entretien.</p>
+<figure><img src="../../assets/images/approved/comparisons/PM8B-QF.webp" alt="PM8B-QF · Acier bleu n° 2" /><figcaption><strong>PM8B-QF · Acier bleu n° 2</strong> Sur une pierre à eau, vous pouvez obtenir un fil très fin. Vous faites une pause après avoir coupé un citron ? Lavez et séchez la lame immédiatement. Le fil peut rouiller très vite.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-QF.webp" alt="X08E-QF · 12Cr18MoV" /><figcaption><strong>X08E-QF · 12Cr18MoV</strong> Si vous passez souvent d’un ingrédient à l’autre, ce fil résiste mieux aux résidus acides que celui en acier bleu n° 2. Lavez et séchez tout de même la lame sans attendre.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X09-QF.webp" alt="X09-QF · ZDP-189" /><figcaption><strong>X09-QF · ZDP-189</strong> Le fil résiste très bien à l’usure lors de longues séances de coupe. Évitez les torsions dans les aliments et prévoyez plus de temps pour l’affûtage. Cet acier peut aussi rouiller.</figcaption></figure>
+<p class="kb-note">La longueur et la géométrie des lames diffèrent. Les photos ne sont pas à la même échelle.</p>
+</div>
 <!-- /tx-unit -->
-<!-- tx-unit:27e1f11048513a2fb1c258c8acfe6558a69d5b9848c1b0637de703a1396a742e -->
-Ne choisissez pas un acier simplement parce qu’il occupe la meilleure place dans un tableau. Choisissez l’acier Xinzuo dont l’équilibre entre tenue du fil, ténacité, résistance à la corrosion, entretien et réponse à l’affûtage convient le mieux à la tâche et à la personne.
+<!-- tx-unit:452d40e5860731dfb2bfcfcc9309706f12b6d98d4a6612ba3fbc6abe1f3c8d81 -->
+## Un même acier pour trois gestes de coupe
+<!-- /tx-unit -->
+<!-- tx-unit:89e2a713c236e7cce3a8ec005713948965848b6a02ac8eef3e1cda309c2e2e84 -->
+<div class="kb-comparison">
+<p>Ces trois couteaux X08E ont un cœur en 12Cr18MoV. Imaginez que vous coupez un poireau en rondelles. Suivez la courbe du fil et pensez au geste que vous faites sur la planche.</p>
+<figure><img src="../../assets/images/approved/comparisons/X08E-CS.webp" alt="X08E-CS · Couteau de chef" /><figcaption><strong>X08E-CS · Couteau de chef</strong> Poussez vers l’avant et vers le bas. Le fil incurvé pénètre progressivement dans le poireau. La longueur de la lame permet aussi de trancher de gros aliments.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-RS.webp" alt="X08E-RS · Santoku" /><figcaption><strong>X08E-RS · Santoku</strong> La lame compacte laisse de la place aux doigts. La partie presque droite près du manche convient aux petits gestes de coupe en poussant.</figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/X08E-XC.webp" alt="X08E-XC · Nakiri" /><figcaption><strong>X08E-XC · Nakiri</strong> Une grande partie du fil presque rectiligne touche la planche. Une coupe presque verticale sépare les rondelles sans laisser de fibres attachées à leur base.</figcaption></figure>
+<p class="kb-note">La forme guide le geste. L’acier du fil contribue à déterminer la fréquence des affûtages.</p>
+</div>
+<!-- /tx-unit -->
+<!-- tx-unit:c246d971455b9b1203cd1a3305b64a6b085433d9960d28c85720eff212075561 -->
+## Quel acier choisir selon vos habitudes en cuisine ?
+<!-- /tx-unit -->
+<!-- tx-unit:affd1582e0fdf1ad864b4a646a289eaaca3202262b0960aaccaf7279be258c40 -->
+Une fois que vous avez trouvé un couteau confortable dont la lame convient aux aliments que vous coupez, pensez à la fréquence d’affûtage qui vous convient et à l’entretien entre deux coupes. Le tableau inclut le VG10 à titre de référence externe. Vérifiez la fiche du modèle précis avant de choisir.
+<!-- /tx-unit -->
+<!-- tx-unit:aaf20a2c8261bf4e3d7c66639c88374b365a9b1abd5283a1662feacece6a8587 -->
+| Acier | Pourquoi le choisir ? | À quoi faire attention |
+|---|---|---|
+| DIN 1.4116 | Un fil robuste pour un usage fréquent | Ravivez régulièrement le fil. L’acier peut rouiller s’il reste humide. |
+| 440C | Bonne résistance à l’usure à prix accessible | À 56–58 HRC, un fil fin demande plus de retouches que sur de nombreux aciers plus durs issus de la métallurgie des poudres. |
+| Sandvik 14C28N | Affûtage facile à la maison et bonne résistance à la corrosion | Prévoyez un affûtage plus fréquent qu’avec le M390. |
+| 10Cr15CoMoV | Un fil fin, durable et facile à raviver | Retirez aussitôt le sel et les jus acides du fil exposé. |
+| 12Cr18MoV | Polyvalent, plus résistant à la corrosion que le Blue #2 | Lavez et séchez la lame aussitôt, même si ses flancs sont revêtus. |
+| AUS-10 | Bonne tenue du fil et affûtage accessible à la maison | Le fil s’use en général plus vite que celui d’un acier très résistant à l’usure comme le M390. |
+| Blue Steel No. 2 | Un fil très fin qui se ravive rapidement sur une pierre à eau | Il peut rouiller vite. Lavez et séchez la lame même pour une pause en cuisine. |
+| 14Cr14MoVNb | Un fil stable qui reste affûté au fil des découpes | Prévoyez plus de temps pour l’affûtage qu’avec un acier moins résistant à l’usure. |
+| SRS13 | Un fil fin qui reste affûté après de nombreuses coupes | Pour reprendre un fil émoussé, prévoyez du temps et un abrasif adapté. |
+| Böhler M390 | Très grande résistance à l’usure et bonne résistance à la corrosion | L’affûtage demande du travail. Un abrasif diamanté peut faire gagner du temps. |
+| ZDP-189 | Tenue du fil exceptionnelle pour les gestes de tranchage maîtrisés | Évitez les torsions. Lavez et séchez aussitôt. L’affûtage prend du temps. |
+| VG10 (référence) | Référence japonaise pour la tenue du fil, la résistance à la corrosion et l’affûtage | Des performances comparables ne suffisent pas à identifier un acier comme du VG10 de Takefu. |
 <!-- /tx-unit -->
 <!-- tx-unit:f2ee59d44def279057c3dfe25aa809bbb7b2351daac3ca1e9c7fddbad9a5301b -->
 *Note sur les sources : les noms d’aciers, plages de dureté, emplois dans les séries et positionnements Xinzuo reposent sur les informations produits de l’entreprise et ses informations actuelles de développement. La fiche du modèle particulier prévaut. Les propriétés du M390 ont été recoupées avec la documentation Böhler M390 MICROCLEAN et les essais indépendants de ténacité de Larrin Thomas. L’origine et l’utilisation de l’AUS-10 ont été vérifiées auprès des informations Aichi Steel. Composition et fabricant du VG10 ont été vérifiés dans les données Takefu Special Steel. L’indisponibilité actuelle du véritable VG10 Takefu en Chine pour la fabrication de couteaux reflète les informations d’approvisionnement Xinzuo. Les affirmations relatives aux alliages exclusifs Xinzuo, au développement du 14Cr14MoVNb avec des partenaires industriels et universitaires, à l’introduction vers 2024 du 12Cr18MoV et à son positionnement interne, ainsi qu’aux essais de corrosion du 10Cr15CoMoV, reposent sur les informations internes actuelles de développement de produits Xinzuo.*

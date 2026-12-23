@@ -1,5 +1,5 @@
 ---
-source_hash: 6ad09d7f48234511069af54db80a27449636fed1db287dd92ecaa63ca201cf64
+source_hash: a73e8cadd84e8260404af172b5060877380a69c5d3a70a2ec160250ab9bf4b36
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -91,14 +91,14 @@ Sa limite principale est la longueur : un fil court demande davantage de passage
   <figure><img src="../../assets/images/approved/knife-shapes/bunka.jpg" alt="Complete Xinzuo bunka"><figcaption>Bunka Xinzuo et sa pointe anguleuse en K.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
-<!-- tx-unit:9b69d764f18cf3c9cac9be59b122be9de162d4a8dc0e480931bc8574e9d74456 -->
-Le bunka partage la hauteur compacte et la polyvalence sur planche du santoku, mais se termine par une **pointe en K**, anguleuse. Ce n’est pas seulement une pointe aiguë : cette géométrie place un point de travail très fin bas, près du fil, donc facile à voir et à diriger.
+<!-- tx-unit:e5f6e36df5bf90f286372c6699e1b58e7d06041f3b3ef5c5749b8e576e185f7f -->
+Comme le santoku, le bunka possède une lame haute, pratique pour travailler sur une planche. Observez la pente marquée du dos de la lame à l’approche du fil. C’est elle qui donne au bunka sa **pointe en K** caractéristique. Cette pointe fine, proche du plan de coupe, permet de voir précisément où elle pénètre dans l’aliment.
 <!-- /tx-unit -->
 <!-- tx-unit:52589717b4f70ab9f2ca5b316076015b9acc5a4e89dfe4d46b4cb8c59a493a50 -->
 Elle associe **la surface utile et le dégagement pour les articulations d’une lame assez grande à une précision à l’avant proche de celle d’un couteau utilitaire**. La pointe peut inciser la peau, pénétrer une petite jonction, parer une partie délicate, ouvrir une fente superficielle et corriger finement la trajectoire sans perdre la large lame utile pour le travail sur planche.
 <!-- /tx-unit -->
-<!-- tx-unit:35f6f5aee0e5dbd555830351c073dfe624d92721b2740dc1033dd9025649dc8d -->
-Ce profil convient surtout **aux légumes et au poisson**, notamment pour les coupes fines, le parage, le portionnement et les détails. Il convient aussi à de nombreuses tâches sur viande désossée. La fine pointe en K supporte moins bien torsion, levier et choc que l’avant plus plein du santoku : c’est le prix de la précision.
+<!-- tx-unit:bf55b3307c7f602b6edc40107d4768e9c9ebbe19d38b0fdd9c20157a273c6f20 -->
+Le bunka convient particulièrement bien **aux légumes et au poisson**. Essayez-le pour émincer une échalote ou parer un filet. Il convient aussi aux viandes désossées. Sa pointe fine est plus sensible aux torsions, aux efforts de levier et aux chocs que celle, plus large, du santoku. Le profil permet de reconnaître un bunka. Pour juger de la sensibilité du fil à la rouille, il faut connaître l’acier qui le constitue. Le chapitre [Les aciers de lame Xinzuo](../02-steels-and-metallurgy/xinzuo-blade-steels.md) compare trois bunkas, chacun avec un acier de cœur différent.
 <!-- /tx-unit -->
 <!-- tx-unit:441fcbe9aa19720504e5c5d369069b7d6d93fc314c20bc5d93fb6c0667141acc -->
 ## Couteaux à légumes et polyvalents chinois
@@ -442,14 +442,14 @@ Utilisez la longueur dentelée par gestes courts et contrôlés en gardant le fi
 <!-- tx-unit:dd476bbe2b5aeb81d8a3a3aee81f0f00748bc0f3943632f2aceb56190ff809a2 -->
 Pour la plupart des cuisines, le premier grand couteau devrait être un couteau de chef, gyuto, santoku ou couperet chinois dont longueur et mouvement correspondent naturellement à l’utilisateur. Un couteau à pain et un petit couteau utilitaire ou d’office couvrent ensuite les tâches mal adaptées à la grande lame. Les couteaux longs à découper, à fileter, à préparer le poisson et les outils d’impact se justifient lorsque ces travaux reviennent suffisamment souvent.
 <!-- /tx-unit -->
-<!-- tx-unit:a394575ef05445e72231c827f333617e1198f5ad99c2b7b1b453f38b592cc2de -->
-En boutique, commencez toujours par **la préférence de manche, la prise naturelle et l’essai physique du poids et de l’équilibre**, puis demandez : **Quels aliments coupe-t-il le plus souvent ? En quelles quantités ? Sur planche ou en main ? Faut-il un large contact, une longue traction, une flexibilité maîtrisée, une pointe précise, des changements d’angle autour d’un os ou une masse soutenue pour les chocs ?** La réponse permet de sélectionner la famille de géométries adaptée.
+<!-- tx-unit:83186a28dfa3593935bccaa153679d183494644cde9195809cdc094eea15ba5c -->
+En boutique, **commencez par le manche**. Demandez au client s’il préfère un manche asiatique octogonal ou un manche occidental classique. Observez où il place naturellement ses doigts. En gardant sa prise habituelle, faites-lui comparer un couteau lourd et un autre plus léger. Faites-lui ensuite essayer un couteau dont le poids porte vers la lame, puis un autre dont le point d’équilibre est plus près de la main.
 <!-- /tx-unit -->
-<!-- tx-unit:41c283bb491e516950f5f93ea9e3220ac306a905089aca234a5e183060d9be21 -->
-Le chapitre suivant développe l’ergonomie : pourquoi les prises par le manche, intermédiaire et pincée modifient la sensation d’équilibre, et pourquoi Xinzuo propose plusieurs stratégies plutôt qu’une disposition universelle.
+<!-- tx-unit:534f76e680312fce19e5faeda1dd299d6adc16b4c8c1e12c941b5792711820ff -->
+**Quels aliments coupez-vous le plus souvent et en quelles quantités ?** Demandez au client s’il travaille sur une planche ou s’il tient l’aliment en main. Choisissez le profil selon le geste. Une longue portion de fil plat facilite le hachage des légumes sur la planche. Une longue lame permet de trancher un rôti en un seul passage. Une lame étroite change facilement de direction autour d’une articulation. Vérifiez aussi s’il faut une lame souple, une pointe fine ou une lame plus lourde conçue pour les chocs.
 <!-- /tx-unit -->
-<!-- tx-unit:41ca564ac756c5275347b309aa25b1cfc6bb99d33a351139ce28b12d81e345c5 -->
-Une fois que **le couteau convient à la main et au travail**, la nuance d’acier, le traitement thermique, la construction, le matériau du manche, l’apparence et le prix complètent le choix du modèle.
+<!-- tx-unit:aca3513a2c8ded0b2bd71493300a763c0e4c52ce578bb19615a987fc5734da48 -->
+Une fois le profil choisi, **comparez les aciers**. Combien de temps le client souhaite-t-il conserver un fil bien affûté ? Quel temps peut-il consacrer à l’affûtage et à l’entretien de la lame ? Recommandez ensuite un modèle en tenant aussi compte du traitement thermique, de la construction, du matériau du manche, de l’aspect et du prix. Le chapitre suivant explique pourquoi changer de prise peut modifier la sensation que procure un même couteau.
 <!-- /tx-unit -->
 <!-- tx-unit:b12de92fc8d95a10cbda670f668c25201ce1c2d1327e283a62a2abd1423b2bff -->
 Les photographies montrent des couteaux Xinzuo réels représentatifs des formes présentées. Elles prouvent leur profil visible, pas chacune de leurs caractéristiques. Dureté, émouture, latéralité, traitement thermique, équilibre et capacité à couper des os restent à vérifier sur le modèle précis.

@@ -17,7 +17,7 @@ Good routine care slows corrosion and mechanical damage and reduces how often sh
 
 ## After every use: wash, rinse and dry
 
-Wash a quality kitchen knife by hand soon after use. Warm water, mild detergent and a non-abrasive sponge are enough for normal food residue.
+**Wash the knife by hand immediately after use.** Warm water, mild washing-up liquid and a non-abrasive sponge will remove most food residue.
 
 Do not leave the knife soaking in a sink. Besides increasing corrosion risk, a sharp blade hidden under cloudy water is dangerous to anyone reaching into the basin.
 
@@ -29,21 +29,29 @@ Dry the blade immediately with a clean cloth, moving from the spine toward the e
 
 A dishwasher combines aggressive detergent, prolonged moisture, heat and the risk of the blade striking cutlery or the basket. Repeated hot, wet cycles can also damage natural wood and some composite or adhesive assemblies.
 
-Hand washing is the safest general rule for quality kitchen knives, even when the steel itself is highly corrosion resistant.
+**Keep your kitchen knives out of the dishwasher**, even those that resist corrosion well. Wash and dry each one by hand.
 
 ## Stainless steel still needs care
 
 **Even stainless steel can rust.** A German 1.4116 blade resists corrosion better than a reactive carbon steel such as Blue Steel No. 2. Salt, acidic residues and prolonged moisture can still leave marks or tiny pits. After filleting fish or slicing a lemon, wash either knife by hand and dry it straight away, including the edge and the area where the blade meets the handle.
 
-Treat a small stain as a sign that care is needed, not as proof of defective steel. Clean and dry the blade, identify whether salt, acid or prolonged moisture caused it, and avoid repeating the exposure.
+A small mark alone tells you little about the quality of the steel. Was there lemon juice or salt on the blade? Did you put the knife away while it was still damp? Identifying the cause can help prevent further marks.
 
-## Carbon steel, patina and rust
+## How to tell patina from possible rust
 
-Reactive carbon steel needs faster cleaning and drying. Normal use may create a grey, blue or dark **patina**, a stable surface reaction that develops on reactive steel. A patina is different from destructive orange rust.
+If you use a knife with a Blue Steel No. 2 core, look closely at the strip of steel along the cutting edge. Even when the sides are clad, the core is exposed here. Over time, the surface may turn an even grey, blue or darker shade. This change can be a natural **patina**.
 
-Remove active reddish or orange corrosion before it becomes deeper pitting. Start with the least aggressive method suitable for the finish. A mild non-abrasive metal cleaner or very fine rust-removal product is usually safer than coarse scouring on polished or patterned blades.
+**Orange or reddish spots can be a sign of active rust.** Stop using the knife. Wash it by hand and dry it thoroughly. If the spots remain or you are unsure what they are, send a clear photo to the retailer or manufacturer and ask for advice before using the knife again.
 
-Deep pitting, damaged finishes or uncertain treatment on a valuable blade are better handled professionally than with aggressive home polishing.
+Avoid experimenting with chemicals or abrasives. They can damage a polished or patterned finish. Ask a professional to examine the blade if you see deep pits or damage to the finish.
+
+### Patina and rust in photographs
+
+<div class="kb-comparison kb-care">
+<figure><img src="../../assets/images/approved/comparisons/care-patina.webp" alt="Grey patina on an Opinel No. 6 after years of use." /><figcaption>Grey patina on an Opinel No. 6 after years of use. <span>Gerolsteiner91 · Public domain</span></figcaption></figure>
+<figure><img src="../../assets/images/approved/comparisons/care-rust.webp" alt="Rust on a C75 steel blade. The darker spots are already well established." /><figcaption>Rust on a C75 steel blade. The darker spots are already well established. <span>Pierpao · CC0</span></figcaption></figure>
+<p>These are two different knives. Compare the pattern of the marks. Colour alone cannot identify the cause.</p>
+</div>
 
 ## The cutting board is part of edge maintenance
 
@@ -131,14 +139,14 @@ A working knife will develop fine scratches, patina, handle wear and other signs
 
 The everyday routine is short:
 
-1. use the right knife and a suitable cutting board;
-2. do not twist, pry or scrape with the cutting edge;
-3. wash by hand soon after use;
-4. rinse away salt and acids;
-5. dry blade and handle completely;
-6. store the edge protected and dry;
-7. inspect occasionally;
-8. sharpen when the edge genuinely needs restoration.
+1. Choose the right knife and a suitable cutting board.
+2. Avoid twisting the blade, levering or scraping with the edge.
+3. Wash the knife by hand as soon as you finish cutting. With Blue Steel No. 2, do this even when you pause during preparation.
+4. Rinse off all the salt, acidic residue and washing-up liquid.
+5. Dry the entire blade and handle immediately, including the edge.
+6. Store the dry knife with the edge protected.
+7. Inspect the knife regularly.
+8. Sharpen when the edge needs restoring.
 
 These habits take little time and can save much more work at the next sharpening session.
 

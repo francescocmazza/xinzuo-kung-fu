@@ -160,9 +160,9 @@ def report_translation_status(selected: list[str], glossary: str) -> tuple[int, 
     return missing, stale
 
 
-def localize_nav(node: Any, docs: Path) -> Any:
+def localize_nav(node: Any, docs: Path, groups: dict[str, str]) -> Any:
     if isinstance(node, list):
-        return [localize_nav(item, docs) for item in node]
+        return [localize_nav(item, docs, groups) for item in node]
     if isinstance(node, dict):
         result: dict[str, Any] = {}
         for label, value in node.items():
@@ -173,7 +173,7 @@ def localize_nav(node: Any, docs: Path) -> Any:
                     label = str(metadata.get("title") or title_from(body, label))
                 result[label] = value
             else:
-                result[label] = localize_nav(value, docs)
+                result[groups.get(label, label)] = localize_nav(value, docs, groups)
         return result
     return node
 
@@ -191,7 +191,7 @@ def build(
     config["docs_dir"] = str(docs)
     config["site_dir"] = str(SITE / code)
     config["edit_uri"] = "edit/main/content/en/" if code == "en" else ""
-    config["nav"] = localize_nav(config.get("nav", []), docs)
+    config["nav"] = localize_nav(config.get("nav", []), docs, cfg.get("nav_groups", {}))
 
     theme = dict(config.get("theme", {}))
     theme["language"] = cfg.get("mkdocs_language", code)
