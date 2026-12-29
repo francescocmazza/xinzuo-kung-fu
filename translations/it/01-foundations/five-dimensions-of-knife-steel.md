@@ -1,5 +1,5 @@
 ---
-source_hash: 6144de4610777951a8970f4d12ffe6b56d537268db5f02c8ad481d4e1af2bd7e
+source_hash: 095c4505fedf5a2694b62db53ab06db251b956f8a0ff091c5a1acb45b07fd11d
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -73,6 +73,38 @@ Quando affetti un pomodoro, senti subito se il filo fa presa sulla buccia. Se ru
 <!-- /tx-unit -->
 <!-- tx-unit:18f27c0badd01e99bc41982497766b4bbde72564ad30842147c21715649a6778 -->
 Dati metallografici · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
+<!-- /tx-unit -->
+<!-- tx-unit:d979f6e7cd5731a20c3a2aec78aae92630c476b08a547f51ad14eaefb053ea30 -->
+#### L’M390 dà un filo meno uniforme dello ZDP-189?
+<!-- /tx-unit -->
+<!-- tx-unit:836d5cf270ff1eb6c83d25ac3329243900063a4298a2c3944b03c7cbaa83ed6e -->
+Un acciaio può contenere particelle di durezza molto diversa e avere un filo liscio e continuo. Immagina un singolo carburo largo quanto l’estremità del filo. Se l’abrasivo asporta sia il carburo sia la matrice circostante, le due superfici possono restare a livello. Se la matrice si consuma più in fretta, il carburo può sporgere. Se perde sostegno, può fratturarsi o staccarsi, lasciando una piccola cavità.
+<!-- /tx-unit -->
+<!-- tx-unit:4172702001bc8efea11fbb489f5aef2d7ae9a51261bd7cda8ec15d6ac5a59720 -->
+Questa usura differenziale può creare rilievi sul bisello anche quando la linea di taglio rimane continua. L’M390 contiene carburi ricchi di vanadio molto duri. Nello ZDP-189 i carburi occupano un volume complessivo maggiore. Contano anche dimensioni, distanza tra le particelle e sostegno della matrice. Le micrografie del K390 illustrano il fenomeno. Per stabilire quale dei due acciai dia il filo più uniforme occorrerebbe confrontarne gli apici a parità di angolo e finitura, prima e dopo prove di taglio identiche.
+<!-- /tx-unit -->
+<!-- tx-unit:2502825c4c0d8995f67abfa68b71f22537a5c4a9c6c4156b0af7164c97e5bc39 -->
+| Materiale | Durezza Vickers indicativa (HV) |
+| --- | ---: |
+| M390 a 61 HRC | 720 |
+| ZDP-189 a 66 HRC | 865 |
+| Carburo ricco di cromo (M₇C₃) | 1700 |
+| Ossido di alluminio (Al₂O₃) | 2100 |
+| Carburo ricco di vanadio (MC) | 2800 |
+| Nitruro di boro cubico (CBN) | 4500 |
+| Diamante | 9000 |
+<!-- /tx-unit -->
+<!-- tx-unit:d6ad19deb1d8dc223f3941f1d94b680ca654d412d6c63d7fb9b867e28d9228a4 -->
+La durezza Vickers si ricava dalle dimensioni dell’impronta lasciata da una piramide di diamante sotto un carico noto. Le prime due righe riportano conversioni approssimative della durezza dell’acciaio nel suo insieme. La durezza della sola matrice non si ricava da questi valori. Gli altri dati si riferiscono ai singoli materiali e variano con la composizione e il carico di prova.
+<!-- /tx-unit -->
+<!-- tx-unit:8123f00eaa8fa97a1b8394ec3c47558778ab48c2030ddf95be58d4a798f7d276 -->
+**Sulla pietra.** L’ossido di alluminio lavora in genere bene sui carburi ricchi di cromo dello ZDP-189. Funziona anche sull’M390, ma può asportarne più lentamente i carburi ricchi di vanadio. Se la finitura smette di migliorare, verifica che l’abrasivo raggiunga l’apice lungo tutto il filo. Poi prova il diamante o il CBN a grana fine, alternando i lati con pressione leggera. Elimina la bava prima di confrontare i risultati.
+<!-- /tx-unit -->
+<!-- tx-unit:c118552f64cb8257a3ccfed477d7575941adf1343ceb29115e8ef637a7535f91 -->
+Prova due tagli su un pomodoro. Una finitura leggermente ruvida può far presa sulla buccia quando tiri la lama verso di te. Un apice più fine e pulito può penetrare meglio quando tagli a pressione, scendendo in verticale. Una diversa presa sulla buccia, da sola, non dimostra che si siano staccati dei carburi.
+<!-- /tx-unit -->
+<!-- tx-unit:68796013df50f449fb1ce088fc5a7dc5386165a335fbf1bdf0d77fbe55c98e73 -->
+Fonti · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)
 <!-- /tx-unit -->
 <!-- tx-unit:b28e73080afd6ef595f9063ca6d131baf5c39be5da4d78a6e4701735a0ff80a4 -->
 ## 2. Da cosa dipende la facilità di affilatura?

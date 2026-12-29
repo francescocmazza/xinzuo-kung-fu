@@ -53,6 +53,30 @@ When slicing a tomato, you can feel how readily the edge bites into the skin. Tw
 
 Metallographic data · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 
+#### Does M390 produce a less even edge than ZDP-189?
+
+A steel can contain particles of very different hardness and still take a smooth, continuous edge. Picture a single carbide as wide as the very tip of the edge. If the abrasive cuts both the particle and the surrounding matrix, the two can finish level. If the matrix wears away faster, the carbide may stand proud. A poorly supported particle can fracture or break free, leaving a small pit.
+
+This differential wear can leave relief on the bevel without interrupting the cutting line itself. M390 contains very hard vanadium-rich carbides. ZDP-189 contains a greater total volume of carbides. Particle size, spacing and support all matter. Micrographs of K390 illustrate the mechanism, but ranking M390 and ZDP-189 would require comparing their apices at the same angle and finish, before and after identical cutting tests.
+
+| Material | Approximate Vickers hardness (HV) |
+| --- | ---: |
+| M390 at 61 HRC | 720 |
+| ZDP-189 at 66 HRC | 865 |
+| Chromium-rich carbide (M₇C₃) | 1700 |
+| Aluminium oxide (Al₂O₃) | 2100 |
+| Vanadium-rich carbide (MC) | 2800 |
+| Cubic boron nitride (CBN) | 4500 |
+| Diamond | 9000 |
+
+Vickers hardness is calculated from the size of an indentation made by a diamond pyramid under a known load. The first two entries convert bulk steel hardness approximately. They do not measure the matrix alone. The other values represent individual materials and vary with composition and test load.
+
+**At the sharpening stone.** Aluminium oxide usually cuts the chromium-rich carbides in ZDP-189 effectively. It also works on M390, but may cut its vanadium-rich particles more slowly. If refinement stalls, check that the abrasive reaches the apex along the entire edge. Then try fine diamond or CBN with light pressure and alternating strokes. Remove the burr before comparing results.
+
+Try two cuts on a tomato. A slightly textured finish can catch the skin on a draw cut. A finer, clean apex may enter more readily when pushed straight down. A change in bite alone cannot tell you whether carbides have broken away.
+
+Sources · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)
+
 ## 2. What makes a knife easy to sharpen?
 
 When you sharpen a knife, the stone removes steel from the sides of the edge until they meet in a fine line. How quickly you can restore this line and how easily you can tell when it is ready both matter.

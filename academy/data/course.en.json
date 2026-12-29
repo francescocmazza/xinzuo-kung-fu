@@ -4147,7 +4147,8 @@
                 "points": [
                   "Composition and heat treatment affect both carbides and the amount of chromium available in the matrix. Assess wear resistance and corrosion resistance separately.",
                   "ZDP-189 combines high hardness with abundant chromium-rich carbides. M390 also contains many chromium-rich carbides. Vanadium makes these harder and also forms even harder vanadium-rich carbides.",
-                  "Powder routes are especially useful when conventional solidification would create coarse segregation in highly alloyed grades."
+                  "Powder routes are especially useful when conventional solidification would create coarse segregation in highly alloyed grades.",
+                  "A blade can contain particles of very different hardness and still have a continuous edge. An abrasive that cuts both matrix and carbides can leave their surfaces level."
                 ],
                 "takeaway": "Read composition, route and heat treatment together."
               },
@@ -7586,7 +7587,49 @@
                   "Carbides occupied about 31% of one ZDP-189 sample by volume. Reported figures for M390 are about 18% chromium-rich and 2.5% vanadium-rich carbides by volume. The alloy’s 4% vanadium content is measured by mass.",
                   "To compare wear in M390 and ZDP-189, match edge angle, thickness behind the edge, finish and material being cut. Check whether the apex rounded, rolled or chipped before attributing the loss of cutting ability to abrasion."
                 ],
-                "takeaway": "Separate what you can see at the edge from what you would need to measure in the steel."
+                "takeaway": "Separate what you can see at the edge from what you would need to measure in the steel.",
+                "vickers": {
+                  "title": "Does M390 produce a less even edge than ZDP-189?",
+                  "headers": [
+                    "Material",
+                    "Approximate Vickers hardness (HV)"
+                  ],
+                  "rows": [
+                    [
+                      "M390 at 61 HRC",
+                      720
+                    ],
+                    [
+                      "ZDP-189 at 66 HRC",
+                      865
+                    ],
+                    [
+                      "Chromium-rich carbide (M₇C₃)",
+                      1700
+                    ],
+                    [
+                      "Aluminium oxide (Al₂O₃)",
+                      2100
+                    ],
+                    [
+                      "Vanadium-rich carbide (MC)",
+                      2800
+                    ],
+                    [
+                      "Cubic boron nitride (CBN)",
+                      4500
+                    ],
+                    [
+                      "Diamond",
+                      9000
+                    ]
+                  ],
+                  "note": "Vickers hardness is calculated from the size of an indentation made by a diamond pyramid under a known load. The first two entries convert bulk steel hardness approximately. They do not measure the matrix alone. The other values represent individual materials and vary with composition and test load.",
+                  "body": [
+                    "A steel can contain particles of very different hardness and still take a smooth, continuous edge. Picture a single carbide as wide as the very tip of the edge. If the abrasive cuts both the particle and the surrounding matrix, the two can finish level. If the matrix wears away faster, the carbide may stand proud. A poorly supported particle can fracture or break free, leaving a small pit.",
+                    "This differential wear can leave relief on the bevel without interrupting the cutting line itself. M390 contains very hard vanadium-rich carbides. ZDP-189 contains a greater total volume of carbides. Particle size, spacing and support all matter. Micrographs of K390 illustrate the mechanism, but ranking M390 and ZDP-189 would require comparing their apices at the same angle and finish, before and after identical cutting tests."
+                  ]
+                }
               },
               "question": {
                 "id": "a-metallurgy-integrated-q",
@@ -7639,27 +7682,27 @@
                 },
                 {
                   "id": "a-metallurgy-integrated-r2",
-                  "prompt": "Two blades have essentially the same composition but different heat-treatment schedules. What can differ as a result?",
+                  "prompt": "You see raised carbides on an M390 bevel after sharpening. What can you conclude about the comparison with ZDP-189?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Phase balance, carbides, toughness and edge stability"
+                      "text": "Both apices need examination at a matching finish"
                     },
                     {
                       "id": "b",
-                      "text": "Only surface color"
+                      "text": "The ZDP-189 apex must be more uniform"
                     },
                     {
                       "id": "c",
-                      "text": "Only total blade mass"
+                      "text": "Raised particles on the bevel prove the edge chipped"
                     },
                     {
                       "id": "d",
-                      "text": "Only corrosion behavior while every other property stays fixed"
+                      "text": "Bulk HRC directly gives the hardness of the matrix"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Heat treatment changes microstructure, so equal composition does not imply equal finished behavior."
+                  "explanation": "This differential wear can leave relief on the bevel without interrupting the cutting line itself. M390 contains very hard vanadium-rich carbides. ZDP-189 contains a greater total volume of carbides. Particle size, spacing and support all matter. Micrographs of K390 illustrate the mechanism, but ranking M390 and ZDP-189 would require comparing their apices at the same angle and finish, before and after identical cutting tests."
                 }
               ]
             },
@@ -9868,7 +9911,9 @@
                 "points": [
                   "A knife can feel dull because the apex is damaged or because the blade has become too thick behind the edge.",
                   "Repair, reprofiling and thinning remove different amounts of steel and solve different problems.",
-                  "The intervention should preserve intended geometry and stop once evidence shows the problem is corrected."
+                  "The intervention should preserve intended geometry and stop once evidence shows the problem is corrected.",
+                  "Aluminium oxide usually cuts the chromium-rich carbides in ZDP-189 effectively. It also works on M390, but may cut its vanadium-rich particles more slowly. If refinement stalls, check that the abrasive reaches the apex along the entire edge. Then try fine diamond or CBN with light pressure and alternating strokes. Remove the burr before comparing results.",
+                  "Try two cuts on a tomato. A slightly textured finish can catch the skin on a draw cut. A finer, clean apex may enter more readily when pushed straight down. A change in bite alone cannot tell you whether carbides have broken away."
                 ],
                 "takeaway": "Diagnose first; remove only the steel the problem requires."
               },

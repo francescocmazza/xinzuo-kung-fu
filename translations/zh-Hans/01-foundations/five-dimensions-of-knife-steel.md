@@ -1,5 +1,5 @@
 ---
-source_hash: f76a8e5b592a7ff98909374f4f21daaf1c040d68be0fef2489ff0367560403aa
+source_hash: fe978d63148f8f81c512361db9503c86d0d4980f6b424cf6d8866e557c60ecba
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -73,6 +73,38 @@ HRC 并不测量锋利度、韧性或整体切割性能。刀之所以锋利，�
 <!-- /tx-unit -->
 <!-- tx-unit:d15d8b5d84831e912a3caf7afdd3714a70bdce7e3ffb7eb35fca35d3d656baf1 -->
 金相数据 · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
+<!-- /tx-unit -->
+<!-- tx-unit:7b6e025e1a7344a94197a1eaa93d16e24f553bedbf6d62818d600391a61451c6 -->
+#### M390 的刃线会比 ZDP-189 更不平整吗？
+<!-- /tx-unit -->
+<!-- tx-unit:71d3be7c4d7d16c12352815e0d941d815fdb2245fcaacf0ea383af4ef779f189 -->
+即使钢中各类颗粒的硬度差异很大，也能磨出平滑连续的刃线。设想一颗碳化物与刃尖的宽度相当。如果磨料能同时磨去碳化物和周围的基体，两者的表面就可能保持齐平。如果基体磨损得更快，碳化物就可能凸出。失去足够支撑后，颗粒可能破裂或脱落，留下小凹坑。
+<!-- /tx-unit -->
+<!-- tx-unit:a25a72a969bf86a71bba583f8d7985b62e02ec0fe5497fc1eb9132b8b0fa3213 -->
+这种差异磨损会使刃面出现起伏，但刃线仍可能连续。M390 含有硬度很高的富钒碳化物，ZDP-189 中碳化物的总体积分数则更高。颗粒的大小、间距和基体的支撑能力也很重要。K390 的显微照片展示了这一现象。要判断 M390 和 ZDP-189 哪一种刃线更平整，需要在刃角和精磨程度相同的条件下，分别观察两者在相同切割试验前后的刃尖。
+<!-- /tx-unit -->
+<!-- tx-unit:9715b851169c4016900f9baf05d9e6fb042ed93b88f7b1df7137d899840971f6 -->
+| 材料 | 维氏硬度参考值（HV） |
+| --- | ---: |
+| 61 HRC 的 M390 | 720 |
+| 66 HRC 的 ZDP-189 | 865 |
+| 富铬碳化物（M₇C₃） | 1700 |
+| 氧化铝（Al₂O₃） | 2100 |
+| 富钒碳化物（MC） | 2800 |
+| 立方氮化硼（CBN） | 4500 |
+| 金刚石 | 9000 |
+<!-- /tx-unit -->
+<!-- tx-unit:f86bc8ad2f9a221e5c29cce813fa539cfd62779fadfbf4a0a7796b55801ce910 -->
+维氏硬度根据金刚石四棱锥压头在已知载荷下留下的压痕尺寸计算。前两行是钢材整体硬度的近似换算值，不能据此推算出基体本身的硬度。其余数值是各材料的参考值，会随成分和试验载荷而变化。
+<!-- /tx-unit -->
+<!-- tx-unit:aeebb03d9fbff5980933a37f63b58a8ea5a7270498368b44d23312506b2dd8b2 -->
+**磨刀时的选择。** 氧化铝通常能有效磨削 ZDP-189 中的富铬碳化物。它也能磨削 M390，但去除富钒碳化物的速度可能较慢。如果精磨效果不再改善，先检查磨料是否沿整条刃线磨到了刃尖。再试用细粒度金刚石或立方氮化硼，轻压并交替磨削两侧。比较效果前先去除毛刺。
+<!-- /tx-unit -->
+<!-- tx-unit:a9817c4c087d38d926ed4e70612414d6561be3808684c95ea021d6bf59d743bb -->
+试着用两种方式切番茄。向后拉切时，略粗的刃口可能更容易咬住表皮。垂直下压时，精磨且去净毛刺的刃口可能更容易切入。仅凭咬入感的差异，无法判断是否有碳化物脱落。
+<!-- /tx-unit -->
+<!-- tx-unit:946523a12d567fd8a1faff8b37344e618e0c7a9e2469219f9b9a5c2564e655a2 -->
+参考资料 · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)
 <!-- /tx-unit -->
 <!-- tx-unit:e02dab98cc22a0e5b571e1d9d92b0f2901d13e10cdc8404ac252b46548575cd9 -->
 ## 2. 一把刀是否容易磨利，取决于什么？

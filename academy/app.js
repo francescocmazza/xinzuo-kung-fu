@@ -802,6 +802,20 @@
     ).join("")}</div>`;
   }
 
+  function vickersReference(data) {
+    if (!data) return "";
+    return `<section class="table-wrap">
+      <h3>${escapeHtml(data.title)}</h3>
+      ${data.body.map(p => `<p>${escapeHtml(p)}</p>`).join("")}
+      <table class="manager-table" style="min-width:0;font-size:inherit">
+        <thead><tr>${data.headers.map(h => `<th scope="col">${escapeHtml(h)}</th>`).join("")}</tr></thead>
+        <tbody>${data.rows.map(([material, hv]) =>
+          `<tr><td>${escapeHtml(material)}</td><td>${escapeHtml(hv)}</td></tr>`).join("")}</tbody>
+      </table>
+      <p>${escapeHtml(data.note)}</p>
+    </section>`;
+  }
+
   function renderLesson(lesson) {
     updateModulePosition();
     const source = lesson.content.reference;
@@ -817,6 +831,7 @@
       <ul class="learning-points">
         ${lesson.content.points.map(point => `<li>${escapeHtml(point)}</li>`).join("")}
       </ul>
+      ${vickersReference(lesson.content.vickers)}
       <div class="takeaway">${escapeHtml(lesson.content.takeaway)}</div>
       ${masteryHtml(lesson.concept_id)}
       <div class="source-row">

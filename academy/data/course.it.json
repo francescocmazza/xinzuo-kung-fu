@@ -4147,7 +4147,8 @@
                 "points": [
                   "La composizione e il trattamento termico influenzano sia i carburi sia la quantità di cromo disponibile nella matrice. Resistenza all’usura e alla corrosione vanno valutate separatamente.",
                   "Lo ZDP-189 combina durezza elevata e molti carburi ricchi di cromo. Anche l’M390 ne contiene molti. Il vanadio rende più duri quelli ricchi di cromo e forma anche carburi ricchi di vanadio ancora più duri.",
-                  "Le vie da polveri sono particolarmente utili quando la solidificazione convenzionale produrrebbe segregazioni grossolane in acciai molto legati."
+                  "Le vie da polveri sono particolarmente utili quando la solidificazione convenzionale produrrebbe segregazioni grossolane in acciai molto legati.",
+                  "Una lama può contenere particelle di durezza diversa e avere un filo continuo. Se l’abrasivo lavora sia la matrice sia i carburi, le superfici possono rimanere a livello."
                 ],
                 "takeaway": "Leggi insieme composizione, processo e trattamento termico."
               },
@@ -7586,7 +7587,49 @@
                   "In un campione di ZDP-189 i carburi occupavano circa il 31% del volume. Per M390 si riportano circa il 18% di carburi ricchi di cromo e il 2,5% di carburi ricchi di vanadio in volume. Il 4% di vanadio nella lega è una frazione in massa.",
                   "Per confrontare l’usura di M390 e ZDP-189, mantieni uguali angolo, spessore dietro il filo, finitura e materiale da tagliare. Verifica se l’apice si è arrotondato, ripiegato o scheggiato prima di attribuire la perdita di taglio all’abrasione."
                 ],
-                "takeaway": "Distingui ciò che puoi osservare sul filo da ciò che richiede misure sull’acciaio."
+                "takeaway": "Distingui ciò che puoi osservare sul filo da ciò che richiede misure sull’acciaio.",
+                "vickers": {
+                  "title": "L’M390 dà un filo meno uniforme dello ZDP-189?",
+                  "headers": [
+                    "Materiale",
+                    "Durezza Vickers indicativa (HV)"
+                  ],
+                  "rows": [
+                    [
+                      "M390 a 61 HRC",
+                      720
+                    ],
+                    [
+                      "ZDP-189 a 66 HRC",
+                      865
+                    ],
+                    [
+                      "Carburo ricco di cromo (M₇C₃)",
+                      1700
+                    ],
+                    [
+                      "Ossido di alluminio (Al₂O₃)",
+                      2100
+                    ],
+                    [
+                      "Carburo ricco di vanadio (MC)",
+                      2800
+                    ],
+                    [
+                      "Nitruro di boro cubico (CBN)",
+                      4500
+                    ],
+                    [
+                      "Diamante",
+                      9000
+                    ]
+                  ],
+                  "note": "La durezza Vickers si ricava dalle dimensioni dell’impronta lasciata da una piramide di diamante sotto un carico noto. Le prime due righe riportano conversioni approssimative della durezza dell’acciaio nel suo insieme. La durezza della sola matrice non si ricava da questi valori. Gli altri dati si riferiscono ai singoli materiali e variano con la composizione e il carico di prova.",
+                  "body": [
+                    "Un acciaio può contenere particelle di durezza molto diversa e avere un filo liscio e continuo. Immagina un singolo carburo largo quanto l’estremità del filo. Se l’abrasivo asporta sia il carburo sia la matrice circostante, le due superfici possono restare a livello. Se la matrice si consuma più in fretta, il carburo può sporgere. Se perde sostegno, può fratturarsi o staccarsi, lasciando una piccola cavità.",
+                    "Questa usura differenziale può creare rilievi sul bisello anche quando la linea di taglio rimane continua. L’M390 contiene carburi ricchi di vanadio molto duri. Nello ZDP-189 i carburi occupano un volume complessivo maggiore. Contano anche dimensioni, distanza tra le particelle e sostegno della matrice. Le micrografie del K390 illustrano il fenomeno. Per stabilire quale dei due acciai dia il filo più uniforme occorrerebbe confrontarne gli apici a parità di angolo e finitura, prima e dopo prove di taglio identiche."
+                  ]
+                }
               },
               "question": {
                 "id": "a-metallurgy-integrated-q",
@@ -7639,27 +7682,27 @@
                 },
                 {
                   "id": "a-metallurgy-integrated-r2",
-                  "prompt": "Due lame hanno sostanzialmente la stessa composizione ma cicli di trattamento termico differenti. Che cosa può cambiare di conseguenza?",
+                  "prompt": "Dopo l’affilatura osservi carburi in rilievo sul bisello di un M390. Che cosa puoi concludere rispetto allo ZDP-189?",
                   "options": [
                     {
                       "id": "a",
-                      "text": "Fasi, carburi, tenacità e stabilità del filo"
+                      "text": "Occorre esaminare entrambi gli apici a parità di finitura"
                     },
                     {
                       "id": "b",
-                      "text": "Solo il colore superficiale"
+                      "text": "L’apice dello ZDP-189 è necessariamente più uniforme"
                     },
                     {
                       "id": "c",
-                      "text": "Solo la massa totale della lama"
+                      "text": "I rilievi sul bisello provano che il filo è scheggiato"
                     },
                     {
                       "id": "d",
-                      "text": "Solo il comportamento alla corrosione mentre tutte le altre proprietà restano fisse"
+                      "text": "La durezza della matrice si ricava direttamente dagli HRC"
                     }
                   ],
                   "correct": "a",
-                  "explanation": "Il trattamento termico cambia la microstruttura, quindi la stessa composizione non implica lo stesso comportamento finale."
+                  "explanation": "Questa usura differenziale può creare rilievi sul bisello anche quando la linea di taglio rimane continua. L’M390 contiene carburi ricchi di vanadio molto duri. Nello ZDP-189 i carburi occupano un volume complessivo maggiore. Contano anche dimensioni, distanza tra le particelle e sostegno della matrice. Le micrografie del K390 illustrano il fenomeno. Per stabilire quale dei due acciai dia il filo più uniforme occorrerebbe confrontarne gli apici a parità di angolo e finitura, prima e dopo prove di taglio identiche."
                 }
               ]
             },
@@ -9868,7 +9911,9 @@
                 "points": [
                   "Un coltello può sembrare poco affilato perché l'apice è danneggiato o perché la lama è diventata troppo spessa dietro il filo.",
                   "Riparazione, riprofilatura e assottigliamento rimuovono quantità diverse di acciaio e risolvono problemi differenti.",
-                  "L'intervento deve preservare la geometria prevista e fermarsi quando i riscontri mostrano che il problema è corretto."
+                  "L'intervento deve preservare la geometria prevista e fermarsi quando i riscontri mostrano che il problema è corretto.",
+                  "L’ossido di alluminio lavora in genere bene sui carburi ricchi di cromo dello ZDP-189. Funziona anche sull’M390, ma può asportarne più lentamente i carburi ricchi di vanadio. Se la finitura smette di migliorare, verifica che l’abrasivo raggiunga l’apice lungo tutto il filo. Poi prova il diamante o il CBN a grana fine, alternando i lati con pressione leggera. Elimina la bava prima di confrontare i risultati.",
+                  "Prova due tagli su un pomodoro. Una finitura leggermente ruvida può far presa sulla buccia quando tiri la lama verso di te. Un apice più fine e pulito può penetrare meglio quando tagli a pressione, scendendo in verticale. Una diversa presa sulla buccia, da sola, non dimostra che si siano staccati dei carburi."
                 ],
                 "takeaway": "Diagnostica prima; rimuovi solo l'acciaio necessario al problema."
               },

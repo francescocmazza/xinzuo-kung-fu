@@ -1,5 +1,5 @@
 ---
-source_hash: 65c4d3018ce9a7565f5df10973b9017703ca5294110e5ef71f7450ec81a9b0de
+source_hash: 37cc9edddfa7e50e4403b42e1faf5131855116e9150c1225ae8edaebd6f846a2
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -73,6 +73,38 @@ En tranchant une tomate, on sent si le fil mord dans la peau. Faire pivoter la l
 <!-- /tx-unit -->
 <!-- tx-unit:2e451714dbf098a3ffd1d335b32790ebe397b9eb698c44fff7c9f78715dcc1d7 -->
 Données métallographiques · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
+<!-- /tx-unit -->
+<!-- tx-unit:861c0342c4146ae587203ebdc0e3cb79358538db1c06eb66f49b41abf1e063c4 -->
+#### Le M390 donne-t-il un fil moins régulier que le ZDP-189 ?
+<!-- /tx-unit -->
+<!-- tx-unit:696a00c50ab6d1bb1eb0216006867a19c657012b29626fc8c745928a2677523c -->
+Un acier qui contient des particules de duretés très différentes peut présenter un fil lisse et continu. Imaginez un carbure aussi large que l’extrémité du fil. Si l’abrasif enlève à la fois de la matière au carbure et à la matrice, les deux surfaces peuvent rester au même niveau. Si la matrice s’use plus vite, le carbure peut dépasser. Mal soutenu, il risque de se fracturer ou de se détacher en laissant une petite cavité.
+<!-- /tx-unit -->
+<!-- tx-unit:1e3e77ca873ae5371576ad45c1ffd276cf509138e77607189de50f61b59005c4 -->
+Cette usure différentielle peut créer du relief sur le biseau tout en laissant la ligne de coupe continue. Le M390 contient des carbures riches en vanadium très durs. Les carbures occupent un volume total plus important dans le ZDP-189. Leur taille, leur espacement et le soutien de la matrice comptent aussi. Les micrographies du K390 illustrent ce phénomène. Pour départager le M390 et le ZDP-189, il faudrait examiner les deux fils à angle et finition identiques, avant et après les mêmes essais de coupe.
+<!-- /tx-unit -->
+<!-- tx-unit:83ffec5d8709bc10b6ac175dd0af5a0e9b0371ac9889c6d0fed8e9dfb35ce10c -->
+| Matériau | Dureté Vickers indicative (HV) |
+| --- | ---: |
+| M390 à 61 HRC | 720 |
+| ZDP-189 à 66 HRC | 865 |
+| Carbure riche en chrome (M₇C₃) | 1700 |
+| Oxyde d’aluminium (Al₂O₃) | 2100 |
+| Carbure riche en vanadium (MC) | 2800 |
+| Nitrure de bore cubique (CBN) | 4500 |
+| Diamant | 9000 |
+<!-- /tx-unit -->
+<!-- tx-unit:6d334b99a9a6743abbe4470fa7385a19899a7ca940f69a21de3ac9656ebeb7d7 -->
+La dureté Vickers se calcule à partir des dimensions de l’empreinte laissée par une pyramide de diamant sous une charge connue. Les deux premières lignes donnent une conversion approximative de la dureté globale de l’acier. Elles ne permettent pas d’isoler la dureté de la matrice. Les autres valeurs concernent chaque matériau et varient selon sa composition et la charge d’essai.
+<!-- /tx-unit -->
+<!-- tx-unit:911c3ddf15797ed61c17e37990a1e3c331efb9dcc73d61eb05547223e9d0a58d -->
+**Sur la pierre.** L’oxyde d’aluminium abrase généralement bien les carbures riches en chrome du ZDP-189. Il convient aussi au M390, mais peut user plus lentement les carbures riches en vanadium. Si la finition ne progresse plus, vérifiez que l’abrasif atteint le fil sur toute sa longueur. Essayez ensuite un abrasif diamanté ou du CBN à grain fin, en alternant les côtés avec une pression légère. Éliminez le morfil avant de comparer les résultats.
+<!-- /tx-unit -->
+<!-- tx-unit:49092b3711918f411da20511716197ecca97b846a28792e61819b49eb3d1752c -->
+Essayez deux coupes sur une tomate. Une finition légèrement rugueuse peut accrocher la peau en tirant la lame. Un fil plus fin et bien ébavuré peut pénétrer plus facilement en coupe verticale par pression. Une différence de mordant ne suffit pas à prouver que des carbures se sont détachés.
+<!-- /tx-unit -->
+<!-- tx-unit:4f60b0a43ee5271873f214fd8f272b94912490d4b24df7b4a9d1496837fd798a -->
+Sources · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)
 <!-- /tx-unit -->
 <!-- tx-unit:5772b4827756539e3a835085c04b8f2491820f814ee8f0f6c4c8ba7465b12abe -->
 ## 2. Qu’est-ce qui rend un couteau facile à affûter ?

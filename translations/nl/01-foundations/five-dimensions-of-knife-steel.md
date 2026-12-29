@@ -1,5 +1,5 @@
 ---
-source_hash: a8189f87e0bfd5c03e05d7811e8d9d999e3dd3ffe0b39b0edfd3834654fa24e5
+source_hash: f274f37ff2f154bff7f5f0ccaffe19abbb7f9156406402f8980ff43c425e4ca7
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -73,6 +73,38 @@ Bij het snijden van een tomaat voel je of de snede grip krijgt op het vel. Draai
 <!-- /tx-unit -->
 <!-- tx-unit:9209e642983554c2a552a148a4d1f7e2353ab4c5722613b6ce37becd3ca31881 -->
 Metallografische gegevens · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
+<!-- /tx-unit -->
+<!-- tx-unit:c7562752a07759252f38ec76d7a351e54dd63afad65a01d73a5e9ca9efb2f0c4 -->
+#### Geeft M390 een minder gelijkmatige snede dan ZDP-189?
+<!-- /tx-unit -->
+<!-- tx-unit:efb97360edb99ddec664bdceecb17492038cb6ee9efd6719639b1c4e94a74604 -->
+Staal met deeltjes van sterk uiteenlopende hardheid kan toch een gladde, ononderbroken snede krijgen. Stel je een carbide voor dat even breed is als het uiterste randje van de snede. Als het slijpmiddel zowel het carbide als de matrix afslijpt, kunnen beide oppervlakken op gelijke hoogte blijven. Slijt de matrix sneller, dan kan het carbide uitsteken. Bij te weinig steun kan het breken of loslaten en een putje achterlaten.
+<!-- /tx-unit -->
+<!-- tx-unit:26171b748a7e92729d48f4a65fc9f436e75acd5bfc353638a51e0244e0cb2c11 -->
+Dit verschil in slijtage kan reliëf op het slijpvlak veroorzaken terwijl de snijlijn ononderbroken blijft. M390 bevat zeer harde vanadiumrijke carbiden. In ZDP-189 nemen de carbiden samen meer volume in. Ook de grootte, onderlinge afstand en ondersteuning van de deeltjes tellen mee. Microscoopbeelden van K390 laten dit verschijnsel zien. Om M390 en ZDP-189 te vergelijken, moet je beide sneden bij dezelfde hoek en afwerking onderzoeken, voor en na identieke snijproeven.
+<!-- /tx-unit -->
+<!-- tx-unit:9e397ef1e7672efe2e20ce756821f391676ad21d083ef8103fab378caf78c0bd -->
+| Materiaal | Indicatieve Vickershardheid (HV) |
+| --- | ---: |
+| M390 bij 61 HRC | 720 |
+| ZDP-189 bij 66 HRC | 865 |
+| Chroomrijk carbide (M₇C₃) | 1700 |
+| Aluminiumoxide (Al₂O₃) | 2100 |
+| Vanadiumrijk carbide (MC) | 2800 |
+| Kubisch boornitride (CBN) | 4500 |
+| Diamant | 9000 |
+<!-- /tx-unit -->
+<!-- tx-unit:f9d82c065160a32d82e12e3a676d94621d30fe8f6887f6e1148c7931acb25255 -->
+De Vickershardheid wordt berekend uit de afmetingen van de indruk die een diamanten piramide bij een bekende belasting achterlaat. De eerste twee waarden zijn benaderingen op basis van de hardheid van het staal als geheel. De hardheid van de matrix alleen is daaruit niet af te leiden. De overige waarden gelden voor de afzonderlijke materialen en variëren met de samenstelling en de proefbelasting.
+<!-- /tx-unit -->
+<!-- tx-unit:c1d1ddd16219ac412597c488c59f415e2925b4e0307840b5a93ca1be529f7b02 -->
+**Op de slijpsteen.** Aluminiumoxide slijpt de chroomrijke carbiden in ZDP-189 doorgaans goed. Het werkt ook op M390, maar kan de vanadiumrijke carbiden langzamer afslijpen. Verbetert de afwerking niet meer, controleer dan of het slijpmiddel de snede over de hele lengte bereikt. Probeer vervolgens fijn diamant of CBN met lichte druk en wissel na elke haal van kant. Verwijder de braam voor je de resultaten vergelijkt.
+<!-- /tx-unit -->
+<!-- tx-unit:3a9632b4df849e2da9f149e4896b0ec8fd4b097b0d397409d301bfa1b2e88e94 -->
+Probeer twee snijbewegingen op een tomaat. Een iets grovere afwerking kan bij een trekkende beweging grip geven op het vel. Een fijnere, braamvrije snede kan makkelijker recht omlaag door het vel gaan. Een verschil in grip alleen bewijst niet dat er carbiden zijn losgeraakt.
+<!-- /tx-unit -->
+<!-- tx-unit:273d7e380f90259e8d4df4e0f7768c050492f45afd9efa256ba006416dc10e79 -->
+Bronnen · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)
 <!-- /tx-unit -->
 <!-- tx-unit:30caae9fb79ce102933573794aba5a32c05d18615f8cb957e47aa762f314f306 -->
 ## 2. Wat maakt een mes makkelijk te slijpen?
