@@ -257,11 +257,11 @@ Sakimaru 属于同一类长单面切片刀，但前端采用受刀剑轮廓影�
 <div class="kb-profile-visual">
   <figure class="kb-image-placeholder-wrap" data-placeholder-id="VIS-SHAPE-BONING-B37TG">
     <div class="kb-image-placeholder" role="img" aria-label="Image placeholder: Xinzuo B37-TG Western boning knife">
-      <div class="kb-image-placeholder__label">IMAGE PLACEHOLDER</div>
-      <div class="kb-image-placeholder__title">Xinzuo B37-TG Western boning knife</div>
-      <div class="kb-image-placeholder__note">Awaiting an approved, rights-cleared Xinzuo product photograph.</div>
+      <div class="kb-image-placeholder__label">图片待补充</div>
+      <div class="kb-image-placeholder__title">心作 B37-TG 西式剔骨刀</div>
+      <div class="kb-image-placeholder__note">待产品照片通过审核并获得使用授权后补充。</div>
     </div>
-    <figcaption>VIS-SHAPE-BONING-B37TG - 计划中的视觉内容，等待制作或图像权利批准。</figcaption>
+    <figcaption>VIS-SHAPE-BONING-B37TG – 图片待制作或取得使用授权。</figcaption>
   </figure>
 </div>
 <!-- /tx-unit -->

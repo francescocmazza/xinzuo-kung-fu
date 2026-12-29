@@ -88,49 +88,35 @@
       article.querySelectorAll(`[data-visual-id="${id}"]`).forEach((figure) => figure.remove());
     });
 
+    // Editorial production notes are English-only.
+    if (!/^en\b/i.test(document.documentElement.lang)) return;
     const item = plan.placeholder;
     if (!article.querySelector(`[data-placeholder-id="${item.id}"]`)) {
       insertAfterLead(article, makePlaceholder(item), item.insertAfterLeadParagraphs || 1);
     }
   }
 
-  function correctFiveDimensions(article) {
-    const figure = article.querySelector('[data-visual-id="FIG-STEEL-DIMENSIONS"]');
-    if (!figure) return;
-    const caption = figure.querySelector("figcaption");
-    if (caption) {
-      caption.textContent = "The five axes define a comparison framework only. No steel score is plotted unless every axis is supported by a consistent test method.";
-    }
-  }
+  // The chapter owns the numbered legend. Never replace its translated figcaption.
+  const bevelNotes = {
+    en: "These examples show how the blade narrows towards the edge. The angles are schematic and cannot be compared to scale. In profile 7, the hollow on the back of the blade (urasuki) is exaggerated for clarity. On a real knife it is usually very shallow and can be almost imperceptible.",
+    it: "I sette profili mostrano come si assottiglia la lama verso il filo. Gli angoli sono schematici e non sono disegnati nella stessa scala. Nel profilo 7 la concavità sul retro della lama (urasuki) è accentuata per renderla visibile. Su un coltello reale è di solito molto lieve, talvolta quasi impercettibile.",
+    fr: "Ces sept profils montrent comment la lame s’amincit vers le fil. Les angles ne sont pas représentés à la même échelle. Sur le profil 7, le creux au dos de la lame (urasuki) est accentué pour le rendre visible. Sur un véritable couteau, il est généralement très peu profond, parfois presque imperceptible.",
+    nl: "De zeven profielen laten zien hoe het lemmet dunner wordt naar de snede toe. De hoeken zijn niet op dezelfde schaal getekend. Bij profiel 7 is de uitholling aan de achterzijde van het lemmet (urasuki) overdreven weergegeven om haar zichtbaar te maken. Bij een echt mes is die meestal zo ondiep dat ze nauwelijks opvalt.",
+    zh: "这七种截面示意图展示了刀身向刃口逐渐变薄的不同方式。图中的刃角未按同一比例绘制。为便于观察，图 7 特意夸大了刀身背面的凹陷（urasuki）。实际刀具上的凹陷通常很浅，有时几乎看不出来。"
+  };
 
   function correctBevelFamilies(article) {
     const figure = article.querySelector('[data-visual-id="VIS-BEV-02"]');
-    if (!figure) return;
-
-    const image = figure.querySelector("img");
-    const caption = figure.querySelector("figcaption");
+    const language = document.documentElement.lang.toLowerCase().split(/[-_]/)[0];
+    const text = bevelNotes[language];
+    if (!figure || !text) return;
     let note = figure.querySelector(".kb-learning-figure__note");
-
-    if (image) {
-      image.alt = "Presentation chart showing seven schematic grind and bevel cross-sections: V, convex, asymmetric V, compound double V, concave, single-sided, and single-sided with urasuki.";
-    }
-    if (caption) {
-      caption.textContent = "Selected grind and bevel cross-section geometries from the training presentation. They illustrate different ways the blade can transition toward the cutting edge; they are not a universal taxonomy.";
-    }
-
     if (!note) {
       note = document.createElement("div");
       note.className = "kb-learning-figure__note";
       figure.append(note);
     }
-
-    const language = (document.documentElement.lang || "en").toLowerCase();
-    const urasukiNote = language.startsWith("it")
-      ? "Le etichette originali restano in italiano (V, Convessa, Asimmetrica, Concava, Lato singolo, Lato singolo con Urasuki). I disegni sono schematici e non rappresentano angoli di filo in scala equivalente. Nella figura 7 la concavità dell'urasuki è volutamente molto esagerata per renderla chiaramente visibile: su un coltello reale è normalmente molto lieve e può essere quasi impercettibile."
-      : language.startsWith("zh")
-        ? "原图标签保留为意大利语（V、Convessa、Asimmetrica、Concava、Lato singolo、Lato singolo con Urasuki）。这些图是示意图，不应理解为按同一比例绘制的刃角。第 7 图为了便于辨认，故意大幅夸张了 urasuki（里凹）的凹度；在真实刀具上，这种凹度通常非常浅，甚至几乎难以察觉。"
-        : "Source labels remain in Italian (V, Convessa, Asimmetrica, Concava, Lato singolo, Lato singolo con Urasuki). The drawings are schematic and should not be read as equivalently scaled edge angles. In Figure 7, the concavity of the urasuki is deliberately strongly exaggerated for visual clarity; on a real knife it is normally very shallow and may be almost imperceptible.";
-    note.textContent = urasukiNote;
+    note.textContent = text;
   }
 
   function correctAsianHandleCallouts(article) {
@@ -213,15 +199,14 @@
     });
     frame.insertAdjacentElement("afterend", legend);
 
-    const caption = figure.querySelector("figcaption");
-    if (caption) caption.remove();
+    // Keep the localized description alongside the numbered key.
     figure.dataset.numberedReplacement = "true";
   }
 
   function correctStraightParingImage(article) {
     article.querySelectorAll('img[src*="knife-shapes/paring-straight.jpg"]').forEach((image) => {
       image.src = image.src.replace(/paring-straight\.jpg(?:\?.*)?$/, "B30R-SG.jpg");
-      image.alt = "Xinzuo B30R-SG straight paring knife";
+
     });
   }
 
@@ -250,8 +235,17 @@
     correctAsianHandleCallouts(article);
     correctAsianHandle(article);
 
-    if (key === "01-foundations/five-dimensions-of-knife-steel") correctFiveDimensions(article);
-    if (key === "04-geometry-and-bevels/single-and-double-bevels") correctBevelFamilies(article);
+    correctBevelFamilies(article);
+    if (!/^en\b/i.test(document.documentElement.lang)) {
+      // The adjacent caption already describes these photos in the reader's language.
+      article.querySelectorAll(".kb-profile-visual figure img").forEach(image => {
+        if (image.closest("figure").querySelector("figcaption")) image.alt = "";
+      });
+      article.querySelectorAll(".kb-image-placeholder").forEach(box => {
+        const title = box.querySelector(".kb-image-placeholder__title");
+        if (title) box.setAttribute("aria-label", title.textContent.trim());
+      });
+    }
     if (key === "05-knife-types/overview") {
       correctStraightParingImage(article);
       removeBunkaPackageOpening(article);

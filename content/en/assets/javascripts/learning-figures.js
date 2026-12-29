@@ -640,7 +640,8 @@
     if (!article) return;
     const key = pageKey();
     placeFigures(article, key);
-    placePlaceholders(article, key);
+    // Production briefs have no translations. Keep them out of localized editions.
+    if (/^en\b/i.test(document.documentElement.lang)) placePlaceholders(article, key);
   }
 
   document.addEventListener("DOMContentLoaded", renderVisualPlan);

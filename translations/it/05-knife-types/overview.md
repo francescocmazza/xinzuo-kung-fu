@@ -257,11 +257,11 @@ Non confondere questa forma tradizionale a bisello singolo con un moderno kirits
 <div class="kb-profile-visual">
   <figure class="kb-image-placeholder-wrap" data-placeholder-id="VIS-SHAPE-BONING-B37TG">
     <div class="kb-image-placeholder" role="img" aria-label="Image placeholder: Xinzuo B37-TG Western boning knife">
-      <div class="kb-image-placeholder__label">IMAGE PLACEHOLDER</div>
-      <div class="kb-image-placeholder__title">Xinzuo B37-TG Western boning knife</div>
-      <div class="kb-image-placeholder__note">Awaiting an approved, rights-cleared Xinzuo product photograph.</div>
+      <div class="kb-image-placeholder__label">Immagine in preparazione</div>
+      <div class="kb-image-placeholder__title">Coltello da disosso occidentale Xinzuo B37-TG</div>
+      <div class="kb-image-placeholder__note">La foto sarà inserita dopo l’approvazione e la verifica dei diritti d’uso.</div>
     </div>
-    <figcaption>VIS-SHAPE-BONING-B37TG - visual previsto in attesa di produzione o approvazione dei diritti dell'immagine.</figcaption>
+    <figcaption>VIS-SHAPE-BONING-B37TG – Fotografia in attesa di realizzazione o di autorizzazione alla pubblicazione.</figcaption>
   </figure>
 </div>
 <!-- /tx-unit -->

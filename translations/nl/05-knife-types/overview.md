@@ -43,7 +43,7 @@ Een smalle punt kan in gewrichten en kleine details komen; een brede, goed onder
 <!-- /tx-unit -->
 <!-- tx-unit:622e9ecb4b1588142988695ff98f338852f0401e936e2d72e60a8d613fe42ef3 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/chef.jpg" alt="Complete Xinzuo Western chef's knife"><figcaption>A Xinzuo B46D Western chef's-knife example showing the characteristic curved belly.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/chef.jpg" alt="Complete Xinzuo Western chef's knife"><figcaption>Het westerse koksmes Xinzuo B46D heeft een kenmerkende gebogen buik.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:ff5079f6cdc1867dce74e5204f356aa583517f677f9bdaff8dbe3e778a36d914 -->
@@ -57,7 +57,7 @@ Het snijdt ook groenten en fruit goed en werd daarom een vertrouwd algemeen keuk
 <!-- /tx-unit -->
 <!-- tx-unit:156834bff9c16bc4f2dd6f71205f4a4dd3104646ffb208a1ad3c8f17a88fdf2b -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/Gyuto.jpg" alt="Complete Xinzuo gyuto"><figcaption>A Xinzuo gyuto example showing the relatively flat heel and middle, slimmer point and restrained belly typical of the form.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/Gyuto.jpg" alt="Complete Xinzuo gyuto"><figcaption>Bij deze gyuto van Xinzuo is de snede vanaf de hiel tot halverwege vrij recht. De buik is licht gebogen en de punt is slank.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:78fc5c982b2dcd9878ecd95a11ee106eaf14b25324b5805a271aa96f00cd7385 -->
@@ -71,7 +71,7 @@ Minder kromming betekent doorgaans minder natuurlijke, geleidelijke wiegbeweging
 <!-- /tx-unit -->
 <!-- tx-unit:048de5bacd6507d3646b4881f91f2034f8d94384ef3fc8ddb215d3a9f539feee -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/santoku.jpg" alt="Complete Xinzuo santoku"><figcaption>A Xinzuo santoku example: compact in length but generous in blade height.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/santoku.jpg" alt="Complete Xinzuo santoku"><figcaption>Deze santoku van Xinzuo heeft een kort maar hoog lemmet.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:82f70124e63bee31e3dec5c110f7e792cb47c72e8dbb0d9ead462074a783623d -->
@@ -88,7 +88,7 @@ De grootste beperking is het compacte formaat: een kortere snede vraagt meer bew
 <!-- /tx-unit -->
 <!-- tx-unit:ba5f36eb91c1548a4b52743fe1481d63585994d20c90052e59903bf49fb669eb -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/bunka.jpg" alt="Complete Xinzuo bunka"><figcaption>A Xinzuo bunka example with its characteristic angular K-tip.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/bunka.jpg" alt="Complete Xinzuo bunka"><figcaption>Deze bunka van Xinzuo is herkenbaar aan de hoekige K-punt.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:5c6308de9f344c5ccc1e2ca646ae514b891a856f801c03bf0be63eb85afbef6c -->
@@ -108,7 +108,7 @@ De bunka is bijzonder geschikt voor **groenten en vis**. Probeer er eens een sja
 <!-- /tx-unit -->
 <!-- tx-unit:b291a64bbe6200b8434225bdf82496c6b5c8458ded9977eb6f0b5445c3fddca6 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/nakiri.jpg" alt="Complete Xinzuo nakiri"><figcaption>A Xinzuo nakiri example: tall, thin and nearly straight along the cutting edge.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/nakiri.jpg" alt="Complete Xinzuo nakiri"><figcaption>Deze nakiri van Xinzuo heeft een hoog, dun lemmet met een vrijwel rechte snede.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:c5bfe993edfeb7ad85954312427dab86bf728a7afd67cf2c5be433c836676db9 -->
@@ -134,7 +134,7 @@ Gebruik de ronde punt als een kort, beheerst draaipunt en forceer geen brede wie
 <!-- /tx-unit -->
 <!-- tx-unit:c7ea665dca492d996bcb2b2c8527a8216953ed83b57b5cc199ac235531e19e7a -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/cleaver.jpg" alt="Complete Xinzuo Chinese cleaver"><figcaption>A Xinzuo Chinese-cleaver example; the exact specification determines whether it is a fine cutter or a heavier tool.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/cleaver.jpg" alt="Complete Xinzuo Chinese cleaver"><figcaption>Een Chinees hakmes van Xinzuo. De uitvoering bepaalt of het mes geschikt is voor fijn snijwerk of voor zwaarder werk.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:22fa4d6fcad9ecead58c96f1a6bdce4872feffcab727116285b3fcd9e18bf80a -->
@@ -151,7 +151,7 @@ Op de plank werkt een dun veelzijdig Chinees hakmes het best met beheerste duwbe
 <!-- /tx-unit -->
 <!-- tx-unit:fbbfcba5c01e60fe305291d22f4011b59885a738df752ed9e561ca121ef98597 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/bone-chopper.jpg" alt="Complete Xinzuo bone chopper"><figcaption>A Xinzuo bone-chopper example, built around mass and edge support rather than delicate slicing.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/bone-chopper.jpg" alt="Complete Xinzuo bone chopper"><figcaption>Bij dit bottenhakmes van Xinzuo staan gewicht en stevigheid achter de snede voorop. Voor delicate plakjes is het minder geschikt.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:0095b6d8e348b79e5dc8ba81591e095af1c197fe1b0934d17420f9af42c821ad -->
@@ -171,7 +171,7 @@ Laat vooral de massa van het lemmet werken. Gebruik een stabiele plank, leg het 
 <!-- /tx-unit -->
 <!-- tx-unit:f11f9fc24a36ec07625d2344995cd020fd8d5d41982212259c5ad83c105ebb20 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/carving.jpg" alt="Complete Xinzuo classic carving knife"><figcaption>A Xinzuo classic carving-knife example with a long, narrow profile.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/carving.jpg" alt="Complete Xinzuo classic carving knife"><figcaption>Een klassiek trancheermes van Xinzuo met een lang, smal lemmet.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:4e17bbd38c8dffe7a24c324c650525ea8ed56bedf2c15477bd5df291f2b4565d -->
@@ -185,7 +185,7 @@ Begin met zo veel mogelijk beschikbare snede vóór het voedsel en trek soepel d
 <!-- /tx-unit -->
 <!-- tx-unit:f070f4dfddc19a2cd0607feb410a6fe9c794ae68a6450a82bd8a46f2ccd0e27e -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/roast-carving.jpg" alt="Complete Xinzuo roast carving knife"><figcaption>A Xinzuo roast-carving example with a broader, upswept front.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/roast-carving.jpg" alt="Complete Xinzuo roast carving knife"><figcaption>Een trancheermes van Xinzuo voor gebraden vlees. Het lemmet is vooraan breder en buigt omhoog.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:8f29cfa95588e24e81b3dae08b2966f44772b052b8dff1dade262079b941d4f8 -->
@@ -197,7 +197,7 @@ De kromming volgt ook het afgeronde oppervlak van een gebraad en maakt de snede 
 <!-- /tx-unit -->
 <!-- tx-unit:2978dd49ee3ea77bb9cadb1ac9192afa0311b21446d8039f667663cdf6d2dc80 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/ham.jpg" alt="Complete Xinzuo ham knife"><figcaption>A Xinzuo ham-knife example, extra long and narrow for broad, thin slices.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/ham.jpg" alt="Complete Xinzuo ham knife"><figcaption>Het extra lange, smalle lemmet van dit hammes van Xinzuo is geschikt voor brede, dunne plakken.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:0b8ede3867367d17893ca4b4cd51f0d0c6277cf20a709a9cd9789e91f4040eff -->
@@ -211,7 +211,7 @@ De extra lengte is alleen nuttig als de kok haar gebruikt: begin aan één uitei
 <!-- /tx-unit -->
 <!-- tx-unit:39de78e7725b3a2ed97b4a8b7c8c7676c323c91916b9083e6ebb23c11c337d81 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/sashimi.jpg" alt="Complete Xinzuo sashimi knife"><figcaption>A Xinzuo long single-bevel sashimi slicer.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/sashimi.jpg" alt="Complete Xinzuo sashimi knife"><figcaption>Een lang, eenzijdig geslepen sashimimes van Xinzuo.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:1bf4335c656298c38c0b83b72c970cb27a48b905b4177f0baf4b3ba6502fae65 -->
@@ -225,7 +225,7 @@ De techniek is bewust rustig: zet de hiel neer, trek het lemmet in één vloeien
 <!-- /tx-unit -->
 <!-- tx-unit:603d3aff26622ac55080ef96feb047a58a2c3ff93da87c4d05e89f3355675b94 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/sakimaru.jpg" alt="Complete Xinzuo sakimaru"><figcaption>A Xinzuo sakimaru example with its rounded, sword-influenced point.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/sakimaru.jpg" alt="Complete Xinzuo sakimaru"><figcaption>De afgeronde punt van deze sakimaru van Xinzuo doet denken aan die van een Japans zwaard.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:33a6f5e67611842f9df2efbc47a8a10a7fa1cbf388d1dd8891b0111239238525 -->
@@ -239,7 +239,7 @@ De ronde voorkant is minder naaldachtig dan de punt van veel yanagiba-messen en 
 <!-- /tx-unit -->
 <!-- tx-unit:f10687a8856f416d6f0ec2c0bcfd3f2ded78572c147191a34212ad932e269883 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/kiritsuke.jpg" alt="Complete Xinzuo traditional kiritsuke"><figcaption>A Xinzuo traditional single-bevel kiritsuke example with a long edge and angular K-tip.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/kiritsuke.jpg" alt="Complete Xinzuo traditional kiritsuke"><figcaption>Een traditionele, eenzijdig geslepen kiritsuke van Xinzuo met een lange snede en een hoekige K-punt.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:c4224d9e31463b9665e1be23db242bee61d4d097ddd032a182dfa4ed73fe46f3 -->
@@ -262,7 +262,7 @@ Verwar deze traditionele enkelzijdige vorm niet met een moderne tweezijdig gesle
       <div class="kb-image-placeholder__title">Westers uitbeenmes Xinzuo B37-TG</div>
       <div class="kb-image-placeholder__note">Wacht op een goedgekeurde Xinzuo-productfoto.</div>
     </div>
-    <figcaption>VIS-SHAPE-BONING-B37TG - planned visual awaiting production or image-rights approval.</figcaption>
+    <figcaption>VIS-SHAPE-BONING-B37TG – De foto moet nog worden gemaakt of de gebruiksrechten moeten nog worden goedgekeurd.</figcaption>
   </figure>
 </div>
 <!-- /tx-unit -->
@@ -280,7 +280,7 @@ De grootste beperking is de veelzijdigheid. Het smalle lemmet biedt weinig knokk
 <!-- /tx-unit -->
 <!-- tx-unit:9d9e3685c75a4e665d2dfc9dff75293ddf9d8261a6fbd3ddcc8a218a2b1ef787 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/honesuki.jpg" alt="Complete Xinzuo honesuki"><figcaption>A Xinzuo honesuki example with its triangular poultry-boning profile.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/honesuki.jpg" alt="Complete Xinzuo honesuki"><figcaption>Het driehoekige lemmet van deze honesuki van Xinzuo is bedoeld voor het uitbenen van gevogelte.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:3e40fefc2bcb1a5e87ec6c39f1fb672ebe0eb72ed7e01564cc3510cecea8c0fe -->
@@ -294,7 +294,7 @@ De compacte lengte en duidelijk gevormde punt kunnen ook bij bepaalde filetwerkz
 <!-- /tx-unit -->
 <!-- tx-unit:e7189e159c2e28072436d95bd351094e1ef7bb958ecdb7957297f707c45c32ad -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/fillet.jpg" alt="Complete Xinzuo fillet knife"><figcaption>A Xinzuo Western fillet-knife example, long and narrow enough to follow fish contours.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/fillet.jpg" alt="Complete Xinzuo fillet knife"><figcaption>Dit westerse fileermes van Xinzuo is lang en smal genoeg om de contouren van een vis te volgen.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:3039fbaeed7abce216464f9063162facf7ab0618083c4f8d24e7b18686c4761a -->
@@ -311,7 +311,7 @@ Gebruik alleen de flexibiliteit waarvoor het model is ontworpen. Voelt volgen va
 <!-- /tx-unit -->
 <!-- tx-unit:ab3c066c76dca4f64264913119ace9b6ff761e207314cdb25056670ff0765528 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/deba.jpg" alt="Complete Xinzuo deba"><figcaption>A Xinzuo deba example, strong at the heel and tapered toward a more precise front.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/deba.jpg" alt="Complete Xinzuo deba"><figcaption>Deze deba van Xinzuo is stevig bij de hiel en loopt naar de punt toe dunner uit voor nauwkeurig snijwerk.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:f48e9d71be00f076912129cda98342fa98de58cafd346456a06984689ba41592 -->
@@ -328,7 +328,7 @@ Een deba gebruikt verschillende gedeelten van hetzelfde lemmet voor verschillend
 <!-- /tx-unit -->
 <!-- tx-unit:3421c1df82471713d9d6ca1c06a99b1d4e80a971155aa6eb22450e9b77bf0fdc -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/utility.jpg" alt="Complete Xinzuo utility knife"><figcaption>A Xinzuo utility-knife example, between a paring knife and a full-size chef's knife.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/utility.jpg" alt="Complete Xinzuo utility knife"><figcaption>Qua formaat zit dit universele mes van Xinzuo tussen een schilmesje en een volwaardig koksmes in.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:aa1395a15106a5a630b1c7b999dfe2e0bf428b0a4d489d481d7e734b8bea0f8d -->
@@ -342,7 +342,7 @@ Dit is vooral handig in keukens waar veel taken te groot zijn voor een schilmesj
 <!-- /tx-unit -->
 <!-- tx-unit:d865453eca59a2b0382ec1d3d0bc0a6d161fb47459e37e5b19cba0fa68763ceb -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/paring-curved.jpg" alt="Xinzuo B9H-SG curved paring knife"><figcaption>Xinzuo B9H-SG, used here as the curved paring-knife example.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/paring-curved.jpg" alt="Xinzuo B9H-SG curved paring knife"><figcaption>De Xinzuo B9H-SG is een voorbeeld van een schilmesje met een gebogen lemmet.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:3ec20ef42fc61dea35943d6b21d1e454c78db0359108c387d9b4754ad9b2ea4c -->
@@ -356,7 +356,7 @@ Dezelfde kromming geeft minder recht contact met de plank. Behandel het niet als
 <!-- /tx-unit -->
 <!-- tx-unit:b2a8d8da1a684a63b5d4915688584029691aaa01799404ecf5e278de5e6714c9 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/B30R-SG.jpg" alt="Xinzuo B30R-SG straight paring knife"><figcaption>Xinzuo B30R-SG, used here as the straight paring-knife example.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/B30R-SG.jpg" alt="Xinzuo B30R-SG straight paring knife"><figcaption>De Xinzuo B30R-SG is een voorbeeld van een schilmesje met een recht lemmet.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:fc1a357c412ba76a79743c5d6bdd31b2298aebc20a09df5fdd5e507acf5f1871 -->
@@ -370,7 +370,7 @@ Bij het getoonde Xinzuo-model B30R-SG maakt het compacte rechte profiel het gema
 <!-- /tx-unit -->
 <!-- tx-unit:712efa28870e1fc5f899e51fd60cf55844685297b440a92356548d2182a21072 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/steak.jpg" alt="Complete Xinzuo steak knife"><figcaption>A Xinzuo table-size steak-knife example.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/steak.jpg" alt="Complete Xinzuo steak knife"><figcaption>Een steakmes van Xinzuo voor gebruik aan tafel.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:fa5fbe0cb51eec827540cacb76ad7ba6a217110ad0aa4630a022b629912f6d18 -->
@@ -390,7 +390,7 @@ Bij waardevol vlees is de beste oplossing eenvoudig: **gebruik een scherp glad s
 <!-- /tx-unit -->
 <!-- tx-unit:e046135526311d19eb80e8d2726c26841578e43fd728fd64df05304a3be40d4b -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/cheese.jpg" alt="Complete Xinzuo cheese knife"><figcaption>A Xinzuo cheese-knife example; different cheese textures still call for different handling.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/cheese.jpg" alt="Complete Xinzuo cheese knife"><figcaption>Een kaasmes van Xinzuo. De beste snijtechniek hangt af van de structuur van de kaas.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:5795f28dd31b81ffca7fe59433393cdc7ab6033537114f3a302d7c9cec3eb2ab -->
@@ -407,7 +407,7 @@ Kijk eerst naar het mechanische probleem: zachte kaas kleeft aan brede vlakken, 
 <!-- /tx-unit -->
 <!-- tx-unit:51522bd9bd7ab74a97b9f69af52488914953c099ecbb403637082a4c90e32ee2 -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/bread.jpg" alt="Complete Xinzuo bread knife"><figcaption>A Xinzuo bread-knife example with a long serrated edge.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/bread.jpg" alt="Complete Xinzuo bread knife"><figcaption>Een broodmes van Xinzuo met een lange, gekartelde snede.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:4cb0c2119c5fb3b93e2bd7825c881cbd4bb7cc7ecfe4b9833fec3e11360c81ff -->
@@ -427,7 +427,7 @@ Gebruik een lichte, geleide zaagbeweging en laat de tanden het werk doen. Te vee
 <!-- /tx-unit -->
 <!-- tx-unit:37fb761a327f4d55b42c44387d57c873d3f95f82c83f2bc38221ef56f28eaa6d -->
 <div class="kb-profile-visual">
-  <figure><img src="../../assets/images/approved/knife-shapes/frozen-food.jpg" alt="Complete Xinzuo frozen-food knife"><figcaption>A Xinzuo frozen-food-knife example with a coarse scalloped edge.</figcaption></figure>
+  <figure><img src="../../assets/images/approved/knife-shapes/frozen-food.jpg" alt="Complete Xinzuo frozen-food knife"><figcaption>Een diepvriesmes van Xinzuo met een grof gegolfde snede.</figcaption></figure>
 </div>
 <!-- /tx-unit -->
 <!-- tx-unit:a9c63db2542ef75d22568ea2ef54f78394ebac779207ff611d3b4ce185001d5e -->
