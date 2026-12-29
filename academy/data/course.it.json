@@ -409,7 +409,8 @@
                 "points": [
                   "La durezza aiuta il filo a resistere alla deformazione. La tenacità riduce il rischio che si formino crepe o che si stacchino schegge.",
                   "La tenuta del filo indica quanto a lungo il coltello taglia bene. Un acciaio che si consuma lentamente può richiedere più tempo per essere riaffilato.",
-                  "La resistenza alla corrosione indica quanto bene l’acciaio sopporta umidità, sale e acidi degli alimenti. Anche l’acciaio inossidabile può arrugginire."
+                  "La resistenza alla corrosione indica quanto bene l’acciaio sopporta umidità, sale e acidi degli alimenti. Anche l’acciaio inossidabile può arrugginire.",
+                  "Un cliente vede M390 a 61 HRC e ZDP-189 a 66 HRC. Entrambi possono tenere molto bene il filo. La durezza aiuta a evitare che il filo si pieghi. I carburi, particelle dure disperse nell’acciaio, rallentano anche il consumo del filo per abrasione."
                 ],
                 "takeaway": "Una lama può restare affilata a lungo e macchiarsi dopo aver tagliato un limone."
               },
@@ -4145,34 +4146,34 @@
                 "lead": "La metallurgia intermedia spiega perché acciai nominalmente simili possono comportarsi diversamente dopo il processo.",
                 "points": [
                   "La composizione e il trattamento termico influenzano sia i carburi sia la quantità di cromo disponibile nella matrice. Resistenza all’usura e alla corrosione vanno valutate separatamente.",
-                  "Il trattamento termico determina quanta parte del potenziale della lega diventa microstruttura utile.",
+                  "Lo ZDP-189 combina durezza elevata e molti carburi ricchi di cromo. Anche l’M390 ne contiene molti. Il vanadio rende più duri quelli ricchi di cromo e forma anche carburi ricchi di vanadio ancora più duri.",
                   "Le vie da polveri sono particolarmente utili quando la solidificazione convenzionale produrrebbe segregazioni grossolane in acciai molto legati."
                 ],
                 "takeaway": "Leggi insieme composizione, processo e trattamento termico."
               },
               "question": {
                 "id": "i-metallurgy-integrated-q",
-                "prompt": "Due coltelli usano lo stesso acciaio dichiarato ma si comportano diversamente. Quale spiegazione è plausibile?",
+                "prompt": "Perché un M390 a 61 HRC può resistere molto bene all’abrasione anche rispetto a uno ZDP-189 a 66 HRC?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "Il nome dell'acciaio determina tutte le prestazioni"
+                    "text": "Il processo da polveri rende identici tutti i carburi"
                   },
                   {
                     "id": "b",
-                    "text": "Trattamento termico o geometria differenti"
+                    "text": "Il vanadio aumenta la durezza di parte dei carburi"
                   },
                   {
                     "id": "c",
-                    "text": "La stessa composizione garantisce lo stesso filo"
+                    "text": "Il valore HRC misura solo la durezza dei carburi"
                   },
                   {
                     "id": "d",
-                    "text": "Il processo produttivo non può avere importanza"
+                    "text": "La percentuale di cromo determina da sola l’usura"
                   }
                 ],
                 "correct": "b",
-                "explanation": "La composizione nominale è solo una parte del risultato; trattamento termico e geometria possono cambiare molto il comportamento del filo."
+                "explanation": "Il vanadio indurisce i carburi ricchi di cromo e forma carburi ricchi di vanadio molto duri. La prova Rockwell misura la resistenza complessiva alla penetrazione. Per stabilire quale filo duri di più occorre confrontare lame con geometria e affilatura equivalenti nello stesso lavoro."
               },
               "recovery_questions": [
                 {
@@ -7581,7 +7582,9 @@
                 "points": [
                   "Carburi grossolani possono limitare la stabilità di fili molto fini anche con elevata resistenza all'usura.",
                   "Eccessiva austenite residua o rinvenimento inadeguato possono cambiare la stabilità indipendentemente dalla composizione nominale.",
-                  "Un confronto difendibile distingue ciò che è noto, ciò che è inferito e ciò che richiede ancora misurazione."
+                  "Un confronto difendibile distingue ciò che è noto, ciò che è inferito e ciò che richiede ancora misurazione.",
+                  "In un campione di ZDP-189 i carburi occupavano circa il 31% del volume. Per M390 si riportano circa il 18% di carburi ricchi di cromo e il 2,5% di carburi ricchi di vanadio in volume. Il 4% di vanadio nella lega è una frazione in massa.",
+                  "Per confrontare l’usura di M390 e ZDP-189, mantieni uguali angolo, spessore dietro il filo, finitura e materiale da tagliare. Verifica se l’apice si è arrotondato, ripiegato o scheggiato prima di attribuire la perdita di taglio all’abrasione."
                 ],
                 "takeaway": "Distingui ciò che puoi osservare sul filo da ciò che richiede misure sull’acciaio."
               },

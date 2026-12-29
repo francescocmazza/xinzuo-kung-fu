@@ -1,5 +1,5 @@
 ---
-source_hash: 8567444a1f33118207e2c0e45f50575616a02c201cec453543f0769638681196
+source_hash: 6144de4610777951a8970f4d12ffe6b56d537268db5f02c8ad481d4e1af2bd7e
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -46,6 +46,33 @@ La regola pratica è semplice: **non classificare acciai diversi basandoti solta
 <!-- /tx-unit -->
 <!-- tx-unit:fa0e99b10825aba764afdea41f6bc8d0b7f2ce35d10ec3ca571e47b4101d3e28 -->
 Una durezza più elevata può anche ridurre la tolleranza agli abusi. Un tagliente molto duro e sottile può rimanere estremamente stabile nel taglio corretto ma tollerare male torsioni, leve o urti. La durezza dà il meglio quando tenacità dell'acciaio e geometria della lama sono adatte al lavoro previsto.
+<!-- /tx-unit -->
+<!-- tx-unit:ba7c0492ad40439ec9a6f6737fa9f7d53b8ab4261a3bbf98d5cfd19c2af5aaf8 -->
+### Durezza e tenuta del filo: perché distinguerle
+<!-- /tx-unit -->
+<!-- tx-unit:972033d026faf87f6c39a98fc02a9749b68e06db3a5c9210173eed12de687f3d -->
+Spesso si usa la durezza come stima approssimativa della tenuta del filo. Le due proprietà sono correlate, ma rispondono a domande diverse. La prova Rockwell C misura la profondità di penetrazione di una punta di diamante nell’acciaio in condizioni definite. La tenuta del filo indica per quanto tempo una lama affilata continua a tagliare con l’efficacia richiesta in un determinato lavoro.
+<!-- /tx-unit -->
+<!-- tx-unit:57a2bc32e44872838c1b3cde09c5bcf1352a74bed9bd72f19db852fa3b919e4f -->
+L’approssimazione è più utile quando si confrontano lame dello stesso acciaio, con microstruttura, geometria e affilatura simili. Una matrice più dura può aiutare l’apice a resistere al ripiegamento e rallentarne l’usura. Quando cambia la lega, dal solo valore HRC è difficile capire quanto siano duri i singoli carburi e quanto bene la matrice li sostenga.
+<!-- /tx-unit -->
+<!-- tx-unit:b2f7485ea1482d06288d3d8edadc52105371174955a43e77775af8df203a8b9e -->
+#### Due acciai da polveri a confronto: Böhler M390 e Hitachi ZDP-189
+<!-- /tx-unit -->
+<!-- tx-unit:5ecba1e91495c56c64e63be5a7db6200e0e1302383aa58e9896eab40b6fff246 -->
+Confrontiamo due acciai da polveri prendendo come esempio due valori di durezza. A 66 HRC lo ZDP-189 di Hitachi resiste molto bene al ripiegamento del filo. In un campione analizzato, i carburi ricchi di cromo occupavano circa il 31% del volume. Queste particelle dure rallentano l’usura per abrasione.
+<!-- /tx-unit -->
+<!-- tx-unit:75ba9daf8023b3470ae25cff570fc775ddb183c7a253f4e8c7d9242f0c47d295 -->
+Anche l’M390 di Böhler a 61 HRC resiste molto bene all’abrasione. I dati riportano circa il 18% in volume di carburi ricchi di cromo e il 2,5% di carburi ricchi di vanadio, molto più duri. Parte del vanadio entra anche nei carburi ricchi di cromo e ne aumenta la durezza. Il 4% di vanadio indicato nella composizione della lega è invece una percentuale in massa.
+<!-- /tx-unit -->
+<!-- tx-unit:51458219b14678e6f2b46527a4742c0122c0ff806ed54aa279604561f334615a -->
+I cinque punti di scarto descrivono una differenza di resistenza alla penetrazione. A quanti tagli in più corrispondono? Non esiste una conversione. L’M390 può mantenere a lungo un filo efficace anche a durezza inferiore perché, oltre alla quantità di carburi, conta la loro natura.
+<!-- /tx-unit -->
+<!-- tx-unit:ed74d9cbcf458d8c3393aebee0ffa91c592d28134a4533cebc5d63a30b73a3aa -->
+Quando affetti un pomodoro, senti subito se il filo fa presa sulla buccia. Se ruoti la lama mentre preme sul tagliere, rischi di piegare o scheggiare l’apice. Solleva la lama prima di girarla. Per confrontare l’usura servono lo stesso angolo del filo, lo stesso spessore dietro il filo, la stessa finitura e lo stesso lavoro di taglio. Né lo scarto in HRC né le sole percentuali di carburi permettono di prevedere quanti tagli farà ciascun coltello.
+<!-- /tx-unit -->
+<!-- tx-unit:18f27c0badd01e99bc41982497766b4bbde72564ad30842147c21715649a6778 -->
+Dati metallografici · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:b28e73080afd6ef595f9063ca6d131baf5c39be5da4d78a6e4701735a0ff80a4 -->
 ## 2. Da cosa dipende la facilità di affilatura?

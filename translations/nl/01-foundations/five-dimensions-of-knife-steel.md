@@ -1,5 +1,5 @@
 ---
-source_hash: 163d408ae073d5149832228e3588325f755c772ec13a86e52a3871a48bc73adf
+source_hash: a8189f87e0bfd5c03e05d7811e8d9d999e3dd3ffe0b39b0edfd3834654fa24e5
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -46,6 +46,33 @@ De praktische regel is eenvoudig: **rangschik verschillende staalsoorten niet ui
 <!-- /tx-unit -->
 <!-- tx-unit:693def58d21dfd49c4b51f5ce3bfa1ee048bd1c8acc7cc2f34d67468b9b46659 -->
 Een hogere hardheid kan ook de tolerantie voor verkeerd gebruik verminderen. Een zeer harde, dunne snede kan bij correct snijden bijzonder stabiel blijven, maar minder goed tegen wrikken, draaien of stoten kunnen. Hardheid werkt het best wanneer de taaiheid van het staal en de geometrie van het lemmet bij de taak passen.
+<!-- /tx-unit -->
+<!-- tx-unit:d9c1a5258a60276441395a08f537b927c4e5df35d785e80bc374446af7d04748 -->
+### Hardheid en scherptebehoud: waarom het verschil ertoe doet
+<!-- /tx-unit -->
+<!-- tx-unit:8299fd1e96c2168697c136423953d48c0f3afa08360ad3db255aae996b99bfc5 -->
+Hardheid wordt vaak gebruikt om het scherptebehoud ruw te schatten. Beide eigenschappen hangen samen, maar beantwoorden verschillende vragen. De Rockwell C-proef meet hoe diep een diamanten punt onder vastgelegde omstandigheden in het staal dringt. Scherptebehoud geeft aan hoelang een geslepen mes bij een bepaalde taak goed genoeg blijft snijden.
+<!-- /tx-unit -->
+<!-- tx-unit:c64008507d1c6ed33b1f6cc89f90cecaa06f6a9724f9725db2091c35b30c6229 -->
+De schatting werkt het best bij messen van dezelfde staalsoort met een vergelijkbare microstructuur, geometrie en slijping. Een hardere matrix kan het omrollen van de snede tegengaan en slijtage vertragen. Bij verschillende legeringen zegt de HRC-waarde op zichzelf weinig over de hardheid van afzonderlijke carbiden en de steun die de matrix ze biedt.
+<!-- /tx-unit -->
+<!-- tx-unit:8026404f927f6cc249568da516f6473bdd18006b0d6b26fe44bf67ca7835c3bb -->
+#### Twee poederstaalsoorten vergeleken: Böhler M390 en Hitachi ZDP-189
+<!-- /tx-unit -->
+<!-- tx-unit:171421cc575a302f53a573e43644fcfc0c69914c0d9a409cbecdb7fb95d1483f -->
+Vergelijk twee poederstaalsoorten met twee hardheden als voorbeeld. Bij 66 HRC biedt ZDP-189 van Hitachi veel weerstand tegen het omrollen van de snede. In een onderzocht monster namen chroomrijke carbiden ongeveer 31% van het volume in. Deze harde deeltjes vertragen abrasieve slijtage.
+<!-- /tx-unit -->
+<!-- tx-unit:07f0eee2c5e1d317480939d46579d5b0db9bb3a9887a37617ec5365de87d9dec -->
+Ook M390 van Böhler bij 61 HRC is bijzonder slijtvast. Volgens de beschikbare gegevens bevat het staal ongeveer 18 volumeprocent chroomrijke carbiden en 2,5 volumeprocent veel hardere vanadiumrijke carbiden. Een deel van het vanadium komt ook in de chroomrijke carbiden terecht en maakt ze harder. De 4% vanadium in de legeringssamenstelling is een massapercentage.
+<!-- /tx-unit -->
+<!-- tx-unit:66e6de44f4ca3a6a3004f755bf220d2d0887defac0eeb12fa0ff64dadcb2b497 -->
+Het verschil van vijf punten geeft een verschil in weerstand tegen indrukking aan. Je kunt het niet omrekenen naar een aantal extra sneden. M390 kan ondanks de lagere hardheid lang scherp blijven doordat naast de hoeveelheid carbiden ook het type meetelt.
+<!-- /tx-unit -->
+<!-- tx-unit:b18b6d141d3ae970046fcaafb0a0881a0efe944c3e94e5cd6b9763395f3b7547 -->
+Bij het snijden van een tomaat voel je of de snede grip krijgt op het vel. Draai je het mes terwijl het op de plank drukt, dan kan de snede omrollen of kunnen er stukjes uitbreken. Til het mes op voordat je het draait. Vergelijk slijtage bij dezelfde snedehoek, dikte achter de snede, afwerking en snijtaak. Het verschil in HRC en de carbidepercentages geven op zichzelf geen uitsluitsel over het aantal sneden dat elk mes kan maken.
+<!-- /tx-unit -->
+<!-- tx-unit:9209e642983554c2a552a148a4d1f7e2353ab4c5722613b6ce37becd3ca31881 -->
+Metallografische gegevens · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:30caae9fb79ce102933573794aba5a32c05d18615f8cb957e47aa762f314f306 -->
 ## 2. Wat maakt een mes makkelijk te slijpen?

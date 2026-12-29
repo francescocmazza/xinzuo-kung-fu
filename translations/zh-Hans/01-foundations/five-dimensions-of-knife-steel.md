@@ -1,5 +1,5 @@
 ---
-source_hash: 2dca4c62d4dfca9d031bf2e51831197822c1fe5b7ac95870897a675691f5d95c
+source_hash: f76a8e5b592a7ff98909374f4f21daaf1c040d68be0fef2489ff0367560403aa
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -46,6 +46,33 @@ HRC 并不测量锋利度、韧性或整体切割性能。刀之所以锋利，�
 <!-- /tx-unit -->
 <!-- tx-unit:124647001cdbe03645e64e8afc24c898292fcd8526c39378b36229ba4feaf9d4 -->
 更高的硬度也可能降低对误用的容忍度。非常硬而薄的刃口在正确切割中可以极其稳定，却可能不耐受扭转、撬动或冲击。只有当钢材韧性和刀身几何与任务相匹配时，硬度的优势才能真正发挥出来。
+<!-- /tx-unit -->
+<!-- tx-unit:3c7c1aebb510317a1ecf91fe7e32d575e7b72e4fe6cdc20c3a53b702f2aab0bc -->
+### 为什么要区分硬度和锋利度保持性？
+<!-- /tx-unit -->
+<!-- tx-unit:40e2ca51cc60b12a2c323b31ca119dadab72d3d105439b56be655cedc39874a6 -->
+人们常用硬度粗略估计刀刃能保持锋利多久。这两项性能彼此相关，回答的却是不同的问题。洛氏硬度 C 标尺试验测量金刚石压头在规定条件下压入钢材的深度。锋利度保持性则表示磨好的刀刃在特定作业中能维持所需切割效果多长时间。
+<!-- /tx-unit -->
+<!-- tx-unit:72a1c6dc4fdb0abc701f96d7d57f571b506a57fa694d4386a6567b5f0551f991 -->
+比较钢种相同、显微组织、刃部几何形状和磨刃方式相近的刀具时，这种估计最有用。较硬的基体有助于抵抗卷刃，减缓磨损。合金不同时，仅凭 HRC 数值很难判断单个碳化物有多硬，也很难判断基体能为它们提供多好的支撑。
+<!-- /tx-unit -->
+<!-- tx-unit:bab0e69047eba0723cdeba657028b2aaa5e1c2a01cad71a4481b111af1f4ed97 -->
+#### 两种粉末钢的对比：Böhler M390 和日立 ZDP-189
+<!-- /tx-unit -->
+<!-- tx-unit:5792dcab7380784ffd8922fb1e030e84ffd5608e0ab34b77047618845a41e67b -->
+以两种粉末钢为例，下面的硬度值仅用于说明。硬度为 66 HRC 的日立 ZDP-189 很能抵抗卷刃。在一个受测样品中，富铬碳化物约占总体积的 31%。这些坚硬的颗粒能减缓磨粒磨损。
+<!-- /tx-unit -->
+<!-- tx-unit:dce8d7165ef866e2dab6e8c6be2d86f2c6ed281bb733edb60ad5a74a40325f43 -->
+硬度为 61 HRC 的 Böhler M390 同样非常耐磨。资料显示，富铬碳化物约占总体积的 18%，硬度更高的富钒碳化物约占 2.5%。部分钒还会进入富铬碳化物，使其硬度提高。合金成分表中标注的 4% 钒指的是质量分数。
+<!-- /tx-unit -->
+<!-- tx-unit:9230be150a914eb7b68ad078ec941746cf543b53ed9085b16e8e0c04ed76d17f -->
+这五个硬度点的差距反映了抵抗压入能力的差异，无法直接换算成多切多少刀。除了碳化物的数量，其种类也很重要，因此硬度较低的 M390 仍可长时间保持良好的切割能力。
+<!-- /tx-unit -->
+<!-- tx-unit:023a961f4af90fb670e47f4d3a352af468d873a72eca58e4c69d6cf63639ea0b -->
+切番茄时，你能感觉到刀刃能否轻松切入表皮。如果刀刃压在砧板上时转动刀身，就可能卷刃或崩刃。应先抬刀再转向。要比较磨损程度，需保持刃角、刃后厚度、刃口精磨程度和切割任务一致。仅凭 HRC 差值或碳化物占比，无法预测每把刀能切多少次。
+<!-- /tx-unit -->
+<!-- tx-unit:d15d8b5d84831e912a3caf7afdd3714a70bdce7e3ffb7eb35fca35d3d656baf1 -->
+金相数据 · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:e02dab98cc22a0e5b571e1d9d92b0f2901d13e10cdc8404ac252b46548575cd9 -->
 ## 2. 一把刀是否容易磨利，取决于什么？

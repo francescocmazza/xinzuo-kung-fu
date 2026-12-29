@@ -409,7 +409,8 @@
                 "points": [
                   "Hardness helps the edge resist bending. Toughness helps it resist cracks and chips.",
                   "Edge retention describes how long a knife keeps cutting well. A steel that wears slowly may take more time to sharpen.",
-                  "Corrosion resistance tells you how well the steel stands up to moisture, salt and acids in food. Even stainless steel can rust."
+                  "Corrosion resistance tells you how well the steel stands up to moisture, salt and acids in food. Even stainless steel can rust.",
+                  "A customer sees M390 at 61 HRC and ZDP-189 at 66 HRC. Both can hold an edge very well. Hardness helps the edge resist rolling. Carbides, hard particles dispersed in the steel, also slow abrasive wear."
                 ],
                 "takeaway": "A knife can stay sharp for a long time and still develop stains after cutting a lemon."
               },
@@ -4145,34 +4146,34 @@
                 "lead": "Intermediate metallurgy explains why nominally similar steels can behave differently after processing.",
                 "points": [
                   "Composition and heat treatment affect both carbides and the amount of chromium available in the matrix. Assess wear resistance and corrosion resistance separately.",
-                  "Heat treatment determines how much of the alloy potential becomes useful microstructure.",
+                  "ZDP-189 combines high hardness with abundant chromium-rich carbides. M390 also contains many chromium-rich carbides. Vanadium makes these harder and also forms even harder vanadium-rich carbides.",
                   "Powder routes are especially useful when conventional solidification would create coarse segregation in highly alloyed grades."
                 ],
                 "takeaway": "Read composition, route and heat treatment together."
               },
               "question": {
                 "id": "i-metallurgy-integrated-q",
-                "prompt": "Two knives use the same named steel but behave differently. Which explanation is plausible?",
+                "prompt": "Why can M390 at 61 HRC resist abrasion very well even alongside ZDP-189 at 66 HRC?",
                 "options": [
                   {
                     "id": "a",
-                    "text": "The steel name fixes all performance"
+                    "text": "Powder processing makes all carbides identical in hardness"
                   },
                   {
                     "id": "b",
-                    "text": "Different heat treatment or geometry"
+                    "text": "Vanadium increases the hardness of some carbides"
                   },
                   {
                     "id": "c",
-                    "text": "Equal composition guarantees equal edges"
+                    "text": "HRC measures only the hardness of the carbides"
                   },
                   {
                     "id": "d",
-                    "text": "The manufacturing route cannot matter"
+                    "text": "Chromium content alone determines the rate of wear"
                   }
                 ],
                 "correct": "b",
-                "explanation": "Named composition is only part of the result; heat treatment and geometry can strongly change edge behavior."
+                "explanation": "Vanadium hardens chromium-rich carbides and forms very hard vanadium-rich carbides. Rockwell measures overall resistance to indentation. To see which edge lasts longer, compare blades with matching geometry and sharpening on the same task."
               },
               "recovery_questions": [
                 {
@@ -7581,7 +7582,9 @@
                 "points": [
                   "Coarse carbides can limit very fine edge stability even when wear resistance is high.",
                   "Excess retained austenite or poor tempering can change stability independently of nominal composition.",
-                  "A defensible comparison states what is known, what is inferred and what still requires measurement."
+                  "A defensible comparison states what is known, what is inferred and what still requires measurement.",
+                  "Carbides occupied about 31% of one ZDP-189 sample by volume. Reported figures for M390 are about 18% chromium-rich and 2.5% vanadium-rich carbides by volume. The alloy’s 4% vanadium content is measured by mass.",
+                  "To compare wear in M390 and ZDP-189, match edge angle, thickness behind the edge, finish and material being cut. Check whether the apex rounded, rolled or chipped before attributing the loss of cutting ability to abrasion."
                 ],
                 "takeaway": "Separate what you can see at the edge from what you would need to measure in the steel."
               },

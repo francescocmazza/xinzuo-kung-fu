@@ -1,5 +1,5 @@
 ---
-source_hash: 370005337b7b029a22221a3ee7379b9c7159e0351ef71445a3b9e107b7fb0d4b
+source_hash: 65c4d3018ce9a7565f5df10973b9017703ca5294110e5ef71f7450ec81a9b0de
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -46,6 +46,33 @@ La règle pratique est simple : **ne classez pas des aciers différents sur la s
 <!-- /tx-unit -->
 <!-- tx-unit:35d092d7d83f10a8b566be41c0048ec573c222b3b0f510a284625dc17f4f9f50 -->
 Une dureté supérieure peut aussi réduire la tolérance aux mauvais traitements. Un fil très dur et très fin peut rester extrêmement stable dans une coupe correcte, tout en supportant mal la torsion, l’effet de levier ou les chocs. La dureté est la plus utile lorsque la ténacité de l’acier et la géométrie de la lame correspondent à la tâche.
+<!-- /tx-unit -->
+<!-- tx-unit:84d36e6825139a324edb36bfff493f7e196f76667c9ea2218677147547145f0f -->
+### Dureté et tenue du fil : pourquoi les distinguer ?
+<!-- /tx-unit -->
+<!-- tx-unit:f7dbfb8cd71fbef118c44a3aed49a574a59d97c1ef2bb4417c01d2c4b41ec0c7 -->
+On utilise souvent la dureté pour estimer approximativement la tenue du fil. Ces deux propriétés sont liées, mais répondent à des questions différentes. L’essai Rockwell C mesure la profondeur de pénétration d’une pointe en diamant dans l’acier dans des conditions définies. La tenue du fil indique combien de temps une lame affûtée conserve l’efficacité de coupe requise pour un travail donné.
+<!-- /tx-unit -->
+<!-- tx-unit:80cf7534eabe5d19ed0c507e4cdec6118608e6e0779223c0f9ca0ba85a0993a2 -->
+Cette approximation est surtout utile pour comparer des lames du même acier, de microstructure, de géométrie et d’affûtage similaires. Une matrice plus dure peut limiter le repli du fil et ralentir son usure. Quand on change d’alliage, la valeur HRC seule renseigne peu sur la dureté de chaque carbure et sur le soutien que lui apporte la matrice.
+<!-- /tx-unit -->
+<!-- tx-unit:fcef7e7ff5265e1c8bbd9f3dee09b31cf0186ce3482a179e9618f0b973be0827 -->
+#### Deux aciers issus de la métallurgie des poudres : Böhler M390 et Hitachi ZDP-189
+<!-- /tx-unit -->
+<!-- tx-unit:aca43ecca8893226cb892c7751a3c2399de34d1a735b51aa6dcddfd54a30b7ae -->
+Comparons deux aciers issus de la métallurgie des poudres à deux duretés données à titre d’exemple. À 66 HRC, le fil du ZDP-189 de Hitachi résiste très bien au repli. Dans un échantillon étudié, les carbures riches en chrome occupaient environ 31 % du volume. Ces particules dures ralentissent l’usure par abrasion.
+<!-- /tx-unit -->
+<!-- tx-unit:958eee0d2c3f6c8dee7935735c324cb85eba72b34bf2e072027a2a54e705b0c3 -->
+Le M390 de Böhler à 61 HRC résiste lui aussi très bien à l’abrasion. Les données indiquent environ 18 % en volume de carbures riches en chrome et 2,5 % de carbures riches en vanadium, beaucoup plus durs. Une partie du vanadium entre aussi dans les carbures riches en chrome et augmente leur dureté. Les 4 % de vanadium de la fiche de composition correspondent à une fraction massique.
+<!-- /tx-unit -->
+<!-- tx-unit:69c4a5324fdbbc32f8ff15a4110796f89d4220f4aafb70d50fefcbe49d9cac1d -->
+Les cinq points d’écart traduisent une différence de résistance à la pénétration. On ne peut pas les convertir en nombre de coupes supplémentaires. Le M390 peut rester efficace longtemps malgré sa dureté inférieure, car la nature des carbures compte autant que leur quantité.
+<!-- /tx-unit -->
+<!-- tx-unit:fd6a87584a0bbf59e1c007840a4e338dbf556c09bd7ffed80434215a251d679a -->
+En tranchant une tomate, on sent si le fil mord dans la peau. Faire pivoter la lame en appui sur la planche risque de déformer ou d’ébrécher le fil. Soulevez la lame avant de la tourner. Pour comparer l’usure, gardez le même angle de fil, la même épaisseur derrière le fil, la même finition et le même travail de coupe. Ni l’écart en HRC ni les seules proportions de carbures ne permettent de prévoir le nombre de coupes de chaque couteau.
+<!-- /tx-unit -->
+<!-- tx-unit:2e451714dbf098a3ffd1d335b32790ebe397b9eb698c44fff7c9f78715dcc1d7 -->
+Données métallographiques · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:5772b4827756539e3a835085c04b8f2491820f814ee8f0f6c4c8ba7465b12abe -->
 ## 2. Qu’est-ce qui rend un couteau facile à affûter ?

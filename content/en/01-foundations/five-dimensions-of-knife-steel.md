@@ -35,6 +35,24 @@ The practical rule is simple: **do not rank unrelated steels by HRC alone**. Eva
 
 Higher hardness can also reduce tolerance for misuse. A very hard, thin edge may remain extremely stable in correct cutting yet tolerate twisting, levering or impact poorly. Hardness works best when the steel's toughness and blade geometry suit the intended task.
 
+### Hardness and edge retention: why the distinction matters
+
+Hardness often serves as a rough estimate of edge retention. The two properties are related, but they answer different questions. A Rockwell C test measures how deeply a diamond indenter penetrates the steel under specified test conditions. Edge retention describes how long a sharpened edge keeps cutting to a given standard in a particular task.
+
+The estimate works best when comparing blades of the same steel with similar microstructures, geometry and sharpening. A harder matrix can help keep the apex from rolling and slow wear. Across different alloys, the HRC reading alone tells us little about the hardness of the individual carbides or how well the surrounding matrix supports them.
+
+#### Two powder steels: Böhler M390 and Hitachi ZDP-189
+
+Compare two powder steels at illustrative hardness values. At 66 HRC, Hitachi ZDP-189 strongly resists rolling. In one sample, chromium-rich carbides occupied about 31% of the volume. These hard particles slow abrasive wear.
+
+Böhler M390 at 61 HRC also resists abrasion exceptionally well. Reported figures are about 18% chromium-rich carbides and 2.5% much harder vanadium-rich carbides by volume. Some vanadium also enters the chromium-rich carbides and makes them harder. The 4% vanadium on the alloy sheet is a percentage by mass, a different measurement.
+
+The five-point gap describes indentation resistance. It gives no fixed advantage in cutting time. M390 can retain a working edge for a long time despite its lower HRC because the type of carbide matters alongside the amount present.
+
+When slicing a tomato, you can feel how readily the edge bites into the skin. Twisting the blade against the board risks rolling or chipping the apex. Lift the knife before turning. To compare wear, match edge angle, thickness, finish and cutting task. Neither the HRC gap nor the carbide figures alone predict how many cuts each knife will make.
+
+Metallographic data · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
+
 ## 2. What makes a knife easy to sharpen?
 
 When you sharpen a knife, the stone removes steel from the sides of the edge until they meet in a fine line. How quickly you can restore this line and how easily you can tell when it is ready both matter.
