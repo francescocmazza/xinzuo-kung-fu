@@ -1,5 +1,5 @@
 ---
-source_hash: 37cc9edddfa7e50e4403b42e1faf5131855116e9150c1225ae8edaebd6f846a2
+source_hash: f0670dbacdaef5a323b32e130ae6fcb69297d677b1a100144928cbff69588972
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -47,8 +47,11 @@ La règle pratique est simple : **ne classez pas des aciers différents sur la s
 <!-- tx-unit:35d092d7d83f10a8b566be41c0048ec573c222b3b0f510a284625dc17f4f9f50 -->
 Une dureté supérieure peut aussi réduire la tolérance aux mauvais traitements. Un fil très dur et très fin peut rester extrêmement stable dans une coupe correcte, tout en supportant mal la torsion, l’effet de levier ou les chocs. La dureté est la plus utile lorsque la ténacité de l’acier et la géométrie de la lame correspondent à la tâche.
 <!-- /tx-unit -->
-<!-- tx-unit:84d36e6825139a324edb36bfff493f7e196f76667c9ea2218677147547145f0f -->
-### Dureté et tenue du fil : pourquoi les distinguer ?
+<!-- tx-unit:03f6eea2fb08db48ff2f955cd44ac54400f7c0afaa44ad50c2d4f7692e99686a -->
+### Au-delà de la dureté Rockwell
+<!-- /tx-unit -->
+<!-- tx-unit:9e410f47cd5954be69ccbeb185bc53859eb45079100660b93ddfb1d9e9fa0d0c -->
+**Pourquoi le M390 à 61 HRC garde-t-il si bien son fil face au ZDP-189 à 66 HRC ?** Imaginez deux couteaux fraîchement affûtés qui entament la peau d’une tomate presque sans pression. Après une matinée de travail, il faut tirer un peu plus l’une des lames pour amorcer la coupe, mais les tranches restent nettes. La première coupe révèle le tranchant initial. Le temps pendant lequel le couteau remplit bien sa tâche donne la mesure de la tenue du fil en cuisine.
 <!-- /tx-unit -->
 <!-- tx-unit:f7dbfb8cd71fbef118c44a3aed49a574a59d97c1ef2bb4417c01d2c4b41ec0c7 -->
 On utilise souvent la dureté pour estimer approximativement la tenue du fil. Ces deux propriétés sont liées, mais répondent à des questions différentes. L’essai Rockwell C mesure la profondeur de pénétration d’une pointe en diamant dans l’acier dans des conditions définies. La tenue du fil indique combien de temps une lame affûtée conserve l’efficacité de coupe requise pour un travail donné.
@@ -68,20 +71,20 @@ Le M390 de Böhler à 61 HRC résiste lui aussi très bien à l’abrasion. Les 
 <!-- tx-unit:69c4a5324fdbbc32f8ff15a4110796f89d4220f4aafb70d50fefcbe49d9cac1d -->
 Les cinq points d’écart traduisent une différence de résistance à la pénétration. On ne peut pas les convertir en nombre de coupes supplémentaires. Le M390 peut rester efficace longtemps malgré sa dureté inférieure, car la nature des carbures compte autant que leur quantité.
 <!-- /tx-unit -->
-<!-- tx-unit:fd6a87584a0bbf59e1c007840a4e338dbf556c09bd7ffed80434215a251d679a -->
-En tranchant une tomate, on sent si le fil mord dans la peau. Faire pivoter la lame en appui sur la planche risque de déformer ou d’ébrécher le fil. Soulevez la lame avant de la tourner. Pour comparer l’usure, gardez le même angle de fil, la même épaisseur derrière le fil, la même finition et le même travail de coupe. Ni l’écart en HRC ni les seules proportions de carbures ne permettent de prévoir le nombre de coupes de chaque couteau.
-<!-- /tx-unit -->
-<!-- tx-unit:2e451714dbf098a3ffd1d335b32790ebe397b9eb698c44fff7c9f78715dcc1d7 -->
-Données métallographiques · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
-<!-- /tx-unit -->
 <!-- tx-unit:861c0342c4146ae587203ebdc0e3cb79358538db1c06eb66f49b41abf1e063c4 -->
 #### Le M390 donne-t-il un fil moins régulier que le ZDP-189 ?
+<!-- /tx-unit -->
+<!-- tx-unit:7642ecb696fd85837f62ed89b86d8393b71ac31a1f6adc3df47325419496beed -->
+Ces deux aciers sont issus de la métallurgie des poudres. À composition égale, ce procédé permet généralement d’obtenir des carbures plus petits et mieux répartis que la coulée classique. Pourtant, la largeur d’un seul carbure peut dépasser le rayon de courbure d’un fil très fin. La façon dont la pierre abrase chaque particule a donc son importance.
 <!-- /tx-unit -->
 <!-- tx-unit:696a00c50ab6d1bb1eb0216006867a19c657012b29626fc8c745928a2677523c -->
 Un acier qui contient des particules de duretés très différentes peut présenter un fil lisse et continu. Imaginez un carbure aussi large que l’extrémité du fil. Si l’abrasif enlève à la fois de la matière au carbure et à la matrice, les deux surfaces peuvent rester au même niveau. Si la matrice s’use plus vite, le carbure peut dépasser. Mal soutenu, il risque de se fracturer ou de se détacher en laissant une petite cavité.
 <!-- /tx-unit -->
 <!-- tx-unit:1e3e77ca873ae5371576ad45c1ffd276cf509138e77607189de50f61b59005c4 -->
 Cette usure différentielle peut créer du relief sur le biseau tout en laissant la ligne de coupe continue. Le M390 contient des carbures riches en vanadium très durs. Les carbures occupent un volume total plus important dans le ZDP-189. Leur taille, leur espacement et le soutien de la matrice comptent aussi. Les micrographies du K390 illustrent ce phénomène. Pour départager le M390 et le ZDP-189, il faudrait examiner les deux fils à angle et finition identiques, avant et après les mêmes essais de coupe.
+<!-- /tx-unit -->
+<!-- tx-unit:3eddd26256082d06a7c0f21c10ba9c416ebee867ad72b2f196c86dc8ebc326f3 -->
+#### Ce que rencontre la pierre pendant l’affûtage
 <!-- /tx-unit -->
 <!-- tx-unit:83ffec5d8709bc10b6ac175dd0af5a0e9b0371ac9889c6d0fed8e9dfb35ce10c -->
 | Matériau | Dureté Vickers indicative (HV) |
@@ -100,8 +103,20 @@ La dureté Vickers se calcule à partir des dimensions de l’empreinte laissée
 <!-- tx-unit:911c3ddf15797ed61c17e37990a1e3c331efb9dcc73d61eb05547223e9d0a58d -->
 **Sur la pierre.** L’oxyde d’aluminium abrase généralement bien les carbures riches en chrome du ZDP-189. Il convient aussi au M390, mais peut user plus lentement les carbures riches en vanadium. Si la finition ne progresse plus, vérifiez que l’abrasif atteint le fil sur toute sa longueur. Essayez ensuite un abrasif diamanté ou du CBN à grain fin, en alternant les côtés avec une pression légère. Éliminez le morfil avant de comparer les résultats.
 <!-- /tx-unit -->
+<!-- tx-unit:f513ffe8ab32df964bd88cbc51306c25173a3cb505c6ee9da125b39dcd30f906 -->
+#### Examiner le fil après usage
+<!-- /tx-unit -->
 <!-- tx-unit:49092b3711918f411da20511716197ecca97b846a28792e61819b49eb3d1752c -->
 Essayez deux coupes sur une tomate. Une finition légèrement rugueuse peut accrocher la peau en tirant la lame. Un fil plus fin et bien ébavuré peut pénétrer plus facilement en coupe verticale par pression. Une différence de mordant ne suffit pas à prouver que des carbures se sont détachés.
+<!-- /tx-unit -->
+<!-- tx-unit:0b1cba2ab4255b615d486c6782fb86347049889082857c45944547a34f56df56 -->
+Si le couteau perd son mordant, examinez le fil à la loupe. Un arrondi suggère une usure, une lèvre déviée sur le côté un repli du fil et de petites lacunes des ébréchures. Une perte de tranchant juste après l’affûtage peut aussi venir d’un fin morfil qui s’est couché. Vérifiez ce point avant de modifier l’angle ou de mettre en cause l’acier.
+<!-- /tx-unit -->
+<!-- tx-unit:f2a5bd75a6a2bcd010fcbd752c5bba013623796508b43e65f6808074ef0872d0 -->
+Pour comparer les lames, gardez le même angle, la même épaisseur derrière le fil, la même finition, la même planche et le même aliment. Définissez à l’avance une coupe satisfaisante. Un couteau peut peiner en coupe par pression et encore bien trancher en tirant. Les carbures qui ralentissent l’usure en cuisine peuvent aussi ralentir l’enlèvement de métal sur la pierre. Voilà pourquoi le plus dur des deux couteaux est parfois le plus facile à affûter.
+<!-- /tx-unit -->
+<!-- tx-unit:2e451714dbf098a3ffd1d335b32790ebe397b9eb698c44fff7c9f78715dcc1d7 -->
+Données métallographiques · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:4f60b0a43ee5271873f214fd8f272b94912490d4b24df7b4a9d1496837fd798a -->
 Sources · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)

@@ -412,7 +412,11 @@
                   "La resistenza alla corrosione indica quanto bene l’acciaio sopporta umidità, sale e acidi degli alimenti. Anche l’acciaio inossidabile può arrugginire.",
                   "Un cliente vede M390 a 61 HRC e ZDP-189 a 66 HRC. Entrambi possono tenere molto bene il filo. La durezza aiuta a evitare che il filo si pieghi. I carburi, particelle dure disperse nell’acciaio, rallentano anche il consumo del filo per abrasione."
                 ],
-                "takeaway": "Una lama può restare affilata a lungo e macchiarsi dopo aver tagliato un limone."
+                "takeaway": "Una lama può restare affilata a lungo e macchiarsi dopo aver tagliato un limone.",
+                "caseStudy": {
+                  "label": "Oltre la durezza Rockwell · M390 / ZDP-189",
+                  "anchor": "oltre-la-durezza-rockwell"
+                }
               },
               "question": {
                 "id": "b-steel-performance-01-q",
@@ -4150,7 +4154,11 @@
                   "Le vie da polveri sono particolarmente utili quando la solidificazione convenzionale produrrebbe segregazioni grossolane in acciai molto legati.",
                   "Una lama può contenere particelle di durezza diversa e avere un filo continuo. Se l’abrasivo lavora sia la matrice sia i carburi, le superfici possono rimanere a livello."
                 ],
-                "takeaway": "Leggi insieme composizione, processo e trattamento termico."
+                "takeaway": "Leggi insieme composizione, processo e trattamento termico.",
+                "caseStudy": {
+                  "label": "Oltre la durezza Rockwell · M390 / ZDP-189",
+                  "anchor": "oltre-la-durezza-rockwell"
+                }
               },
               "question": {
                 "id": "i-metallurgy-integrated-q",
@@ -7629,6 +7637,10 @@
                     "Un acciaio può contenere particelle di durezza molto diversa e avere un filo liscio e continuo. Immagina un singolo carburo largo quanto l’estremità del filo. Se l’abrasivo asporta sia il carburo sia la matrice circostante, le due superfici possono restare a livello. Se la matrice si consuma più in fretta, il carburo può sporgere. Se perde sostegno, può fratturarsi o staccarsi, lasciando una piccola cavità.",
                     "Questa usura differenziale può creare rilievi sul bisello anche quando la linea di taglio rimane continua. L’M390 contiene carburi ricchi di vanadio molto duri. Nello ZDP-189 i carburi occupano un volume complessivo maggiore. Contano anche dimensioni, distanza tra le particelle e sostegno della matrice. Le micrografie del K390 illustrano il fenomeno. Per stabilire quale dei due acciai dia il filo più uniforme occorrerebbe confrontarne gli apici a parità di angolo e finitura, prima e dopo prove di taglio identiche."
                   ]
+                },
+                "caseStudy": {
+                  "label": "Oltre la durezza Rockwell · M390 / ZDP-189",
+                  "anchor": "oltre-la-durezza-rockwell"
                 }
               },
               "question": {
@@ -9913,9 +9925,14 @@
                   "Riparazione, riprofilatura e assottigliamento rimuovono quantità diverse di acciaio e risolvono problemi differenti.",
                   "L'intervento deve preservare la geometria prevista e fermarsi quando i riscontri mostrano che il problema è corretto.",
                   "L’ossido di alluminio lavora in genere bene sui carburi ricchi di cromo dello ZDP-189. Funziona anche sull’M390, ma può asportarne più lentamente i carburi ricchi di vanadio. Se la finitura smette di migliorare, verifica che l’abrasivo raggiunga l’apice lungo tutto il filo. Poi prova il diamante o il CBN a grana fine, alternando i lati con pressione leggera. Elimina la bava prima di confrontare i risultati.",
-                  "Prova due tagli su un pomodoro. Una finitura leggermente ruvida può far presa sulla buccia quando tiri la lama verso di te. Un apice più fine e pulito può penetrare meglio quando tagli a pressione, scendendo in verticale. Una diversa presa sulla buccia, da sola, non dimostra che si siano staccati dei carburi."
+                  "Prova due tagli su un pomodoro. Una finitura leggermente ruvida può far presa sulla buccia quando tiri la lama verso di te. Un apice più fine e pulito può penetrare meglio quando tagli a pressione, scendendo in verticale. Una diversa presa sulla buccia, da sola, non dimostra che si siano staccati dei carburi.",
+                  "Se il coltello perde mordente, osserva l’apice con una lente. Una linea arrotondata suggerisce usura. Un lembo piegato di lato indica un possibile ripiegamento. Piccole lacune suggeriscono scheggiature. Se il coltello perde il filo subito dopo l’affilatura, potrebbe essersi piegata una sottile bava residua. Verificalo prima di cambiare l’angolo del filo o attribuire il problema all’acciaio."
                 ],
-                "takeaway": "Diagnostica prima; rimuovi solo l'acciaio necessario al problema."
+                "takeaway": "Diagnostica prima; rimuovi solo l'acciaio necessario al problema.",
+                "caseStudy": {
+                  "label": "Oltre la durezza Rockwell · M390 / ZDP-189",
+                  "anchor": "oltre-la-durezza-rockwell"
+                }
               },
               "question": {
                 "id": "a-sharpening-integrated-q",

@@ -412,7 +412,11 @@
                   "Corrosion resistance tells you how well the steel stands up to moisture, salt and acids in food. Even stainless steel can rust.",
                   "A customer sees M390 at 61 HRC and ZDP-189 at 66 HRC. Both can hold an edge very well. Hardness helps the edge resist rolling. Carbides, hard particles dispersed in the steel, also slow abrasive wear."
                 ],
-                "takeaway": "A knife can stay sharp for a long time and still develop stains after cutting a lemon."
+                "takeaway": "A knife can stay sharp for a long time and still develop stains after cutting a lemon.",
+                "caseStudy": {
+                  "label": "Beyond Rockwell Hardness · M390 / ZDP-189",
+                  "anchor": "beyond-rockwell-hardness"
+                }
               },
               "question": {
                 "id": "b-steel-performance-01-q",
@@ -4150,7 +4154,11 @@
                   "Powder routes are especially useful when conventional solidification would create coarse segregation in highly alloyed grades.",
                   "A blade can contain particles of very different hardness and still have a continuous edge. An abrasive that cuts both matrix and carbides can leave their surfaces level."
                 ],
-                "takeaway": "Read composition, route and heat treatment together."
+                "takeaway": "Read composition, route and heat treatment together.",
+                "caseStudy": {
+                  "label": "Beyond Rockwell Hardness · M390 / ZDP-189",
+                  "anchor": "beyond-rockwell-hardness"
+                }
               },
               "question": {
                 "id": "i-metallurgy-integrated-q",
@@ -7629,6 +7637,10 @@
                     "A steel can contain particles of very different hardness and still take a smooth, continuous edge. Picture a single carbide as wide as the very tip of the edge. If the abrasive cuts both the particle and the surrounding matrix, the two can finish level. If the matrix wears away faster, the carbide may stand proud. A poorly supported particle can fracture or break free, leaving a small pit.",
                     "This differential wear can leave relief on the bevel without interrupting the cutting line itself. M390 contains very hard vanadium-rich carbides. ZDP-189 contains a greater total volume of carbides. Particle size, spacing and support all matter. Micrographs of K390 illustrate the mechanism, but ranking M390 and ZDP-189 would require comparing their apices at the same angle and finish, before and after identical cutting tests."
                   ]
+                },
+                "caseStudy": {
+                  "label": "Beyond Rockwell Hardness · M390 / ZDP-189",
+                  "anchor": "beyond-rockwell-hardness"
                 }
               },
               "question": {
@@ -9913,9 +9925,14 @@
                   "Repair, reprofiling and thinning remove different amounts of steel and solve different problems.",
                   "The intervention should preserve intended geometry and stop once evidence shows the problem is corrected.",
                   "Aluminium oxide usually cuts the chromium-rich carbides in ZDP-189 effectively. It also works on M390, but may cut its vanadium-rich particles more slowly. If refinement stalls, check that the abrasive reaches the apex along the entire edge. Then try fine diamond or CBN with light pressure and alternating strokes. Remove the burr before comparing results.",
-                  "Try two cuts on a tomato. A slightly textured finish can catch the skin on a draw cut. A finer, clean apex may enter more readily when pushed straight down. A change in bite alone cannot tell you whether carbides have broken away."
+                  "Try two cuts on a tomato. A slightly textured finish can catch the skin on a draw cut. A finer, clean apex may enter more readily when pushed straight down. A change in bite alone cannot tell you whether carbides have broken away.",
+                  "If a knife loses its bite, look at the apex under magnification. A rounded line suggests wear. A lip bent to one side suggests rolling. Small gaps suggest chipping. A sudden loss of sharpness just after sharpening can also mean a thin burr folded away. Check for that before changing the edge angle or blaming the steel."
                 ],
-                "takeaway": "Diagnose first; remove only the steel the problem requires."
+                "takeaway": "Diagnose first; remove only the steel the problem requires.",
+                "caseStudy": {
+                  "label": "Beyond Rockwell Hardness · M390 / ZDP-189",
+                  "anchor": "beyond-rockwell-hardness"
+                }
               },
               "question": {
                 "id": "a-sharpening-integrated-q",

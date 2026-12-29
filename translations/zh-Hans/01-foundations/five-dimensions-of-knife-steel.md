@@ -1,5 +1,5 @@
 ---
-source_hash: fe978d63148f8f81c512361db9503c86d0d4980f6b424cf6d8866e557c60ecba
+source_hash: 39d4fdee2f7ffcf7070e6e85674faecb7597ebd3194bc9666ab9b861f8ecacb2
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -47,8 +47,11 @@ HRC 并不测量锋利度、韧性或整体切割性能。刀之所以锋利，�
 <!-- tx-unit:124647001cdbe03645e64e8afc24c898292fcd8526c39378b36229ba4feaf9d4 -->
 更高的硬度也可能降低对误用的容忍度。非常硬而薄的刃口在正确切割中可以极其稳定，却可能不耐受扭转、撬动或冲击。只有当钢材韧性和刀身几何与任务相匹配时，硬度的优势才能真正发挥出来。
 <!-- /tx-unit -->
-<!-- tx-unit:3c7c1aebb510317a1ecf91fe7e32d575e7b72e4fe6cdc20c3a53b702f2aab0bc -->
-### 为什么要区分硬度和锋利度保持性？
+<!-- tx-unit:47ffb0a9244e995bc20219eb0b8a6c66d522fd5dd620501ba5a8af04e32f4a4f -->
+### 从洛氏硬度看刀刃的保持性
+<!-- /tx-unit -->
+<!-- tx-unit:338f92a893c317958d53594bba9efb9a1ba67ab185ed4bda8d190dcecafbedea -->
+**为什么 61 HRC 的 M390 与 66 HRC 的 ZDP-189 相比，也能长久保持锋利？** 设想两把刚磨好的刀，几乎不用下压就能切开番茄皮。忙了一上午后，其中一把要多拉一段距离才能切入，但切出的番茄片依然平整。第一刀体现的是初始锋利度，而刀具能保持良好切割效果的时间，体现的是实际使用中的锋利度保持性。
 <!-- /tx-unit -->
 <!-- tx-unit:40e2ca51cc60b12a2c323b31ca119dadab72d3d105439b56be655cedc39874a6 -->
 人们常用硬度粗略估计刀刃能保持锋利多久。这两项性能彼此相关，回答的却是不同的问题。洛氏硬度 C 标尺试验测量金刚石压头在规定条件下压入钢材的深度。锋利度保持性则表示磨好的刀刃在特定作业中能维持所需切割效果多长时间。
@@ -68,20 +71,20 @@ HRC 并不测量锋利度、韧性或整体切割性能。刀之所以锋利，�
 <!-- tx-unit:9230be150a914eb7b68ad078ec941746cf543b53ed9085b16e8e0c04ed76d17f -->
 这五个硬度点的差距反映了抵抗压入能力的差异，无法直接换算成多切多少刀。除了碳化物的数量，其种类也很重要，因此硬度较低的 M390 仍可长时间保持良好的切割能力。
 <!-- /tx-unit -->
-<!-- tx-unit:023a961f4af90fb670e47f4d3a352af468d873a72eca58e4c69d6cf63639ea0b -->
-切番茄时，你能感觉到刀刃能否轻松切入表皮。如果刀刃压在砧板上时转动刀身，就可能卷刃或崩刃。应先抬刀再转向。要比较磨损程度，需保持刃角、刃后厚度、刃口精磨程度和切割任务一致。仅凭 HRC 差值或碳化物占比，无法预测每把刀能切多少次。
-<!-- /tx-unit -->
-<!-- tx-unit:d15d8b5d84831e912a3caf7afdd3714a70bdce7e3ffb7eb35fca35d3d656baf1 -->
-金相数据 · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
-<!-- /tx-unit -->
 <!-- tx-unit:7b6e025e1a7344a94197a1eaa93d16e24f553bedbf6d62818d600391a61451c6 -->
 #### M390 的刃线会比 ZDP-189 更不平整吗？
+<!-- /tx-unit -->
+<!-- tx-unit:67d6c09843dde608fcce038dd316ae130fc00ec3a780a237ca85feb7b05036c1 -->
+这两种钢都采用粉末冶金工艺。在合金成分相同的条件下，与传统铸造相比，这种工艺通常能使碳化物更细小、分布更均匀。即便如此，单颗碳化物的宽度仍可能超过精磨后刃尖的曲率半径。因此，磨石如何磨削每颗粒子也很关键。
 <!-- /tx-unit -->
 <!-- tx-unit:71d3be7c4d7d16c12352815e0d941d815fdb2245fcaacf0ea383af4ef779f189 -->
 即使钢中各类颗粒的硬度差异很大，也能磨出平滑连续的刃线。设想一颗碳化物与刃尖的宽度相当。如果磨料能同时磨去碳化物和周围的基体，两者的表面就可能保持齐平。如果基体磨损得更快，碳化物就可能凸出。失去足够支撑后，颗粒可能破裂或脱落，留下小凹坑。
 <!-- /tx-unit -->
 <!-- tx-unit:a25a72a969bf86a71bba583f8d7985b62e02ec0fe5497fc1eb9132b8b0fa3213 -->
 这种差异磨损会使刃面出现起伏，但刃线仍可能连续。M390 含有硬度很高的富钒碳化物，ZDP-189 中碳化物的总体积分数则更高。颗粒的大小、间距和基体的支撑能力也很重要。K390 的显微照片展示了这一现象。要判断 M390 和 ZDP-189 哪一种刃线更平整，需要在刃角和精磨程度相同的条件下，分别观察两者在相同切割试验前后的刃尖。
+<!-- /tx-unit -->
+<!-- tx-unit:fea88c3c9f7addc788602356cbed0821722ed1a3c952aa0c731cfdc4bac1ce11 -->
+#### 磨石接触到哪些材料
 <!-- /tx-unit -->
 <!-- tx-unit:9715b851169c4016900f9baf05d9e6fb042ed93b88f7b1df7137d899840971f6 -->
 | 材料 | 维氏硬度参考值（HV） |
@@ -100,8 +103,20 @@ HRC 并不测量锋利度、韧性或整体切割性能。刀之所以锋利，�
 <!-- tx-unit:aeebb03d9fbff5980933a37f63b58a8ea5a7270498368b44d23312506b2dd8b2 -->
 **磨刀时的选择。** 氧化铝通常能有效磨削 ZDP-189 中的富铬碳化物。它也能磨削 M390，但去除富钒碳化物的速度可能较慢。如果精磨效果不再改善，先检查磨料是否沿整条刃线磨到了刃尖。再试用细粒度金刚石或立方氮化硼，轻压并交替磨削两侧。比较效果前先去除毛刺。
 <!-- /tx-unit -->
+<!-- tx-unit:cae8dad48cd8e16c8bf9cc28d96f1c24d4a7523e8c44b107492e03dfa274ef45 -->
+#### 用刀后如何观察刃口
+<!-- /tx-unit -->
 <!-- tx-unit:a9817c4c087d38d926ed4e70612414d6561be3808684c95ea021d6bf59d743bb -->
 试着用两种方式切番茄。向后拉切时，略粗的刃口可能更容易咬住表皮。垂直下压时，精磨且去净毛刺的刃口可能更容易切入。仅凭咬入感的差异，无法判断是否有碳化物脱落。
+<!-- /tx-unit -->
+<!-- tx-unit:cf7579743f208a17a1cdef8174966cec12e50c5e3e76a478fb00555f2c2edc15 -->
+刀刃不易切入时，用放大镜观察刃尖。刃尖变圆可能是磨损，边缘向一侧弯曲可能是卷刃，细小缺口则可能是崩刃。如果刚磨好的刀很快变钝，也可能是残留的细小毛刺倒伏。先检查这一点，再考虑是否需要改变刃角或查找钢材方面的原因。
+<!-- /tx-unit -->
+<!-- tx-unit:38bffe2a5d76d599c87e3bb8cd393893e944be10ef60db41c091288f8457cda9 -->
+比较时要保持刃角、刃后厚度和精磨程度一致，使用相同的砧板和食材。事先确定怎样的切割效果才算合格。一把刀垂直下压时可能已经较为费力，拉切时却依然顺畅。能减缓刀刃磨损的碳化物也可能减慢磨石去除金属的速度。这就解释了为什么两把刀中硬度较高的那把有时反而更容易磨。
+<!-- /tx-unit -->
+<!-- tx-unit:d15d8b5d84831e912a3caf7afdd3714a70bdce7e3ffb7eb35fca35d3d656baf1 -->
+金相数据 · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:946523a12d567fd8a1faff8b37344e618e0c7a9e2469219f9b9a5c2564e655a2 -->
 参考资料 · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)

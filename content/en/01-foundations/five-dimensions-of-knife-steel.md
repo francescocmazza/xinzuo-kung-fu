@@ -35,7 +35,9 @@ The practical rule is simple: **do not rank unrelated steels by HRC alone**. Eva
 
 Higher hardness can also reduce tolerance for misuse. A very hard, thin edge may remain extremely stable in correct cutting yet tolerate twisting, levering or impact poorly. Hardness works best when the steel's toughness and blade geometry suit the intended task.
 
-### Hardness and edge retention: why the distinction matters
+### Beyond Rockwell Hardness
+
+**Why can M390 at 61 HRC keep cutting so well beside ZDP-189 at 66 HRC?** Imagine two freshly sharpened knives that both slip through tomato skin with almost no pressure. After a morning of prep, one needs a longer draw to start the cut but still slices cleanly. The first cut tells you about initial sharpness. How long the knife continues to do the job well tells you about working edge retention.
 
 Hardness often serves as a rough estimate of edge retention. The two properties are related, but they answer different questions. A Rockwell C test measures how deeply a diamond indenter penetrates the steel under specified test conditions. Edge retention describes how long a sharpened edge keeps cutting to a given standard in a particular task.
 
@@ -49,15 +51,15 @@ Böhler M390 at 61 HRC also resists abrasion exceptionally well. Reported figure
 
 The five-point gap describes indentation resistance. It gives no fixed advantage in cutting time. M390 can retain a working edge for a long time despite its lower HRC because the type of carbide matters alongside the amount present.
 
-When slicing a tomato, you can feel how readily the edge bites into the skin. Twisting the blade against the board risks rolling or chipping the apex. Lift the knife before turning. To compare wear, match edge angle, thickness, finish and cutting task. Neither the HRC gap nor the carbide figures alone predict how many cuts each knife will make.
-
-Metallographic data · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
-
 #### Does M390 produce a less even edge than ZDP-189?
+
+Both steels start as powders. This helps keep carbides smaller and more evenly distributed than conventional casting of the same alloys would usually allow. Even so, a single carbide can be wider than the radius of a finely sharpened apex. That is why the way the stone cuts each particle matters.
 
 A steel can contain particles of very different hardness and still take a smooth, continuous edge. Picture a single carbide as wide as the very tip of the edge. If the abrasive cuts both the particle and the surrounding matrix, the two can finish level. If the matrix wears away faster, the carbide may stand proud. A poorly supported particle can fracture or break free, leaving a small pit.
 
 This differential wear can leave relief on the bevel without interrupting the cutting line itself. M390 contains very hard vanadium-rich carbides. ZDP-189 contains a greater total volume of carbides. Particle size, spacing and support all matter. Micrographs of K390 illustrate the mechanism, but ranking M390 and ZDP-189 would require comparing their apices at the same angle and finish, before and after identical cutting tests.
+
+#### What the sharpening stone encounters
 
 | Material | Approximate Vickers hardness (HV) |
 | --- | ---: |
@@ -73,7 +75,15 @@ Vickers hardness is calculated from the size of an indentation made by a diamond
 
 **At the sharpening stone.** Aluminium oxide usually cuts the chromium-rich carbides in ZDP-189 effectively. It also works on M390, but may cut its vanadium-rich particles more slowly. If refinement stalls, check that the abrasive reaches the apex along the entire edge. Then try fine diamond or CBN with light pressure and alternating strokes. Remove the burr before comparing results.
 
+#### Reading the edge after use
+
 Try two cuts on a tomato. A slightly textured finish can catch the skin on a draw cut. A finer, clean apex may enter more readily when pushed straight down. A change in bite alone cannot tell you whether carbides have broken away.
+
+If a knife loses its bite, look at the apex under magnification. A rounded line suggests wear. A lip bent to one side suggests rolling. Small gaps suggest chipping. A sudden loss of sharpness just after sharpening can also mean a thin burr folded away. Check for that before changing the edge angle or blaming the steel.
+
+For a fair comparison, match the edge angle, thickness behind the edge, finish, board and food. Decide in advance what counts as a useful cut. A knife can lose its effortless push cut before it loses its ability to slice. The same carbides that slow wear in the kitchen can slow metal removal on the stone. That helps explain why the harder of two knives can sometimes be easier to sharpen.
+
+Metallographic data · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 
 Sources · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)
 

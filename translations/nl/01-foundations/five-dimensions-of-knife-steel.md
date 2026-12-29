@@ -1,5 +1,5 @@
 ---
-source_hash: f274f37ff2f154bff7f5f0ccaffe19abbb7f9156406402f8980ff43c425e4ca7
+source_hash: e2811ec84f7ed60eb9efa3486b8f39e3959143a81e01e236f7b40fce56c7c6bd
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -47,8 +47,11 @@ De praktische regel is eenvoudig: **rangschik verschillende staalsoorten niet ui
 <!-- tx-unit:693def58d21dfd49c4b51f5ce3bfa1ee048bd1c8acc7cc2f34d67468b9b46659 -->
 Een hogere hardheid kan ook de tolerantie voor verkeerd gebruik verminderen. Een zeer harde, dunne snede kan bij correct snijden bijzonder stabiel blijven, maar minder goed tegen wrikken, draaien of stoten kunnen. Hardheid werkt het best wanneer de taaiheid van het staal en de geometrie van het lemmet bij de taak passen.
 <!-- /tx-unit -->
-<!-- tx-unit:d9c1a5258a60276441395a08f537b927c4e5df35d785e80bc374446af7d04748 -->
-### Hardheid en scherptebehoud: waarom het verschil ertoe doet
+<!-- tx-unit:c35ba3235153498ffeea274e5ce339eb1b9ff3f6d919a0d312feb1b1e0624c43 -->
+### Verder dan de Rockwellhardheid
+<!-- /tx-unit -->
+<!-- tx-unit:c6d85fdb15d12656f85414476a803460e8ceb4fe827e96d54bf9c5950bf9a4a7 -->
+**Waarom blijft M390 bij 61 HRC zo lang scherp in vergelijking met ZDP-189 bij 66 HRC?** Stel je twee pas geslepen messen voor die vrijwel zonder druk door het vel van een tomaat snijden. Na een ochtend werken moet je het ene mes iets verder naar je toe trekken om de snede te beginnen, maar de plakjes blijven mooi glad. De eerste snede toont de beginscherpte. Hoelang het mes zijn taak goed blijft uitvoeren, vertelt je hoe goed het zijn scherpte in de praktijk behoudt.
 <!-- /tx-unit -->
 <!-- tx-unit:8299fd1e96c2168697c136423953d48c0f3afa08360ad3db255aae996b99bfc5 -->
 Hardheid wordt vaak gebruikt om het scherptebehoud ruw te schatten. Beide eigenschappen hangen samen, maar beantwoorden verschillende vragen. De Rockwell C-proef meet hoe diep een diamanten punt onder vastgelegde omstandigheden in het staal dringt. Scherptebehoud geeft aan hoelang een geslepen mes bij een bepaalde taak goed genoeg blijft snijden.
@@ -68,20 +71,20 @@ Ook M390 van Böhler bij 61 HRC is bijzonder slijtvast. Volgens de beschikbare g
 <!-- tx-unit:66e6de44f4ca3a6a3004f755bf220d2d0887defac0eeb12fa0ff64dadcb2b497 -->
 Het verschil van vijf punten geeft een verschil in weerstand tegen indrukking aan. Je kunt het niet omrekenen naar een aantal extra sneden. M390 kan ondanks de lagere hardheid lang scherp blijven doordat naast de hoeveelheid carbiden ook het type meetelt.
 <!-- /tx-unit -->
-<!-- tx-unit:b18b6d141d3ae970046fcaafb0a0881a0efe944c3e94e5cd6b9763395f3b7547 -->
-Bij het snijden van een tomaat voel je of de snede grip krijgt op het vel. Draai je het mes terwijl het op de plank drukt, dan kan de snede omrollen of kunnen er stukjes uitbreken. Til het mes op voordat je het draait. Vergelijk slijtage bij dezelfde snedehoek, dikte achter de snede, afwerking en snijtaak. Het verschil in HRC en de carbidepercentages geven op zichzelf geen uitsluitsel over het aantal sneden dat elk mes kan maken.
-<!-- /tx-unit -->
-<!-- tx-unit:9209e642983554c2a552a148a4d1f7e2353ab4c5722613b6ce37becd3ca31881 -->
-Metallografische gegevens · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
-<!-- /tx-unit -->
 <!-- tx-unit:c7562752a07759252f38ec76d7a351e54dd63afad65a01d73a5e9ca9efb2f0c4 -->
 #### Geeft M390 een minder gelijkmatige snede dan ZDP-189?
+<!-- /tx-unit -->
+<!-- tx-unit:885b4422f7e6d2075da6dc4e956d3101a09ea39aaf912a66a08eb7040cfab94e -->
+Beide staalsoorten worden uit poeder gemaakt. Bij dezelfde legering levert dat doorgaans kleinere en gelijkmatiger verdeelde carbiden op dan conventioneel gieten. Toch kan één carbide breder zijn dan de kromtestraal van een fijn geslepen snede. Daarom is het van belang hoe de steen elk deeltje afslijpt.
 <!-- /tx-unit -->
 <!-- tx-unit:efb97360edb99ddec664bdceecb17492038cb6ee9efd6719639b1c4e94a74604 -->
 Staal met deeltjes van sterk uiteenlopende hardheid kan toch een gladde, ononderbroken snede krijgen. Stel je een carbide voor dat even breed is als het uiterste randje van de snede. Als het slijpmiddel zowel het carbide als de matrix afslijpt, kunnen beide oppervlakken op gelijke hoogte blijven. Slijt de matrix sneller, dan kan het carbide uitsteken. Bij te weinig steun kan het breken of loslaten en een putje achterlaten.
 <!-- /tx-unit -->
 <!-- tx-unit:26171b748a7e92729d48f4a65fc9f436e75acd5bfc353638a51e0244e0cb2c11 -->
 Dit verschil in slijtage kan reliëf op het slijpvlak veroorzaken terwijl de snijlijn ononderbroken blijft. M390 bevat zeer harde vanadiumrijke carbiden. In ZDP-189 nemen de carbiden samen meer volume in. Ook de grootte, onderlinge afstand en ondersteuning van de deeltjes tellen mee. Microscoopbeelden van K390 laten dit verschijnsel zien. Om M390 en ZDP-189 te vergelijken, moet je beide sneden bij dezelfde hoek en afwerking onderzoeken, voor en na identieke snijproeven.
+<!-- /tx-unit -->
+<!-- tx-unit:60f19e8dcf1a00548ed021d968b07a9f168b4618a41974e39e35054e98c716d3 -->
+#### Wat de slijpsteen tegenkomt
 <!-- /tx-unit -->
 <!-- tx-unit:9e397ef1e7672efe2e20ce756821f391676ad21d083ef8103fab378caf78c0bd -->
 | Materiaal | Indicatieve Vickershardheid (HV) |
@@ -100,8 +103,20 @@ De Vickershardheid wordt berekend uit de afmetingen van de indruk die een diaman
 <!-- tx-unit:c1d1ddd16219ac412597c488c59f415e2925b4e0307840b5a93ca1be529f7b02 -->
 **Op de slijpsteen.** Aluminiumoxide slijpt de chroomrijke carbiden in ZDP-189 doorgaans goed. Het werkt ook op M390, maar kan de vanadiumrijke carbiden langzamer afslijpen. Verbetert de afwerking niet meer, controleer dan of het slijpmiddel de snede over de hele lengte bereikt. Probeer vervolgens fijn diamant of CBN met lichte druk en wissel na elke haal van kant. Verwijder de braam voor je de resultaten vergelijkt.
 <!-- /tx-unit -->
+<!-- tx-unit:687ef4b3a3dc2200929dca30343384950765de81f6659142e81876e3a048a317 -->
+#### De snede na gebruik bekijken
+<!-- /tx-unit -->
 <!-- tx-unit:3a9632b4df849e2da9f149e4896b0ec8fd4b097b0d397409d301bfa1b2e88e94 -->
 Probeer twee snijbewegingen op een tomaat. Een iets grovere afwerking kan bij een trekkende beweging grip geven op het vel. Een fijnere, braamvrije snede kan makkelijker recht omlaag door het vel gaan. Een verschil in grip alleen bewijst niet dat er carbiden zijn losgeraakt.
+<!-- /tx-unit -->
+<!-- tx-unit:93243ac4accadfc71d1e4bccd32973b13ec835ad7f424a1b5a14c5524584d1b4 -->
+Verliest het mes zijn grip, bekijk de snede dan met een loep. Een afgeronde lijn wijst op slijtage, een opzij gebogen randje op omrollen en kleine onderbrekingen op uitgebroken stukjes. Verliest het mes vlak na het slijpen zijn scherpte, dan kan ook een achtergebleven braam zijn omgebogen. Controleer dit voordat je de slijphoek verandert of het staal de schuld geeft.
+<!-- /tx-unit -->
+<!-- tx-unit:aaed55b01aed913129649243d638d534c337dd2a019ce5b8081065fa0b9ee8ce -->
+Vergelijk bij dezelfde snedehoek, dikte achter de snede, afwerking, snijplank en hetzelfde voedsel. Bepaal vooraf welk resultaat voldoet. Een mes kan bij recht omlaag drukken al moeite hebben en toch nog goed trekkend snijden. De carbiden die slijtage in de keuken vertragen, kunnen ook de metaalafname op de steen vertragen. Daarom is het hardere mes soms makkelijker te slijpen.
+<!-- /tx-unit -->
+<!-- tx-unit:9209e642983554c2a552a148a4d1f7e2353ab4c5722613b6ce37becd3ca31881 -->
+Metallografische gegevens · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:273d7e380f90259e8d4df4e0f7768c050492f45afd9efa256ba006416dc10e79 -->
 Bronnen · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)

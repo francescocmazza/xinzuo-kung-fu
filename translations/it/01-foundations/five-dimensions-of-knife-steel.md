@@ -1,5 +1,5 @@
 ---
-source_hash: 095c4505fedf5a2694b62db53ab06db251b956f8a0ff091c5a1acb45b07fd11d
+source_hash: c4265400e674d0e649b303d22c0e3e1d6ba22d233665048dabfa215b93bbcf71
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -47,8 +47,11 @@ La regola pratica è semplice: **non classificare acciai diversi basandoti solta
 <!-- tx-unit:fa0e99b10825aba764afdea41f6bc8d0b7f2ce35d10ec3ca571e47b4101d3e28 -->
 Una durezza più elevata può anche ridurre la tolleranza agli abusi. Un tagliente molto duro e sottile può rimanere estremamente stabile nel taglio corretto ma tollerare male torsioni, leve o urti. La durezza dà il meglio quando tenacità dell'acciaio e geometria della lama sono adatte al lavoro previsto.
 <!-- /tx-unit -->
-<!-- tx-unit:ba7c0492ad40439ec9a6f6737fa9f7d53b8ab4261a3bbf98d5cfd19c2af5aaf8 -->
-### Durezza e tenuta del filo: perché distinguerle
+<!-- tx-unit:2c7d105b80311a47b1b4a0fd3a7aa44c2fdddbc912b01a115234adcd1482e3c6 -->
+### Oltre la durezza Rockwell
+<!-- /tx-unit -->
+<!-- tx-unit:a758955703a4d35f36d2b37b2af83756619cd8bea213e0e1f6a8b3d47527db33 -->
+**Perché un M390 a 61 HRC mantiene così bene il filo anche a confronto con uno ZDP-189 a 66 HRC?** Immagina due coltelli appena affilati. Entrambi incidono la buccia di un pomodoro quasi senza pressione. Dopo una mattinata di lavoro, con uno devi tirare la lama un po’ di più per iniziare il taglio, ma le fette riescono ancora pulite. Il primo taglio rivela l’affilatura iniziale. Il tempo per cui riesci a lavorare bene indica la tenuta del filo nell’uso quotidiano.
 <!-- /tx-unit -->
 <!-- tx-unit:972033d026faf87f6c39a98fc02a9749b68e06db3a5c9210173eed12de687f3d -->
 Spesso si usa la durezza come stima approssimativa della tenuta del filo. Le due proprietà sono correlate, ma rispondono a domande diverse. La prova Rockwell C misura la profondità di penetrazione di una punta di diamante nell’acciaio in condizioni definite. La tenuta del filo indica per quanto tempo una lama affilata continua a tagliare con l’efficacia richiesta in un determinato lavoro.
@@ -68,20 +71,20 @@ Anche l’M390 di Böhler a 61 HRC resiste molto bene all’abrasione. I dati ri
 <!-- tx-unit:51458219b14678e6f2b46527a4742c0122c0ff806ed54aa279604561f334615a -->
 I cinque punti di scarto descrivono una differenza di resistenza alla penetrazione. A quanti tagli in più corrispondono? Non esiste una conversione. L’M390 può mantenere a lungo un filo efficace anche a durezza inferiore perché, oltre alla quantità di carburi, conta la loro natura.
 <!-- /tx-unit -->
-<!-- tx-unit:ed74d9cbcf458d8c3393aebee0ffa91c592d28134a4533cebc5d63a30b73a3aa -->
-Quando affetti un pomodoro, senti subito se il filo fa presa sulla buccia. Se ruoti la lama mentre preme sul tagliere, rischi di piegare o scheggiare l’apice. Solleva la lama prima di girarla. Per confrontare l’usura servono lo stesso angolo del filo, lo stesso spessore dietro il filo, la stessa finitura e lo stesso lavoro di taglio. Né lo scarto in HRC né le sole percentuali di carburi permettono di prevedere quanti tagli farà ciascun coltello.
-<!-- /tx-unit -->
-<!-- tx-unit:18f27c0badd01e99bc41982497766b4bbde72564ad30842147c21715649a6778 -->
-Dati metallografici · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
-<!-- /tx-unit -->
 <!-- tx-unit:d979f6e7cd5731a20c3a2aec78aae92630c476b08a547f51ad14eaefb053ea30 -->
 #### L’M390 dà un filo meno uniforme dello ZDP-189?
+<!-- /tx-unit -->
+<!-- tx-unit:4423bbb2c9c95d50bc531235c5155b03f490722e60d5e13e4c39cdf7013c4040 -->
+Entrambi gli acciai si ottengono da polveri. A parità di lega, questo processo permette in genere di ottenere carburi più piccoli e distribuiti più uniformemente rispetto alla colata convenzionale. Eppure un solo carburo può essere più largo del raggio di curvatura di un apice finemente affilato. Per questo conta il modo in cui la pietra lavora ogni particella.
 <!-- /tx-unit -->
 <!-- tx-unit:836d5cf270ff1eb6c83d25ac3329243900063a4298a2c3944b03c7cbaa83ed6e -->
 Un acciaio può contenere particelle di durezza molto diversa e avere un filo liscio e continuo. Immagina un singolo carburo largo quanto l’estremità del filo. Se l’abrasivo asporta sia il carburo sia la matrice circostante, le due superfici possono restare a livello. Se la matrice si consuma più in fretta, il carburo può sporgere. Se perde sostegno, può fratturarsi o staccarsi, lasciando una piccola cavità.
 <!-- /tx-unit -->
 <!-- tx-unit:4172702001bc8efea11fbb489f5aef2d7ae9a51261bd7cda8ec15d6ac5a59720 -->
 Questa usura differenziale può creare rilievi sul bisello anche quando la linea di taglio rimane continua. L’M390 contiene carburi ricchi di vanadio molto duri. Nello ZDP-189 i carburi occupano un volume complessivo maggiore. Contano anche dimensioni, distanza tra le particelle e sostegno della matrice. Le micrografie del K390 illustrano il fenomeno. Per stabilire quale dei due acciai dia il filo più uniforme occorrerebbe confrontarne gli apici a parità di angolo e finitura, prima e dopo prove di taglio identiche.
+<!-- /tx-unit -->
+<!-- tx-unit:743e44fcc4e2a54bf09930afaf524365b769024cbf8703c0a057263d701cb1a3 -->
+#### Che cosa incontra la pietra durante l’affilatura
 <!-- /tx-unit -->
 <!-- tx-unit:2502825c4c0d8995f67abfa68b71f22537a5c4a9c6c4156b0af7164c97e5bc39 -->
 | Materiale | Durezza Vickers indicativa (HV) |
@@ -100,8 +103,20 @@ La durezza Vickers si ricava dalle dimensioni dell’impronta lasciata da una pi
 <!-- tx-unit:8123f00eaa8fa97a1b8394ec3c47558778ab48c2030ddf95be58d4a798f7d276 -->
 **Sulla pietra.** L’ossido di alluminio lavora in genere bene sui carburi ricchi di cromo dello ZDP-189. Funziona anche sull’M390, ma può asportarne più lentamente i carburi ricchi di vanadio. Se la finitura smette di migliorare, verifica che l’abrasivo raggiunga l’apice lungo tutto il filo. Poi prova il diamante o il CBN a grana fine, alternando i lati con pressione leggera. Elimina la bava prima di confrontare i risultati.
 <!-- /tx-unit -->
+<!-- tx-unit:110f409f8b807f69c3c667de45d183cd89783a9c1932724c06b0eda327c0572d -->
+#### Osservare il filo dopo l’uso
+<!-- /tx-unit -->
 <!-- tx-unit:c118552f64cb8257a3ccfed477d7575941adf1343ceb29115e8ef637a7535f91 -->
 Prova due tagli su un pomodoro. Una finitura leggermente ruvida può far presa sulla buccia quando tiri la lama verso di te. Un apice più fine e pulito può penetrare meglio quando tagli a pressione, scendendo in verticale. Una diversa presa sulla buccia, da sola, non dimostra che si siano staccati dei carburi.
+<!-- /tx-unit -->
+<!-- tx-unit:bc9a1390ef7b6afa71b635d88efa33992772274edb9e813a7a752e7a2dd91fd7 -->
+Se il coltello perde mordente, osserva l’apice con una lente. Una linea arrotondata suggerisce usura. Un lembo piegato di lato indica un possibile ripiegamento. Piccole lacune suggeriscono scheggiature. Se il coltello perde il filo subito dopo l’affilatura, potrebbe essersi piegata una sottile bava residua. Verificalo prima di cambiare l’angolo del filo o attribuire il problema all’acciaio.
+<!-- /tx-unit -->
+<!-- tx-unit:f10ed7e9568d55fbb3d682282c2c9a3e764927d8a0196c568b0b44ade7d3e15b -->
+Per un confronto attendibile, mantieni uguali l’angolo del filo, lo spessore dietro il filo, la finitura, il tagliere e l’alimento. Stabilisci prima quale risultato consideri soddisfacente. Un coltello può iniziare a faticare nel taglio a pressione e affettare ancora bene a trazione. Gli stessi carburi che rallentano l’usura in cucina possono rallentare l’asportazione di metallo sulla pietra. Ecco perché, tra due coltelli, quello più duro può talvolta essere più facile da affilare.
+<!-- /tx-unit -->
+<!-- tx-unit:18f27c0badd01e99bc41982497766b4bbde72564ad30842147c21715649a6778 -->
+Dati metallografici · [M390](https://knifesteelnerds.com/2020/06/01/m390-steel-history-and-properties-and-20cv-and-204p/) · [ZDP-189](https://knifesteelnerds.com/2019/12/30/zdp-189-and-cowry-x-super-steel-or-overrated/)
 <!-- /tx-unit -->
 <!-- tx-unit:68796013df50f449fb1ce088fc5a7dc5386165a335fbf1bdf0d77fbe55c98e73 -->
 Fonti · [HRC/HV](https://andersonlabs.com/wp-content/uploads/2021/12/ASTM-Hardness-Conversion-Table-Rockwell-C-Range.pdf) · [M₇C₃ / MC](https://www5.kau.se/sites/default/files/Dokument/subpage/2010/02/81_1147_1158_pdf_86646.pdf) · [Al₂O₃](https://www.ikts.fraunhofer.de/en/departments/structural_ceramics/nonoxide_ceramics/materials_synthesis_development/highly_wear_resistant_Al2O3_grinding_balls.html) · [DR. KAISER](https://www.drkaiser.de/wp-content/uploads/2025/04/DR-KAISER-Grinding_Wheels_2022.pdf) · [K390 · Science of Sharp](https://scienceofsharp.com/2021/09/14/carbides-in-k390/)

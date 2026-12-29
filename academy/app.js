@@ -818,6 +818,8 @@
 
   function renderLesson(lesson) {
     updateModulePosition();
+    const study = lesson.content.caseStudy;
+    const studyHref = study && sourceHref('01-foundations/five-dimensions-of-knife-steel.md') + '#' + encodeURIComponent(study.anchor);
     const source = lesson.content.reference;
     const href = sourceHref(lesson.source_path) + (source ? "#" + encodeURIComponent(source.anchor) : "");
     el.learningSurface.innerHTML = `
@@ -834,6 +836,7 @@
       ${vickersReference(lesson.content.vickers)}
       <div class="takeaway">${escapeHtml(lesson.content.takeaway)}</div>
       ${masteryHtml(lesson.concept_id)}
+      ${study ? `<p><a href="${escapeHtml(studyHref)}" target="_blank" rel="noopener">${escapeHtml(study.label)}</a></p>` : ""}
       <div class="source-row">
         <a href="${escapeHtml(href)}" target="_blank" rel="noopener">${escapeHtml(source?.label || t("source"))}</a>
         <button id="lessonNext" class="button" type="button">${escapeHtml(t("toQuestion"))}</button>

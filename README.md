@@ -15,6 +15,8 @@ Xinzuo's multilingual practical book on kitchen knives: materials, forms, techni
 
 **[Open The Gongfu of Xinzuo](https://francescocmazza.github.io/xinzuo-kung-fu/)**
 
+**Knowledge base · [Beyond Rockwell Hardness](content/en/01-foundations/five-dimensions-of-knife-steel.md#beyond-rockwell-hardness)** — How M390 and ZDP-189 hold an edge, how to read wear at the apex and how to choose a sharpening abrasive. [Italiano](translations/it/01-foundations/five-dimensions-of-knife-steel.md#oltre-la-durezza-rockwell)
+
 Direct language links:
 
 - [English](https://francescocmazza.github.io/xinzuo-kung-fu/en/)
