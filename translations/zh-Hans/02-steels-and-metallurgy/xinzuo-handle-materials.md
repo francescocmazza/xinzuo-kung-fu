@@ -1,5 +1,5 @@
 ---
-source_hash: 07350cf25e25e01c9a479a35a17c820873711fe9492e784e504e9b468f2d370f
+source_hash: 515bcd220d40c74b90d2875b116eb29d8369856b1fa93c28f19fa55929c3a84b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -328,6 +328,10 @@ Micarta 和 G10 更强调在高强度或潮湿工作环境中的稳定性与耐�
 <!-- /tx-unit -->
 <!-- tx-unit:aa480b2a4dd74341171eae4a4214cde1637c351560b4738136228379c36a8145 -->
 材料影响耐久性、重量和外观；真正被手感受到的，是材料、形状、表面处理、装配和护理共同形成的完整结果。
+<!-- /tx-unit -->
+
+<!-- tx-unit:6a5488046dd4fc2e9a4e5603125eeb50d76850f4c1140cb24f1b2dbcbc30da46 -->
+刀身也值得仔细比较。两把刀的握感可能相同，其中一把却需要更频繁地磨刃，或更容易与酸性食物发生反应。下一章将从五个方面介绍如何比较刀具钢材。
 <!-- /tx-unit -->
 <!-- tx-unit:6137a105bbdae2dc027570e71dda501baf3de2f546866a027aaf0fa1bb748603 -->
 *来源说明：本页中的 Xinzuo 材料名称和系列实例基于 Xinzuo 2025 产品资料。PP 和 ABS 仅作为行业通用比较。天然材料本身存在个体差异，具体型号规格始终优先。*

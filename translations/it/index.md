@@ -1,5 +1,5 @@
 ---
-source_hash: 5cd8284313eb9881949da6000e3d223781a785f57dd761e6507774dfec6cc047
+source_hash: 18d74f5abdec5f0f50640aa804b5ae6939edc94372cfc8d70dadd25e771c193d
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -41,16 +41,16 @@ L'obiettivo è capire perché le differenze fra i coltelli contano nella mano e 
 <!-- tx-unit:770684d3d07929bac16bf0de3c41c40e4ff35ae9c20263d08a152e68fc47cf7f -->
 L'ordine di lettura è intenzionale. Ogni parte introduce i concetti necessari per quella successiva, invece di trattare il libro come un catalogo di informazioni indipendenti.
 <!-- /tx-unit -->
-<!-- tx-unit:3b8393b18095351621cddc3721ef125793514092314c9380951d03a0eb014cea -->
+<!-- tx-unit:8e4fda95d34253958c72aa9c5d3b9eb5d7b897d9501cc5429b82f3ca5c5c305d -->
 1. **L'acciaio Damasco apre l'argomento attraverso qualcosa di visibile.** Introduce la distinzione fra materiale, costruzione, processo e aspetto senza richiedere al lettore conoscenze preliminari di metallurgia.
 2. **Segue il coltello nel suo insieme.** L'anatomia stabilisce il vocabolario; la geometria dei biselli spiega come la lama si avvicina al filo; forme dei coltelli, bilanciamento e materiali dei manici mostrano poi come queste scelte diventino uno strumento adatto a una determinata mano e a un determinato compito.
-3. **L'uso sicuro viene prima della tecnica.** Il lettore impara a predisporre una postazione stabile, ad adottare corrette abitudini con la mano di supporto e a maneggiare il coltello in modo prevedibile prima di esercitarsi nei movimenti di taglio.
-4. **La metallurgia spiega quindi il comportamento già osservato.** Le cinque dimensioni prestazionali introducono gli elementi di lega, i processi di produzione dell'acciaio, il trattamento termico, gli acciai effettivamente utilizzati da Xinzuo e infine il particolare caso dell'usura differenziale nel Damasco integrale.
+3. **Come si comporta l’acciaio sul filo.** Le cinque dimensioni prestazionali introducono gli elementi di lega, i processi di produzione dell'acciaio, il trattamento termico, gli acciai effettivamente utilizzati da Xinzuo e infine il particolare caso dell'usura differenziale nel Damasco integrale.
+4. **L'uso sicuro viene prima della tecnica.** Il lettore impara a predisporre una postazione stabile, ad adottare corrette abitudini con la mano di supporto e a maneggiare il coltello in modo prevedibile prima di esercitarsi nei movimenti di taglio.
 5. **La manutenzione protegge ciò che il coltello possiede.** Superfici di taglio e cura ordinaria spiegano come rallentare l'usura ed evitare danni prevenibili.
 6. **L'affilatura viene per ultima.** Una volta compresi il filo, il materiale, l'uso e la normale manutenzione, i capitoli dedicati all'affilatura spiegano come ripristinare l'apice in modo consapevole e sicuro.
 <!-- /tx-unit -->
-<!-- tx-unit:c279b28f7bb0777dc71596a772a9272cc69b9964c8aca6a5dc4a439510744daf -->
-Questo percorso va da ciò che può essere prima **visto e maneggiato**, a ciò che può essere **messo in pratica**, quindi a ciò che deve essere compreso **all'interno del materiale**, per arrivare infine alla manutenzione e al ripristino.
+<!-- tx-unit:bc5b8596c39211065645d5d78d62f64b3925f6ba91701e108505ead9452190c7 -->
+Partiamo da ciò che possiamo vedere e sentire impugnando un coltello, poi scopriamo che cosa accade all’interno dell’acciaio. Sul tagliere mettiamo in pratica queste conoscenze e impariamo a proteggere e a ripristinare il filo.
 <!-- /tx-unit -->
 <!-- tx-unit:68c3405299721280d622fd4262c29601fdc6eb1ef9a711cfd02f41688c329257 -->
 La Prefazione spiega il significato di *gongfu* nel titolo, l'obiettivo formativo da cui è nato il libro, la sua più ampia finalità divulgativa e il motivo per cui Xinzuo costituisce il riferimento pratico dell'opera.

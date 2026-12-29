@@ -1,5 +1,5 @@
 ---
-source_hash: 5b13b6ea9da167742488ba6172e01cd1c7dc05df3fbffaa9cd02f6dac4a26550
+source_hash: 6d39ac608c1b6b07ac9c3154276e7da6d7ff543e4edc820db93d8455e7c509af
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -328,6 +328,10 @@ Een goed keukenmes hoort niet in de vaatwasser, ongeacht het materiaal van het h
 <!-- /tx-unit -->
 <!-- tx-unit:f918cabe0b4bb3a98ce54cfa8a6b27317cc519b180c70b9933a71613718cb910 -->
 Het materiaal beïnvloedt duurzaamheid, gewicht en uiterlijk. Wat de gebruiker voelt, ontstaat uit het volledige samenspel van materiaal, vorm, afwerking, montage en onderhoud.
+<!-- /tx-unit -->
+
+<!-- tx-unit:b64c350f3ee30b295ee5ffc2bb5a5b231e53f85d120ffbab7dd5b8f5ef467843 -->
+Ook bij het lemmet loont het om verder te kijken dan de eerste indruk. Twee messen kunnen hetzelfde aanvoelen, terwijl het ene vaker geslepen moet worden of sterker reageert op zure ingrediënten. In het volgende hoofdstuk vergelijken we staal aan de hand van vijf eigenschappen.
 <!-- /tx-unit -->
 <!-- tx-unit:872b0b988761a3aaf4db20f8acaa1e1d1fe5a527f30cbf83c943fbb69d5a1ba4 -->
 *Bronvermelding: de namen van Xinzuo-handvatmaterialen en voorbeelden uit de series zijn gebaseerd op Xinzuo-productinformatie uit 2025. PP en ABS dienen als algemene sectorvergelijking. Natuurlijke materialen variëren; de specificatie van het afzonderlijke model gaat altijd voor.*

@@ -79,4 +79,4 @@ Keep the in-store consultation in this exact order:
 
 Remember: **handle preference → grip → physical weight-and-balance trial → foods and blade shape → steel → final model**. An appropriate blade geometry remains essential for safe use, but it is evaluated after discovering how the customer prefers to hold the knife.
 
-The next chapter keeps the focus on the hand interface by looking at **handle materials**. Material does not replace shape or balance, but it changes weight, surface feel, moisture resistance and care requirements. Once those design choices are understood, the book moves from choosing and understanding the knife to using it safely.
+Even with the same shape, two handles can feel different in the hand. The next chapter looks at how **handle materials** affect weight, surface texture, resistance to moisture and everyday care.

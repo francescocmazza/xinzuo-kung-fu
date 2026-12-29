@@ -1,5 +1,5 @@
 ---
-source_hash: 158a67ecb2673124a6eb1f7dad783e5de86a5be74a8b90d23e5c87b1a555a7fc
+source_hash: 30971125db648c088f4a0b7170ea0e7dfed8c8bd4ac945087e4780367fa20d1c
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -110,6 +110,6 @@ Respectez cet ordre précis lors du conseil en magasin :
 <!-- tx-unit:499d8461df0f6fa22803810a356cc6937b30f9ee23c529f482ed91bf59cba136 -->
 Retenez : **préférence de manche → prise en main → essai réel du poids et de l’équilibre → aliments et forme de lame → acier → modèle final**. Une géométrie de lame adaptée reste indispensable pour travailler en sécurité, mais elle se juge après avoir compris comment le client préfère tenir son couteau.
 <!-- /tx-unit -->
-<!-- tx-unit:12e99d85eaf9d9a097a5256a9995b084655d1c28497a4e7740119b9278f5efe4 -->
-Le chapitre suivant reste consacré au contact avec la main et traite des **matériaux des manches**. Le matériau ne remplace ni la forme ni l’équilibre, mais il modifie le poids, la sensation en surface, la résistance à l’humidité et les soins nécessaires. Une fois ces choix compris, le livre passe du choix et de la compréhension du couteau à son utilisation en sécurité.
+<!-- tx-unit:21de8fde2e73da4a35893ebf06bafc9ed77578195e9b5fa7187bad2fc79301dd -->
+À forme identique, deux manches peuvent procurer des sensations différentes en main. Le chapitre suivant montre comment les **matériaux du manche** influent sur le poids, le toucher, la résistance à l’humidité et l’entretien quotidien.
 <!-- /tx-unit -->

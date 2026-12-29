@@ -1,5 +1,5 @@
 ---
-source_hash: 0314985f1ad2f636032988867aea2fe54112ce3ccbca7f74ee8d72c975360cd9
+source_hash: 7bde385370855f6ff8b81c8828cbe1d60fc970c3c5e61e35ec1c686afb3aeb95
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -143,6 +143,6 @@ Ciò che la costruzione stratificata modifica è quello che avviene **fra** una 
 <!-- tx-unit:d4e5655bac85279c38bb762e5fd15003cc36d102efdf80da9d78d4964b4aa45e -->
 Il significato responsabile di **autoaffilante** è quindi preciso: **la costruzione in damasco integrale è progettata affinché l'usura differenziale possa contribuire a preservare la mordacità microscopica in affettatura mentre il filo si consuma, mentre la normale affilatura rimane necessaria quando è l'apice del filo stesso a richiedere un ripristino.**
 <!-- /tx-unit -->
-<!-- tx-unit:7e011cbbe504dc541ba304a492506abba0a2f3a9aa3b0beba640738aac8c6c35 -->
-Ora che il sistema di materiali è stato spiegato, il libro lascia la metallurgia e torna all'ambiente in cui lavora il filo. La sezione successiva inizia dal tagliere: la superficie che l'apice del filo incontra alla fine di quasi ogni taglio.
+<!-- tx-unit:44a054d37089925ad3fbc7c5036503c747d991ceaa7f156901473859ead0a450 -->
+L’usura differenziale ci aiuta a capire come cambia il filo mentre tagliamo. L’esito di ogni taglio dipende anche da chi impugna il coltello. Nella prossima sezione partiremo dalla stabilità della postazione, dalla posizione della mano che trattiene l’alimento e dal percorso della lama. Applicheremo poi queste abitudini alle diverse tecniche di taglio.
 <!-- /tx-unit -->

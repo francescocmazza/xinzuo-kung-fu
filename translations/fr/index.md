@@ -1,5 +1,5 @@
 ---
-source_hash: 4ff7d0182f4d242dab65196a61681b8ddf63a6cdfaee7529307df1e3e5eb4ec5
+source_hash: e4393c55ccc5b217d4046a8d6222389a2fca4739e324aa51c798917352a5448b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -41,16 +41,16 @@ L’objectif est de comprendre pourquoi les différences entre couteaux comptent
 <!-- tx-unit:5bdc9fa1a30515e67e3ce6ef88e42a9c25a703a11b731198223c358f04ef9f30 -->
 L’ordre de lecture est volontaire. Chaque partie présente les notions nécessaires à la suivante, au lieu d’aborder l’ouvrage comme un catalogue de faits indépendants.
 <!-- /tx-unit -->
-<!-- tx-unit:ef785eea4b3894ba4215e10fcce096cf735d761224061b874622fcfe41d5df7d -->
+<!-- tx-unit:73366efbf20460c20d63eb08583a2f9448d14ddfdb48146e21fb62d69840605c -->
 1. **L’acier de Damas ouvre le sujet par quelque chose de visible.** Il permet de distinguer matériau, construction, procédé et apparence sans exiger de connaissances préalables en métallurgie.
 2. **Le couteau dans son ensemble vient ensuite.** L’anatomie établit le vocabulaire ; la géométrie des biseaux explique comment la lame rejoint le tranchant ; les formes, l’équilibre et les matériaux des manches montrent ensuite comment ces choix deviennent un outil adapté à une main et à une tâche données.
-3. **La sécurité précède la technique.** Le lecteur apprend à stabiliser son espace de travail, à positionner la main qui maintient l’aliment et à manier le couteau de façon prévisible avant de s’exercer aux gestes de coupe.
-4. **La métallurgie explique ensuite les comportements déjà observés.** Les cinq dimensions de performance mènent aux éléments d’alliage, aux procédés d’élaboration des aciers, au traitement thermique, aux aciers réellement employés par Xinzuo et, enfin, au cas particulier de l’usure différentielle de certaines lames entièrement en Damas.
+3. **Le comportement de l’acier au niveau du fil.** Les cinq dimensions de performance mènent aux éléments d’alliage, aux procédés d’élaboration des aciers, au traitement thermique, aux aciers réellement employés par Xinzuo et, enfin, au cas particulier de l’usure différentielle de certaines lames entièrement en Damas.
+4. **La sécurité précède la technique.** Le lecteur apprend à stabiliser son espace de travail, à positionner la main qui maintient l’aliment et à manier le couteau de façon prévisible avant de s’exercer aux gestes de coupe.
 5. **L’entretien préserve les qualités du couteau.** Les surfaces de coupe et les soins courants montrent comment ralentir l’usure et éviter les dommages évitables.
 6. **L’affûtage conclut le parcours.** Lorsque le lecteur comprend le tranchant, le matériau, l’utilisation et l’entretien courant, les chapitres sur l’affûtage expliquent comment restaurer le sommet du fil avec méthode et en toute sécurité.
 <!-- /tx-unit -->
-<!-- tx-unit:1a4223222eb6c8fea0f1f09ef5e4ce72d43afad47076573f9705268e3a287840 -->
-Cette progression va de ce que l’on peut d’abord **voir et prendre en main**, à ce que l’on peut **pratiquer**, puis à ce qu’il faut comprendre **à l’intérieur du matériau**, pour aboutir enfin à l’entretien et à la restauration du tranchant.
+<!-- tx-unit:f276c38396b3cf4ce6af24ec4d720554ea209ebc5e77a0418d3667559eb45872 -->
+Nous partons de ce que l’on voit et ressent en prenant un couteau en main, puis nous examinons ce qui se passe au cœur de l’acier. Sur la planche, nous mettons ces connaissances en pratique et apprenons à préserver puis à restaurer le fil.
 <!-- /tx-unit -->
 <!-- tx-unit:154b6f8ba9743b076f5f1527e336f24dee67ec74ff55a8e44ea52e074dbd8a8f -->
 La Préface explique le sens de *gongfu* dans le titre, la vocation formatrice à l’origine du livre, son ouverture à un public plus large et les raisons pour lesquelles Xinzuo constitue son cadre de référence pratique.

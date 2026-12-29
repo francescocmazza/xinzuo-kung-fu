@@ -1,5 +1,5 @@
 ---
-source_hash: 836eac1874241b2a7fb446486db0fe42908077fb29584b335d43fd06bfeaab0a
+source_hash: 3847d889f1112081dc5b1a0c403d6b3dadcb0acb71b2fbe0cdd04730a591e72c
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -328,6 +328,10 @@ Un buon coltello da cucina non dovrebbe andare in lavastoviglie indipendentement
 <!-- /tx-unit -->
 <!-- tx-unit:9500c0abf89cf2ec4e69abcc9a1daeb098bd94f476462109ea23173ca85bf488 -->
 Il materiale influisce su durata, peso e aspetto. Ciò che la mano percepisce nasce dalla combinazione completa di materiale, forma, finitura, assemblaggio e cura.
+<!-- /tx-unit -->
+
+<!-- tx-unit:ea48817a37a7b432b0f8da628e9ac031444bd248415debc71f1a77fe38a11a5b -->
+Anche per la lama vale la pena andare oltre la prima impressione. Due coltelli possono sembrare identici in mano, eppure uno può richiedere affilature più frequenti o reagire più facilmente ai cibi acidi. Nel prossimo capitolo vedremo come confrontarne gli acciai secondo cinque criteri.
 <!-- /tx-unit -->
 <!-- tx-unit:619ee0c7d863edc96f216f19f59bdd90b92eeceb03c7f0910376979044db5649 -->
 *Nota sulle fonti: i nomi dei materiali Xinzuo e gli esempi di serie riportati in questa pagina si basano sulle informazioni di prodotto Xinzuo 2025. PP e ABS sono inclusi come confronti generali con il settore. I materiali naturali variano e la specifica del singolo modello ha la precedenza.*

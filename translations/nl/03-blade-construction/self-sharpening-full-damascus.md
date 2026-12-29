@@ -1,5 +1,5 @@
 ---
-source_hash: cf864fe6607c55aa39a631d5668193275901de4b785d0a5504318e1c28bcae4c
+source_hash: 4e0615ee1fbf84e7fcfd3c3d8b66dea0486d98e0741d58b820b7fcf2f0acc8a5
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -143,6 +143,6 @@ De gelaagde constructie verandert wat er **tussen** slijpbeurten gebeurt. Nadat 
 <!-- tx-unit:836e9fa34db1cee4d510896d3cd09c4f8be492dfc0caaf09d97c90d232f2f5f5 -->
 De verantwoorde betekenis van **zelfslijpend** is daarom precies deze: **de volledig damaststalen constructie is ontworpen om door differentiële slijtage de microscopische snijgrip te helpen behouden terwijl de snede slijt, maar normaal slijpen blijft noodzakelijk wanneer de uiterste snijkant zelf hersteld moet worden.**
 <!-- /tx-unit -->
-<!-- tx-unit:900fe1fe721e9632de8faaa483ee530781e87da4f5ba03279d1a9f6a5e22288a -->
-Nu het materiaalsysteem is uitgelegd, verlaat het boek de metallurgie en keert het terug naar de omgeving waarin de snede werkt. De volgende sectie begint bij de snijplank: het oppervlak dat de uiterste snijkant na vrijwel elke snijbeweging raakt.
+<!-- tx-unit:3bc3b681b80ef2a5298794a94169eee843f7076398c9990a89d7e74ee848d2cf -->
+Ongelijke slijtage helpt verklaren hoe de snede tijdens het snijden verandert. Het resultaat hangt ook af van degene die het mes vasthoudt. Het volgende deel begint met een stabiele werkplek, de positie van de hand die het voedsel vasthoudt en de baan van het lemmet. Daarna passen we die principes toe bij verschillende snijtechnieken.
 <!-- /tx-unit -->

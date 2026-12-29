@@ -229,4 +229,6 @@ A good kitchen knife should not go in a dishwasher regardless of handle material
 
 Material affects durability, weight and appearance. What the hand feels comes from the complete combination of material, shape, finish, assembly and care.
 
+The same question arises with the blade. Two knives can feel alike in the hand, yet one may need sharpening sooner or react more readily to acidic foods. The next chapter introduces five ways to compare their steels.
+
 *Source note: Xinzuo material names and series examples on this page are based on Xinzuo's 2025 product information. PP and ABS are included as general industry comparisons. Natural materials vary, and the individual model specification takes precedence.*

@@ -1,5 +1,5 @@
 ---
-source_hash: 441b613c00d687b2d1ee56b557ee62a941ba46dd11561e3e865a6b3f0a01dab3
+source_hash: 7a759cfc0360e7d1ee0b927e90d4177f7cdc6b1cf44dededf2d3c68c0d094c0f
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -41,16 +41,16 @@ Het doel is te begrijpen waarom de verschillen tussen messen ertoe doen, zowel i
 <!-- tx-unit:8b965a39907b8bdf8d49888a41bc1ad31866b37cff81ab3e881f417e525aa021 -->
 De leesvolgorde is bewust gekozen. Elk deel introduceert de begrippen die nodig zijn voor het volgende, zodat het boek geen verzameling losse feiten wordt.
 <!-- /tx-unit -->
-<!-- tx-unit:6eaebeed79811f01ba3b09b754ae28cd57841bb64c29cc202c965fe354a2e56c -->
+<!-- tx-unit:29b8d1bc1e93f3fcc2d789739ec5dd3df4dac7842cf23c9774a26487b51c409f -->
 1. **Damaststaal vormt het zichtbare vertrekpunt.** Het laat het verschil zien tussen materiaal, constructie, bewerking en uiterlijk, zonder dat de lezer eerst metallurgie hoeft te kennen.
 2. **Daarna volgt het complete mes.** De anatomie biedt de juiste woorden; de geometrie van de slijpvlakken verklaart hoe het lemmet overgaat in de snede; mesvormen, balans en handvatmaterialen laten vervolgens zien hoe die keuzes een gereedschap opleveren dat past bij een bepaalde hand en taak.
-3. **Veilig gebruik gaat vóór de snijtechniek.** De lezer leert een stabiele werkplek inrichten, de ondersteunende hand juist gebruiken en het mes voorspelbaar hanteren voordat hij of zij snijbewegingen oefent.
-4. **Vervolgens verklaart de metallurgie het gedrag dat al is waargenomen.** De vijf prestatie-eigenschappen leiden naar legeringselementen, manieren om staal te produceren, warmtebehandeling, de staalsoorten die Xinzuo daadwerkelijk gebruikt en ten slotte het bijzondere geval van ongelijke slijtage bij volledig uit damast opgebouwd staal.
+3. **Hoe staal zich aan de snede gedraagt.** De vijf prestatie-eigenschappen leiden naar legeringselementen, manieren om staal te produceren, warmtebehandeling, de staalsoorten die Xinzuo daadwerkelijk gebruikt en ten slotte het bijzondere geval van ongelijke slijtage bij volledig uit damast opgebouwd staal.
+4. **Veilig gebruik gaat vóór de snijtechniek.** De lezer leert een stabiele werkplek inrichten, de ondersteunende hand juist gebruiken en het mes voorspelbaar hanteren voordat hij of zij snijbewegingen oefent.
 5. **Onderhoud beschermt wat het mes te bieden heeft.** Snijoppervlakken en dagelijks onderhoud laten zien hoe slijtage wordt vertraagd en vermijdbare schade wordt voorkomen.
 6. **Slijpen komt als laatste.** Zodra de lezer de snede, het materiaal, het gebruik en het gewone onderhoud begrijpt, leggen de hoofdstukken over slijpen uit hoe de uiterste snijkant doelgericht en veilig kan worden hersteld.
 <!-- /tx-unit -->
-<!-- tx-unit:586b08e922b745e3c3f3f5afb1ab2852c93f3c6acfbcbd152158df4b28a3e6c0 -->
-Deze opbouw voert van wat je eerst kunt **zien en vasthouden**, naar wat je kunt **oefenen**, vervolgens naar wat je **in het materiaal zelf** moet begrijpen en ten slotte naar onderhoud en herstel.
+<!-- tx-unit:2b12c0d12cd9d4d158484be6f4773e53af33be48c1dea081f3612b7aa32472e4 -->
+We beginnen bij wat je ziet en voelt als je een mes vastpakt. Daarna kijken we wat er in het staal gebeurt. Op de snijplank brengen we die kennis in de praktijk en leren we hoe we de snede kunnen beschermen en herstellen.
 <!-- /tx-unit -->
 <!-- tx-unit:1c53146ef92c8b0b531f3142d39f5458be1b59fe2946e82397fd9d82b43ddc09 -->
 Het Voorwoord licht de betekenis van *gongfu* in de titel toe, het opleidingsdoel waaruit het boek is ontstaan, de bredere doelgroep en waarom Xinzuo het praktische referentiekader vormt.

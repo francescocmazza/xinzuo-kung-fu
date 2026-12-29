@@ -1,5 +1,5 @@
 ---
-source_hash: 998473a2d47e37f650d3648c7b7ee085d03709baf92f728c219b9fdd98513e03
+source_hash: 472e82aa3514b7ba767d42c4a0a28421b51534d265224c435ed94e74aa374b1b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -110,6 +110,6 @@ Houd bij een adviesgesprek in de winkel precies deze volgorde aan:
 <!-- tx-unit:79d8792167364759477bfcaddf7fa77db45fda903edc111a95b7b6222e557bd5 -->
 Onthoud: **handvatvoorkeur → greep → gewicht en balans zelf uitproberen → voedsel en lemmetvorm → staal → definitief model**. Een passende lemmetgeometrie blijft essentieel voor veilig gebruik, maar komt pas aan bod nadat duidelijk is hoe de klant het mes graag vasthoudt.
 <!-- /tx-unit -->
-<!-- tx-unit:7bf975849ba15d442f5bd2d40f26fd95eda173ed5a6fb11ca7b94d6c13376490 -->
-Het volgende hoofdstuk blijft bij het contact met de hand en behandelt **handvatmaterialen**. Materiaal vervangt vorm of balans niet, maar beïnvloedt het gewicht, de oppervlaktestructuur, vochtbestendigheid en onderhoudsbehoefte. Zodra die ontwerpkeuzes duidelijk zijn, verschuift het boek van het kiezen en begrijpen van het mes naar veilig gebruik.
+<!-- tx-unit:d729a95d42ff8134d4fcd7eff2d415038fab7482395cf865bfb458f10c761dfd -->
+Twee handvatten met dezelfde vorm kunnen toch anders aanvoelen. Het volgende hoofdstuk laat zien hoe **handvatmaterialen** het gewicht, de oppervlaktetextuur, de vochtbestendigheid en het dagelijks onderhoud beïnvloeden.
 <!-- /tx-unit -->

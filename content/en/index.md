@@ -34,11 +34,11 @@ The reading order is deliberate. Each part introduces the concepts needed by the
 
 1. **Damascus steel opens the subject through something visible.** It introduces the distinction between material, construction, process and appearance without requiring the reader to know metallurgy first.
 2. **The complete knife comes next.** Anatomy establishes the vocabulary; bevel geometry explains how the blade approaches the edge; knife shapes, balance and handle materials then show how those choices become a tool for a particular hand and task.
-3. **Safe use comes before technique.** The reader establishes a stable workspace, supporting-hand habits and predictable handling before practising cutting movements.
-4. **Metallurgy then explains the behaviour already observed.** The five performance dimensions lead into alloying elements, steelmaking routes, heat treatment, actual Xinzuo steels and finally the special differential-wear case of full Damascus.
+3. **How steel behaves at the edge.** The five performance dimensions lead into alloying elements, steelmaking routes, heat treatment, actual Xinzuo steels and finally the special differential-wear case of full Damascus.
+4. **Safe use comes before technique.** The reader establishes a stable workspace, supporting-hand habits and predictable handling before practising cutting movements.
 5. **Maintenance protects what the knife has.** Cutting surfaces and routine care explain how to slow wear and avoid preventable damage.
 6. **Sharpening comes last.** Once the reader understands the edge, the material, use and ordinary care, the sharpening chapters explain how to restore the apex deliberately and safely.
 
-This sequence moves from what can first be **seen and handled**, to what can be **practised**, to what must be understood **inside the material**, and finally to maintenance and restoration.
+We start with what we can see and feel in the hand, then look inside the steel. At the cutting board, we put that knowledge to work and learn how to protect and restore the edge.
 
 The Preface explains the meaning of *gongfu* in the title, the training purpose from which the book began, its wider public purpose, and why Xinzuo is the practical frame of reference.

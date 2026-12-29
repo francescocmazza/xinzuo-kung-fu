@@ -1,5 +1,5 @@
 ---
-source_hash: d83f3ef1478089180cf3e789431c6dda8c74e6ca0b54e6b523f9c935e7ebc58a
+source_hash: d3f979dfe80eab9a6b965cb76c165083e15f0ab8c27153d0cb9e091be30c0167
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -353,4 +353,8 @@ Gebruik goedkope, stabiele ingrediënten en stop voordat vermoeidheid de control
 <!-- /tx-unit -->
 <!-- tx-unit:065bb7b4b898a30ae578fa36ed0176d95028b177477eb74b0dd535519b1cda0b -->
 > **Oefenprincipe:** eerst beheersing, dan regelmaat en pas als laatste snelheid.
+<!-- /tx-unit -->
+
+<!-- tx-unit:649cd72208a4b71f5dd0ba3f8d21057722dbfbabcee711e76e5215fd866d7bcb -->
+Denk terug aan de oefening met de komkommer. Bij elk plakje raakt de snede de snijplank. Na honderden snijbewegingen maakt de keuze van dat oppervlak verschil. Daar begint het volgende deel over het beschermen van de snede.
 <!-- /tx-unit -->

@@ -1,5 +1,5 @@
 ---
-source_hash: 67ae422aca4a045c0e9a6b4438f25b819115d2a2fd51d591006650f30db26913
+source_hash: c3dfeaf6c5febd92ba4ea34014839c4bda2d9833be11115cbe6a298dbc62c10a
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -353,4 +353,8 @@ Utilisez des ingrédients économiques et stables ; arrêtez avant que la fatigu
 <!-- /tx-unit -->
 <!-- tx-unit:624f1bf7a5514f579b177cec5dfb4786405552f71649e80dfbd924bbcf55272b -->
 > **Principe de pratique :** maîtrise d’abord, régularité ensuite, vitesse en dernier.
+<!-- /tx-unit -->
+
+<!-- tx-unit:a87d7d48d43796c7a2528b207a599b3fd15a4b8666ea7f98b31e3df04413b304 -->
+Reprenons l’exercice du concombre. À chaque rondelle, le fil vient toucher la planche. Au bout de centaines de coupes, le choix de cette surface fait la différence. C’est le point de départ de la partie suivante, consacrée à la protection du fil.
 <!-- /tx-unit -->

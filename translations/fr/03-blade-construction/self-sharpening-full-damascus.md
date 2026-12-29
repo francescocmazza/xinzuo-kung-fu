@@ -1,5 +1,5 @@
 ---
-source_hash: c788e7fe738c6d3afdef93e6e38405b856c6b097337c5339e6eabc4e845d7e77
+source_hash: f367c6142db44e0f0f7dc6bd6d4a679ec604477e872a2f399ce897aa0e81cbfd
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -143,6 +143,6 @@ Ce que change la construction multicouche se produit **entre** les séances d’
 <!-- tx-unit:281407abee613005b0d51b24178db76814a9933b40912a761d9c9d7b1cb78e06 -->
 Le sens responsable du terme **auto-affûtage** est donc précis : **la construction entièrement en Damas est conçue pour que l’usure différentielle puisse préserver un mordant microscopique lors de l’usure du fil, tout en exigeant un affûtage normal lorsque le sommet lui-même doit être restauré.**
 <!-- /tx-unit -->
-<!-- tx-unit:88c057dfcbd83e0890c7c552cb9191f5f1adcfbb768ec6414b0e307c6819596a -->
-Le système des matériaux étant expliqué, le livre quitte la métallurgie pour revenir à l’environnement de travail du tranchant. La section suivante commence par la planche à découper, surface rencontrée par le fil à la fin de presque chaque coupe.
+<!-- tx-unit:947bbf10d5057dd37fca019f5abc4c223965834b005406f0e31925854d70c871 -->
+L’usure différentielle aide à comprendre comment le fil évolue au cours de la coupe. Chaque geste dépend aussi de la personne qui tient le couteau. La partie suivante aborde d’abord la stabilité du poste de travail, la position de la main qui maintient l’aliment et la trajectoire de la lame. Nous appliquerons ensuite ces principes aux différentes techniques de coupe.
 <!-- /tx-unit -->

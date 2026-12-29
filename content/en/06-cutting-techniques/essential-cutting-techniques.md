@@ -248,3 +248,5 @@ Use inexpensive, stable ingredients and stop before fatigue reduces control.
 - Speed is the result of control, not a substitute for it.
 
 > **Practice principle:** control first, consistency second, speed last.
+
+Think back to the cucumber exercise. Each slice ends with the edge touching the board. Over hundreds of cuts, the choice of that surface matters. It is the starting point for the next section on protecting the edge.

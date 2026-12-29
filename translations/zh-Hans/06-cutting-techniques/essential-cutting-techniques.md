@@ -1,5 +1,5 @@
 ---
-source_hash: c7481064455baff7074a457a2ef51c54a09893013ff890406adcde28c75445b5
+source_hash: fd026a33382c8b16a439a6c744d2ac41671c76d777fa219c97dcb3b4f9cb95f3
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -353,4 +353,8 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- /tx-unit -->
 <!-- tx-unit:c731484d4e269c90763bec2c5c9e0d3f01e4e36f59d222ac99f59cb8fa3f2710 -->
 > **练习原则：**先控制，再一致，最后才是速度。
+<!-- /tx-unit -->
+
+<!-- tx-unit:b4f78d09e420266c08a25c538acaddca1a0b10f45cd15c7bc80a814f895b750c -->
+回想一下切黄瓜的练习。每切下一片，刃口都会接触砧板。重复数百次后，砧板材质的影响就显现出来了。下一部分将从砧板讲起，介绍如何保护刀刃。
 <!-- /tx-unit -->

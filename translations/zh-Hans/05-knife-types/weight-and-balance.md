@@ -1,5 +1,5 @@
 ---
-source_hash: 6d2a74e3c93db6ae61e3ebc0fb3a598984c8b4b1509cc6b8960af9722bef2c8a
+source_hash: f5341b0e19dd5f525785024ee2be074631dac32cfcd90e983f201e3b040d2ff9
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -110,6 +110,6 @@ glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
 <!-- tx-unit:2c66b8b2d139f4f92e56b3d25deec179c5643cd068001f3dab392f397ef8e96b -->
 请记住：**刀柄偏好 → 握法 → 重量和平衡的实物体验 → 食材与刀型 → 钢材 → 最终型号**。刀刃几何结构仍须符合安全使用要求，但应在了解顾客喜欢怎样握刀之后再进行判断。
 <!-- /tx-unit -->
-<!-- tx-unit:6a6cb9599c2bc14df0ed93aed5bda1eeb15b8280b8468fc0a85e859d2831462b -->
-下一章继续关注手与刀之间的界面，讨论**刀柄材料**。材料不能取代形状或平衡，但会改变重量、表面触感、耐湿性和保养要求。理解这些设计选择之后，本书将从“如何选择和理解一把刀”转向“如何安全使用它”。
+<!-- tx-unit:c0d27280887fcf1ede6f5312b7845805a074f9b790eadd60c5e02f3f82e94af3 -->
+即使形状相同，两个刀柄的手感也可能不同。下一章将介绍**刀柄材料**如何影响重量、触感、耐湿性和日常保养。
 <!-- /tx-unit -->

@@ -1,5 +1,5 @@
 ---
-source_hash: 4c001259309ab09dee23027a1941807b57e04ab2509b218ffaea3e1cbc13caf6
+source_hash: 122407caac0dba7eb36b4977ba5567d34a2a3e303c8f491d2f91d84609a63231
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -110,6 +110,6 @@ Segui esattamente questo ordine durante la consulenza in negozio:
 <!-- tx-unit:290d5a32d94c93b2c5ca72238f0a699b1e55c7dceb0dfa5238e7814925261914 -->
 Ricorda: **preferenza per il manico → presa → prova di peso e bilanciamento → alimenti e forma della lama → acciaio → modello finale**. La geometria della lama deve comunque essere adatta all'uso in sicurezza, ma viene valutata dopo aver capito come il cliente preferisce impugnare il coltello.
 <!-- /tx-unit -->
-<!-- tx-unit:e4b1f4673a609d2cc45909b7ed7ad1f8e8cf51af5dd1d0f4502980f948a74dd4 -->
-Il capitolo successivo mantiene l'attenzione sull'interfaccia con la mano esaminando i **materiali del manico**. Il materiale non sostituisce forma o bilanciamento, ma modifica peso, sensazione superficiale, resistenza all'umidità e requisiti di cura. Una volta comprese queste scelte progettuali, il libro passa dalla scelta e comprensione del coltello al suo uso sicuro.
+<!-- tx-unit:965d5be8d002610c3c1d0a90fcc5cf3f6088a111ec017ca1455cf089fb4760d0 -->
+Anche a parità di forma, due manici possono dare sensazioni diverse nella mano. Nel prossimo capitolo vedremo come i **materiali del manico** influiscono sul peso, sulla sensazione al tatto, sulla resistenza all’umidità e sulla cura quotidiana.
 <!-- /tx-unit -->

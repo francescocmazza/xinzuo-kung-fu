@@ -1,5 +1,5 @@
 ---
-source_hash: a0b9995d26090ef663606531a1bc6bee102c54f3b609136cf647c667d3e4ddc1
+source_hash: c32c5ad0f0c7dcfb45047f5770e3c91807e729df4a3195faa7abdc33c4fe47da
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -353,4 +353,8 @@ Usa ingredienti economici e stabili e fermati prima che la stanchezza riduca il 
 <!-- /tx-unit -->
 <!-- tx-unit:2927473a964379bae83a5c619d83cb95032e1ec337910ed76503ccdfad78294e -->
 > **Principio di pratica:** prima il controllo, poi la costanza, infine la velocità.
+<!-- /tx-unit -->
+
+<!-- tx-unit:fa0e5595ffe4a931e02ce88a93e38c5f5a7fcbdf8c757c54798b3a258af254dc -->
+Ripensiamo all’esercizio con il cetriolo. A ogni fetta, il filo arriva a toccare il tagliere. Dopo centinaia di tagli, la scelta di quella superficie fa la differenza. È da qui che partiremo per capire come proteggere il filo.
 <!-- /tx-unit -->

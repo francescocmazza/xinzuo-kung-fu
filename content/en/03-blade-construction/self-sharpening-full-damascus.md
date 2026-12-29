@@ -101,4 +101,4 @@ What the layered construction changes is what happens **between** sharpening ses
 
 The responsible meaning of **self-sharpening** is therefore precise: **the full-Damascus construction is designed so differential wear can help preserve microscopic slicing bite as the edge wears, while normal sharpening remains necessary when the apex itself needs restoration.**
 
-With the material system now explained, the book leaves metallurgy and returns to the environment in which the edge works. The next section begins with the cutting board—the surface the apex meets at the end of almost every cut.
+Differential wear helps explain how the edge changes as we cut. What happens in each cut also depends on the cook. The next section starts with a stable workstation, the position of the supporting hand and the path of the blade. We then put these habits into practice with different cutting techniques.

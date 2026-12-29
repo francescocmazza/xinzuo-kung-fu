@@ -1,5 +1,5 @@
 ---
-source_hash: fdc0b542661d1c659e8d5ccd553dab76dfeb42b795e496faa4d92858463db85c
+source_hash: 7d0ace90027acbf3314f8fc95ae7c9d28a626a474a9e254217c73af13d5bda2b
 translation_engine: chatgpt-differential-v1
 prompt_revision: 2026-09-23-technical-book-v2
 glossary_hash: a83408431d8bfbd4152516e325660e19c7ee1a3ef66b0f1c9466d4b8d907227b
@@ -328,6 +328,10 @@ Un bon couteau de cuisine ne va pas au lave-vaisselle, quel que soit son manche.
 <!-- /tx-unit -->
 <!-- tx-unit:bd7a25bf9a513162541b2c2e61d7596859f0b5f56e8eee5eb58b7cac4f27299b -->
 Le matériau influe sur durabilité, poids et apparence. Les sensations en main résultent de l’association complète du matériau, de la forme, de la finition, de l’assemblage et des soins.
+<!-- /tx-unit -->
+
+<!-- tx-unit:87ce3698bb047c3d3dcc1a5959bffbf350a704cf64285a1a95ff19a41dcfadfd -->
+La lame aussi mérite qu’on dépasse la première impression. Deux couteaux peuvent sembler identiques en main, alors que l’un demande des affûtages plus fréquents ou réagit davantage aux aliments acides. Le chapitre suivant propose cinq critères pour comparer leurs aciers.
 <!-- /tx-unit -->
 <!-- tx-unit:774f57510ed4c4b48e6969c212306646f369c485c9434b604f06fcde6d1fb55f -->
 *Note sur les sources : les noms de matériaux Xinzuo et les exemples de séries proviennent des informations produits Xinzuo 2025. PP et ABS sont mentionnés comme comparaisons générales du secteur. Les matières naturelles varient et la fiche du modèle particulier fait autorité.*
